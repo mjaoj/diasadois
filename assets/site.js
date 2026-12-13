@@ -38,7 +38,10 @@ const DAD_VERIFIED_LINKS=Object.freeze({
   "http://en.wikipedia.org/wiki/Demanufacture": "https://en.wikipedia.org/wiki/Demanufacture_(album)",
   "http://en.wikipedia.org/wiki/Noam_Chomsky": "https://en.wikipedia.org/wiki/Noam_Chomsky",
   "http://en.wikipedia.org/wiki/Colorless_green_ideas_sleep_furiously": "https://en.wikipedia.org/wiki/Colorless_green_ideas_sleep_furiously",
-  "http://pt.wikipedia.org/wiki/Tribalistas": "https://pt.wikipedia.org/wiki/Tribalistas"
+  "http://pt.wikipedia.org/wiki/Tribalistas": "https://pt.wikipedia.org/wiki/Tribalistas",
+  "http://www.last.fm/music/Meshuggah/_/Future+Breed+Machine": "https://www.last.fm/music/Meshuggah/_/Future%2BBreed%2BMachine",
+  "http://www.last.fm/music/Meshuggah/_/Concatenation": "https://www.last.fm/music/Meshuggah/_/Concatenation",
+  "http://www.last.fm/music/Meshuggah/_/Lethargica": "https://www.last.fm/music/Meshuggah/_/Lethargica"
 });
 const DAD_LEGACY_POST_ROUTES=Object.freeze({
   "/2007_12_05_archive.html": "p-3311739619945567509",
