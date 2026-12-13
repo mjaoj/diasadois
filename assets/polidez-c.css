@@ -1,0 +1,19 @@
+/* A Polidez Britânica — prototype C only; original composition remains the default. */
+#polidez.polidez-study-c .field>.art{display:none}
+#polidez.polidez-study-c .field{overflow:visible;display:flex;flex-direction:column;padding-top:clamp(44px,9vh,105px);padding-bottom:20px}
+#polidez.polidez-study-c .field .title{position:relative;z-index:2;flex:none;font-size:clamp(40px,5.7vw,98px);line-height:.96;margin-bottom:24px}
+#polidez.polidez-study-c .field .meta{position:relative;z-index:2;flex:none}
+#polidez.polidez-study-c .polidez-score{display:block;position:relative;flex:1 1 0;min-height:0;width:calc(100% + 2 * var(--gutter));margin:clamp(20px,5vh,50px) calc(-1 * var(--gutter)) 0;overflow:hidden;isolation:isolate;pointer-events:none}
+#polidez.polidez-study-c .polidez-shape{transform-origin:0 0;transform-box:view-box;transition:transform 900ms cubic-bezier(.25,.65,.3,1);mix-blend-mode:multiply}
+#polidez.polidez-study-c .original-prose p{margin:0 0 1.28em}
+#polidez.polidez-study-c .original-prose p:last-child{margin-bottom:0}
+body.focus #polidez.polidez-study-c .field{display:none}
+@media(max-width:800px){
+ #polidez.polidez-study-c .field{position:sticky;top:var(--head);height:clamp(195px,39svh,340px);min-height:0;max-height:44svh;padding:12px var(--gutter) 10px;background:linear-gradient(var(--paper) 0%,var(--paper) 93%,transparent);z-index:5}
+ #polidez.polidez-study-c .field .title{font-size:clamp(29px,7.8vw,48px);margin-bottom:8px;line-height:1}
+ #polidez.polidez-study-c .field .meta{font-size:10px;line-height:1.25}
+ #polidez.polidez-study-c .field .meta .author{font-size:12px;margin-bottom:3px}
+ #polidez.polidez-study-c .polidez-score{margin:4px calc(-1 * var(--gutter)) 0}
+ #polidez.polidez-study-c .reading{padding-top:26px}
+}
+@media(prefers-reduced-motion:reduce){#polidez.polidez-study-c .polidez-shape{transition:none!important}}
