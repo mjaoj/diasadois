@@ -1,7 +1,11 @@
 # Dias a Dois
 
-Publicação digital em desenvolvimento: https://mjaoj.github.io/diasadois/
+Publicação experimental: https://mjaoj.github.io/diasadois/
 
-Base gráfica: Estudo 09, sete composições específicas. 170 publicações e 42 comentários públicos; as demais composições são provisórias. Nesta fase, 94 fotografias originais preservadas sem recompressão. A recuperação e associação das restantes e dos áudios externos permanece pendente. Não inclui rascunhos nem correspondência privada. Links históricos conservados como metadados.
+Estudo 10 — continuidade do Estudo 09. A URL raiz abre uma publicação aleatória; a marca conduz a home.html, com About, Angelus, Saavedra e estudo gráfico. Sete composições específicas foram preservadas; as famílias de composição das demais publicações são provisórias. 170 publicações e 42 comentários públicos, 94 fotografias incorporadas. A recuperação e verificação das mídias restantes, a comparação com o original e a auditoria individual seguem pendentes. Não inclui rascunhos nem correspondência privada.
 
-Estrutura: index.html, assets/ (estilos e navegação), data/ (corpus), media/ (fotografias incorporadas como dados). Sem serviços pagos ou backend.
+- Inventário por publicação: audit/inventory.json
+- Protocolo e pendências: audit/README.md
+- Estudo 09 preservado no commit 9ee5cf0433dd239d3c73302320f5067b81051e8d.
+
+Sem serviços pagos ou backend.
