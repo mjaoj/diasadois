@@ -94,7 +94,7 @@ const DAD_VERIFIED_LINKS=Object.freeze({
   "http://fearfactory.com/": "https://fearfactory.com/",
   "http://www.blogger.com/profile/05711134001886754183": "https://www.blogger.com/profile/05711134001886754183",
   "http://www.metal-archives.com/band.php?id=15555": "https://www.metal-archives.com/bands/Monumentum/15555",
-  "http://www.tvi.iol.pt/morangos/site/default.htm": "https://www.tvmaze.com/shows/73799/morangos-com-acucar",
+  "http://www.tvi.iol.pt/morangos/site/default.htm": "https://tviplayer.iol.pt/programa/morangos-com-acucar/53c6b2e23004dc006243a9fd",
   "http://www.rtp.pt/wportal/sites/tv/gato_fedorento/": "https://www.rtp.pt/programa/tv/p20408",
   "http://www.korn.com/": "https://kornofficial.com/",
   "http://www.rammstein.com/": "https://www.rammstein.de/de/",
@@ -142,7 +142,11 @@ const DAD_VERIFIED_LINKS=Object.freeze({
   "http://www.last.fm/music/Meshuggah/_/Sum": "https://www.last.fm/music/Meshuggah/Catch%2BThirtythree",
   "http://www.last.fm/music/Meshuggah/+videos/+1-SAB-HmwnGDM": "https://open.spotify.com/track/0RuEFlvtdmW3uHMBTfR8fc",
   "http://www.lastfm.pt/music/Fredrik+Thordendal%27s+Special+Defects/_/Zeta+1+-+reticuli": "https://www.last.fm/music/Fredrik%2BThordendal%27s%2BSpecial%2BDefects/Sol%2BNiger%2BWithin%3A%2BVersion%2B3.33",
-  "http://www.last.fm/music/Fredrik+Thordendal%27s+Special+D/_/Bouncing+in+A+Bottomless+Pit": "https://www.last.fm/music/Fredrik%2BThordendal%27s%2BSpecial%2BDefects/Sol%2BNiger%2BWithin%3A%2BVersion%2B3.33"
+  "http://www.last.fm/music/Fredrik+Thordendal%27s+Special+D/_/Bouncing+in+A+Bottomless+Pit": "https://www.last.fm/music/Fredrik%2BThordendal%27s%2BSpecial%2BDefects/Sol%2BNiger%2BWithin%3A%2BVersion%2B3.33",
+  "http://moodswing.blogs.sapo.pt/": "https://web.archive.org/web/20081218125824/http://moodswing.blogs.sapo.pt:80/",
+  "http://saudadedopapel.zip.net/": "https://web.archive.org/web/20090202004705/http://saudadedopapel.zip.net:80/",
+  "http://uk.youtube.com/watch?v=jBE_v7C_D1E": "https://immub.org/album/joao-2",
+  "http://uk.youtube.com/watch?v=addhIndFp0U": "https://www.youtube.com/watch?v=v-vuT5WcTTU"
 });
 const DAD_LEGACY_POST_ROUTES=Object.freeze({
   "/2007_12_05_archive.html": "p-3311739619945567509",
@@ -151,7 +155,7 @@ const DAD_LEGACY_POST_ROUTES=Object.freeze({
   "/2008/04/ipod.html": "p-3790341417888999502",
   "/2008/10/o-medo.html": "p-6790962272696797424"
 });
-function reconcileEditorialLinks(root){for(const a of root.querySelectorAll('a[href]')){const old=a.getAttribute('href');if(!old)continue;let u;try{u=new URL(old,location.href)}catch{continue}if(/^https?:$/.test(u.protocol)&&u.hostname==='diasadois.blogspot.com'){const id=DAD_LEGACY_POST_ROUTES[u.pathname]||sourceRoutes[u.pathname.replace(/\/$/,'')];if(id&&postById.has(id)){a.setAttribute('href','#'+id);a.removeAttribute('target');a.removeAttribute('rel');continue}}if(u.hostname==='www.blogger.com'&&/^\/post-(create|edit)\.g$/.test(u.pathname)){a.replaceWith(...a.childNodes);continue}if(["http://festadasemana.pop.com.br/curitiba/noticia_view.php?id=2008"].includes(old)){a.replaceWith(...a.childNodes);continue}const dest=(old==='http://www.nuclearblast.de/splash/meshuggah_splash/index.html'&&/nuclear blast/i.test(a.textContent)?'https://www.nuclearblast.com/collections/meshuggah':null)||DAD_VERIFIED_LINKS[old]||DAD_VERIFIED_LINKS[old.replace(/^https:/,'http:')];if(dest){a.setAttribute('href',dest);a.target='_blank';a.rel='noopener noreferrer'}}}
+function reconcileEditorialLinks(root){for(const a of root.querySelectorAll('a[href]')){const old=a.getAttribute('href');if(!old)continue;let u;try{u=new URL(old,location.href)}catch{continue}if(/^https?:$/.test(u.protocol)&&u.hostname==='diasadois.blogspot.com'){const id=DAD_LEGACY_POST_ROUTES[u.pathname]||sourceRoutes[u.pathname.replace(/\/$/,'')];if(id&&postById.has(id)){a.setAttribute('href','#'+id);a.removeAttribute('target');a.removeAttribute('rel');continue}}if(u.hostname==='www.blogger.com'&&/^\/post-(create|edit)\.g$/.test(u.pathname)){a.replaceWith(...a.childNodes);continue}if(["http://festadasemana.pop.com.br/curitiba/noticia_view.php?id=2008","http://www.youtube.com/watch?v=JngnGlaTDVI"].includes(old)){a.replaceWith(...a.childNodes);continue}const dest=(old==='http://www.nuclearblast.de/splash/meshuggah_splash/index.html'&&/nuclear blast/i.test(a.textContent)?'https://www.nuclearblast.com/collections/meshuggah':null)||DAD_VERIFIED_LINKS[old]||DAD_VERIFIED_LINKS[old.replace(/^https:/,'http:')];if(dest){a.setAttribute('href',dest);a.target='_blank';a.rel='noopener noreferrer';if(old==='http://uk.youtube.com/watch?v=jBE_v7C_D1E')a.title='Referência equivalente: álbum João (2007), com A Outra, de Marcelo Camelo';if(old==='http://uk.youtube.com/watch?v=addhIndFp0U')a.title='Referência equivalente: Maria Rita interpreta Casa pré-fabricada, de Marcelo Camelo'}}}
 function localizeContent(root,postId){
  const recovered=postId?window.DAD_MEDIA?.images[postId]||[]:[];const used=new Set();
  function restorePopups(){const items=window.DAD_MEDIA?.popups?.[postId]||[];for(const item of items){const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let node;while(node=walker.nextNode()){if(node.parentElement.closest('a,button,script,style'))continue;const i=node.data.indexOf(item.context);if(i<0)continue;const at=i+item.context.indexOf(item.label);if(at<i)continue;const a=document.createElement('a');a.textContent=item.label;a.href=canonicalAudio(item.url);a.rel='noopener noreferrer';a.target='_blank';if(item.kind==='image'){a.dataset.originalPopup='true';a.title='Ver imagem original';}const tail=node.splitText(at);tail.splitText(item.label.length);tail.replaceWith(a);break}}}
