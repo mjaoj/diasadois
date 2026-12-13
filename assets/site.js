@@ -41,7 +41,36 @@ const DAD_VERIFIED_LINKS=Object.freeze({
   "http://pt.wikipedia.org/wiki/Tribalistas": "https://pt.wikipedia.org/wiki/Tribalistas",
   "http://www.last.fm/music/Meshuggah/_/Future+Breed+Machine": "https://www.last.fm/music/Meshuggah/_/Future%2BBreed%2BMachine",
   "http://www.last.fm/music/Meshuggah/_/Concatenation": "https://www.last.fm/music/Meshuggah/_/Concatenation",
-  "http://www.last.fm/music/Meshuggah/_/Lethargica": "https://www.last.fm/music/Meshuggah/_/Lethargica"
+  "http://www.last.fm/music/Meshuggah/_/Lethargica": "https://www.last.fm/music/Meshuggah/_/Lethargica",
+  "http://www.nuclearblast.de/index.php?Action=showDynamicPage&ident=releasedetail&rid=582": "https://www.meshuggah.net/portfolio-item/rare-trax/",
+  "http://www.nuclearblast.de/index.php?Action=showDynamicPage&ident=releasedetail&rid=668": "https://www.meshuggah.net/portfolio-item/nothing/",
+  "http://www.nuclearblast.de/index.php?Action=showDynamicPage&ident=releasedetail&rid=1151": "https://www.meshuggah.net/portfolio-item/catch-thirtythree/",
+  "http://www.nuclearblast.de/index.php?Action=showDynamicPage&ident=releasedetail&rid=1465": "https://www.meshuggah.net/portfolio-item/contradictions-collapse/",
+  "http://www.nuclearblast.de/index.php?Action=showDynamicPage&ident=releasedetail&rid=1466": "https://www.meshuggah.net/portfolio-item/none/",
+  "http://www.nuclearblast.de/index.php?Action=showDynamicPage&ident=releasedetail&rid=1468": "https://www.meshuggah.net/portfolio-item/destroy-erase-improve/",
+  "http://www.nuclearblast.de/index.php?Action=showDynamicPage&ident=releasedetail&rid=1471": "https://www.meshuggah.net/portfolio-item/chaosphere/",
+  "http://www.nuclearblast.de/index.php?Action=showDynamicPage&ident=releasedetail&rid=1472": "https://www.meshuggah.net/portfolio-item/i/",
+  "http://www.nuclearblast.de/index.php?Action=showDynamicPage&ident=releasedetail&rid=1557": "https://www.meshuggah.net/portfolio-item/obzen/",
+  "http://www.nuclearblast.de/splash/meshuggah_splash/index.html": "https://www.meshuggah.net/portfolio-item/obzen/",
+  "http://myspace.com/silospace": "https://myspace.com/silospace",
+  "http://www.myspace.com/marcelocamelo": "https://myspace.com/marcelocamelo",
+  "http://www.myspace.com/xptoband": "https://myspace.com/xptoband",
+  "http://profile.imeem.com/gseQyq/music/GGkSqBA_/meshuggah_benzin_rammstein_combustion_remix/": "https://music.apple.com/us/song/1749143425",
+  "http://www.euro2008.uefa.com/": "https://www.uefa.com/uefaeuro/history/seasons/2008/",
+  "http://www.biscoitofino.com.br/bf/cat_produto_cada.php?id=336": "https://www.biscoitofino.com.br/dvd/dvd-arnaldo-antunes-ao-vivo-no-estudio",
+  "http://www.biscoitofino.com.br/bf/cat_produto_cada.php?id=335": "https://www.biscoitofino.com.br/cd/cd-arnaldo-antunes-ao-vivo-no-estudio",
+  "http://www2.uol.com.br/loshermanos/": "https://pt.wikipedia.org/wiki/Los_Hermanos",
+  "http://cazuza.com.br/sec_discogra_view.php?language=pt_BR&id=5": "https://discografia.discosdobrasil.com.br/musica/5592",
+  "http://www.arnaldoantunes.com.br/sec_discografia_view.php?id=38": "https://www.arnaldoantunes.com.br/ao-vivo-no-estudio-cd",
+  "http://www.arnaldoantunes.com.br/sec_discografia_view.php?id=1": "https://www.arnaldoantunes.com.br/nome-cd",
+  "http://www.arnaldoantunes.com.br/sec_discografia_view.php?id=32": "https://www.arnaldoantunes.com.br/saiba-cd",
+  "http://www.arnaldoantunes.com.br/sec_discografia_view.php?id=37": "https://www.arnaldoantunes.com.br/qualquer-cd",
+  "http://www.arnaldoantunes.com.br/sec_discografia_player.php?acao=toca&id=534&numero=15": "https://www.youtube.com/watch?v=0UCWcFo57pk&t=4513s",
+  "http://www.arnaldoantunes.com.br/sec_discografia_player.php?acao=toca&id=528&numero=9": "https://www.arnaldoantunes.com.br/ao-vivo-no-estudio-cd",
+  "http://www.arnaldoantunes.com.br/sec_discografia_player.php?acao=toca&id=523&numero=4": "https://www.youtube.com/watch?v=XsrKLp98RXw",
+  "http://www.arnaldoantunes.com.br/sec_discografia_player.php?acao=toca&id=530&numero=11": "https://www.youtube.com/watch?v=pKyv-F32hU0",
+  "http://www.arnaldoantunes.com.br/sec_discografia_player.php?acao=toca&id=526&numero=7": "https://www.arnaldoantunes.com.br/um-a-um",
+  "http://www.arnaldoantunes.com.br/sec_discografia_player.php?acao=toca&id=520&numero=1": "https://www.youtube.com/watch?v=Mn2Bef350yQ"
 });
 const DAD_LEGACY_POST_ROUTES=Object.freeze({
   "/2007_12_05_archive.html": "p-3311739619945567509",
@@ -50,7 +79,7 @@ const DAD_LEGACY_POST_ROUTES=Object.freeze({
   "/2008/04/ipod.html": "p-3790341417888999502",
   "/2008/10/o-medo.html": "p-6790962272696797424"
 });
-function reconcileEditorialLinks(root){for(const a of root.querySelectorAll('a[href]')){const old=a.getAttribute('href');if(!old)continue;let u;try{u=new URL(old,location.href)}catch{continue}if(/^https?:$/.test(u.protocol)&&u.hostname==='diasadois.blogspot.com'){const id=DAD_LEGACY_POST_ROUTES[u.pathname]||sourceRoutes[u.pathname.replace(/\/$/,'')];if(id&&postById.has(id)){a.setAttribute('href','#'+id);a.removeAttribute('target');a.removeAttribute('rel');continue}}const dest=DAD_VERIFIED_LINKS[old]||DAD_VERIFIED_LINKS[old.replace(/^https:/,'http:')];if(dest){a.setAttribute('href',dest);a.target='_blank';a.rel='noopener noreferrer'}}}
+function reconcileEditorialLinks(root){for(const a of root.querySelectorAll('a[href]')){const old=a.getAttribute('href');if(!old)continue;let u;try{u=new URL(old,location.href)}catch{continue}if(/^https?:$/.test(u.protocol)&&u.hostname==='diasadois.blogspot.com'){const id=DAD_LEGACY_POST_ROUTES[u.pathname]||sourceRoutes[u.pathname.replace(/\/$/,'')];if(id&&postById.has(id)){a.setAttribute('href','#'+id);a.removeAttribute('target');a.removeAttribute('rel');continue}}if(u.hostname==='www.blogger.com'&&/^\/post-(create|edit)\.g$/.test(u.pathname)){a.replaceWith(...a.childNodes);continue}const dest=(old==='http://www.nuclearblast.de/splash/meshuggah_splash/index.html'&&/nuclear blast/i.test(a.textContent)?'https://www.nuclearblast.com/collections/meshuggah':null)||DAD_VERIFIED_LINKS[old]||DAD_VERIFIED_LINKS[old.replace(/^https:/,'http:')];if(dest){a.setAttribute('href',dest);a.target='_blank';a.rel='noopener noreferrer'}}}
 function localizeContent(root,postId){
  const recovered=postId?window.DAD_MEDIA?.images[postId]||[]:[];const used=new Set();
  function restorePopups(){const items=window.DAD_MEDIA?.popups?.[postId]||[];for(const item of items){const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let node;while(node=walker.nextNode()){if(node.parentElement.closest('a,button,script,style'))continue;const i=node.data.indexOf(item.context);if(i<0)continue;const at=i+item.context.indexOf(item.label);if(at<i)continue;const a=document.createElement('a');a.textContent=item.label;a.href=canonicalAudio(item.url);a.rel='noopener noreferrer';a.target='_blank';if(item.kind==='image'){a.dataset.originalPopup='true';a.title='Ver imagem original';}const tail=node.splitText(at);tail.splitText(item.label.length);tail.replaceWith(a);break}}}
