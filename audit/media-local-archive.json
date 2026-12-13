@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13T11:25:11.915296+00:00",
+  "date": "2026-12-13T11:27:55.268987+00:00",
   "images": {
     "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwVqUtSX4JKyriqNpaLRsKYoqToZ3b6tS9GFwoqgtbxI6lkqj-HNjgKjPM7dJP5AZm_Og9BS-c_NvtrfvlLY_HnZELQM92YrX7hLi6pvl9jPUO4uh3HGhj8vUD6bUCmATQo8SdZ0djCE4/": {
       "status": "external-only",
@@ -156,14 +156,6 @@
       "size": 55607,
       "format": "jpg",
       "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnaprsOIItLrqDR6-dMwGOnVtNAbP_krSxDqiIqRONwpL5bZX_pO66cusZHhoY4wVZ9HB0pAG-h3dAqjG5GWgq9osJkSyNv5S4jsIlA7W9L9kOql-dXl1lOxkN01QtUCs3Vdx6oEQr7Jvi/s400/5.jpg"
-    },
-    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh10TJuKRCkV8AKTxsvtSD8-3rUlbQIR8dp9LNVFy97X8OhW7u9-EFPYWazNulnYSqaVhnpOtvLXBRtJ3aLbfaKq9d4FpHI5ICrAx5FPAC1S0ZyvnIwy0LIa_65GZTwILMvQjybQuUmkGAu/s200/12.jpg": {
-      "status": "local",
-      "path": "media/local/images/4ca8f51458db017d0d4917921fe3548b7f4778d13578b98dea99cc419ec4b16c.jpg",
-      "sha256": "4ca8f51458db017d0d4917921fe3548b7f4778d13578b98dea99cc419ec4b16c",
-      "size": 11103,
-      "format": "jpg",
-      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh10TJuKRCkV8AKTxsvtSD8-3rUlbQIR8dp9LNVFy97X8OhW7u9-EFPYWazNulnYSqaVhnpOtvLXBRtJ3aLbfaKq9d4FpHI5ICrAx5FPAC1S0ZyvnIwy0LIa_65GZTwILMvQjybQuUmkGAu/s200/12.jpg"
     },
     "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA_Q96MFDgVV4engvHnGFhnzShWyxw5EiTc3ZmcXsSzALmuYFbrVP9Q2-d9FxZg_4e6_Q0slgCvgbN1gEAGVxQ2xICkokh2OnKtFqRBQEtDfN3sI8fAiH3hh4MByrbb0krVZq5mlQhY4j-/s200/Paragem.jpg": {
       "status": "local",
@@ -699,6 +691,28 @@
     }
   },
   "audio": {
+    "https://archive.org/download/NinguemMerece/ninguem_merece.mp3": {
+      "status": "local",
+      "path": "media/local/audio/9b2ba1184744d67421f8fe1d5e0ce787357ed4cf3afe261bb8d449fb3025fdc8.mp3",
+      "sha256": "9b2ba1184744d67421f8fe1d5e0ce787357ed4cf3afe261bb8d449fb3025fdc8",
+      "size": 88521,
+      "format": "mp3",
+      "source": "https://archive.org/download/NinguemMerece/ninguem_merece.mp3",
+      "creator": "Angelus",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "item": "NinguemMerece"
+    },
+    "https://archive.org/download/RegistosDeVoz/registos_de_voz_03_11_07.mp3": {
+      "status": "local",
+      "path": "media/local/audio/36f784057e49788c3109d2441e5712699e1461faa1d2af80d4eca0ab30534bbc.mp3",
+      "sha256": "36f784057e49788c3109d2441e5712699e1461faa1d2af80d4eca0ab30534bbc",
+      "size": 943013,
+      "format": "mp3",
+      "source": "https://archive.org/download/RegistosDeVoz/registos_de_voz_03_11_07.mp3",
+      "creator": "",
+      "license": "http://creativecommons.org/licenses/publicdomain/",
+      "item": "RegistosDeVoz"
+    },
     "https://archive.org/download/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt2/spp_to_direct_complaint_pt2.mp3": {
       "status": "local",
       "path": "media/local/audio/791f789043f11c6aa69292efd4027a1e040cad0fc22e915be5ac7e4f7baccdf1.mp3",
@@ -1053,7 +1067,7 @@
       "creator": "Angelus",
       "license": "http://creativecommons.org/licenses/publicdomain/",
       "title": "Ninguem Merece",
-      "status": "external-only"
+      "status": "author-recording-eligible"
     },
     "https://archive.org/download/OMedoMudaTudo/OMedo.mp3": {
       "item": "OMedoMudaTudo",
@@ -1095,7 +1109,7 @@
       "creator": "",
       "license": "http://creativecommons.org/licenses/publicdomain/",
       "title": "Registos de Voz",
-      "status": "external-only"
+      "status": "author-recording-eligible"
     },
     "https://archive.org/download/RightInTwo/right_in_two_02_11_07.mp3": {
       "item": "RightInTwo",
