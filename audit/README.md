@@ -23,3 +23,10 @@ O arquivo inventory.json é uma fotografia do estado do corpus, não um certific
 ## Conciliação posterior
 
 Ver [source-reconciliation.md](source-reconciliation.md) e o campo sourceComparison de inventory.json. ZIP acessado; a comparação estrutural e o rastreio de texto foram executados. A conferência integral continua aberta.
+
+## Decisões compositivas — 13/12/2026
+
+- Estudo 11 permanece como base; a variante experimental Estudo 12 de Dois no Rio não foi adotada.
+- A Polidez Britânica: Proposta C aprovada pelo autor como direção estética; cinco estados geométricos sincronizados aos parágrafos, cores responsivas à paleta, sem alteração textual. A composição anterior permanece acessível com `?estudo=polidez-anterior#polidez`. Aprovação estética não equivale à homologação funcional integral: teclado, zoom, dispositivos e leitores de tela permanecem a conferir. Comentários e lapsos históricos não foram editados.
+- Mobilidade vinculada à rolagem passa a orientar as próximas composições. Formas, cores, escalas e ritmos variam segundo a obra. Não generalizar a geometria de A Polidez Britânica. Submeter cada protótipo a avaliação antes de adotá-lo.
+- Próxima obra do laboratório: As Academias de Ginástica.
