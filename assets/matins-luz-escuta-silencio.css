@@ -1,0 +1,33 @@
+/* Luz, escuta e silêncio — isolated Tout Les Matins experiment. */
+#matins.matins-light-study{--matins-tone:#383634;--matins-open:-.045em;--matins-weight:680;--matins-glow:#a3b9cc;--matins-light:.04;--matins-sound:0;--matins-sound-open:0em}
+#matins.matins-light-study .field.photo-flow-field{padding-top:clamp(20px,4vh,50px);padding-bottom:12px}
+#matins.matins-light-study .field.photo-flow-field .title{font-size:clamp(33px,4.5vw,76px);line-height:.99;margin-bottom:clamp(10px,2vh,20px);letter-spacing:-.045em;overflow-wrap:normal}
+#matins.matins-light-study .matins-constant,#matins.matins-light-study .matins-variable{display:block}
+#matins.matins-light-study .matins-variable{font-style:italic;letter-spacing:calc(var(--matins-open) + var(--matins-sound-open));font-weight:var(--matins-weight);color:var(--matins-tone);transition:letter-spacing .75s ease,color .75s ease,font-weight .75s ease;max-width:100%}
+#matins.matins-light-study .matins-written{display:block;margin-top:3px;font-size:.9em}
+#matins.matins-light-study .field.photo-flow-field .photo-flow-stage{container-type:size;isolation:isolate;margin:clamp(5px,1vh,12px) calc(-1 * var(--gutter)) 0;min-height:70px;overflow:visible;mask-image:none}
+#matins.matins-light-study .photo-flow-stage::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 58% 42%,var(--matins-glow),transparent 67%);opacity:calc(var(--matins-light) + var(--matins-sound) * .12);transition:opacity .65s ease,background .65s ease}
+#matins.matins-light-study .photo-flow-frame[data-matins-photo]{left:50%;top:50%;right:auto;bottom:auto;width:min(100%,calc(100cqh * var(--ratio)));height:auto;aspect-ratio:var(--ratio);transform:translate(-50%,-50%);overflow:visible;--zoom:1}
+#matins.matins-light-study .photo-flow-frame[data-matins-photo] img{object-fit:contain;object-position:center;transform:none;width:100%;height:100%;mask-image:var(--edge-mask);-webkit-mask-image:var(--edge-mask)}
+#matins.matins-light-study .photo-flow-frame[data-matins-photo="2"]{--ratio:3.076923}
+#matins.matins-light-study .photo-flow-frame[data-matins-photo="3"]{--ratio:1.185771}
+#matins.matins-light-study .photo-flow-frame[data-matins-photo="5"]{--ratio:1.520408}
+#matins.matins-light-study .photo-flow-frame[data-matins-photo="1"],#matins.matins-light-study .photo-flow-frame[data-matins-photo="4"],#matins.matins-light-study .photo-flow-frame[data-matins-photo="6"]{--ratio:1.333333}
+#matins.matins-light-study .photo-flow-frame:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+#matins.matins-light-study .matins-acoustic{position:relative;flex:none;height:clamp(29px,5vh,56px);margin:0 0 3px;color:var(--matins-tone);pointer-events:none}
+#matins.matins-light-study .matins-acoustic svg{display:block;width:100%;height:100%;overflow:visible;opacity:0;transition:opacity .3s ease}
+#matins.matins-light-study .matins-acoustic[data-state="near"] svg{opacity:.23}
+#matins.matins-light-study .matins-acoustic[data-state="playing"] svg{opacity:.85}
+#matins.matins-light-study .matins-acoustic path{fill:currentColor;stroke:none}
+#matins.matins-light-study .sound-cue{color:var(--ink);min-width:28px;min-height:28px}
+#matins.matins-light-study .sound-cue[aria-pressed="true"]{box-shadow:inset 0 -1px currentColor}
+#matins.matins-light-study .photo-flow-number.is-current{color:var(--ink)}
+@media(max-width:800px){
+ #matins.matins-light-study .field.photo-flow-field{height:clamp(230px,46svh,390px);max-height:49svh;padding:10px var(--gutter) 10px}
+ #matins.matins-light-study .field.photo-flow-field .title{font-size:clamp(21px,5.7vw,37px);line-height:1.02;margin-bottom:4px}
+ #matins.matins-light-study .matins-constant,#matins.matins-light-study .matins-variable{display:inline}
+ #matins.matins-light-study .matins-acoustic{height:24px;margin:0}
+ #matins.matins-light-study .field.photo-flow-field .photo-flow-stage{margin:3px calc(-1 * var(--gutter)) 0}
+}
+@media(max-height:540px){#matins.matins-light-study .field.photo-flow-field{position:relative;top:auto;height:370px;max-height:none}}
+@media(prefers-reduced-motion:reduce){#matins.matins-light-study .matins-variable,#matins.matins-light-study .photo-flow-stage::before,#matins.matins-light-study .matins-acoustic svg{transition:none!important}#matins.matins-light-study .matins-variable{letter-spacing:var(--matins-open)}}
