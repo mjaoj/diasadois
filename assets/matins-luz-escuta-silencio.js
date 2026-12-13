@@ -28,7 +28,8 @@
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  cues.forEach((b,i)=>{b.setAttribute('aria-pressed','false');b.setAttribute('aria-label','Escutar excerto '+(i+1)+': '+phrases[i]);b.title='M. Marais · Improvisation sur les Folies d’Espagne · excerto '+(i+1)});
  let raf=0,phase=-1,near=-1,lastFinished=-1,previousPlaying=-1,shown=-2;
- function visible(){return !page.hidden&&document.body.dataset.page==='matins'&&!document.body.classList.contains('focus')&&field.getClientRects().length>0}
+ function activePage(){return !page.hidden&&document.body.dataset.page==='matins'}
+ function visible(){return activePage()&&!document.body.classList.contains('focus')&&field.getClientRects().length>0}
  function readingAnchor(){
   if(window.scrollY<=3)return -1; // No last cue at initialization or top.
   const line=innerWidth<=800?Math.min(innerHeight*.78,Math.max(field.getBoundingClientRect().bottom+32,innerHeight*.48)):innerHeight*.48;
@@ -38,11 +39,12 @@
  }
  function update(){
   raf=0;
+  const selected=typeof activeCue!=='undefined'?cues.indexOf(activeCue):-1;
+  const playing=activePage()&&selected>=0&&media&&!media.paused&&!media.ended&&!media.error?selected:-1;
+  cues.forEach((b,i)=>{const on=playing===i;b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',(on?'Pausar':'Escutar')+' excerto '+(i+1)+': '+phrases[i])});
   if(!visible()){score.dataset.state='silent';page.style.setProperty('--matins-sound','0');page.style.setProperty('--matins-sound-open','0em');return}
   const photo=frames.findIndex(b=>b.classList.contains('is-current'));
   if(photo>=0&&photo!==phase){phase=photo;page.dataset.matinsPhase=String(photo+1);page.style.setProperty('--matins-tone',tones[photo]);page.style.setProperty('--matins-open',tracking[photo]+'em');page.style.setProperty('--matins-weight',weights[photo]);page.style.setProperty('--matins-light',lights[photo]);page.style.setProperty('--matins-glow',glows[photo])}
-  const selected=typeof activeCue!=='undefined'?cues.indexOf(activeCue):-1;
-  const playing=selected>=0&&media&&!media.paused&&!media.ended&&!media.error?selected:-1;
   if(previousPlaying>=0&&playing!==previousPlaying)lastFinished=previousPlaying;
   previousPlaying=playing;
   const nextNear=readingAnchor();
@@ -53,7 +55,7 @@
   let energy=0;
   if(playing>=0&&!reduced.matches&&Number.isFinite(media.duration)&&media.duration>0){const p=profiles[playing],f=clamp(media.currentTime/media.duration,0,1)*(p.bins.length-1),j=Math.floor(f),k=Math.min(j+1,p.bins.length-1);energy=level(p.bins[j]+(p.bins[k]-p.bins[j])*(f-j))}
   page.style.setProperty('--matins-sound',String(energy));page.style.setProperty('--matins-sound-open',(energy*.032).toFixed(4)+'em');
-  cues.forEach((b,i)=>{const on=playing===i;b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',(on?'Pausar':'Escutar')+' excerto '+(i+1)+': '+phrases[i])});
+
  }
  function queue(){if(!raf)raf=requestAnimationFrame(update)}
  const watch=new MutationObserver(queue);
