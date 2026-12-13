@@ -45,3 +45,67 @@ body.focus .photo-flow-prose{padding-left:1.7rem}
  body.focus #generic .field.photo-flow-field,body.focus #matins .field.photo-flow-field{display:none}
 }
 @media(prefers-reduced-motion:reduce){.photo-flow-frame{transition:none!important}}
+
+/* Study 11 — one continuous sheet, clean typography, photographic field without hard edges. */
+#generic .field.photo-flow-field,#matins .field.photo-flow-field{
+ display:flex;flex-direction:column;align-items:stretch;gap:0;
+ overflow:visible;background:transparent;
+ padding:clamp(28px,5.6vh,68px) var(--gutter) 14px;
+}
+#generic .field.photo-flow-field:after,#matins .field.photo-flow-field:after{content:none}
+#generic .field.photo-flow-field .title,#matins .field.photo-flow-field .title{
+ flex:none;position:relative;z-index:3;
+ font-size:clamp(32px,4.5vw,76px);line-height:1.02;
+ margin:0 0 clamp(15px,2.5vh,28px);letter-spacing:-.045em;
+ text-shadow:none;color:var(--ink);text-wrap:pretty;overflow-wrap:anywhere;
+ pointer-events:auto;
+}
+#generic .field.photo-flow-field .meta,#matins .field.photo-flow-field .meta{
+ flex:none;position:relative;z-index:3;margin:0;
+ text-shadow:none;color:var(--ink);font-size:12px;line-height:1.55;
+ pointer-events:auto;
+}
+.photo-flow-field .meta .author{font-size:15px;margin-bottom:5px}
+#generic .field.photo-flow-field .photo-flow-stage,#matins .field.photo-flow-field .photo-flow-stage{
+ position:relative;inset:auto;flex:1 1 0;min-height:0;
+ margin:clamp(10px,2vh,26px) calc(-1 * var(--gutter) - 3vw) 0 calc(-1 * var(--gutter));
+ overflow:visible;z-index:0;
+ -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 17%,#000 73%,transparent 100%);
+ mask-image:linear-gradient(180deg,transparent 0%,#000 17%,#000 73%,transparent 100%);
+}
+.photo-flow-field .photo-flow-frame{overflow:hidden;--fade-left:10%;--fade-right:38%;--zoom:1;--x:43%;--y:55%}
+.photo-flow-field .photo-flow-frame[data-effect=wide]{--fade-left:6%;--fade-right:45%;--x:38%;--y:57%}
+.photo-flow-field .photo-flow-frame[data-effect=portrait]{--fade-left:13%;--fade-right:35%;--x:42%;--y:50%}
+.photo-flow-field .photo-flow-frame[data-effect=edge]{--fade-left:18%;--fade-right:32%;--x:54%;--y:46%}
+.photo-flow-field .photo-flow-frame[data-effect=soft]{--fade-left:11%;--fade-right:40%;--x:44%;--y:55%}
+.photo-flow-field .photo-flow-frame img{object-fit:cover}
+.photo-flow-field .photo-flow-frame[data-effect=portrait] img{object-fit:contain;object-position:38% 50%}
+.photo-flow-field .photo-flow-controls{
+ position:relative;inset:auto;flex:none;margin:0;
+ gap:13px;z-index:2;
+}
+.photo-flow-field .photo-flow-controls button,.photo-flow-field .photo-flow-count{background:transparent}
+.photo-flow-field .photo-flow-count{padding:3px 1px}
+@media(max-width:800px){
+ #generic .field.photo-flow-field,#matins .field.photo-flow-field{
+  position:sticky;top:var(--head);height:clamp(205px,42svh,370px);min-height:0;max-height:47svh;
+  padding:12px var(--gutter) 15px;z-index:5;
+  background:linear-gradient(180deg,var(--paper) 0%,var(--paper) 91%,transparent 100%);
+ }
+ #generic .field.photo-flow-field .title,#matins .field.photo-flow-field .title{
+  font-size:clamp(21px,5.7vw,37px);line-height:1.04;margin:0 0 6px;
+ }
+ #generic .field.photo-flow-field .meta,#matins .field.photo-flow-field .meta{
+  font-size:10px;line-height:1.35;
+ }
+ .photo-flow-field .meta .author{font-size:12px;margin-bottom:2px}
+ #generic .field.photo-flow-field .photo-flow-stage,#matins .field.photo-flow-field .photo-flow-stage{
+  margin:4px calc(-1 * var(--gutter)) 0;
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 18%,#000 72%,transparent);
+  mask-image:linear-gradient(180deg,transparent,#000 18%,#000 72%,transparent);
+ }
+ .photo-flow-field .photo-flow-frame[data-effect]{--fade-left:12%;--fade-right:22%;--zoom:1}
+ .photo-flow-field .photo-flow-controls{gap:10px;font-size:10px}
+ .photo-flow-field .photo-flow-controls button{min-height:24px}
+}
+body.focus #generic .field.photo-flow-field,body.focus #matins .field.photo-flow-field{display:none}
