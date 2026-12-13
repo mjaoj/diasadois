@@ -8007,6 +8007,74 @@
           "format": "mp3",
           "status": "unverified"
         }
+      ],
+      "originalInteractiveMedia": [
+        {
+          "label": "Ela",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwVqUtSX4JKyriqNpaLRsKYoqToZ3b6tS9GFwoqgtbxI6lkqj-HNjgKjPM7dJP5AZm_Og9BS-c_NvtrfvlLY_HnZELQM92YrX7hLi6pvl9jPUO4uh3HGhj8vUD6bUCmATQo8SdZ0djCE4/",
+          "context": "É claro que a culpa é minha. Ela,",
+          "kind": "image"
+        },
+        {
+          "label": "ela",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBNoF7VOQbrB31iCVgTKCA7zvG-YGzXGtTrKF0CG7NdUJ6EpOH16PB62ekwsAoEndjtyPaJSv1KNuoUvGsVnuEXEkxJD7KhFgJ5CrvpDKukyAMqKDYOerGjndK49HpVD1UyKNByAy5AEbV/",
+          "context": "ela obviamente não podia",
+          "kind": "image"
+        },
+        {
+          "label": "eu",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmkAvHuA2gP924HhEAwsroveTIge0eIroCbnQ8JLtD0az1O3vyjF12sA-El62FwRJPFpU_HhKnHwDMMIk0YUWd11HFpMtJDNpTgakLmCaYo69gp2riCw54xZRzRXpAPwesTlNcMy4zTrEQ/",
+          "context": "Como posso eu pretender",
+          "kind": "image"
+        },
+        {
+          "label": "métrica",
+          "url": "http://www.archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
+          "context": "desculpa da métrica,",
+          "kind": "audio"
+        },
+        {
+          "label": "métrica",
+          "url": "http://www.archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
+          "context": "raio da métrica,",
+          "kind": "audio"
+        },
+        {
+          "label": "janela",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMwwdqihGSW4bzsxMdVUeSG9jryadmfVbekd3-l-E8EbBxrePx8jEStUEozX48nck691IQrMKStcxYljCCYms2cKzF-jwbWVgCWZWlEvOGyOlL35XRLF88l_jRcwRDSrYjOhuYhwPPbkf-/s128/Janela.jpg",
+          "context": "A janela está aberta",
+          "kind": "image"
+        },
+        {
+          "label": "este",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvvwcrNQAIQiADQH0AjLec8Us0pBrE7Kef_cJ7BwLS2GfuNxdOkblhsR3QW1k0EqEVoeisYJk8MxrdRZBeQtLq4y8_B8gLTlRVeCpm9ncU6N8tqXFjPfghtJ-r7e4IuT9DfuXGEjWCcPrg/s128/Cartaz.jpg",
+          "context": "cartaz de que lhes vamos falar é este.",
+          "kind": "image"
+        },
+        {
+          "label": "bustos",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioUH6zjrUXcjiMe4hF376qJZF540TwD4iRupBMqkrmz09hqb9C0I6ygToHN5H3QHGH8TyMLCphqOWL2utgEOBl_kkd8cDYj3dIaEMkpZUo7ALKgJJeMIclGgHAzO-7eg-e436jvlret6nr/s128/Bustos.jpg",
+          "context": "apreciar semelhantes bustos.",
+          "kind": "image"
+        },
+        {
+          "label": "um simples martini",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1rLT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
+          "context": "Por meio de um simples martini,",
+          "kind": "image"
+        },
+        {
+          "label": "o homem",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqp8R05fX5iazlLNqsgndVBB43A9WUGodhJQK1lPD8rnXwUmhqMbxYs2UJhV4-18YCT-TlON3QNDZtc_eIZHZxxamaPjig6NvOqG_WD_p3iCAkzIYVzaZQYcZa4hANYJzHKIxZvjjuSo07/s128/Homem.jpg",
+          "context": "facto de ser o homem a segurar",
+          "kind": "image"
+        },
+        {
+          "label": "um qualquer martini",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1rLT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
+          "context": "mas antes um qualquer martini que",
+          "kind": "image"
+        }
       ]
     },
     {
@@ -8089,7 +8157,15 @@
         "mediaAvailability": "external-unverified"
       },
       "recoveredImages": [],
-      "originalAudio": []
+      "originalAudio": [],
+      "originalInteractiveMedia": [
+        {
+          "label": "tão belo arranjo",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy3HUGNfXKNHf-F5p2P4D4s9qGGgeZwIexF-i2httGa-zvYaDaYamfUVqogRwngpI8Ubpcf2JLLBbFi1h8scIZkhiTKV09obrGGtoj_yujh-zQwvSvJnO7dd59qwF3r7OAolUqt-smobZf/",
+          "context": "destruir tão belo arranjo.",
+          "kind": "image"
+        }
+      ]
     },
     {
       "id": "p-8295708312011776020",
@@ -8135,7 +8211,15 @@
           "originalName": "01.jpg"
         }
       ],
-      "originalAudio": []
+      "originalAudio": [],
+      "originalInteractiveMedia": [
+        {
+          "label": "Guia Expresso o Melhor de Portugal",
+          "url": "http://lh6.ggpht.com/_cfzyofDmpqY/SvfXc9K3KCI/AAAAAAAABm8/QR6eWaNhXrw/s720/2003-04-17%2011.33.5317.JPG",
+          "context": "Guia Expresso o Melhor de Portugal.",
+          "kind": "image"
+        }
+      ]
     },
     {
       "id": "p-6670903597393221003",

@@ -10,3 +10,5 @@ A exportação contém 151 arquivos de imagem, 141 conteúdos distintos. A assoc
 - 69 publicações com referências sonoras; 78 URLs distintas após normalização de antigos servidores archive.org. URLs e formatos originais preservados. A disponibilidade externa ainda não foi verificada; não há promessa de reprodução de WMA ou playlists.
 
 Os sete layouts individualizados foram preservados. A publicação de materiais privados ou sem associação inequívoca foi evitada. Os recursos sonoros de terceiros são referenciados em suas fontes originais, não republicados como novos arquivos locais.
+
+Correção adicional: a foto 01.jpg de Tout Les Matins corresponde ao arquivo 01(1).jpg (320 × 240), não à foto de 720 × 476 de outra publicação. As ligações multimídia embutidas em palavras de Janela, Flowers For Me e Primeira Viagem foram reconstituídas sem JavaScript legado. A exibição externa continua sujeita à disponibilidade. O script audit/probe-media.py testa o conteúdo real recebido, sem republicar áudios.

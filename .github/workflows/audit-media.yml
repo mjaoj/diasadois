@@ -1,0 +1,23 @@
+name: Audit original media
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-media.yml'
+      - 'audit/probe-media.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify original public sources
+        run: python3 audit/probe-media.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: media-availability
+          path: media-availability.json
+          retention-days: 7
