@@ -1,11 +1,20 @@
-/* Voz e interrupção — opt-in typographic experiment for the epistle. */
+/* Voz e interrupção — approved composition. Previous version: ?estudo=letter-anterior. */
 (()=>{
- if(new URLSearchParams(location.search).get('estudo')!=='letter-voz')return;
+ if(new URLSearchParams(location.search).get('estudo')==='letter-anterior')return;
  const page=document.getElementById('letter'),field=page?.querySelector('.field'),article=page?.querySelector('article'),title=field?.querySelector('.title');
  if(!page||!field||!article||!title)return;
  const ps=[...article.querySelectorAll(':scope > p')],words=[...title.querySelectorAll('span')];
  if(ps.length!==16||words.length!==3)return;
  page.classList.add('letter-study-voice');
+ // Both dates are documentary; preserve the closing timestamp verbatim.
+ for(const meta of page.querySelectorAll('.meta')){const d=document.createElement('span');d.className='letter-written';d.textContent='Escrita em 24.08.2002 · 10:29h';meta.append(d)}
+ // Anchor each channel to the original expression, including implicit consecutive channels.
+ const phrases=['No canal 1','No canal dois','No canal 3','No canal 4','ocupa o canal 5','no canal 6','do canal 7','no canal 8','do canal 9','Canal 10:','BBC de novo.','no canal 12','Canal Galícia, treze','BBC Prime no canal seguinte','no canal 15','canal dezesseis','canal 17','canal 18','no 19','CNBC next','canal 21','no canal 22','no 23'];
+ const channelAnchors=[];
+ const walker=document.createTreeWalker(ps[5],NodeFilter.SHOW_TEXT);const textNodes=[];while(walker.nextNode())textNodes.push(walker.currentNode);
+ const whole=textNodes.map(n=>n.data).join('');let from=0;
+ for(const [i,phrase] of phrases.entries()){const at=whole.indexOf(phrase,from);if(at<0)continue;from=at+phrase.length;let off=0;for(const n of textNodes){if(at<off+n.length){const range=document.createRange();range.setStart(n,at-off);range.setEnd(n,Math.min(n.length,at-off+1));channelAnchors.push({n:i+1,range});break}off+=n.length}}
+
  const notation=document.createElement('div');notation.className='letter-notation';notation.setAttribute('aria-hidden','true');
  const mark=document.createElement('span');mark.className='letter-mark';
  const echo=document.createElement('span');echo.className='letter-echo';
@@ -28,12 +37,11 @@
  const mix=(x,y,t)=>x+(y-x)*t;let raf=0,last=-1;
  function show(i,t){
   const a=states[i],b=states[Math.min(i+1,states.length-1)],v=reduced.matches?0:t;
-  words.forEach((w,k)=>{w.style.transform='translateX('+mix(a.x[k],b.x[k],v)+'%) scaleX('+mix(a.s[k],b.s[k],v)+')';w.style.letterSpacing=mix(a.l[k],b.l[k],v)+'em'});
+  words.forEach((w,k)=>{const x=mix(a.x[k],b.x[k],v),scale=mix(a.s[k],b.s[k],v);w.style.letterSpacing=mix(a.l[k],b.l[k],v)+'em';const limit=Math.max(0,title.clientWidth-w.scrollWidth*scale);const shift=Math.min(w.offsetWidth*x/100,limit);w.style.transform='translateX('+shift+'px) scaleX('+scale+')'});
   notation.style.setProperty('--accent-strength',mix(a.a,b.a,v));
   if(last!==i){last=i;mark.textContent=a.mark;echo.textContent=a.echo;page.dataset.voicePhase=String(i+1)}
-  // Only in the channel-surfing paragraph: discrete changes bound to reader progress.
-  if(i===3){const box=ps[5].getBoundingClientRect(),line=innerWidth<=800?Math.min(innerHeight*.82,field.getBoundingClientRect().bottom+innerHeight*.13):innerHeight*.46;
-   const p=Math.max(0,Math.min(1,(line-box.top)/Math.max(1,box.height)));mark.textContent=String(Math.min(23,1+Math.floor(p*23))).padStart(2,'0')}
+  // Channel numbers follow actual text positions rather than proportional guesses.
+  if(i===3){const line=innerWidth<=800?Math.min(innerHeight*.82,field.getBoundingClientRect().bottom+innerHeight*.13):innerHeight*.46;let n=1;for(const a of channelAnchors){if(a.range.getBoundingClientRect().top<=line)n=a.n;else break}mark.textContent=reduced.matches?'01–23':String(n).padStart(2,'0');echo.textContent=reduced.matches?'':'23'}
  }
  function update(){raf=0;if(page.hidden||document.body.dataset.page!=='letter'||document.body.classList.contains('focus'))return;
   const line=innerWidth<=800?Math.min(innerHeight*.82,field.getBoundingClientRect().bottom+innerHeight*.13):innerHeight*.46;
