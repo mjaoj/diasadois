@@ -1,0 +1,32 @@
+/* Letter study: a reversed reading field; typographic movement, mostly graphite. */
+#letter.letter-study-voice .field>.art{display:none}
+#letter.letter-study-voice{grid-template-columns:minmax(0,55%) minmax(0,45%)}
+#letter.letter-study-voice .field{grid-column:2;grid-row:1;display:flex;flex-direction:column;overflow:visible;padding:clamp(48px,10vh,112px) 3.4vw 30px 1.5vw}
+#letter.letter-study-voice .reading{grid-column:1;grid-row:1;padding-left:6.3vw;padding-right:5vw}
+#letter.letter-study-voice .field .title{font-size:clamp(36px,5.45vw,92px);line-height:.98;margin:0 0 23px;max-width:100%;flex:none;position:relative}
+#letter.letter-study-voice .field .title span{margin:0;transform-origin:left center;will-change:transform;white-space:nowrap}
+#letter.letter-study-voice .field .meta{flex:none}
+#letter.letter-study-voice .letter-notation{--accent-strength:0;flex:1;min-height:0;position:relative;display:grid;grid-template-columns:1fr .4fr;align-content:center;align-items:baseline;gap:0;overflow:hidden;pointer-events:none}
+#letter.letter-study-voice .letter-mark{font:400 clamp(60px,12vw,182px)/.95 var(--display);letter-spacing:-.09em;color:var(--ink);opacity:.86;white-space:nowrap}
+#letter.letter-study-voice[data-voice-phase="7"] .letter-mark{font-size:clamp(42px,7.6vw,115px)}
+#letter.letter-study-voice .letter-echo{font:italic 400 clamp(24px,5vw,76px)/1 var(--display);color:var(--a);opacity:var(--accent-strength);justify-self:start}
+#letter.letter-study-voice .letter-rule{grid-column:1/-1;height:1px;margin-top:18px;width:72%;background:var(--a);opacity:var(--accent-strength);transform:scaleX(calc(.2 + var(--accent-strength)));transform-origin:left}
+body.focus #letter.letter-study-voice{display:block}
+body.focus #letter.letter-study-voice .field{display:none}
+@media(max-width:800px){
+ #letter.letter-study-voice{display:block}
+ #letter.letter-study-voice .field{position:sticky;top:var(--head);height:auto;min-height:0;max-height:40svh;padding:12px var(--gutter) 8px;background:var(--paper);z-index:5;overflow:hidden}
+ #letter.letter-study-voice .field .title{font-size:clamp(25px,7vw,45px);line-height:.94;margin:0 0 8px}
+ #letter.letter-study-voice .field .title span{display:inline-block;margin-right:.18em}
+ #letter.letter-study-voice .field .meta{font-size:10px;line-height:1.25}
+ #letter.letter-study-voice .field .meta .author{font-size:11px;margin-bottom:3px}
+ #letter.letter-study-voice .letter-notation{display:flex;flex:none;align-items:baseline;gap:12px;height:42px;margin-top:6px}
+ #letter.letter-study-voice .letter-mark,#letter.letter-study-voice[data-voice-phase="7"] .letter-mark{font-size:34px;line-height:1.08}
+ #letter.letter-study-voice .letter-echo{font-size:20px}
+ #letter.letter-study-voice .letter-rule{flex:1;margin-top:0}
+ #letter.letter-study-voice .reading{padding:26px var(--gutter) 75px}
+}
+@media(prefers-reduced-motion:reduce){
+ #letter.letter-study-voice .field .title span{transform:none!important;letter-spacing:inherit!important;will-change:auto}
+ #letter.letter-study-voice .letter-rule{transform:none}
+}
