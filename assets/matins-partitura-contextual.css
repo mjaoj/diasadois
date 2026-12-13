@@ -24,7 +24,7 @@
   #matins.matins-partitura .field.photo-flow-field .photo-flow-stage{margin:3px calc(-1 * var(--gutter)) 0}
 }
 @media(max-height:540px){#matins.matins-partitura .field.photo-flow-field{position:relative;top:auto;height:370px;max-height:none}}
-@media(prefers-reduced-motion:reduce){#matins.matins-partitura .matins-variable,#matins.matins-partitura .photo-flow-stage::before,
+@media(prefers-reduced-motion:reduce){#matins.matins-partitura .matins-variable,#matins.matins-partitura .photo-flow-stage::before{transition:none!important}#matins.matins-partitura .matins-variable{letter-spacing:var(--matins-open)}}
 /* Partitura contextual: approved private revision 03, ported to the site. */
 #matins.matins-partitura{--score-align:center;--score-shift:0%;--photo-x:50%;--photo-width:100%;--fade-l:5%;--fade-r:11%;--fade-t:5%;--fade-b:10%}
 #matins.matins-partitura .field .matins-variable{margin-left:0}
