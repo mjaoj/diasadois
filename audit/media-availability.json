@@ -1,0 +1,1628 @@
+{
+  "date": "2026-12-13",
+  "source": "https://github.com/mjaoj/diasadois/actions/runs/49103225789",
+  "method": "HTTP ranged reads, file signature, explicit Archive.org derivative metadata and verified playlist tracks",
+  "stats": {
+    "imageConfirmed": 93,
+    "image404": 5,
+    "audioOriginalMP3": 61,
+    "audioWMAWithVerifiedMP3": 9,
+    "playlistConfirmed": 2,
+    "legacyRapidShare": 6
+  },
+  "results": [
+    {
+      "status": "http-error",
+      "http": 404,
+      "url": "https://1.bp.blogspot.com/_qjmQ8PlS9dI/R1fcCyB0KrI/AAAAAAAAAA0/OROWCPLjHLk/s400/no_hay_paso.jpg",
+      "kind": "image",
+      "format": ""
+    },
+    {
+      "status": "http-error",
+      "http": 404,
+      "url": "https://2.bp.blogspot.com/_qjmQ8PlS9dI/R1fesCB0KsI/AAAAAAAAAA8/PWzRfgwu_Q8/s400/happy_over_the_pipe.jpg",
+      "kind": "image",
+      "format": ""
+    },
+    {
+      "status": "http-error",
+      "http": 404,
+      "url": "https://3.bp.blogspot.com/_qjmQ8PlS9dI/R1fesSB0KtI/AAAAAAAAABE/lhXdZTpQouI/s400/view.jpg",
+      "kind": "image",
+      "format": ""
+    },
+    {
+      "status": "http-error",
+      "http": 404,
+      "url": "https://4.bp.blogspot.com/_qjmQ8PlS9dI/R1fesiB0KuI/AAAAAAAAABM/TEtOjGfyqko/s400/river.jpg",
+      "kind": "image",
+      "format": ""
+    },
+    {
+      "status": "http-error",
+      "http": 404,
+      "url": "https://lh6.ggpht.com/_cfzyofDmpqY/SvfXc9K3KCI/AAAAAAAABm8/QR6eWaNhXrw/s720/2003-04-17%2011.33.5317.JPG",
+      "kind": "image",
+      "format": ""
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1rLT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1rLT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Atx68YjzOS7czueKe3-1zO7qVonBI6AMw3yz21xmJp9IhcEBd5t4w0wyUAIAJvVTM3LAezyh90n1aHB1yNvpOkL0JTD1FCestZVUKqjsPfb7guAFU92PAP7zP5gLxFhym8h6n8gx1VH5/s400/fotografo_do_corcovado.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Atx68YjzOS7czueKe3-1zO7qVonBI6AMw3yz21xmJp9IhcEBd5t4w0wyUAIAJvVTM3LAezyh90n1aHB1yNvpOkL0JTD1FCestZVUKqjsPfb7guAFU92PAP7zP5gLxFhym8h6n8gx1VH5/s400/fotografo_do_corcovado.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3XN7J5SjQKTOz0WdoI_i3Ny9g_Unxnqh79-Scg1vTNKI2qC9DZkx9KJISNvE95-kZEhFNa4671bPxoUXgATOQGjD2vkT2pBa1Nn9mAWE9ca0XF1Q3AocbZqu8PzZraVLFd8kTHvFcjHOd/s400/mid_stone.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3XN7J5SjQKTOz0WdoI_i3Ny9g_Unxnqh79-Scg1vTNKI2qC9DZkx9KJISNvE95-kZEhFNa4671bPxoUXgATOQGjD2vkT2pBa1Nn9mAWE9ca0XF1Q3AocbZqu8PzZraVLFd8kTHvFcjHOd/s400/mid_stone.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6ots7C0jZDHXh9QvZ6aVULFaCoZfnKp4BzY7Lu4nmDQDOnKgYNgN_cuBCeHl5p4DHvXhJnalONZSYlKVO_EcwGMwfq-xvcNyh15cZ-FsOoEkbUPN1-lGJtRuHLB4bQoq2G8rQs8jYZg4q/s400/Morrem.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6ots7C0jZDHXh9QvZ6aVULFaCoZfnKp4BzY7Lu4nmDQDOnKgYNgN_cuBCeHl5p4DHvXhJnalONZSYlKVO_EcwGMwfq-xvcNyh15cZ-FsOoEkbUPN1-lGJtRuHLB4bQoq2G8rQs8jYZg4q/s400/Morrem.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA8P1JOOoHRYpV0r8eH3RotqvjXHluRHoxWcV4LeT7wXa4QwTL52kFTUrVV3uyF2KUXOI-7GsB7qSanIWy-2rMN6NGa0gwURjXlzEc1I8W6flLgkf5frre6TKkt4z9l0WA2bvTL5e7CB2c/s200/Janela.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA8P1JOOoHRYpV0r8eH3RotqvjXHluRHoxWcV4LeT7wXa4QwTL52kFTUrVV3uyF2KUXOI-7GsB7qSanIWy-2rMN6NGa0gwURjXlzEc1I8W6flLgkf5frre6TKkt4z9l0WA2bvTL5e7CB2c/s200/Janela.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAfXBWORSdwH8tRU8M-u8MALUoArqyV1gjRhvqFg6FqyXfaqyzkSyCMl4kDq0DypH0EBtr9BNWe3d7TmK1WAC7U322wX-9GH6F1OPqQTMLoDrkh0GzgbAGrrEEiaM5vN6miGjtnAyExgu7/s400/um_braco_do_cristo.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAfXBWORSdwH8tRU8M-u8MALUoArqyV1gjRhvqFg6FqyXfaqyzkSyCMl4kDq0DypH0EBtr9BNWe3d7TmK1WAC7U322wX-9GH6F1OPqQTMLoDrkh0GzgbAGrrEEiaM5vN6miGjtnAyExgu7/s400/um_braco_do_cristo.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCfYrYTX2nAi4983q2z-mAD-xfOjW5Ai-gpcGHNUiemkYXwwoGAce3LmYF9-obELKODt3SMP9ZNrvUXQ1WPclRanVf1dQRRY03myOrIplBa8k86s_r1l8HiuYpaffoJbHT9u05Crn2an-J/s400/arpoador.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCfYrYTX2nAi4983q2z-mAD-xfOjW5Ai-gpcGHNUiemkYXwwoGAce3LmYF9-obELKODt3SMP9ZNrvUXQ1WPclRanVf1dQRRY03myOrIplBa8k86s_r1l8HiuYpaffoJbHT9u05Crn2an-J/s400/arpoador.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGqYYJqaop1b44nOhK5SeKUKTlmeYGA3sNCQfTi8OFkc_QPLZFS4wy1RYuFZCgLWRXMTAKeta9JcNSTiwORrHM1JERkF8HFgUsfjTtL_gl5RibPaWAkLqQN-yyPvGRjpND37YKp2vQ7d6V/s400/bebendo_umas_bohemias_no_pao_de_acucar.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGqYYJqaop1b44nOhK5SeKUKTlmeYGA3sNCQfTi8OFkc_QPLZFS4wy1RYuFZCgLWRXMTAKeta9JcNSTiwORrHM1JERkF8HFgUsfjTtL_gl5RibPaWAkLqQN-yyPvGRjpND37YKp2vQ7d6V/s400/bebendo_umas_bohemias_no_pao_de_acucar.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP-3CEVuMv_oSe3Ha7prEE-90PxAJm2Jlf9cHHO80EEXUU_gn2dBYztcLXIaF933qDIW-2jmNzX3lNrjisMM4BwjFN2djjcs9WDyIiVqu8eo18YldYn84eEZ3v3XdBzIWv4D_1NAzAOHr-/s400/2.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP-3CEVuMv_oSe3Ha7prEE-90PxAJm2Jlf9cHHO80EEXUU_gn2dBYztcLXIaF933qDIW-2jmNzX3lNrjisMM4BwjFN2djjcs9WDyIiVqu8eo18YldYn84eEZ3v3XdBzIWv4D_1NAzAOHr-/s400/2.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/gif",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQdJMlyAFbVMg8bBItgdM63GpJImc0JuJUvcK9LBe-y7zuBu3-I-10wd9uC0mQl9CZug9CwMJIRq3VMZZ0oRfEsvfg24FwFC9PVdS7b1jjzJJ3VzH4bOljlIB0a-E32ifrX3XVU0KynBT0/s400/volume_dynamics.gif",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQdJMlyAFbVMg8bBItgdM63GpJImc0JuJUvcK9LBe-y7zuBu3-I-10wd9uC0mQl9CZug9CwMJIRq3VMZZ0oRfEsvfg24FwFC9PVdS7b1jjzJJ3VzH4bOljlIB0a-E32ifrX3XVU0KynBT0/s400/volume_dynamics.gif",
+      "kind": "image",
+      "format": "gif"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgR-c3A8qnmTKgPuLdoABbL9JGas3yCM0jVPEJLm61n6bg7vg40wIufQ9d0mD27yku5r60Vvur0GKOE1iDADUeVYHFGhHq4Ex3HnsDG5uVIvGOo9qNkRc8M50378stvUr3-TxFL-Ipr6Uwm/s400/4.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgR-c3A8qnmTKgPuLdoABbL9JGas3yCM0jVPEJLm61n6bg7vg40wIufQ9d0mD27yku5r60Vvur0GKOE1iDADUeVYHFGhHq4Ex3HnsDG5uVIvGOo9qNkRc8M50378stvUr3-TxFL-Ipr6Uwm/s400/4.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSHdFtzQ79KrfqegKviiMFHQTXRQOZ87X774bEg6nPTWc8O7bD51L4qgdgerzvsrLZLHePgwj7zsZXutpTKGQiCCJO8bR9bSt3AcjK1IDowsQIUBoZj5jhbdkIU0NN8noXd07ZUOnluoHc/s400/escape.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSHdFtzQ79KrfqegKviiMFHQTXRQOZ87X774bEg6nPTWc8O7bD51L4qgdgerzvsrLZLHePgwj7zsZXutpTKGQiCCJO8bR9bSt3AcjK1IDowsQIUBoZj5jhbdkIU0NN8noXd07ZUOnluoHc/s400/escape.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXIPd9wSPCTQgyIDs6sWdPOl94qqCgtaKWw8bExl1imYGzW8SGvppAliUCPLXqiKS7bT5BOsGqJpjucxJWX7mGNsRV4iIvN5BNnx_DaUXwLL2h5FF5N-BN7gmdv49E1sdTkr1aix655wDs/s400/right.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXIPd9wSPCTQgyIDs6sWdPOl94qqCgtaKWw8bExl1imYGzW8SGvppAliUCPLXqiKS7bT5BOsGqJpjucxJWX7mGNsRV4iIvN5BNnx_DaUXwLL2h5FF5N-BN7gmdv49E1sdTkr1aix655wDs/s400/right.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXP4wBCD0ucxO4w0uZcI5UyaHGBsBfRyASbepJYDEWbW9q2n-j0MY3ldCPv6rxQ7Nl6OK52lCLHuiyT0ajaNFLxstTyIFgch9nLPuMAVfp4_LKSJpVpeQgDcIFJQhRP2Q_gLPr1InGU8O1/s400/pao_de-acucar.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXP4wBCD0ucxO4w0uZcI5UyaHGBsBfRyASbepJYDEWbW9q2n-j0MY3ldCPv6rxQ7Nl6OK52lCLHuiyT0ajaNFLxstTyIFgch9nLPuMAVfp4_LKSJpVpeQgDcIFJQhRP2Q_gLPr1InGU8O1/s400/pao_de-acucar.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_BINLEdoFkG8apElkoYVO0LzSLFKxrH3sNwRazIG_fT2nnr7LS6d8NSnDQ3kQ-RKOVLNLt0xfrMBjn5VRZG7e8PtyVxRRuCbhyphenhyphenHwTCPt5NKUogaxSnZu_jYRDd3GK2VFGXOIN91VUdFXH/s400/mais_gringalhada_no_pao_de_acucar.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_BINLEdoFkG8apElkoYVO0LzSLFKxrH3sNwRazIG_fT2nnr7LS6d8NSnDQ3kQ-RKOVLNLt0xfrMBjn5VRZG7e8PtyVxRRuCbhyphenhyphenHwTCPt5NKUogaxSnZu_jYRDd3GK2VFGXOIN91VUdFXH/s400/mais_gringalhada_no_pao_de_acucar.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbdZRV1HaACHGeM4qNSXyle9fZOigrGXTK4kPUzbL4SnLG3jQU38RrlujJeWQyZJe3MV1ZdWibOfyONpanykNy9zZFb2W6ZmJorRGTIlLhlNPzPXIUMQy219EkPw_0SkdmDFq7KHqRycA_/s400/Escrita.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbdZRV1HaACHGeM4qNSXyle9fZOigrGXTK4kPUzbL4SnLG3jQU38RrlujJeWQyZJe3MV1ZdWibOfyONpanykNy9zZFb2W6ZmJorRGTIlLhlNPzPXIUMQy219EkPw_0SkdmDFq7KHqRycA_/s400/Escrita.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcI6YnPFe-OPfOjfbwYhHDUySuq9I_Q1CLmawiCMqgI75Nh5AICfQW-pSDUzMzls-o9XDF5Ae4jTRdPh-SbyWImDVzbwuFY8jnA2TXrBZ1hWKUhZotXLZ8uchX5obJPci1isp1N1JOiAzB/s400/levada_dos_balcoes_narrow.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcI6YnPFe-OPfOjfbwYhHDUySuq9I_Q1CLmawiCMqgI75Nh5AICfQW-pSDUzMzls-o9XDF5Ae4jTRdPh-SbyWImDVzbwuFY8jnA2TXrBZ1hWKUhZotXLZ8uchX5obJPci1isp1N1JOiAzB/s400/levada_dos_balcoes_narrow.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcuK8A5lNR4zXU_mQJ5gCA927r8DkmrDOsigED3DxEdvYiXvSRdoP_0tWQRnIQUjg98neRkHpQmJHkvnnIhukgeGCthhrUg6kWfi32P6_uBX_4vynNerqYnDtDp4y_RtXvn6JgIj7ONz18/s200/51.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcuK8A5lNR4zXU_mQJ5gCA927r8DkmrDOsigED3DxEdvYiXvSRdoP_0tWQRnIQUjg98neRkHpQmJHkvnnIhukgeGCthhrUg6kWfi32P6_uBX_4vynNerqYnDtDp4y_RtXvn6JgIj7ONz18/s200/51.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdEraCGNOKgEBJIlYoH706f-YfqpZlSCuqX0h_tlfQAW_hfxtRKCovob9lc5E4I-Q8M19CUi0uIz7eutmsgx03Q1JQQ7g72lf8qcAu1l89EycIPVYmB1whqoMrgaq7eoce4nr1XFTZWoG3/s200/28.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdEraCGNOKgEBJIlYoH706f-YfqpZlSCuqX0h_tlfQAW_hfxtRKCovob9lc5E4I-Q8M19CUi0uIz7eutmsgx03Q1JQQ7g72lf8qcAu1l89EycIPVYmB1whqoMrgaq7eoce4nr1XFTZWoG3/s200/28.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfqAskFsBh68O4ldKcAX6k4oohj-K_B4dvP0dPorpoBHgn95SjDGRFs4sxXVwe-t-hVC29_LhWlZ7ZYdMOmu43EmateQ5E4npg51tTGpi4V_FT4PruOIsOF10rPp0I5DiT8zzxGUTCnHah/s400/steep_climb.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfqAskFsBh68O4ldKcAX6k4oohj-K_B4dvP0dPorpoBHgn95SjDGRFs4sxXVwe-t-hVC29_LhWlZ7ZYdMOmu43EmateQ5E4npg51tTGpi4V_FT4PruOIsOF10rPp0I5DiT8zzxGUTCnHah/s400/steep_climb.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjRNcsFRlyrQ3ZAS2bCHA6YF5YssdWvLyZsXY4BVojD70Y6-GAs3CKu9ldbC4Zprh63rVBd-_iflsWXtBybJFT_XveTHGem7bjEypt3A4fd0aRVpvPQie49cnTpTBIKTZHdLtIJJeiSWoo/s400/colheres_sushi_leblon.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjRNcsFRlyrQ3ZAS2bCHA6YF5YssdWvLyZsXY4BVojD70Y6-GAs3CKu9ldbC4Zprh63rVBd-_iflsWXtBybJFT_XveTHGem7bjEypt3A4fd0aRVpvPQie49cnTpTBIKTZHdLtIJJeiSWoo/s400/colheres_sushi_leblon.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjVCVavdEvAED2t-ZY5O8eHe3MyXvr5VrWd8k19uNeJ8EJam4248BtGEsTh5N07q2juP_y0NqZ8sNrTZmbQoYD5Pvg-uQ2vU3uJYOeihw6UhtR5ElizMTEIjLiPo4ACWkNU_e7P6W_zJbl/s320/kerouaquiano2.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjVCVavdEvAED2t-ZY5O8eHe3MyXvr5VrWd8k19uNeJ8EJam4248BtGEsTh5N07q2juP_y0NqZ8sNrTZmbQoYD5Pvg-uQ2vU3uJYOeihw6UhtR5ElizMTEIjLiPo4ACWkNU_e7P6W_zJbl/s320/kerouaquiano2.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzKtd6CV3lyOmPghqE1VT0KJ84d8NgewTg4dCu9SJDYU1vM9EsFMT4aFA-jqeemIoRxIOKwm8MFHYh8Xd1XT2IyJM2AuCZK3pPE7oEYHg_dhTA9IOwix3bXWZKS12ay-QabDV6d_8onlL/s400/grumari.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzKtd6CV3lyOmPghqE1VT0KJ84d8NgewTg4dCu9SJDYU1vM9EsFMT4aFA-jqeemIoRxIOKwm8MFHYh8Xd1XT2IyJM2AuCZK3pPE7oEYHg_dhTA9IOwix3bXWZKS12ay-QabDV6d_8onlL/s400/grumari.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkgA8nENklPpuHCSQs-LvWh3M8D9OAijFUnTPdjGPd-FJMldJoIbjXPYAwRuphJLuXv0WsAbIM8FN3k2LsMIa3aTiElhuQLSk5V1KWoegTCDX0jbGXelQz35DzEvTbZYe1kbFiRRXS3tAt/s400/left.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkgA8nENklPpuHCSQs-LvWh3M8D9OAijFUnTPdjGPd-FJMldJoIbjXPYAwRuphJLuXv0WsAbIM8FN3k2LsMIa3aTiElhuQLSk5V1KWoegTCDX0jbGXelQz35DzEvTbZYe1kbFiRRXS3tAt/s400/left.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmkAvHuA2gP924HhEAwsroveTIge0eIroCbnQ8JLtD0az1O3vyjF12sA-El62FwRJPFpU_HhKnHwDMMIk0YUWd11HFpMtJDNpTgakLmCaYo69gp2riCw54xZRzRXpAPwesTlNcMy4zTrEQ/",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmkAvHuA2gP924HhEAwsroveTIge0eIroCbnQ8JLtD0az1O3vyjF12sA-El62FwRJPFpU_HhKnHwDMMIk0YUWd11HFpMtJDNpTgakLmCaYo69gp2riCw54xZRzRXpAPwesTlNcMy4zTrEQ/",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnMO4r452rbRpyAY0DHlV8vzErnqdVNePCe0uPTLsrZEn9m7fulzoqFiz_Umo4cgqdx6RaYR5uAbYYEhQDl1FZ_a96SP9IsWF7Pf0Rs440LmP8fM1nv6A8ngHTRwKxPOJ86SDIaKuquYd1/s320/kerouaquiano3.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnMO4r452rbRpyAY0DHlV8vzErnqdVNePCe0uPTLsrZEn9m7fulzoqFiz_Umo4cgqdx6RaYR5uAbYYEhQDl1FZ_a96SP9IsWF7Pf0Rs440LmP8fM1nv6A8ngHTRwKxPOJ86SDIaKuquYd1/s320/kerouaquiano3.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnaprsOIItLrqDR6-dMwGOnVtNAbP_krSxDqiIqRONwpL5bZX_pO66cusZHhoY4wVZ9HB0pAG-h3dAqjG5GWgq9osJkSyNv5S4jsIlA7W9L9kOql-dXl1lOxkN01QtUCs3Vdx6oEQr7Jvi/s400/5.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnaprsOIItLrqDR6-dMwGOnVtNAbP_krSxDqiIqRONwpL5bZX_pO66cusZHhoY4wVZ9HB0pAG-h3dAqjG5GWgq9osJkSyNv5S4jsIlA7W9L9kOql-dXl1lOxkN01QtUCs3Vdx6oEQr7Jvi/s400/5.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/gif",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpG2A7BESVVYJl8SUgQp3F744cr3JvhO6EcXDePVpmX-ALgjGbm1KbfcekujWMPt7YmfWWgqSByHIgVazYYjN4GrNHSTzUoJUMundjWzIpo2tzCUgCsdSkU_18B7vMYqbPso0AiS3xxjl7/s400/spp_pt1_100.gif",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpG2A7BESVVYJl8SUgQp3F744cr3JvhO6EcXDePVpmX-ALgjGbm1KbfcekujWMPt7YmfWWgqSByHIgVazYYjN4GrNHSTzUoJUMundjWzIpo2tzCUgCsdSkU_18B7vMYqbPso0AiS3xxjl7/s400/spp_pt1_100.gif",
+      "kind": "image",
+      "format": "gif"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgt9kAPYyaYd0XcrJdL5Yae9H6UgufJDGayK-5-ce36asmlvoIseaA5m288348cLNiZ3SIcuTBfRtq4GEhO_N4kXtI8cFfOro_aBXq0uOPLQ_0r7EKVQyu6YWRalEuSPgR6JLsJ6S0k4y-b/s400/watery.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgt9kAPYyaYd0XcrJdL5Yae9H6UgufJDGayK-5-ce36asmlvoIseaA5m288348cLNiZ3SIcuTBfRtq4GEhO_N4kXtI8cFfOro_aBXq0uOPLQ_0r7EKVQyu6YWRalEuSPgR6JLsJ6S0k4y-b/s400/watery.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguS8zxHEAqacZ3KUcpkrp3Ds8Te8EnccAkZGjbqqN33wQrdTgZV1TcJOC8PsC8ARqt9liPpQi56Q7UAhOOk40aOLGimNCWpT7zV4zU1es515ogx6QekZQ_yI0-H-lvszxRe_asR4ljCcaJ/s400/vista_nocturna_pao_de_acucar.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguS8zxHEAqacZ3KUcpkrp3Ds8Te8EnccAkZGjbqqN33wQrdTgZV1TcJOC8PsC8ARqt9liPpQi56Q7UAhOOk40aOLGimNCWpT7zV4zU1es515ogx6QekZQ_yI0-H-lvszxRe_asR4ljCcaJ/s400/vista_nocturna_pao_de_acucar.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgziTWDiDew79c0KPUZPLCoFpAVXo350SYOR4qu7v2o8ROx4DGhGmT7rqHP89q4IpNF2TyDGR66gCmKyqZvAO6bTb7pGtDvaAvctxnH-WQerMdCYHIDVW4eYMh1RUmXloCfFKkMGQXjsoic/s400/climbing_back.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgziTWDiDew79c0KPUZPLCoFpAVXo350SYOR4qu7v2o8ROx4DGhGmT7rqHP89q4IpNF2TyDGR66gCmKyqZvAO6bTb7pGtDvaAvctxnH-WQerMdCYHIDVW4eYMh1RUmXloCfFKkMGQXjsoic/s400/climbing_back.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh10TJuKRCkV8AKTxsvtSD8-3rUlbQIR8dp9LNVFy97X8OhW7u9-EFPYWazNulnYSqaVhnpOtvLXBRtJ3aLbfaKq9d4FpHI5ICrAx5FPAC1S0ZyvnIwy0LIa_65GZTwILMvQjybQuUmkGAu/s200/12.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh10TJuKRCkV8AKTxsvtSD8-3rUlbQIR8dp9LNVFy97X8OhW7u9-EFPYWazNulnYSqaVhnpOtvLXBRtJ3aLbfaKq9d4FpHI5ICrAx5FPAC1S0ZyvnIwy0LIa_65GZTwILMvQjybQuUmkGAu/s200/12.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3-cDK6a-wWeyaB-fDWbEDV9onYBhSMmXh66QVyFxKhFXUWbOINar4fgUYs_AVcjt7Q6rJDnCM8D81xW2UfXrUK68FoHL-il3y-7i2C7JJc-IY23vixwDAPFTlIsrElVtTzKm3ZMqpQJoT/s200/31.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3-cDK6a-wWeyaB-fDWbEDV9onYBhSMmXh66QVyFxKhFXUWbOINar4fgUYs_AVcjt7Q6rJDnCM8D81xW2UfXrUK68FoHL-il3y-7i2C7JJc-IY23vixwDAPFTlIsrElVtTzKm3ZMqpQJoT/s200/31.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6HLbObvleegeaGjMLEQVg_AI2BEWazFCljbsL4BqEM8xFEi-K5JdVncx_wLWV2rjtbRTNmHPIO4dKNHVIDraBR1PJDXNxLWgOckLTkzXwdmcHyL04YymRC6Jb45tzO3QMsRGIh4CQyr8s/s400/mariposas_do_lampiao_do_corcovado.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6HLbObvleegeaGjMLEQVg_AI2BEWazFCljbsL4BqEM8xFEi-K5JdVncx_wLWV2rjtbRTNmHPIO4dKNHVIDraBR1PJDXNxLWgOckLTkzXwdmcHyL04YymRC6Jb45tzO3QMsRGIh4CQyr8s/s400/mariposas_do_lampiao_do_corcovado.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6rWGGTBmQxOqUdQ-GQ9zdmEtw-p_GbqoLG6IigsewJC8JDTu2_mYEvkQEBEFIkdtktKfU2yLrbkE-iepBzOKm5bZ7_xs_hMyhu2naa9T9LVcZk-p_ZqROI3LB6U_Lt9rsTem2WCntwUQd/s400/vistas.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6rWGGTBmQxOqUdQ-GQ9zdmEtw-p_GbqoLG6IigsewJC8JDTu2_mYEvkQEBEFIkdtktKfU2yLrbkE-iepBzOKm5bZ7_xs_hMyhu2naa9T9LVcZk-p_ZqROI3LB6U_Lt9rsTem2WCntwUQd/s400/vistas.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA8qM8kXfJQ0kjntiJisBkDbRzxjS5rW_exrM-4wzs7CmbNVjBQf5qOQwVJPWI1v4RmK9GdYzWjDZpwkj1IUATQdxnjwlBPUa3JYkt6cq48gBRVbD_a8SIFZ2dy6G19yA6aJxUWl3JP2hj/s400/bar_da_prainha.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA8qM8kXfJQ0kjntiJisBkDbRzxjS5rW_exrM-4wzs7CmbNVjBQf5qOQwVJPWI1v4RmK9GdYzWjDZpwkj1IUATQdxnjwlBPUa3JYkt6cq48gBRVbD_a8SIFZ2dy6G19yA6aJxUWl3JP2hj/s400/bar_da_prainha.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA_Q96MFDgVV4engvHnGFhnzShWyxw5EiTc3ZmcXsSzALmuYFbrVP9Q2-d9FxZg_4e6_Q0slgCvgbN1gEAGVxQ2xICkokh2OnKtFqRBQEtDfN3sI8fAiH3hh4MByrbb0krVZq5mlQhY4j-/s200/Paragem.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA_Q96MFDgVV4engvHnGFhnzShWyxw5EiTc3ZmcXsSzALmuYFbrVP9Q2-d9FxZg_4e6_Q0slgCvgbN1gEAGVxQ2xICkokh2OnKtFqRBQEtDfN3sI8fAiH3hh4MByrbb0krVZq5mlQhY4j-/s200/Paragem.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE7d-EA_vybuHdXomA9aFjfBQsYPkfK0iDkRbZEQwLFzpTMZ_3Wcenn72w-OYVNWb97jP2eSuk6RypY44gKHXqhi2ddUhBq9A-yE4lvCEmRDpa58CpSh36kl7Qcg3uJ2fqtHLNDzbQfXob/s400/marina_gentilza_gera_gentileza.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE7d-EA_vybuHdXomA9aFjfBQsYPkfK0iDkRbZEQwLFzpTMZ_3Wcenn72w-OYVNWb97jP2eSuk6RypY44gKHXqhi2ddUhBq9A-yE4lvCEmRDpa58CpSh36kl7Qcg3uJ2fqtHLNDzbQfXob/s400/marina_gentilza_gera_gentileza.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhG2ZIj7nr98P1WEwY1Z_CGMON8mHX7fnaa94f1MQINgDddvHsBj6kO3JJM8F-o0qxxljn_URYb0MXgqqU7JMXGNkYFmAGRgbj92Q6NDCC8lmrWRhoUnRhVVXXu_6qT4WaxgT304fsP3dyq/s400/dentro_do_bondinho.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhG2ZIj7nr98P1WEwY1Z_CGMON8mHX7fnaa94f1MQINgDddvHsBj6kO3JJM8F-o0qxxljn_URYb0MXgqqU7JMXGNkYFmAGRgbj92Q6NDCC8lmrWRhoUnRhVVXXu_6qT4WaxgT304fsP3dyq/s400/dentro_do_bondinho.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJ-R_Hz3T70_dhaUKNf-yCz_MjJqk3oUTdKlNBxHq1rCSba4Q7enf4VeDdiav86bkOKnzp2KI5UHDiGwi2-CJtaNA40ifpkDPGHFEHme2avl0WjzflSfV0Yak8Vbxz-W7f4TujjXundXqN/s400/ladder.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJ-R_Hz3T70_dhaUKNf-yCz_MjJqk3oUTdKlNBxHq1rCSba4Q7enf4VeDdiav86bkOKnzp2KI5UHDiGwi2-CJtaNA40ifpkDPGHFEHme2avl0WjzflSfV0Yak8Vbxz-W7f4TujjXundXqN/s400/ladder.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJafwzKO7DTBQ-tOmUMRUNiLdYi2xRjy1ZCZWxAzGOEa5CaX5LJ38bWteRZkxDv1Z_YKZIB-rtybnCFmmAIiD5CpPETG739CQZbnv6RO0CXQd2KJoa4KwcAU69PHBRSTAwL2Fkl6hbOeFL/s400/1.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJafwzKO7DTBQ-tOmUMRUNiLdYi2xRjy1ZCZWxAzGOEa5CaX5LJ38bWteRZkxDv1Z_YKZIB-rtybnCFmmAIiD5CpPETG739CQZbnv6RO0CXQd2KJoa4KwcAU69PHBRSTAwL2Fkl6hbOeFL/s400/1.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJdCO1_9hj4vDH_cUSV0-2HlnrJ6uTAss-msJkgJzXuBMbdrbwRH1MyQMprw7_fcieBGCM-T8s-Nt9_LS3uQWwY-AlP0eXhTMMvSyW62j_jl3Q4Lc-i1mzSYuPPu5aVFpQ4W__tGSP3jxQ/s400/black_and_blue_dive.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJdCO1_9hj4vDH_cUSV0-2HlnrJ6uTAss-msJkgJzXuBMbdrbwRH1MyQMprw7_fcieBGCM-T8s-Nt9_LS3uQWwY-AlP0eXhTMMvSyW62j_jl3Q4Lc-i1mzSYuPPu5aVFpQ4W__tGSP3jxQ/s400/black_and_blue_dive.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMj35PvArz8QsBbLQc5qVxQh0bkE-8t2IrbY9ji1e9VN3HbnFqoFr9fGWeptouirQa3ycKqppVEUDDjHAv5cAEqwQqVlO3KcLrGIInNsf0ounNaFIEdsTBOZo3AnGoezTBShfYIzq4651N/s200/43.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMj35PvArz8QsBbLQc5qVxQh0bkE-8t2IrbY9ji1e9VN3HbnFqoFr9fGWeptouirQa3ycKqppVEUDDjHAv5cAEqwQqVlO3KcLrGIInNsf0ounNaFIEdsTBOZo3AnGoezTBShfYIzq4651N/s200/43.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMwwdqihGSW4bzsxMdVUeSG9jryadmfVbekd3-l-E8EbBxrePx8jEStUEozX48nck691IQrMKStcxYljCCYms2cKzF-jwbWVgCWZWlEvOGyOlL35XRLF88l_jRcwRDSrYjOhuYhwPPbkf-/s128/Janela.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMwwdqihGSW4bzsxMdVUeSG9jryadmfVbekd3-l-E8EbBxrePx8jEStUEozX48nck691IQrMKStcxYljCCYms2cKzF-jwbWVgCWZWlEvOGyOlL35XRLF88l_jRcwRDSrYjOhuYhwPPbkf-/s128/Janela.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhW6oOz0hnr8XPyeoRc5aDrw7-9KsfR6zOhTEP7MW8MednunAbqya9IajRDhrSjny60a8N1fvZP1ZhN0STaqPRc6ZqUKt4NTtJY1wCGDRtHRgO3fPllO2xxlxwTQC-dHE0WsWIqRVtyvLdv/s400/boring_madeira_landscape.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhW6oOz0hnr8XPyeoRc5aDrw7-9KsfR6zOhTEP7MW8MednunAbqya9IajRDhrSjny60a8N1fvZP1ZhN0STaqPRc6ZqUKt4NTtJY1wCGDRtHRgO3fPllO2xxlxwTQC-dHE0WsWIqRVtyvLdv/s400/boring_madeira_landscape.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXDt6YBGLDvYxE0chJnNQyctUpD3EO2dEzTfbjkR8EeHNou1u3PZ6hqOVWtP4RxmPbcPnnMO-NAOIuPunSZ3KUBOshHNyYvh2SPM0NLuuN9gI3LTwKwhoF0239ErRyzJtClQfwZebPTW10/s400/cave.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXDt6YBGLDvYxE0chJnNQyctUpD3EO2dEzTfbjkR8EeHNou1u3PZ6hqOVWtP4RxmPbcPnnMO-NAOIuPunSZ3KUBOshHNyYvh2SPM0NLuuN9gI3LTwKwhoF0239ErRyzJtClQfwZebPTW10/s400/cave.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/png",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXjb-qUCBdex0niYFVCu1hVkJlXjMDBmrfKrsyh8lrfpTbCyMwelMH6SFFqjR4_hQ5QdjKJ038GRnO339nFlVGs9GzEPG2pfZB3JaBuBZMsRLEEVw3YVjQ0nUJAr8TUwvUQx7wB8HHFsoj/s400/jn_pinpointed.png",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXjb-qUCBdex0niYFVCu1hVkJlXjMDBmrfKrsyh8lrfpTbCyMwelMH6SFFqjR4_hQ5QdjKJ038GRnO339nFlVGs9GzEPG2pfZB3JaBuBZMsRLEEVw3YVjQ0nUJAr8TUwvUQx7wB8HHFsoj/s400/jn_pinpointed.png",
+      "kind": "image",
+      "format": "png"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY-bz2pU_tkOkeR7rMwnMzZNuNbDmqEktmrwKomQUNHy-HzSjtxsEPyjrmpGAO4zjJoM0gS5e65IRE95xhWAdaB-Zg8OiVyD8D91KVuzWqAnqkPOK_uc8XbmCV9xSxYn1c-JNJCfQYb5eK/s400/hike_downwards.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY-bz2pU_tkOkeR7rMwnMzZNuNbDmqEktmrwKomQUNHy-HzSjtxsEPyjrmpGAO4zjJoM0gS5e65IRE95xhWAdaB-Zg8OiVyD8D91KVuzWqAnqkPOK_uc8XbmCV9xSxYn1c-JNJCfQYb5eK/s400/hike_downwards.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/gif",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_EzcGQdMR2rOXdg1YD0LKQmDxug1l2hQ2EJfSr2jTBWAK39JsG-WAQdEoHl0223fqKudG2IKHtxkHzoLpMbVLix08JexJb3k_-LiB3XiSJJSlOhz_Qc3nxRsP5QiPLKKovJ94rpbTkUEd/s200/Complemento.gif",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_EzcGQdMR2rOXdg1YD0LKQmDxug1l2hQ2EJfSr2jTBWAK39JsG-WAQdEoHl0223fqKudG2IKHtxkHzoLpMbVLix08JexJb3k_-LiB3XiSJJSlOhz_Qc3nxRsP5QiPLKKovJ94rpbTkUEd/s200/Complemento.gif",
+      "kind": "image",
+      "format": "gif"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbhbaCcIdaS0x4XGDYCrg4B29Jm_VRzBP_MRmYJ1QO9IXHH3xMc_0AsZ1nzwNPKNnYlzriIs73M_oDYCtaqq26Ao8nLQRX0lB0aE7EPTSksgzGAzCoiVFfKU12Z7Ocr0vROsXP8jFN7A0t/s200/arnold_antunes_live_in_the_studio.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbhbaCcIdaS0x4XGDYCrg4B29Jm_VRzBP_MRmYJ1QO9IXHH3xMc_0AsZ1nzwNPKNnYlzriIs73M_oDYCtaqq26Ao8nLQRX0lB0aE7EPTSksgzGAzCoiVFfKU12Z7Ocr0vROsXP8jFN7A0t/s200/arnold_antunes_live_in_the_studio.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoF1L8QhTN3mdmc1zA9K4BfXdYLSAttA2F-lLNcw2MAJCxHgLoLLiKsF7iIiZ8kFYJLTDgF5aIaXPoQhvJawNlqhIsqOYFOIYIkLEAgn7HaA_yNA96uZL5WziE_J_l7wTAV5yFaTT4vP77/s400/mountain.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoF1L8QhTN3mdmc1zA9K4BfXdYLSAttA2F-lLNcw2MAJCxHgLoLLiKsF7iIiZ8kFYJLTDgF5aIaXPoQhvJawNlqhIsqOYFOIYIkLEAgn7HaA_yNA96uZL5WziE_J_l7wTAV5yFaTT4vP77/s400/mountain.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqp8R05fX5iazlLNqsgndVBB43A9WUGodhJQK1lPD8rnXwUmhqMbxYs2UJhV4-18YCT-TlON3QNDZtc_eIZHZxxamaPjig6NvOqG_WD_p3iCAkzIYVzaZQYcZa4hANYJzHKIxZvjjuSo07/s128/Homem.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqp8R05fX5iazlLNqsgndVBB43A9WUGodhJQK1lPD8rnXwUmhqMbxYs2UJhV4-18YCT-TlON3QNDZtc_eIZHZxxamaPjig6NvOqG_WD_p3iCAkzIYVzaZQYcZa4hANYJzHKIxZvjjuSo07/s128/Homem.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqsDSq5xCrDY54uFkwxhmyfCWA01e2p7Ytc4IdcPQQkXVk5cRb-UlgM4WakXeyBc8MAoJ4jBqnB6citCEB0ouZaQI1jYSK-AK43qVpjRJaoMDJaRlVBv9ECeoJzftQYsuDDFYfF1IeGw1t/s400/3.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqsDSq5xCrDY54uFkwxhmyfCWA01e2p7Ytc4IdcPQQkXVk5cRb-UlgM4WakXeyBc8MAoJ4jBqnB6citCEB0ouZaQI1jYSK-AK43qVpjRJaoMDJaRlVBv9ECeoJzftQYsuDDFYfF1IeGw1t/s400/3.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvdgl2RWw2CzP6a-t7mD2uScziIVJGSsJU19DovMoSKnxsKPzhAW5DE7YfM8u96wIYxhYVRBQWYwk0QGRxEaeiDxgNAM6tjvgsNmJgJr0O7npt3mnUbQ1GYqkrZUQP89XXfIfih0CEZF2O/s400/Mais_Cordas.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvdgl2RWw2CzP6a-t7mD2uScziIVJGSsJU19DovMoSKnxsKPzhAW5DE7YfM8u96wIYxhYVRBQWYwk0QGRxEaeiDxgNAM6tjvgsNmJgJr0O7npt3mnUbQ1GYqkrZUQP89XXfIfih0CEZF2O/s400/Mais_Cordas.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvfIp-T2XeFOSrTSvP-Oeoo7-ME3wewAeybxZV7xRTQwnLdS960GNJS-a2z5tkP1YssoTX_xTfUy3609HfCps_Y3fTBXl88wAcaH4xyxd_kSPfXUI1fiPgnjkVCHjehd1sMeeVHqjytvlB/s400/guide_cover.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvfIp-T2XeFOSrTSvP-Oeoo7-ME3wewAeybxZV7xRTQwnLdS960GNJS-a2z5tkP1YssoTX_xTfUy3609HfCps_Y3fTBXl88wAcaH4xyxd_kSPfXUI1fiPgnjkVCHjehd1sMeeVHqjytvlB/s400/guide_cover.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3-8-TKO3w3Z2f0vV_U-AshooRltcFvA2vu7tD_4NLo_74QMlaKKEhD-tXuEftwpR6XBTNLnnXOHPMxJbPSG_-1_fPzq7I28o2BtCmbh4g6Qgtg9M2Zs7fWrYW1ClzqaaX4bTLpuqlOH9c/s400/estrada_distorcida.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3-8-TKO3w3Z2f0vV_U-AshooRltcFvA2vu7tD_4NLo_74QMlaKKEhD-tXuEftwpR6XBTNLnnXOHPMxJbPSG_-1_fPzq7I28o2BtCmbh4g6Qgtg9M2Zs7fWrYW1ClzqaaX4bTLpuqlOH9c/s400/estrada_distorcida.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4aUGnXBOEeyTeDy7t3MlBRqJBse9xz2qxNfKAKsEUCstb71hPCtueSkwwQsFEvqvRfWT8njbBQh_ecOMC0z2aRWosHIeFREXhG0Fwbzd0a5jqLjvA5K0qAYAiqvbQ5mOkbqrT06ir3mEw/s400/Doentes.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4aUGnXBOEeyTeDy7t3MlBRqJBse9xz2qxNfKAKsEUCstb71hPCtueSkwwQsFEvqvRfWT8njbBQh_ecOMC0z2aRWosHIeFREXhG0Fwbzd0a5jqLjvA5K0qAYAiqvbQ5mOkbqrT06ir3mEw/s400/Doentes.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9EDhXgIEXt-0dWAEEuF6f9sR2mWuIYPBJ1CaM_wcoCqMZBKXw7VS1OyjXws4Mx5lzDLnweP4BsmpXBNTdyEAz7Pgaatq-4UcNRvRIckbc6zDVRCrxQjmOjlDHyp2pUpY1_y7qW_ixgg_y/s400/sushi_leblon.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9EDhXgIEXt-0dWAEEuF6f9sR2mWuIYPBJ1CaM_wcoCqMZBKXw7VS1OyjXws4Mx5lzDLnweP4BsmpXBNTdyEAz7Pgaatq-4UcNRvRIckbc6zDVRCrxQjmOjlDHyp2pUpY1_y7qW_ixgg_y/s400/sushi_leblon.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBNoF7VOQbrB31iCVgTKCA7zvG-YGzXGtTrKF0CG7NdUJ6EpOH16PB62ekwsAoEndjtyPaJSv1KNuoUvGsVnuEXEkxJD7KhFgJ5CrvpDKukyAMqKDYOerGjndK49HpVD1UyKNByAy5AEbV/",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBNoF7VOQbrB31iCVgTKCA7zvG-YGzXGtTrKF0CG7NdUJ6EpOH16PB62ekwsAoEndjtyPaJSv1KNuoUvGsVnuEXEkxJD7KhFgJ5CrvpDKukyAMqKDYOerGjndK49HpVD1UyKNByAy5AEbV/",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFKyUC49pai0rF6-o1yrdQHmEZ3z60IeXaTlfHJhSZ31sZulHB3NOdN_mUT4e3xjYbxyB4jm93v7BH6CJGJRMK_WvAPfG02g7CSR0pkMChFvm5k15VJR-sedBRkHYXZaVL1B55P8J2-jFE/s400/view_from_above.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFKyUC49pai0rF6-o1yrdQHmEZ3z60IeXaTlfHJhSZ31sZulHB3NOdN_mUT4e3xjYbxyB4jm93v7BH6CJGJRMK_WvAPfG02g7CSR0pkMChFvm5k15VJR-sedBRkHYXZaVL1B55P8J2-jFE/s400/view_from_above.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG0oa9xh1Y72hV7uflNM1pZddzSz8Tp0r_SkkRz2Pza02PvG-Eyj7d1E6oLbly0SbrHhMTdcFYoYGGrr6fFmlhA25vxP3qsmQc9Y6EUf8pbaAe8Hs-EboOEpSYkAtoj6T7cyJFHFvf_4GF/s200/27.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG0oa9xh1Y72hV7uflNM1pZddzSz8Tp0r_SkkRz2Pza02PvG-Eyj7d1E6oLbly0SbrHhMTdcFYoYGGrr6fFmlhA25vxP3qsmQc9Y6EUf8pbaAe8Hs-EboOEpSYkAtoj6T7cyJFHFvf_4GF/s200/27.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJGrmBibXFbyjF3dKXnm2uFGFQPMwqzb-rNcf60-0KuglpFWhTKQv861T1A24CZ-hQ9OrRoBKbyHllUSGFMFItl8aQeZrYuC_xdvqFpHHC2W8ABxLbICpblate5eKZPElabZTaRUy1iQjr/s400/sake_sushi_leblon.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJGrmBibXFbyjF3dKXnm2uFGFQPMwqzb-rNcf60-0KuglpFWhTKQv861T1A24CZ-hQ9OrRoBKbyHllUSGFMFItl8aQeZrYuC_xdvqFpHHC2W8ABxLbICpblate5eKZPElabZTaRUy1iQjr/s400/sake_sushi_leblon.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJpvWD2_ASZ2BVUAFHJCx0ewIeHMj_lHrrXkkzG_ZMaVeJCiKsRIbdkJTm4x1D6xz2hYUxFHiVCcHq2YsQ4CxBSO-Cce40Va4wSq8WGQIFvKwzISPnpkUdCoNnDKbonWIbVwRqHibAhPL1/s400/Jarra.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJpvWD2_ASZ2BVUAFHJCx0ewIeHMj_lHrrXkkzG_ZMaVeJCiKsRIbdkJTm4x1D6xz2hYUxFHiVCcHq2YsQ4CxBSO-Cce40Va4wSq8WGQIFvKwzISPnpkUdCoNnDKbonWIbVwRqHibAhPL1/s400/Jarra.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKBMfK7YnZZthIumCR4yZG5DUNx8pj2Miy0nkxF1cnPtsM9rpM3Z2QLAwqwu_A58ppRyrgsmJU-WRWipT1f73cec2RN7cAlRbRIMcJwxdZmG7FqObZ3DcH-JYPmFWW1i6wttTddBBOIj6k/s400/larano_stone_beach.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKBMfK7YnZZthIumCR4yZG5DUNx8pj2Miy0nkxF1cnPtsM9rpM3Z2QLAwqwu_A58ppRyrgsmJU-WRWipT1f73cec2RN7cAlRbRIMcJwxdZmG7FqObZ3DcH-JYPmFWW1i6wttTddBBOIj6k/s400/larano_stone_beach.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwVqUtSX4JKyriqNpaLRsKYoqToZ3b6tS9GFwoqgtbxI6lkqj-HNjgKjPM7dJP5AZm_Og9BS-c_NvtrfvlLY_HnZELQM92YrX7hLi6pvl9jPUO4uh3HGhj8vUD6bUCmATQo8SdZ0djCE4/",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwVqUtSX4JKyriqNpaLRsKYoqToZ3b6tS9GFwoqgtbxI6lkqj-HNjgKjPM7dJP5AZm_Og9BS-c_NvtrfvlLY_HnZELQM92YrX7hLi6pvl9jPUO4uh3HGhj8vUD6bUCmATQo8SdZ0djCE4/",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUP1DpBo7q9bPdW4wLSno1ay2_mvK-7qI4xEpYFKIqwskBPih18flvHXKtn67G44eZE4348UMg6No5LH2WCwOW4AHzDh-7gv-6ilpxROPntx2P3YunS82uEBXDv6p1tIQt-OqyXP5cUbbl/s400/meshuggah_obzeno_29k.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUP1DpBo7q9bPdW4wLSno1ay2_mvK-7qI4xEpYFKIqwskBPih18flvHXKtn67G44eZE4348UMg6No5LH2WCwOW4AHzDh-7gv-6ilpxROPntx2P3YunS82uEBXDv6p1tIQt-OqyXP5cUbbl/s400/meshuggah_obzeno_29k.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVFYrVZaZyfqI_e8Er_dlU1Dm5d0Op4fCboKLA6dsJP6qVLz8CEKHGhfLVhtT8naWodUnuIn_FHtiAM3YYqEhJTQbvZRkF3Mc-Vjh3-fFbX24vU9pdC2QURiJAHf5AM2Jj2INbX2OUdxuu/s400/vista_from_the_iron_balcony.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVFYrVZaZyfqI_e8Er_dlU1Dm5d0Op4fCboKLA6dsJP6qVLz8CEKHGhfLVhtT8naWodUnuIn_FHtiAM3YYqEhJTQbvZRkF3Mc-Vjh3-fFbX24vU9pdC2QURiJAHf5AM2Jj2INbX2OUdxuu/s400/vista_from_the_iron_balcony.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX27OD-sOxw6KtC7j7hvNO0MZ6-BkIk2ff-qjMq8d9qwmOOguRtXXDIajScYGO3Pq7nmTJIPzXuxLP7JykNafrI8Pj1U5ljvGNDZZ0z9wamjKGyU2Ql28r22_zX6ypYcKLmHJ9i7hN_VGr/s400/hardest_soft_climbing.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX27OD-sOxw6KtC7j7hvNO0MZ6-BkIk2ff-qjMq8d9qwmOOguRtXXDIajScYGO3Pq7nmTJIPzXuxLP7JykNafrI8Pj1U5ljvGNDZZ0z9wamjKGyU2Ql28r22_zX6ypYcKLmHJ9i7hN_VGr/s400/hardest_soft_climbing.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXDyw_QNhI_aSTRf65uoHwyhXaG5ABCFFJ4AfNGxQEDnsvokw9z2A7xFsVivIA4Osx-7-NBnp7Bf1XIMkrji-7w_p-i81CmCMVzzobzIRhA7HIWwHrqlUngvIdo3luRYvahsdxjKQRIJRL/s200/32.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXDyw_QNhI_aSTRf65uoHwyhXaG5ABCFFJ4AfNGxQEDnsvokw9z2A7xFsVivIA4Osx-7-NBnp7Bf1XIMkrji-7w_p-i81CmCMVzzobzIRhA7HIWwHrqlUngvIdo3luRYvahsdxjKQRIJRL/s200/32.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic1vQYnuiRgZ2w3kopBmvGkFFXNgVCGQIYyXJWmrt-GaIwK9fEMH07nDS9sUPXxJFK6eEvK4ij_OKjStqA8ovyrQEfGoYc6AjTOylSp_BuN40a0GrJTCfh6s4SPSggF6WzpWZL3NrDeGgI/s400/levada_do_norte_wide.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic1vQYnuiRgZ2w3kopBmvGkFFXNgVCGQIYyXJWmrt-GaIwK9fEMH07nDS9sUPXxJFK6eEvK4ij_OKjStqA8ovyrQEfGoYc6AjTOylSp_BuN40a0GrJTCfh6s4SPSggF6WzpWZL3NrDeGgI/s400/levada_do_norte_wide.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiczyk9ENUMgFTl6IhwY6Le5Iqhc8nIM3ySbsNu0l0agL0Ms5CpTnfZ-UzAPjkKVCQrWnImjk6ZWMr4zy4qfYhREIT5C-8v_j0e6YBmTGBu0ejUk5QT-HNP7Xvbb1G0kT9wveULz5pm4d5N/s400/shrine.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiczyk9ENUMgFTl6IhwY6Le5Iqhc8nIM3ySbsNu0l0agL0Ms5CpTnfZ-UzAPjkKVCQrWnImjk6ZWMr4zy4qfYhREIT5C-8v_j0e6YBmTGBu0ejUk5QT-HNP7Xvbb1G0kT9wveULz5pm4d5N/s400/shrine.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimDik_0oCmWsnUXTjZPm4YIOYolH7PZ99hyP8CdOPDravOigeRv1v_KO04ceFiYvy7VMc34gthPdZLgIdu-grSC-moxMqExFmi5_cdyzlbE0BHiGu0UVHVvzx2KnA4pUztgHdwEzM5QVg8/s200/25.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimDik_0oCmWsnUXTjZPm4YIOYolH7PZ99hyP8CdOPDravOigeRv1v_KO04ceFiYvy7VMc34gthPdZLgIdu-grSC-moxMqExFmi5_cdyzlbE0BHiGu0UVHVvzx2KnA4pUztgHdwEzM5QVg8/s200/25.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEin-UzcZxrEqQXSe8ddQeIpmzGOC4H7CKG3PpG3205D1JZD5vii31K2wHvM9eJEEj0c86CR9on1ARqE7x17Veh5cj2hyphenhyphenX5gzogcttvIxBMrFTyLg99xpn6BA4qFX4xOe3-Dt03QBljkVx3J/s400/chefe_do_porcao.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEin-UzcZxrEqQXSe8ddQeIpmzGOC4H7CKG3PpG3205D1JZD5vii31K2wHvM9eJEEj0c86CR9on1ARqE7x17Veh5cj2hyphenhyphenX5gzogcttvIxBMrFTyLg99xpn6BA4qFX4xOe3-Dt03QBljkVx3J/s400/chefe_do_porcao.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioUH6zjrUXcjiMe4hF376qJZF540TwD4iRupBMqkrmz09hqb9C0I6ygToHN5H3QHGH8TyMLCphqOWL2utgEOBl_kkd8cDYj3dIaEMkpZUo7ALKgJJeMIclGgHAzO-7eg-e436jvlret6nr/s128/Bustos.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioUH6zjrUXcjiMe4hF376qJZF540TwD4iRupBMqkrmz09hqb9C0I6ygToHN5H3QHGH8TyMLCphqOWL2utgEOBl_kkd8cDYj3dIaEMkpZUo7ALKgJJeMIclGgHAzO-7eg-e436jvlret6nr/s128/Bustos.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipSSmFJtZWTHMjyhIdct90oX1041UqbSoWVd3Yszg04w3DtF8IozrZXkkCc__WyoGFAJ2uziByW4YeCwbZexX3vN6AW5HQ2_1kJnbBIdEmfEAEHAmDY_ccKQNc40dtEoZgO2iCZp_nHI2V/s400/gringalhada_no_pao_de_acucar.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipSSmFJtZWTHMjyhIdct90oX1041UqbSoWVd3Yszg04w3DtF8IozrZXkkCc__WyoGFAJ2uziByW4YeCwbZexX3vN6AW5HQ2_1kJnbBIdEmfEAEHAmDY_ccKQNc40dtEoZgO2iCZp_nHI2V/s400/gringalhada_no_pao_de_acucar.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiss9uXiR1SUwTBC4G7-b0XVzoqvYnQ182tLrJSUhmgMNJIm2qDaJYW0DzsNvb0xUkSMCz-YfneYa3uFIyiNc3L7GBaNoEg3MLrJCeXv7ddIFpRlwBkTarqu599gLH04nKVfyCctq124_T2/s400/bondinho_chegada.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiss9uXiR1SUwTBC4G7-b0XVzoqvYnQ182tLrJSUhmgMNJIm2qDaJYW0DzsNvb0xUkSMCz-YfneYa3uFIyiNc3L7GBaNoEg3MLrJCeXv7ddIFpRlwBkTarqu599gLH04nKVfyCctq124_T2/s400/bondinho_chegada.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwcpR16rFNAaDnRroPYBh9MWGHLImVRCWEqXtwYIQo-FNkxAUPEBmCMdOEd-BW09MJVQ1lTvmUl9L4SE-BWEYpFV-rlNC_dP153XCQYF4Dm_6tN-kwLriFxGTo6GwUUEZdi0iNGle5-yjQ/s400/angelus_contemplating.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwcpR16rFNAaDnRroPYBh9MWGHLImVRCWEqXtwYIQo-FNkxAUPEBmCMdOEd-BW09MJVQ1lTvmUl9L4SE-BWEYpFV-rlNC_dP153XCQYF4Dm_6tN-kwLriFxGTo6GwUUEZdi0iNGle5-yjQ/s400/angelus_contemplating.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy3HUGNfXKNHf-F5p2P4D4s9qGGgeZwIexF-i2httGa-zvYaDaYamfUVqogRwngpI8Ubpcf2JLLBbFi1h8scIZkhiTKV09obrGGtoj_yujh-zQwvSvJnO7dd59qwF3r7OAolUqt-smobZf/",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy3HUGNfXKNHf-F5p2P4D4s9qGGgeZwIexF-i2httGa-zvYaDaYamfUVqogRwngpI8Ubpcf2JLLBbFi1h8scIZkhiTKV09obrGGtoj_yujh-zQwvSvJnO7dd59qwF3r7OAolUqt-smobZf/",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4Wdjsu6yRa31pEWKcNhfVGG-K_gmNgifLR5lIsqu8YVAlJIhLQamejjQ9jpsi99lyJaPti1haNzU7XUhH5KxNBPBrgSIzYwbEclVajp-SKIy4xvTwwk7G7uWVcH_FwFUBkM2U_b_5BUD_/s400/beautiful_path.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4Wdjsu6yRa31pEWKcNhfVGG-K_gmNgifLR5lIsqu8YVAlJIhLQamejjQ9jpsi99lyJaPti1haNzU7XUhH5KxNBPBrgSIzYwbEclVajp-SKIy4xvTwwk7G7uWVcH_FwFUBkM2U_b_5BUD_/s400/beautiful_path.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDe-DVkDgn6mcVUyFmOjly9WKydLHQiHsQHJgJBJyzb6OmyvDMun7B55Lv4t6sgjQd0zAwNYG-cLG9BX-aGQBvszPl9IdFmRhZQgFXp6foAJXtRL69X4cW83ztTlwsF8l0-zQsic7qea_T/s400/first_tiny_bit_of_black_san.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDe-DVkDgn6mcVUyFmOjly9WKydLHQiHsQHJgJBJyzb6OmyvDMun7B55Lv4t6sgjQd0zAwNYG-cLG9BX-aGQBvszPl9IdFmRhZQgFXp6foAJXtRL69X4cW83ztTlwsF8l0-zQsic7qea_T/s400/first_tiny_bit_of_black_san.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGnusC6-EMGRnxVcETGOVlt05SjFnP3PgBIMaW5CjFW0BojKGJerzBr_hlubTd16v2k8-paHOAttiv81IMEm8QpYJT0ufagECB6tZPpO13Ocpx6gWhCqyaBGk3oHd7E78xRJEe-IoNaWDl/s400/nudist_in_you.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGnusC6-EMGRnxVcETGOVlt05SjFnP3PgBIMaW5CjFW0BojKGJerzBr_hlubTd16v2k8-paHOAttiv81IMEm8QpYJT0ufagECB6tZPpO13Ocpx6gWhCqyaBGk3oHd7E78xRJEe-IoNaWDl/s400/nudist_in_you.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSWhorcwEIJbOyGQmPHFNVw0dRP0eNrWzFHZf_zKCKPHcFMnKRebRQoiVdQEEV3hQOO7MTEzIkqGNxNkL826Av69g2dANih6xyBNz5PgtNDsfeLn1BX7jZLsPCJ1v5zvGCyLwmnPf2F-De/s400/walking_back.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSWhorcwEIJbOyGQmPHFNVw0dRP0eNrWzFHZf_zKCKPHcFMnKRebRQoiVdQEEV3hQOO7MTEzIkqGNxNkL826Av69g2dANih6xyBNz5PgtNDsfeLn1BX7jZLsPCJ1v5zvGCyLwmnPf2F-De/s400/walking_back.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjc_WYKVLUTlu-9Ictrb3w78FC7hpL3BJHvNX3iHxAJDtozPMJ5A6nu7ZgH_m8drKqUA5_oIDL7j1z0RpsxkSa5jYfGN4JMDdCUqBwqbc3Mdt-4Glv9aNZEzfGPxwkiyGb0JNj6snaT2ZyN/s400/landslide.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjc_WYKVLUTlu-9Ictrb3w78FC7hpL3BJHvNX3iHxAJDtozPMJ5A6nu7ZgH_m8drKqUA5_oIDL7j1z0RpsxkSa5jYfGN4JMDdCUqBwqbc3Mdt-4Glv9aNZEzfGPxwkiyGb0JNj6snaT2ZyN/s400/landslide.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/gif",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfc1NIZORrMj_YWPxVWrD79VldRTukrMdqCgVFNg-b87-tpjdT3kar3WfJ-HXRYVdlnhWSf0lBumwdNlF0-PVR2QZogDJPbQV94ByOvXGow6Trp9zYNJUJtIrt99vLNUWWak26SB5gFbKt/s400/spp_pt2.gif",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfc1NIZORrMj_YWPxVWrD79VldRTukrMdqCgVFNg-b87-tpjdT3kar3WfJ-HXRYVdlnhWSf0lBumwdNlF0-PVR2QZogDJPbQV94ByOvXGow6Trp9zYNJUJtIrt99vLNUWWak26SB5gFbKt/s400/spp_pt2.gif",
+      "kind": "image",
+      "format": "gif"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfeNxeGz2VwDjvVW5ZlkK2Rq4-8ftfaeLl0WpXJzw6NkbAnM87ha9aYhVtDYuXN_eZhP9_Lbq3pgASrlE0iM2wBb82BLrACSN0aWGc1sbe1tfS-fvZrT9gHlbGPdi1jE3iz-KMAF_-ZDcy/s400/ClaroEscuro.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfeNxeGz2VwDjvVW5ZlkK2Rq4-8ftfaeLl0WpXJzw6NkbAnM87ha9aYhVtDYuXN_eZhP9_Lbq3pgASrlE0iM2wBb82BLrACSN0aWGc1sbe1tfS-fvZrT9gHlbGPdi1jE3iz-KMAF_-ZDcy/s400/ClaroEscuro.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl4-v_mnrcMyP3XujojYbPsfWBHr8NxemADsJp1S3VdyY2mprKL_Bkzta2CSjiclnDR0jJttQY3lUezBTsfRGdt3OZNB4r6_jPJcarsGARhBf1tL4835FzXG6GJ3L24bjqfOa0xnUq2pMe/s400/Lavandaria.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl4-v_mnrcMyP3XujojYbPsfWBHr8NxemADsJp1S3VdyY2mprKL_Bkzta2CSjiclnDR0jJttQY3lUezBTsfRGdt3OZNB4r6_jPJcarsGARhBf1tL4835FzXG6GJ3L24bjqfOa0xnUq2pMe/s400/Lavandaria.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlYlR2oCivdnYOOj0x0v-2TZ59mncPMcd7IpYEcjd5KWaVRx8hPx_OLQj7KeHpvFMYye4NC9mTboQ6eGCtaiaszJNT_C-YAC1m0APlEkx5C1SujM_2RBSNhOTSTt0zoXh5FngTcz0Un1go/s320/kerouaquiano1.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlYlR2oCivdnYOOj0x0v-2TZ59mncPMcd7IpYEcjd5KWaVRx8hPx_OLQj7KeHpvFMYye4NC9mTboQ6eGCtaiaszJNT_C-YAC1m0APlEkx5C1SujM_2RBSNhOTSTt0zoXh5FngTcz0Un1go/s320/kerouaquiano1.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjopfkvsdUZDzeoXr7SnICLmhpRMV8w3ZxWLT1Jp6Drm2A7F-xFawcCsssPNnhttRUBPtjNYRiykEbvZ_J-hMZB_PFMVXFyaCNgPrSxmfLPyAzEzQKGmQRHaFZrU-Hl5h2WyRO6t4vGE0OC/s400/map.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjopfkvsdUZDzeoXr7SnICLmhpRMV8w3ZxWLT1Jp6Drm2A7F-xFawcCsssPNnhttRUBPtjNYRiykEbvZ_J-hMZB_PFMVXFyaCNgPrSxmfLPyAzEzQKGmQRHaFZrU-Hl5h2WyRO6t4vGE0OC/s400/map.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrdpOEkNYwRM5kwdb8hyqAGTrNZD2WcGVeqDuNPKY-bzM9IYZeakeklY6Hu3WzNNl_2gP7rYP36pvh4smhv6v1wVdtSGFW6-s4UVNMxDcjPhyphenhyphen-50cRWRf1xP2XzRm9mAme2ghv7BfHrBxb/s400/Cordas.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrdpOEkNYwRM5kwdb8hyqAGTrNZD2WcGVeqDuNPKY-bzM9IYZeakeklY6Hu3WzNNl_2gP7rYP36pvh4smhv6v1wVdtSGFW6-s4UVNMxDcjPhyphenhyphen-50cRWRf1xP2XzRm9mAme2ghv7BfHrBxb/s400/Cordas.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsKMU1H21AXEhtjXVChv9XiGhuX2GSZ6YbMEeYbTZU6i41IyDqunmrZE3Q-OgP06-XBRqyNEvKDO1uMaRDHvWmQMreEj-q1o4yAYi0zggl_X2a3Xvv5vBt9G7blwBZIbKYaFUbjbq9_2Be/s400/encounter.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsKMU1H21AXEhtjXVChv9XiGhuX2GSZ6YbMEeYbTZU6i41IyDqunmrZE3Q-OgP06-XBRqyNEvKDO1uMaRDHvWmQMreEj-q1o4yAYi0zggl_X2a3Xvv5vBt9G7blwBZIbKYaFUbjbq9_2Be/s400/encounter.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvvwcrNQAIQiADQH0AjLec8Us0pBrE7Kef_cJ7BwLS2GfuNxdOkblhsR3QW1k0EqEVoeisYJk8MxrdRZBeQtLq4y8_B8gLTlRVeCpm9ncU6N8tqXFjPfghtJ-r7e4IuT9DfuXGEjWCcPrg/s128/Cartaz.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvvwcrNQAIQiADQH0AjLec8Us0pBrE7Kef_cJ7BwLS2GfuNxdOkblhsR3QW1k0EqEVoeisYJk8MxrdRZBeQtLq4y8_B8gLTlRVeCpm9ncU6N8tqXFjPfghtJ-r7e4IuT9DfuXGEjWCcPrg/s128/Cartaz.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxoupUcytCj8d2Kq0JDmS1oPG9g62UNwRQVGwbb3LJhEOI8ujBLM-W0fJQ3ms9mXq2qaFGoOgqABC4I3k9SNwCoX8j2zxAcnxKxhy6YYhsztgc8dQ6O9GSLezoB7O5wAZILopFWzJYZZOV/s400/sou.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxoupUcytCj8d2Kq0JDmS1oPG9g62UNwRQVGwbb3LJhEOI8ujBLM-W0fJQ3ms9mXq2qaFGoOgqABC4I3k9SNwCoX8j2zxAcnxKxhy6YYhsztgc8dQ6O9GSLezoB7O5wAZILopFWzJYZZOV/s400/sou.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "image-confirmed",
+      "http": 206,
+      "contentType": "image/jpeg",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy5B5itG0C-gRPqO0KJTQo941UCe-xRaNJqjNhqWEzhpXpYoIhjF674PdWQRhsVcbM5gWq218bmfsw7upAUe31_FHO8M5oTdeCB5NMdm7A6H8u5OqoiFhJ7DwvIYkGOWCeKgddA6EH7Zcm/s400/heliporto_do_corcovado.jpg",
+      "resolved": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy5B5itG0C-gRPqO0KJTQo941UCe-xRaNJqjNhqWEzhpXpYoIhjF674PdWQRhsVcbM5gWq218bmfsw7upAUe31_FHO8M5oTdeCB5NMdm7A6H8u5OqoiFhJ7DwvIYkGOWCeKgddA6EH7Zcm/s400/heliporto_do_corcovado.jpg",
+      "kind": "image",
+      "format": "jpeg"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Aniversrio/Aniversrio.mp3",
+      "resolved": "https://dn711301.ca.archive.org/0/items/Aniversrio/Aniversrio.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/ArnaldoAntunes-AoVivoNoEstdio/arnold_antunes_live_in_the_studio.mp3",
+      "resolved": "https://dn710707.ca.archive.org/0/items/ArnaldoAntunes-AoVivoNoEstdio/arnold_antunes_live_in_the_studio.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/ArnaldoAntunes/ArnaldoAntunes.mp3",
+      "resolved": "https://ia801009.us.archive.org/3/items/ArnaldoAntunes/ArnaldoAntunes.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/BrasileirasEMacednias/BrasileirasEMacednias.mp3",
+      "resolved": "https://dn710301.ca.archive.org/0/items/BrasileirasEMacednias/BrasileirasEMacednias.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Camelo-Lisboa/Camelo.mp3",
+      "resolved": "https://dn710109.ca.archive.org/0/items/Camelo-Lisboa/Camelo.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/CinemaGayEJanaina/o_cinema_gay.mp3",
+      "resolved": "https://dn710309.ca.archive.org/0/items/CinemaGayEJanaina/o_cinema_gay.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/D-Pression/d-pression.mp3",
+      "resolved": "https://dn710601.ca.archive.org/0/items/D-Pression/d-pression.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/DiasADois/LuisGaspar.mp3",
+      "resolved": "https://dn711109.ca.archive.org/0/items/DiasADois/LuisGaspar.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/DiasADois/TheEnd.mp3",
+      "resolved": "https://dn711109.ca.archive.org/0/items/DiasADois/TheEnd.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/DimitriEOCoRaivoso/dimitri_e_o_cao.mp3",
+      "resolved": "https://dn710603.ca.archive.org/0/items/DimitriEOCoRaivoso/dimitri_e_o_cao.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/DoiNoRio/dois_no_rio.mp3",
+      "resolved": "https://ia801406.us.archive.org/13/items/DoiNoRio/dois_no_rio.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/EleHTantas-Pt2/xpto_boa_sorte_13.02.08.mp3",
+      "resolved": "https://dn710903.ca.archive.org/0/items/EleHTantas-Pt2/xpto_boa_sorte_13.02.08.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/EleHTantas-Pt3/ele_ha_tantas_pt3.mp3",
+      "resolved": "https://dn711007.ca.archive.org/0/items/EleHTantas-Pt3/ele_ha_tantas_pt3.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/EleHTantas/ele_ha_tantas.mp3",
+      "resolved": "https://dn710705.ca.archive.org/0/items/EleHTantas/ele_ha_tantas.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/EmGeral/Em_geral.mp3",
+      "resolved": "https://dn711102.ca.archive.org/0/items/EmGeral/Em_geral.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Ending_716/Ending.mp3",
+      "resolved": "https://dn710805.ca.archive.org/0/items/Ending_716/Ending.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/x-ms-wma",
+      "url": "https://archive.org/download/Epistolas/01.wma",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/01.wma",
+      "kind": "audio",
+      "format": "wma",
+      "playableDerivative": {
+        "url": "https://archive.org/download/Epistolas/01.mp3",
+        "format": "mp3",
+        "original": "01.wma"
+      }
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/x-ms-wma",
+      "url": "https://archive.org/download/Epistolas/02.wma",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/02.wma",
+      "kind": "audio",
+      "format": "wma",
+      "playableDerivative": {
+        "url": "https://archive.org/download/Epistolas/02.mp3",
+        "format": "mp3",
+        "original": "02.wma"
+      }
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/x-ms-wma",
+      "url": "https://archive.org/download/Epistolas/03.wma",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/03.wma",
+      "kind": "audio",
+      "format": "wma",
+      "playableDerivative": {
+        "url": "https://archive.org/download/Epistolas/03.mp3",
+        "format": "mp3",
+        "original": "03.wma"
+      }
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/x-ms-wma",
+      "url": "https://archive.org/download/Epistolas/04.wma",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/04.wma",
+      "kind": "audio",
+      "format": "wma",
+      "playableDerivative": {
+        "url": "https://archive.org/download/Epistolas/04.mp3",
+        "format": "mp3",
+        "original": "04.wma"
+      }
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/x-ms-wma",
+      "url": "https://archive.org/download/Epistolas/05.wma",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/05.wma",
+      "kind": "audio",
+      "format": "wma",
+      "playableDerivative": {
+        "url": "https://archive.org/download/Epistolas/05.mp3",
+        "format": "mp3",
+        "original": "05.wma"
+      }
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/x-ms-wma",
+      "url": "https://archive.org/download/Epistolas/06.wma",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/06.wma",
+      "kind": "audio",
+      "format": "wma",
+      "playableDerivative": {
+        "url": "https://archive.org/download/Epistolas/06.mp3",
+        "format": "mp3",
+        "original": "06.wma"
+      }
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Epistolas/07_vbr.mp3",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/07_vbr.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Epistolas/08_vbr.mp3",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/08_vbr.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Epistolas/09_vbr.mp3",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/09_vbr.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Epistolas/10_vbr.mp3",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/10_vbr.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Epistolas/11_vbr.mp3",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/11_vbr.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Epistolas/12_vbr.mp3",
+      "resolved": "https://dn710704.ca.archive.org/0/items/Epistolas/12_vbr.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/x-ms-wma",
+      "url": "https://archive.org/download/Felippa/01.wma",
+      "resolved": "https://ia802805.us.archive.org/17/items/Felippa/01.wma",
+      "kind": "audio",
+      "format": "wma",
+      "playableDerivative": {
+        "url": "https://archive.org/download/Felippa/01.mp3",
+        "format": "mp3",
+        "original": "01.wma"
+      }
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/x-ms-wma",
+      "url": "https://archive.org/download/FelippaSinging/03.wma",
+      "resolved": "https://ia600400.us.archive.org/18/items/FelippaSinging/03.wma",
+      "kind": "audio",
+      "format": "wma",
+      "playableDerivative": {
+        "url": "https://archive.org/download/FelippaSinging/03.mp3",
+        "format": "mp3",
+        "original": "03.wma"
+      }
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Gentileza/gentileza.mp3",
+      "resolved": "https://dn710609.ca.archive.org/0/items/Gentileza/gentileza.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/InMemoriamVictorHugoPt1-ABriefInterpretationOfTheSongfoi-se_674/if_you_made_your_peace_11sec_clip.mp3",
+      "resolved": "https://dn711206.ca.archive.org/0/items/InMemoriamVictorHugoPt1-ABriefInterpretationOfTheSongfoi-se_674/if_you_made_your_peace_11sec_clip.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/InMemoriamVictorHugoPt2-APonte/fernandes_maia_lux_01.08.07.mp3",
+      "resolved": "https://dn711203.ca.archive.org/0/items/InMemoriamVictorHugoPt2-APonte/fernandes_maia_lux_01.08.07.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/InMemoriamVictorHugoPt3-Somos/victor_hugo_somos.mp3",
+      "resolved": "https://dn710308.ca.archive.org/0/items/InMemoriamVictorHugoPt3-Somos/victor_hugo_somos.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/K2-SilenceIsSexy/K2.mp3",
+      "resolved": "https://dn710807.ca.archive.org/0/items/K2-SilenceIsSexy/K2.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/K2-SilenceIsSexy/Silence_Is_Sexy.mp3",
+      "resolved": "https://ia801802.us.archive.org/29/items/K2-SilenceIsSexy/Silence_Is_Sexy.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "playlist-confirmed",
+      "http": 206,
+      "contentType": "audio/x-mpegurl",
+      "url": "https://archive.org/download/LastPhoneCall-MarceloCamelo-Sou/LastPhoneCall-MarceloCamelo-Sou_vbr.m3u",
+      "resolved": "https://ia801601.us.archive.org/18/items/LastPhoneCall-MarceloCamelo-Sou/LastPhoneCall-MarceloCamelo-Sou_vbr.m3u",
+      "kind": "audio",
+      "format": "",
+      "tracks": [
+        {
+          "url": "https://www.archive.org/download/LastPhoneCall-MarceloCamelo-Sou/ns.mp3",
+          "format": "mp3"
+        }
+      ]
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/LastRomance/LastRomance.mp3",
+      "resolved": "https://dn711105.ca.archive.org/0/items/LastRomance/LastRomance.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/LevadaDosBalces-MadeirasMostDangerousLevadasAndMountainWalksPt1/levada_dos_balcoes.mp3",
+      "resolved": "https://dn710600.ca.archive.org/0/items/LevadaDosBalces-MadeirasMostDangerousLevadasAndMountainWalksPt1/levada_dos_balcoes.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/LiesZTruth/LiesZTruth.mp3",
+      "resolved": "https://dn710908.ca.archive.org/0/items/LiesZTruth/LiesZTruth.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/MadeirasMostDangerousLevadasAndMountainWalks-Pt0/dangerous_guide.mp3",
+      "resolved": "https://dn710709.ca.archive.org/0/items/MadeirasMostDangerousLevadasAndMountainWalks-Pt0/dangerous_guide.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/x-ms-wma",
+      "url": "https://archive.org/download/MarchaParaACerimniaDosTurcos/02.wma",
+      "resolved": "https://dn710709.ca.archive.org/0/items/MarchaParaACerimniaDosTurcos/02.wma",
+      "kind": "audio",
+      "format": "wma",
+      "playableDerivative": {
+        "url": "https://archive.org/download/MarchaParaACerimniaDosTurcos/02.mp3",
+        "format": "mp3",
+        "original": "02.wma"
+      }
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/MariaDawnAndTheLiteratureSceneInMadeira/maria_dawn_and_madeira_literature.mp3",
+      "resolved": "https://dn710908.ca.archive.org/0/items/MariaDawnAndTheLiteratureSceneInMadeira/maria_dawn_and_madeira_literature.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/MartaHugonLux17.10.07/marta_hugon_lux_04_11_07.mp3",
+      "resolved": "https://dn710802.ca.archive.org/0/items/MartaHugonLux17.10.07/marta_hugon_lux_04_11_07.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/MauroRamosExtendedDrumSoloTemplrios13.02.085/mauro_drum_solo_templarios_13.02.08.mp3",
+      "resolved": "https://dn711109.ca.archive.org/0/items/MauroRamosExtendedDrumSoloTemplrios13.02.085/mauro_drum_solo_templarios_13.02.08.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/MeshuggahObzeno5/meshuggah_obzeno.mp3",
+      "resolved": "https://dn710105.ca.archive.org/0/items/MeshuggahObzeno5/meshuggah_obzeno.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
+      "resolved": "https://dn711100.ca.archive.org/0/items/MetricModulation/Exercise_in_metric_modulation.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Navegaire/Navegaire.mp3",
+      "resolved": "https://dn710603.ca.archive.org/0/items/Navegaire/Navegaire.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/NinguemMerece/ninguem_merece.mp3",
+      "resolved": "https://dn710601.ca.archive.org/0/items/NinguemMerece/ninguem_merece.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/OMedoMudaTudo/OMedo.mp3",
+      "resolved": "https://dn711109.ca.archive.org/0/items/OMedoMudaTudo/OMedo.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/PorqueDeveisVsAmarOFredericoThordendal/frederico_thordendal.mp3",
+      "resolved": "https://ia801508.us.archive.org/12/items/PorqueDeveisVsAmarOFredericoThordendal/frederico_thordendal.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/PraiaDoLarano-MadeirasMostDangerousLevadasAndMountainWalksPt2/praia_do_larano.mp3",
+      "resolved": "https://dn710707.ca.archive.org/0/items/PraiaDoLarano-MadeirasMostDangerousLevadasAndMountainWalksPt2/praia_do_larano.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/PrisionBreak/prison_break_3.mp3",
+      "resolved": "https://dn710807.ca.archive.org/0/items/PrisionBreak/prison_break_3.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/ProtectMe/protect_me.mp3",
+      "resolved": "https://dn710601.ca.archive.org/0/items/ProtectMe/protect_me.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/RegistosDeVoz/registos_de_voz_03_11_07.mp3",
+      "resolved": "https://dn710608.ca.archive.org/0/items/RegistosDeVoz/registos_de_voz_03_11_07.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/RightInTwo/right_in_two_02_11_07.mp3",
+      "resolved": "https://dn710303.ca.archive.org/0/items/RightInTwo/right_in_two_02_11_07.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/RingingTune/Ringing_Tune.mp3",
+      "resolved": "https://dn710707.ca.archive.org/0/items/RingingTune/Ringing_Tune.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/RoomAtTheTop/RoomAtTheTop.mp3",
+      "resolved": "https://dn710905.ca.archive.org/0/items/RoomAtTheTop/RoomAtTheTop.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Saturdays_617/Saturdays.mp3",
+      "resolved": "https://dn710601.ca.archive.org/0/items/Saturdays_617/Saturdays.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/SiloBack/silo_back.mp3",
+      "resolved": "https://dn711106.ca.archive.org/0/items/SiloBack/silo_back.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Sou-MarceloCamelo/Sou.mp3",
+      "resolved": "https://ia600406.us.archive.org/29/items/Sou-MarceloCamelo/Sou.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/TheCouch/TheCoach.mp3",
+      "resolved": "https://dn720801.ca.archive.org/0/items/TheCouch/TheCoach.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/TheProsodyOfEpExpressiveSpeech-VolumeDynamicsInDirectComplaints_358/volume_dynamics.mp3",
+      "resolved": "https://dn710905.ca.archive.org/0/items/TheProsodyOfEpExpressiveSpeech-VolumeDynamicsInDirectComplaints_358/volume_dynamics.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt1/spp_to_direct_complaint_pt1.mp3",
+      "resolved": "https://ia800105.us.archive.org/34/items/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt1/spp_to_direct_complaint_pt1.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt2/spp_to_direct_complaint_pt2.mp3",
+      "resolved": "https://dn710704.ca.archive.org/0/items/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt2/spp_to_direct_complaint_pt2.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/ThereAreSoMany-Pt3/there_are_so_many_pt3.mp3",
+      "resolved": "https://dn711408.ca.archive.org/0/items/ThereAreSoMany-Pt3/there_are_so_many_pt3.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/ThereAreSoMany/there_are_so_many.mp3",
+      "resolved": "https://dn710605.ca.archive.org/0/items/ThereAreSoMany/there_are_so_many.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/TravessiaDaMadeira/TravessiaDaMadeira.mp3",
+      "resolved": "https://dn711208.ca.archive.org/0/items/TravessiaDaMadeira/TravessiaDaMadeira.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "playlist-confirmed",
+      "http": 206,
+      "contentType": "audio/x-mpegurl",
+      "url": "https://archive.org/download/TudoPassa/TudoPassa_vbr.m3u",
+      "resolved": "https://ia801600.us.archive.org/5/items/TudoPassa/TudoPassa_vbr.m3u",
+      "kind": "audio",
+      "format": "",
+      "tracks": [
+        {
+          "url": "https://www.archive.org/download/TudoPassa/TudoPassa.mp3",
+          "format": "mp3"
+        }
+      ]
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/UltimoRomance_417/ltimoRomance.mp3",
+      "resolved": "https://ia803105.us.archive.org/11/items/UltimoRomance_417/ltimoRomance.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/UmaOpinioFonolgicaSobreONovoAcordo/opiniao_do_angelus_sobre_o_novo_acordo.mp3",
+      "resolved": "https://dn710602.ca.archive.org/0/items/UmaOpinioFonolgicaSobreONovoAcordo/opiniao_do_angelus_sobre_o_novo_acordo.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "audio-confirmed",
+      "http": 206,
+      "contentType": "audio/mpeg",
+      "url": "https://archive.org/download/Urquhart/urquhart.mp3",
+      "resolved": "https://ia800509.us.archive.org/0/items/Urquhart/urquhart.mp3",
+      "kind": "audio",
+      "format": "mp3"
+    },
+    {
+      "status": "legacy-host-not-probed",
+      "url": "https://rapidshare.com/files/168469338/04__ltimo_Romance.mp3",
+      "kind": "audio",
+      "format": ""
+    },
+    {
+      "status": "legacy-host-not-probed",
+      "url": "https://rapidshare.com/files/168867547/09_Al_m_do_Que_Se_V_.mp3",
+      "kind": "audio",
+      "format": ""
+    },
+    {
+      "status": "legacy-host-not-probed",
+      "url": "https://rapidshare.com/files/169309465/01_T_o_e_a_Gaivota.mp3",
+      "kind": "audio",
+      "format": ""
+    },
+    {
+      "status": "legacy-host-not-probed",
+      "url": "https://rapidshare.com/files/169310024/02_Tudo_Passa.mp3",
+      "kind": "audio",
+      "format": ""
+    },
+    {
+      "status": "legacy-host-not-probed",
+      "url": "https://rapidshare.com/files/169310365/09_Saudade.mp3",
+      "kind": "audio",
+      "format": ""
+    },
+    {
+      "status": "legacy-host-not-probed",
+      "url": "https://rapidshare.com/files/171134783/08_Navegar_de_Novo.mp3",
+      "kind": "audio",
+      "format": ""
+    }
+  ]
+}

@@ -71,7 +71,7 @@
           "bodyLength": 64
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -79,7 +79,12 @@
           "original": "http://ia351421.us.archive.org/3/items/RightInTwo/right_in_two_02_11_07.mp3",
           "url": "https://archive.org/download/RightInTwo/right_in_two_02_11_07.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/RightInTwo/right_in_two_02_11_07.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/RightInTwo/right_in_two_02_11_07.mp3"
+          }
         }
       ]
     },
@@ -116,7 +121,7 @@
           "bodyLength": 1863
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -124,7 +129,12 @@
           "original": "http://ia351440.us.archive.org/1/items/RegistosDeVoz/registos_de_voz_03_11_07.mp3",
           "url": "https://archive.org/download/RegistosDeVoz/registos_de_voz_03_11_07.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/RegistosDeVoz/registos_de_voz_03_11_07.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/RegistosDeVoz/registos_de_voz_03_11_07.mp3"
+          }
         }
       ]
     },
@@ -160,7 +170,7 @@
           "bodyLength": 2487
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -168,7 +178,12 @@
           "original": "http://ia351416.us.archive.org/0/items/MartaHugonLux17.10.07/marta_hugon_lux_04_11_07.mp3",
           "url": "https://archive.org/download/MartaHugonLux17.10.07/marta_hugon_lux_04_11_07.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/MartaHugonLux17.10.07/marta_hugon_lux_04_11_07.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/MartaHugonLux17.10.07/marta_hugon_lux_04_11_07.mp3"
+          }
         }
       ]
     },
@@ -205,7 +220,7 @@
           "bodyLength": 1976
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -213,7 +228,12 @@
           "original": "http://www.archive.org/download/RoomAtTheTop/RoomAtTheTop.mp3",
           "url": "https://archive.org/download/RoomAtTheTop/RoomAtTheTop.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/RoomAtTheTop/RoomAtTheTop.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/RoomAtTheTop/RoomAtTheTop.mp3"
+          }
         }
       ]
     },
@@ -250,7 +270,7 @@
           "bodyLength": 1553
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -258,7 +278,12 @@
           "original": "http://www.archive.org/download/BrasileirasEMacednias/BrasileirasEMacednias.mp3",
           "url": "https://archive.org/download/BrasileirasEMacednias/BrasileirasEMacednias.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/BrasileirasEMacednias/BrasileirasEMacednias.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/BrasileirasEMacednias/BrasileirasEMacednias.mp3"
+          }
         }
       ]
     },
@@ -295,7 +320,7 @@
           "bodyLength": 1801
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -303,7 +328,12 @@
           "original": "http://ia300233.us.archive.org/1/items/CinemaGayEJanaina/o_cinema_gay.mp3",
           "url": "https://archive.org/download/CinemaGayEJanaina/o_cinema_gay.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/CinemaGayEJanaina/o_cinema_gay.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/CinemaGayEJanaina/o_cinema_gay.mp3"
+          }
         }
       ]
     },
@@ -340,7 +370,7 @@
           "bodyLength": 2100
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -348,7 +378,12 @@
           "original": "http://www.archive.org/download/Aniversrio/Aniversrio.mp3",
           "url": "https://archive.org/download/Aniversrio/Aniversrio.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Aniversrio/Aniversrio.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Aniversrio/Aniversrio.mp3"
+          }
         }
       ]
     },
@@ -384,7 +419,7 @@
           "bodyLength": 118
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -392,7 +427,12 @@
           "original": "http://www.archive.org/download/NinguemMerece/ninguem_merece.mp3",
           "url": "https://archive.org/download/NinguemMerece/ninguem_merece.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/NinguemMerece/ninguem_merece.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/NinguemMerece/ninguem_merece.mp3"
+          }
         }
       ]
     },
@@ -428,7 +468,7 @@
           "bodyLength": 241
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -437,7 +477,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpG2A7BESVVYJl8SUgQp3F744cr3JvhO6EcXDePVpmX-ALgjGbm1KbfcekujWMPt7YmfWWgqSByHIgVazYYjN4GrNHSTzUoJUMundjWzIpo2tzCUgCsdSkU_18B7vMYqbPso0AiS3xxjl7/s400/spp_pt1_100.gif",
           "photoId": "5134580219952116482",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "gif",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -445,7 +490,12 @@
           "original": "http://ia310821.us.archive.org/1/items/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt1/spp_to_direct_complaint_pt1.mp3",
           "url": "https://archive.org/download/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt1/spp_to_direct_complaint_pt1.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt1/spp_to_direct_complaint_pt1.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt1/spp_to_direct_complaint_pt1.mp3"
+          }
         }
       ]
     },
@@ -481,7 +531,7 @@
           "bodyLength": 209
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -490,7 +540,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfc1NIZORrMj_YWPxVWrD79VldRTukrMdqCgVFNg-b87-tpjdT3kar3WfJ-HXRYVdlnhWSf0lBumwdNlF0-PVR2QZogDJPbQV94ByOvXGow6Trp9zYNJUJtIrt99vLNUWWak26SB5gFbKt/s400/spp_pt2.gif",
           "photoId": "5135316909922595618",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "gif",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -498,7 +553,12 @@
           "original": "http://ia360909.us.archive.org/3/items/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt2/spp_to_direct_complaint_pt2.mp3",
           "url": "https://archive.org/download/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt2/spp_to_direct_complaint_pt2.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt2/spp_to_direct_complaint_pt2.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/TheProsodyOfEpExpressiveSpeechInSppsToDirectComplaints-Pt2/spp_to_direct_complaint_pt2.mp3"
+          }
         }
       ]
     },
@@ -535,7 +595,7 @@
           "bodyLength": 570
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -543,7 +603,12 @@
           "original": "http://www.archive.org/download/ProtectMe/protect_me.mp3",
           "url": "https://archive.org/download/ProtectMe/protect_me.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/ProtectMe/protect_me.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/ProtectMe/protect_me.mp3"
+          }
         }
       ]
     },
@@ -579,7 +644,7 @@
           "bodyLength": 2323
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -587,7 +652,12 @@
           "original": "http://ia301525.us.archive.org/2/items/PrisionBreak/prison_break_3.mp3",
           "url": "https://archive.org/download/PrisionBreak/prison_break_3.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/PrisionBreak/prison_break_3.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/PrisionBreak/prison_break_3.mp3"
+          }
         }
       ]
     },
@@ -623,7 +693,7 @@
           "bodyLength": 1214
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -632,7 +702,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvfIp-T2XeFOSrTSvP-Oeoo7-ME3wewAeybxZV7xRTQwnLdS960GNJS-a2z5tkP1YssoTX_xTfUy3609HfCps_Y3fTBXl88wAcaH4xyxd_kSPfXUI1fiPgnjkVCHjehd1sMeeVHqjytvlB/s400/guide_cover.jpg",
           "photoId": "5139686546209855906",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -640,7 +715,12 @@
           "original": "http://ia350632.us.archive.org/3/items/MadeirasMostDangerousLevadasAndMountainWalks-Pt0/dangerous_guide.mp3",
           "url": "https://archive.org/download/MadeirasMostDangerousLevadasAndMountainWalks-Pt0/dangerous_guide.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/MadeirasMostDangerousLevadasAndMountainWalks-Pt0/dangerous_guide.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/MadeirasMostDangerousLevadasAndMountainWalks-Pt0/dangerous_guide.mp3"
+          }
         }
       ]
     },
@@ -676,7 +756,7 @@
           "bodyLength": 3217
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -685,7 +765,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEic1vQYnuiRgZ2w3kopBmvGkFFXNgVCGQIYyXJWmrt-GaIwK9fEMH07nDS9sUPXxJFK6eEvK4ij_OKjStqA8ovyrQEfGoYc6AjTOylSp_BuN40a0GrJTCfh6s4SPSggF6WzpWZL3NrDeGgI/s400/levada_do_norte_wide.jpg",
           "photoId": "5140844393773935362",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "levada_dos_balcoes_narrow.jpg",
@@ -693,7 +778,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcI6YnPFe-OPfOjfbwYhHDUySuq9I_Q1CLmawiCMqgI75Nh5AICfQW-pSDUzMzls-o9XDF5Ae4jTRdPh-SbyWImDVzbwuFY8jnA2TXrBZ1hWKUhZotXLZ8uchX5obJPci1isp1N1JOiAzB/s400/levada_dos_balcoes_narrow.jpg",
           "photoId": "5140845209817721698",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "escape.jpg",
@@ -701,7 +791,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSHdFtzQ79KrfqegKviiMFHQTXRQOZ87X774bEg6nPTWc8O7bD51L4qgdgerzvsrLZLHePgwj7zsZXutpTKGQiCCJO8bR9bSt3AcjK1IDowsQIUBoZj5jhbdkIU0NN8noXd07ZUOnluoHc/s400/escape.jpg",
           "photoId": "5140845205522754386",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "happy_over_the_pipe.jpg",
@@ -709,7 +804,12 @@
           "source": "http://2.bp.blogspot.com/_qjmQ8PlS9dI/R1fesCB0KsI/AAAAAAAAAA8/PWzRfgwu_Q8/s400/happy_over_the_pipe.jpg",
           "photoId": "5140822347706804930",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "http-error",
+            "format": "",
+            "http": 404
+          }
         },
         {
           "name": "watery.jpg",
@@ -717,7 +817,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgt9kAPYyaYd0XcrJdL5Yae9H6UgufJDGayK-5-ce36asmlvoIseaA5m288348cLNiZ3SIcuTBfRtq4GEhO_N4kXtI8cFfOro_aBXq0uOPLQ_0r7EKVQyu6YWRalEuSPgR6JLsJ6S0k4y-b/s400/watery.jpg",
           "photoId": "5140844402363869986",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "landslide.jpg",
@@ -725,7 +830,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjc_WYKVLUTlu-9Ictrb3w78FC7hpL3BJHvNX3iHxAJDtozPMJ5A6nu7ZgH_m8drKqUA5_oIDL7j1z0RpsxkSa5jYfGN4JMDdCUqBwqbc3Mdt-4Glv9aNZEzfGPxwkiyGb0JNj6snaT2ZyN/s400/landslide.jpg",
           "photoId": "5140844393773935346",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "shrine.jpg",
@@ -733,7 +843,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiczyk9ENUMgFTl6IhwY6Le5Iqhc8nIM3ySbsNu0l0agL0Ms5CpTnfZ-UzAPjkKVCQrWnImjk6ZWMr4zy4qfYhREIT5C-8v_j0e6YBmTGBu0ejUk5QT-HNP7Xvbb1G0kT9wveULz5pm4d5N/s400/shrine.jpg",
           "photoId": "5140844398068902674",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "boring_madeira_landscape.jpg",
@@ -741,7 +856,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhW6oOz0hnr8XPyeoRc5aDrw7-9KsfR6zOhTEP7MW8MednunAbqya9IajRDhrSjny60a8N1fvZP1ZhN0STaqPRc6ZqUKt4NTtJY1wCGDRtHRgO3fPllO2xxlxwTQC-dHE0WsWIqRVtyvLdv/s400/boring_madeira_landscape.jpg",
           "photoId": "5140845201227787074",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "view.jpg",
@@ -749,7 +869,12 @@
           "source": "http://3.bp.blogspot.com/_qjmQ8PlS9dI/R1fesSB0KtI/AAAAAAAAABE/lhXdZTpQouI/s400/view.jpg",
           "photoId": "5140822352001772242",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "http-error",
+            "format": "",
+            "http": 404
+          }
         },
         {
           "name": "river.jpg",
@@ -757,7 +882,12 @@
           "source": "http://4.bp.blogspot.com/_qjmQ8PlS9dI/R1fesiB0KuI/AAAAAAAAABM/TEtOjGfyqko/s400/river.jpg",
           "photoId": "5140822356296739554",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "http-error",
+            "format": "",
+            "http": 404
+          }
         },
         {
           "name": "beautiful_path.jpg",
@@ -765,7 +895,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4Wdjsu6yRa31pEWKcNhfVGG-K_gmNgifLR5lIsqu8YVAlJIhLQamejjQ9jpsi99lyJaPti1haNzU7XUhH5KxNBPBrgSIzYwbEclVajp-SKIy4xvTwwk7G7uWVcH_FwFUBkM2U_b_5BUD_/s400/beautiful_path.jpg",
           "photoId": "5140845196932819762",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "vistas.jpg",
@@ -773,7 +908,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6rWGGTBmQxOqUdQ-GQ9zdmEtw-p_GbqoLG6IigsewJC8JDTu2_mYEvkQEBEFIkdtktKfU2yLrbkE-iepBzOKm5bZ7_xs_hMyhu2naa9T9LVcZk-p_ZqROI3LB6U_Lt9rsTem2WCntwUQd/s400/vistas.jpg",
           "photoId": "5140878641843153778",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "no_hay_paso.jpg",
@@ -781,7 +921,12 @@
           "source": "http://1.bp.blogspot.com/_qjmQ8PlS9dI/R1fcCyB0KrI/AAAAAAAAAA0/OROWCPLjHLk/s400/no_hay_paso.jpg",
           "photoId": "5140819440013945522",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "http-error",
+            "format": "",
+            "http": 404
+          }
         }
       ],
       "originalAudio": [
@@ -789,7 +934,12 @@
           "original": "http://ia311303.us.archive.org/1/items/LevadaDosBalces-MadeirasMostDangerousLevadasAndMountainWalksPt1/levada_dos_balcoes.mp3",
           "url": "https://archive.org/download/LevadaDosBalces-MadeirasMostDangerousLevadasAndMountainWalksPt1/levada_dos_balcoes.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/LevadaDosBalces-MadeirasMostDangerousLevadasAndMountainWalksPt1/levada_dos_balcoes.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/LevadaDosBalces-MadeirasMostDangerousLevadasAndMountainWalksPt1/levada_dos_balcoes.mp3"
+          }
         }
       ]
     },
@@ -825,7 +975,7 @@
           "bodyLength": 1291
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -833,7 +983,12 @@
           "original": "http://ia360605.us.archive.org/2/items/SiloBack/silo_back.mp3",
           "url": "https://archive.org/download/SiloBack/silo_back.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/SiloBack/silo_back.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/SiloBack/silo_back.mp3"
+          }
         }
       ]
     },
@@ -869,7 +1024,7 @@
           "bodyLength": 2078
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -877,7 +1032,12 @@
           "original": "http://ia301540.us.archive.org/3/items/Urquhart/urquhart.mp3",
           "url": "https://archive.org/download/Urquhart/urquhart.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Urquhart/urquhart.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Urquhart/urquhart.mp3"
+          }
         }
       ]
     },
@@ -914,7 +1074,7 @@
           "bodyLength": 1692
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -922,7 +1082,12 @@
           "original": "http://www.archive.org/download/ArnaldoAntunes/ArnaldoAntunes.mp3",
           "url": "https://archive.org/download/ArnaldoAntunes/ArnaldoAntunes.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/ArnaldoAntunes/ArnaldoAntunes.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/ArnaldoAntunes/ArnaldoAntunes.mp3"
+          }
         }
       ]
     },
@@ -958,7 +1123,7 @@
           "bodyLength": 1633
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -966,7 +1131,12 @@
           "original": "http://www.archive.org/download/TheCouch/TheCoach.mp3",
           "url": "https://archive.org/download/TheCouch/TheCoach.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/TheCouch/TheCoach.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/TheCouch/TheCoach.mp3"
+          }
         }
       ]
     },
@@ -1002,7 +1172,7 @@
           "bodyLength": 108
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -1011,7 +1181,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQdJMlyAFbVMg8bBItgdM63GpJImc0JuJUvcK9LBe-y7zuBu3-I-10wd9uC0mQl9CZug9CwMJIRq3VMZZ0oRfEsvfg24FwFC9PVdS7b1jjzJJ3VzH4bOljlIB0a-E32ifrX3XVU0KynBT0/s400/volume_dynamics.gif",
           "photoId": "5162534173167364738",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "gif",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -1019,7 +1194,12 @@
           "original": "http://www.archive.org/download/TheProsodyOfEpExpressiveSpeech-VolumeDynamicsInDirectComplaints_358/volume_dynamics.mp3",
           "url": "https://archive.org/download/TheProsodyOfEpExpressiveSpeech-VolumeDynamicsInDirectComplaints_358/volume_dynamics.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/TheProsodyOfEpExpressiveSpeech-VolumeDynamicsInDirectComplaints_358/volume_dynamics.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/TheProsodyOfEpExpressiveSpeech-VolumeDynamicsInDirectComplaints_358/volume_dynamics.mp3"
+          }
         }
       ]
     },
@@ -1062,7 +1242,7 @@
           "bodyLength": 3245
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -1079,7 +1259,12 @@
           "original": "http://www.archive.org/download/Gentileza/gentileza.mp3",
           "url": "https://archive.org/download/Gentileza/gentileza.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Gentileza/gentileza.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Gentileza/gentileza.mp3"
+          }
         }
       ]
     },
@@ -1115,7 +1300,7 @@
           "bodyLength": 2263
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1123,7 +1308,12 @@
           "original": "http://www.archive.org/download/MauroRamosExtendedDrumSoloTemplrios13.02.085/mauro_drum_solo_templarios_13.02.08.mp3",
           "url": "https://archive.org/download/MauroRamosExtendedDrumSoloTemplrios13.02.085/mauro_drum_solo_templarios_13.02.08.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/MauroRamosExtendedDrumSoloTemplrios13.02.085/mauro_drum_solo_templarios_13.02.08.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/MauroRamosExtendedDrumSoloTemplrios13.02.085/mauro_drum_solo_templarios_13.02.08.mp3"
+          }
         }
       ]
     },
@@ -1159,7 +1349,7 @@
           "bodyLength": 1871
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -1206,7 +1396,7 @@
           "bodyLength": 3250
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1214,7 +1404,12 @@
           "original": "http://ia301531.us.archive.org/1/items/PorqueDeveisVsAmarOFredericoThordendal/frederico_thordendal.mp3",
           "url": "https://archive.org/download/PorqueDeveisVsAmarOFredericoThordendal/frederico_thordendal.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/PorqueDeveisVsAmarOFredericoThordendal/frederico_thordendal.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/PorqueDeveisVsAmarOFredericoThordendal/frederico_thordendal.mp3"
+          }
         }
       ]
     },
@@ -1246,7 +1441,7 @@
           "bodyLength": 2939
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -1284,7 +1479,7 @@
           "bodyLength": 497
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1292,7 +1487,12 @@
           "original": "http://www.archive.org/download/EleHTantas/ele_ha_tantas.mp3",
           "url": "https://archive.org/download/EleHTantas/ele_ha_tantas.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/EleHTantas/ele_ha_tantas.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/EleHTantas/ele_ha_tantas.mp3"
+          }
         }
       ]
     },
@@ -1329,7 +1529,7 @@
           "bodyLength": 504
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1337,7 +1537,12 @@
           "original": "http://www.archive.org/download/ThereAreSoMany/there_are_so_many.mp3",
           "url": "https://archive.org/download/ThereAreSoMany/there_are_so_many.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/ThereAreSoMany/there_are_so_many.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/ThereAreSoMany/there_are_so_many.mp3"
+          }
         }
       ]
     },
@@ -1375,7 +1580,7 @@
           "bodyLength": 1960
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1383,7 +1588,12 @@
           "original": "http://www.archive.org/download/MariaDawnAndTheLiteratureSceneInMadeira/maria_dawn_and_madeira_literature.mp3",
           "url": "https://archive.org/download/MariaDawnAndTheLiteratureSceneInMadeira/maria_dawn_and_madeira_literature.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/MariaDawnAndTheLiteratureSceneInMadeira/maria_dawn_and_madeira_literature.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/MariaDawnAndTheLiteratureSceneInMadeira/maria_dawn_and_madeira_literature.mp3"
+          }
         }
       ]
     },
@@ -1420,7 +1630,7 @@
           "bodyLength": 1254
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1428,7 +1638,12 @@
           "original": "http://www.archive.org/download/EleHTantas-Pt2/xpto_boa_sorte_13.02.08.mp3",
           "url": "https://archive.org/download/EleHTantas-Pt2/xpto_boa_sorte_13.02.08.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/EleHTantas-Pt2/xpto_boa_sorte_13.02.08.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/EleHTantas-Pt2/xpto_boa_sorte_13.02.08.mp3"
+          }
         }
       ]
     },
@@ -1465,7 +1680,7 @@
           "bodyLength": 1108
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1473,7 +1688,12 @@
           "original": "http://www.archive.org/download/EleHTantas-Pt2/xpto_boa_sorte_13.02.08.mp3",
           "url": "https://archive.org/download/EleHTantas-Pt2/xpto_boa_sorte_13.02.08.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/EleHTantas-Pt2/xpto_boa_sorte_13.02.08.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/EleHTantas-Pt2/xpto_boa_sorte_13.02.08.mp3"
+          }
         }
       ]
     },
@@ -1509,7 +1729,7 @@
           "bodyLength": 7588
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -1518,7 +1738,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUP1DpBo7q9bPdW4wLSno1ay2_mvK-7qI4xEpYFKIqwskBPih18flvHXKtn67G44eZE4348UMg6No5LH2WCwOW4AHzDh-7gv-6ilpxROPntx2P3YunS82uEBXDv6p1tIQt-OqyXP5cUbbl/s400/meshuggah_obzeno_29k.jpg",
           "photoId": "5175681862547774546",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -1526,7 +1751,12 @@
           "original": "http://www.archive.org/download/MeshuggahObzeno5/meshuggah_obzeno.mp3",
           "url": "https://archive.org/download/MeshuggahObzeno5/meshuggah_obzeno.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/MeshuggahObzeno5/meshuggah_obzeno.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/MeshuggahObzeno5/meshuggah_obzeno.mp3"
+          }
         }
       ]
     },
@@ -1562,7 +1792,7 @@
           "bodyLength": 5267
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1570,7 +1800,12 @@
           "original": "http://www.archive.org/download/UmaOpinioFonolgicaSobreONovoAcordo/opiniao_do_angelus_sobre_o_novo_acordo.mp3",
           "url": "https://archive.org/download/UmaOpinioFonolgicaSobreONovoAcordo/opiniao_do_angelus_sobre_o_novo_acordo.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/UmaOpinioFonolgicaSobreONovoAcordo/opiniao_do_angelus_sobre_o_novo_acordo.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/UmaOpinioFonolgicaSobreONovoAcordo/opiniao_do_angelus_sobre_o_novo_acordo.mp3"
+          }
         }
       ]
     },
@@ -1607,7 +1842,7 @@
           "bodyLength": 189
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1615,7 +1850,12 @@
           "original": "http://ia310843.us.archive.org/3/items/ThereAreSoMany-Pt3/there_are_so_many_pt3.mp3",
           "url": "https://archive.org/download/ThereAreSoMany-Pt3/there_are_so_many_pt3.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/ThereAreSoMany-Pt3/there_are_so_many_pt3.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/ThereAreSoMany-Pt3/there_are_so_many_pt3.mp3"
+          }
         }
       ]
     },
@@ -1652,7 +1892,7 @@
           "bodyLength": 130
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1660,7 +1900,12 @@
           "original": "http://ia310842.us.archive.org/1/items/EleHTantas-Pt3/ele_ha_tantas_pt3.mp3",
           "url": "https://archive.org/download/EleHTantas-Pt3/ele_ha_tantas_pt3.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/EleHTantas-Pt3/ele_ha_tantas_pt3.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/EleHTantas-Pt3/ele_ha_tantas_pt3.mp3"
+          }
         }
       ]
     },
@@ -1691,7 +1936,7 @@
           "bodyLength": 4791
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -1729,7 +1974,7 @@
           "bodyLength": 699
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1737,7 +1982,12 @@
           "original": "http://ia310840.us.archive.org/0/items/LiesZTruth/LiesZTruth.mp3",
           "url": "https://archive.org/download/LiesZTruth/LiesZTruth.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/LiesZTruth/LiesZTruth.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/LiesZTruth/LiesZTruth.mp3"
+          }
         }
       ]
     },
@@ -1774,7 +2024,7 @@
           "bodyLength": 3359
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -1782,7 +2032,12 @@
           "original": "http://www.archive.org/download/InMemoriamVictorHugoPt1-ABriefInterpretationOfTheSongfoi-se_674/if_you_made_your_peace_11sec_clip.mp3",
           "url": "https://archive.org/download/InMemoriamVictorHugoPt1-ABriefInterpretationOfTheSongfoi-se_674/if_you_made_your_peace_11sec_clip.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/InMemoriamVictorHugoPt1-ABriefInterpretationOfTheSongfoi-se_674/if_you_made_your_peace_11sec_clip.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/InMemoriamVictorHugoPt1-ABriefInterpretationOfTheSongfoi-se_674/if_you_made_your_peace_11sec_clip.mp3"
+          }
         }
       ]
     },
@@ -1818,7 +2073,7 @@
           "bodyLength": 5106
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -1827,7 +2082,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjopfkvsdUZDzeoXr7SnICLmhpRMV8w3ZxWLT1Jp6Drm2A7F-xFawcCsssPNnhttRUBPtjNYRiykEbvZ_J-hMZB_PFMVXFyaCNgPrSxmfLPyAzEzQKGmQRHaFZrU-Hl5h2WyRO6t4vGE0OC/s400/map.jpg",
           "photoId": "5188254470700800018",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "jn_pinpointed.png",
@@ -1835,7 +2095,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXjb-qUCBdex0niYFVCu1hVkJlXjMDBmrfKrsyh8lrfpTbCyMwelMH6SFFqjR4_hQ5QdjKJ038GRnO339nFlVGs9GzEPG2pfZB3JaBuBZMsRLEEVw3YVjQ0nUJAr8TUwvUQx7wB8HHFsoj/s400/jn_pinpointed.png",
           "photoId": "5188247405479597874",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "png",
+            "http": 206
+          }
         },
         {
           "name": "vista_from_the_iron_balcony.jpg",
@@ -1843,7 +2108,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVFYrVZaZyfqI_e8Er_dlU1Dm5d0Op4fCboKLA6dsJP6qVLz8CEKHGhfLVhtT8naWodUnuIn_FHtiAM3YYqEhJTQbvZRkF3Mc-Vjh3-fFbX24vU9pdC2QURiJAHf5AM2Jj2INbX2OUdxuu/s400/vista_from_the_iron_balcony.jpg",
           "photoId": "5188248586595604386",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "ladder.jpg",
@@ -1851,7 +2121,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJ-R_Hz3T70_dhaUKNf-yCz_MjJqk3oUTdKlNBxHq1rCSba4Q7enf4VeDdiav86bkOKnzp2KI5UHDiGwi2-CJtaNA40ifpkDPGHFEHme2avl0WjzflSfV0Yak8Vbxz-W7f4TujjXundXqN/s400/ladder.jpg",
           "photoId": "5188247409774565186",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "hike_downwards.jpg",
@@ -1859,7 +2134,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY-bz2pU_tkOkeR7rMwnMzZNuNbDmqEktmrwKomQUNHy-HzSjtxsEPyjrmpGAO4zjJoM0gS5e65IRE95xhWAdaB-Zg8OiVyD8D91KVuzWqAnqkPOK_uc8XbmCV9xSxYn1c-JNJCfQYb5eK/s400/hike_downwards.jpg",
           "photoId": "5188245657427908258",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "larano_stone_beach.jpg",
@@ -1867,7 +2147,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKBMfK7YnZZthIumCR4yZG5DUNx8pj2Miy0nkxF1cnPtsM9rpM3Z2QLAwqwu_A58ppRyrgsmJU-WRWipT1f73cec2RN7cAlRbRIMcJwxdZmG7FqObZ3DcH-JYPmFWW1i6wttTddBBOIj6k/s400/larano_stone_beach.jpg",
           "photoId": "5188250089834158002",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "hardest_soft_climbing.jpg",
@@ -1875,7 +2160,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX27OD-sOxw6KtC7j7hvNO0MZ6-BkIk2ff-qjMq8d9qwmOOguRtXXDIajScYGO3Pq7nmTJIPzXuxLP7JykNafrI8Pj1U5ljvGNDZZ0z9wamjKGyU2Ql28r22_zX6ypYcKLmHJ9i7hN_VGr/s400/hardest_soft_climbing.jpg",
           "photoId": "5188245657427908242",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "steep_climb.jpg",
@@ -1883,7 +2173,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfqAskFsBh68O4ldKcAX6k4oohj-K_B4dvP0dPorpoBHgn95SjDGRFs4sxXVwe-t-hVC29_LhWlZ7ZYdMOmu43EmateQ5E4npg51tTGpi4V_FT4PruOIsOF10rPp0I5DiT8zzxGUTCnHah/s400/steep_climb.jpg",
           "photoId": "5188248578005669778",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "first_tiny_bit_of_black_san.jpg",
@@ -1891,7 +2186,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDe-DVkDgn6mcVUyFmOjly9WKydLHQiHsQHJgJBJyzb6OmyvDMun7B55Lv4t6sgjQd0zAwNYG-cLG9BX-aGQBvszPl9IdFmRhZQgFXp6foAJXtRL69X4cW83ztTlwsF8l0-zQsic7qea_T/s400/first_tiny_bit_of_black_san.jpg",
           "photoId": "5188245653132940930",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "encounter.jpg",
@@ -1899,7 +2199,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsKMU1H21AXEhtjXVChv9XiGhuX2GSZ6YbMEeYbTZU6i41IyDqunmrZE3Q-OgP06-XBRqyNEvKDO1uMaRDHvWmQMreEj-q1o4yAYi0zggl_X2a3Xvv5vBt9G7blwBZIbKYaFUbjbq9_2Be/s400/encounter.jpg",
           "photoId": "5188245653132940914",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "left.jpg",
@@ -1907,7 +2212,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkgA8nENklPpuHCSQs-LvWh3M8D9OAijFUnTPdjGPd-FJMldJoIbjXPYAwRuphJLuXv0WsAbIM8FN3k2LsMIa3aTiElhuQLSk5V1KWoegTCDX0jbGXelQz35DzEvTbZYe1kbFiRRXS3tAt/s400/left.jpg",
           "photoId": "5188247409774565202",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "right.jpg",
@@ -1915,7 +2225,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXIPd9wSPCTQgyIDs6sWdPOl94qqCgtaKWw8bExl1imYGzW8SGvppAliUCPLXqiKS7bT5BOsGqJpjucxJWX7mGNsRV4iIvN5BNnx_DaUXwLL2h5FF5N-BN7gmdv49E1sdTkr1aix655wDs/s400/right.jpg",
           "photoId": "5188248578005669762",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "mid_stone.jpg",
@@ -1923,7 +2238,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3XN7J5SjQKTOz0WdoI_i3Ny9g_Unxnqh79-Scg1vTNKI2qC9DZkx9KJISNvE95-kZEhFNa4671bPxoUXgATOQGjD2vkT2pBa1Nn9mAWE9ca0XF1Q3AocbZqu8PzZraVLFd8kTHvFcjHOd/s400/mid_stone.jpg",
           "photoId": "5188247409774565218",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "black_and_blue_dive.jpg",
@@ -1931,7 +2251,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJdCO1_9hj4vDH_cUSV0-2HlnrJ6uTAss-msJkgJzXuBMbdrbwRH1MyQMprw7_fcieBGCM-T8s-Nt9_LS3uQWwY-AlP0eXhTMMvSyW62j_jl3Q4Lc-i1mzSYuPPu5aVFpQ4W__tGSP3jxQ/s400/black_and_blue_dive.jpg",
           "photoId": "5188245648837973602",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "mountain.jpg",
@@ -1939,7 +2264,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoF1L8QhTN3mdmc1zA9K4BfXdYLSAttA2F-lLNcw2MAJCxHgLoLLiKsF7iIiZ8kFYJLTDgF5aIaXPoQhvJawNlqhIsqOYFOIYIkLEAgn7HaA_yNA96uZL5WziE_J_l7wTAV5yFaTT4vP77/s400/mountain.jpg",
           "photoId": "5188247414069532530",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "cave.jpg",
@@ -1947,7 +2277,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXDt6YBGLDvYxE0chJnNQyctUpD3EO2dEzTfbjkR8EeHNou1u3PZ6hqOVWtP4RxmPbcPnnMO-NAOIuPunSZ3KUBOshHNyYvh2SPM0NLuuN9gI3LTwKwhoF0239ErRyzJtClQfwZebPTW10/s400/cave.jpg",
           "photoId": "5188253903765116930",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "nudist_in_you.jpg",
@@ -1955,7 +2290,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGnusC6-EMGRnxVcETGOVlt05SjFnP3PgBIMaW5CjFW0BojKGJerzBr_hlubTd16v2k8-paHOAttiv81IMEm8QpYJT0ufagECB6tZPpO13Ocpx6gWhCqyaBGk3oHd7E78xRJEe-IoNaWDl/s400/nudist_in_you.jpg",
           "photoId": "5188250094129125314",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "view_from_above.jpg",
@@ -1963,7 +2303,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFKyUC49pai0rF6-o1yrdQHmEZ3z60IeXaTlfHJhSZ31sZulHB3NOdN_mUT4e3xjYbxyB4jm93v7BH6CJGJRMK_WvAPfG02g7CSR0pkMChFvm5k15VJR-sedBRkHYXZaVL1B55P8J2-jFE/s400/view_from_above.jpg",
           "photoId": "5188254474995767330",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "angelus_contemplating.jpg",
@@ -1971,7 +2316,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwcpR16rFNAaDnRroPYBh9MWGHLImVRCWEqXtwYIQo-FNkxAUPEBmCMdOEd-BW09MJVQ1lTvmUl9L4SE-BWEYpFV-rlNC_dP153XCQYF4Dm_6tN-kwLriFxGTo6GwUUEZdi0iNGle5-yjQ/s400/angelus_contemplating.jpg",
           "photoId": "5188253903765116914",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "walking_back.jpg",
@@ -1979,7 +2329,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSWhorcwEIJbOyGQmPHFNVw0dRP0eNrWzFHZf_zKCKPHcFMnKRebRQoiVdQEEV3hQOO7MTEzIkqGNxNkL826Av69g2dANih6xyBNz5PgtNDsfeLn1BX7jZLsPCJ1v5zvGCyLwmnPf2F-De/s400/walking_back.jpg",
           "photoId": "5188253899470149602",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "climbing_back.jpg",
@@ -1987,7 +2342,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgziTWDiDew79c0KPUZPLCoFpAVXo350SYOR4qu7v2o8ROx4DGhGmT7rqHP89q4IpNF2TyDGR66gCmKyqZvAO6bTb7pGtDvaAvctxnH-WQerMdCYHIDVW4eYMh1RUmXloCfFKkMGQXjsoic/s400/climbing_back.jpg",
           "photoId": "5188253899470149586",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -1995,7 +2355,12 @@
           "original": "http://www.archive.org/download/PraiaDoLarano-MadeirasMostDangerousLevadasAndMountainWalksPt2/praia_do_larano.mp3",
           "url": "https://archive.org/download/PraiaDoLarano-MadeirasMostDangerousLevadasAndMountainWalksPt2/praia_do_larano.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/PraiaDoLarano-MadeirasMostDangerousLevadasAndMountainWalksPt2/praia_do_larano.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/PraiaDoLarano-MadeirasMostDangerousLevadasAndMountainWalksPt2/praia_do_larano.mp3"
+          }
         }
       ]
     },
@@ -2026,7 +2391,7 @@
           "bodyLength": 1847
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -2064,7 +2429,7 @@
           "bodyLength": 2018
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -2072,7 +2437,12 @@
           "original": "http://www.archive.org/download/InMemoriamVictorHugoPt2-APonte/fernandes_maia_lux_01.08.07.mp3",
           "url": "https://archive.org/download/InMemoriamVictorHugoPt2-APonte/fernandes_maia_lux_01.08.07.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/InMemoriamVictorHugoPt2-APonte/fernandes_maia_lux_01.08.07.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/InMemoriamVictorHugoPt2-APonte/fernandes_maia_lux_01.08.07.mp3"
+          }
         }
       ]
     },
@@ -2103,7 +2473,7 @@
           "bodyLength": 2216
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -2135,7 +2505,7 @@
           "bodyLength": 2787
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -2174,7 +2544,7 @@
           "bodyLength": 2685
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -2182,7 +2552,12 @@
           "original": "http://ia310817.us.archive.org/2/items/DimitriEOCoRaivoso/dimitri_e_o_cao.mp3",
           "url": "https://archive.org/download/DimitriEOCoRaivoso/dimitri_e_o_cao.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/DimitriEOCoRaivoso/dimitri_e_o_cao.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/DimitriEOCoRaivoso/dimitri_e_o_cao.mp3"
+          }
         }
       ]
     },
@@ -2221,7 +2596,7 @@
           "bodyLength": 1702
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -2229,13 +2604,23 @@
           "original": "http://ia310829.us.archive.org/3/items/Navegaire/Navegaire.mp3",
           "url": "https://archive.org/download/Navegaire/Navegaire.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Navegaire/Navegaire.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Navegaire/Navegaire.mp3"
+          }
         },
         {
           "original": "http://rapidshare.com/files/171134783/08_Navegar_de_Novo.mp3",
           "url": "https://rapidshare.com/files/171134783/08_Navegar_de_Novo.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "legacy-host-not-probed",
+          "playback": {
+            "url": null,
+            "type": "legacy-host-not-probed",
+            "original": "https://rapidshare.com/files/171134783/08_Navegar_de_Novo.mp3"
+          }
         }
       ]
     },
@@ -2271,7 +2656,7 @@
           "bodyLength": 2344
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -2280,7 +2665,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbhbaCcIdaS0x4XGDYCrg4B29Jm_VRzBP_MRmYJ1QO9IXHH3xMc_0AsZ1nzwNPKNnYlzriIs73M_oDYCtaqq26Ao8nLQRX0lB0aE7EPTSksgzGAzCoiVFfKU12Z7Ocr0vROsXP8jFN7A0t/s200/arnold_antunes_live_in_the_studio.jpg",
           "photoId": "5211657469481334898",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -2288,7 +2678,12 @@
           "original": "http://www.archive.org/download/ArnaldoAntunes-AoVivoNoEstdio/arnold_antunes_live_in_the_studio.mp3",
           "url": "https://archive.org/download/ArnaldoAntunes-AoVivoNoEstdio/arnold_antunes_live_in_the_studio.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/ArnaldoAntunes-AoVivoNoEstdio/arnold_antunes_live_in_the_studio.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/ArnaldoAntunes-AoVivoNoEstdio/arnold_antunes_live_in_the_studio.mp3"
+          }
         }
       ]
     },
@@ -2325,7 +2720,7 @@
           "bodyLength": 4605
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -2334,7 +2729,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy5B5itG0C-gRPqO0KJTQo941UCe-xRaNJqjNhqWEzhpXpYoIhjF674PdWQRhsVcbM5gWq218bmfsw7upAUe31_FHO8M5oTdeCB5NMdm7A6H8u5OqoiFhJ7DwvIYkGOWCeKgddA6EH7Zcm/s400/heliporto_do_corcovado.jpg",
           "photoId": "5212123472198323570",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "arpoador.jpg",
@@ -2342,7 +2742,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCfYrYTX2nAi4983q2z-mAD-xfOjW5Ai-gpcGHNUiemkYXwwoGAce3LmYF9-obELKODt3SMP9ZNrvUXQ1WPclRanVf1dQRRY03myOrIplBa8k86s_r1l8HiuYpaffoJbHT9u05Crn2an-J/s400/arpoador.jpg",
           "photoId": "5212123800900340546",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "marina_gentilza_gera_gentileza.jpg",
@@ -2350,7 +2755,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE7d-EA_vybuHdXomA9aFjfBQsYPkfK0iDkRbZEQwLFzpTMZ_3Wcenn72w-OYVNWb97jP2eSuk6RypY44gKHXqhi2ddUhBq9A-yE4lvCEmRDpa58CpSh36kl7Qcg3uJ2fqtHLNDzbQfXob/s400/marina_gentilza_gera_gentileza.jpg",
           "photoId": "5212124583455122562",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "chefe_do_porcao.jpg",
@@ -2358,7 +2768,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEin-UzcZxrEqQXSe8ddQeIpmzGOC4H7CKG3PpG3205D1JZD5vii31K2wHvM9eJEEj0c86CR9on1ARqE7x17Veh5cj2hyphenhyphenX5gzogcttvIxBMrFTyLg99xpn6BA4qFX4xOe3-Dt03QBljkVx3J/s400/chefe_do_porcao.jpg",
           "photoId": "5212125293476087346",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "bondinho_chegada.jpg",
@@ -2366,7 +2781,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiss9uXiR1SUwTBC4G7-b0XVzoqvYnQ182tLrJSUhmgMNJIm2qDaJYW0DzsNvb0xUkSMCz-YfneYa3uFIyiNc3L7GBaNoEg3MLrJCeXv7ddIFpRlwBkTarqu599gLH04nKVfyCctq124_T2/s400/bondinho_chegada.jpg",
           "photoId": "5212125958315228674",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "dentro_do_bondinho.jpg",
@@ -2374,7 +2794,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhG2ZIj7nr98P1WEwY1Z_CGMON8mHX7fnaa94f1MQINgDddvHsBj6kO3JJM8F-o0qxxljn_URYb0MXgqqU7JMXGNkYFmAGRgbj92Q6NDCC8lmrWRhoUnRhVVXXu_6qT4WaxgT304fsP3dyq/s400/dentro_do_bondinho.jpg",
           "photoId": "5212125963156693138",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "pao_de-acucar.jpg",
@@ -2382,7 +2807,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXP4wBCD0ucxO4w0uZcI5UyaHGBsBfRyASbepJYDEWbW9q2n-j0MY3ldCPv6rxQ7Nl6OK52lCLHuiyT0ajaNFLxstTyIFgch9nLPuMAVfp4_LKSJpVpeQgDcIFJQhRP2Q_gLPr1InGU8O1/s400/pao_de-acucar.jpg",
           "photoId": "5212125969504659586",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "gringalhada_no_pao_de_acucar.jpg",
@@ -2390,7 +2820,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipSSmFJtZWTHMjyhIdct90oX1041UqbSoWVd3Yszg04w3DtF8IozrZXkkCc__WyoGFAJ2uziByW4YeCwbZexX3vN6AW5HQ2_1kJnbBIdEmfEAEHAmDY_ccKQNc40dtEoZgO2iCZp_nHI2V/s400/gringalhada_no_pao_de_acucar.jpg",
           "photoId": "5212125974257086914",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "bebendo_umas_bohemias_no_pao_de_acucar.jpg",
@@ -2398,7 +2833,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGqYYJqaop1b44nOhK5SeKUKTlmeYGA3sNCQfTi8OFkc_QPLZFS4wy1RYuFZCgLWRXMTAKeta9JcNSTiwORrHM1JERkF8HFgUsfjTtL_gl5RibPaWAkLqQN-yyPvGRjpND37YKp2vQ7d6V/s400/bebendo_umas_bohemias_no_pao_de_acucar.jpg",
           "photoId": "5212125950428737170",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "mais_gringalhada_no_pao_de_acucar.jpg",
@@ -2406,7 +2846,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_BINLEdoFkG8apElkoYVO0LzSLFKxrH3sNwRazIG_fT2nnr7LS6d8NSnDQ3kQ-RKOVLNLt0xfrMBjn5VRZG7e8PtyVxRRuCbhyphenhyphenHwTCPt5NKUogaxSnZu_jYRDd3GK2VFGXOIN91VUdFXH/s400/mais_gringalhada_no_pao_de_acucar.jpg",
           "photoId": "5212126507722790578",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "vista_nocturna_pao_de_acucar.jpg",
@@ -2414,7 +2859,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguS8zxHEAqacZ3KUcpkrp3Ds8Te8EnccAkZGjbqqN33wQrdTgZV1TcJOC8PsC8ARqt9liPpQi56Q7UAhOOk40aOLGimNCWpT7zV4zU1es515ogx6QekZQ_yI0-H-lvszxRe_asR4ljCcaJ/s400/vista_nocturna_pao_de_acucar.jpg",
           "photoId": "5212126516705537186",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "fotografo_do_corcovado.jpg",
@@ -2422,7 +2872,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Atx68YjzOS7czueKe3-1zO7qVonBI6AMw3yz21xmJp9IhcEBd5t4w0wyUAIAJvVTM3LAezyh90n1aHB1yNvpOkL0JTD1FCestZVUKqjsPfb7guAFU92PAP7zP5gLxFhym8h6n8gx1VH5/s400/fotografo_do_corcovado.jpg",
           "photoId": "5212126522525016594",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "mariposas_do_lampiao_do_corcovado.jpg",
@@ -2430,7 +2885,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6HLbObvleegeaGjMLEQVg_AI2BEWazFCljbsL4BqEM8xFEi-K5JdVncx_wLWV2rjtbRTNmHPIO4dKNHVIDraBR1PJDXNxLWgOckLTkzXwdmcHyL04YymRC6Jb45tzO3QMsRGIh4CQyr8s/s400/mariposas_do_lampiao_do_corcovado.jpg",
           "photoId": "5212126532244392210",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "um_braco_do_cristo.jpg",
@@ -2438,7 +2898,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAfXBWORSdwH8tRU8M-u8MALUoArqyV1gjRhvqFg6FqyXfaqyzkSyCMl4kDq0DypH0EBtr9BNWe3d7TmK1WAC7U322wX-9GH6F1OPqQTMLoDrkh0GzgbAGrrEEiaM5vN6miGjtnAyExgu7/s400/um_braco_do_cristo.jpg",
           "photoId": "5212126542458916690",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "sushi_leblon.jpg",
@@ -2446,7 +2911,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9EDhXgIEXt-0dWAEEuF6f9sR2mWuIYPBJ1CaM_wcoCqMZBKXw7VS1OyjXws4Mx5lzDLnweP4BsmpXBNTdyEAz7Pgaatq-4UcNRvRIckbc6zDVRCrxQjmOjlDHyp2pUpY1_y7qW_ixgg_y/s400/sushi_leblon.jpg",
           "photoId": "5212128531619602594",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "sake_sushi_leblon.jpg",
@@ -2454,7 +2924,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJGrmBibXFbyjF3dKXnm2uFGFQPMwqzb-rNcf60-0KuglpFWhTKQv861T1A24CZ-hQ9OrRoBKbyHllUSGFMFItl8aQeZrYuC_xdvqFpHHC2W8ABxLbICpblate5eKZPElabZTaRUy1iQjr/s400/sake_sushi_leblon.jpg",
           "photoId": "5212128533335135618",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "colheres_sushi_leblon.jpg",
@@ -2462,7 +2937,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjRNcsFRlyrQ3ZAS2bCHA6YF5YssdWvLyZsXY4BVojD70Y6-GAs3CKu9ldbC4Zprh63rVBd-_iflsWXtBybJFT_XveTHGem7bjEypt3A4fd0aRVpvPQie49cnTpTBIKTZHdLtIJJeiSWoo/s400/colheres_sushi_leblon.jpg",
           "photoId": "5212128546892431154",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "estrada_distorcida.jpg",
@@ -2470,7 +2950,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3-8-TKO3w3Z2f0vV_U-AshooRltcFvA2vu7tD_4NLo_74QMlaKKEhD-tXuEftwpR6XBTNLnnXOHPMxJbPSG_-1_fPzq7I28o2BtCmbh4g6Qgtg9M2Zs7fWrYW1ClzqaaX4bTLpuqlOH9c/s400/estrada_distorcida.jpg",
           "photoId": "5212129267770349890",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "bar_da_prainha.jpg",
@@ -2478,7 +2963,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA8qM8kXfJQ0kjntiJisBkDbRzxjS5rW_exrM-4wzs7CmbNVjBQf5qOQwVJPWI1v4RmK9GdYzWjDZpwkj1IUATQdxnjwlBPUa3JYkt6cq48gBRVbD_a8SIFZ2dy6G19yA6aJxUWl3JP2hj/s400/bar_da_prainha.jpg",
           "photoId": "5212129280769428370",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "grumari.jpg",
@@ -2486,7 +2976,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzKtd6CV3lyOmPghqE1VT0KJ84d8NgewTg4dCu9SJDYU1vM9EsFMT4aFA-jqeemIoRxIOKwm8MFHYh8Xd1XT2IyJM2AuCZK3pPE7oEYHg_dhTA9IOwix3bXWZKS12ay-QabDV6d_8onlL/s400/grumari.jpg",
           "photoId": "5212129294631156802",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -2494,7 +2989,12 @@
           "original": "http://ia310815.us.archive.org/3/items/DoiNoRio/dois_no_rio.mp3",
           "url": "https://archive.org/download/DoiNoRio/dois_no_rio.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/DoiNoRio/dois_no_rio.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/DoiNoRio/dois_no_rio.mp3"
+          }
         }
       ]
     },
@@ -2531,7 +3031,7 @@
           "bodyLength": 650
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -2539,7 +3039,12 @@
           "original": "http://www.archive.org/download/InMemoriamVictorHugoPt3-Somos/victor_hugo_somos.mp3",
           "url": "https://archive.org/download/InMemoriamVictorHugoPt3-Somos/victor_hugo_somos.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/InMemoriamVictorHugoPt3-Somos/victor_hugo_somos.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/InMemoriamVictorHugoPt3-Somos/victor_hugo_somos.mp3"
+          }
         }
       ]
     },
@@ -2570,7 +3075,7 @@
           "bodyLength": 1633
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -2602,7 +3107,7 @@
           "bodyLength": 4200
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -2639,7 +3144,7 @@
           "bodyLength": 2156
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -2647,7 +3152,12 @@
           "original": "http://ia310809.us.archive.org/3/items/D-Pression/d-pression.mp3",
           "url": "https://archive.org/download/D-Pression/d-pression.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/D-Pression/d-pression.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/D-Pression/d-pression.mp3"
+          }
         }
       ]
     },
@@ -2684,7 +3194,7 @@
           "bodyLength": 983
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -2692,7 +3202,12 @@
           "original": "http://ia310840.us.archive.org/2/items/OMedoMudaTudo/OMedo.mp3",
           "url": "https://archive.org/download/OMedoMudaTudo/OMedo.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/OMedoMudaTudo/OMedo.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/OMedoMudaTudo/OMedo.mp3"
+          }
         }
       ]
     },
@@ -2729,7 +3244,7 @@
           "bodyLength": 1161
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -2738,7 +3253,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxoupUcytCj8d2Kq0JDmS1oPG9g62UNwRQVGwbb3LJhEOI8ujBLM-W0fJQ3ms9mXq2qaFGoOgqABC4I3k9SNwCoX8j2zxAcnxKxhy6YYhsztgc8dQ6O9GSLezoB7O5wAZILopFWzJYZZOV/s400/sou.jpg",
           "photoId": "5276719152534155586",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -2746,7 +3266,12 @@
           "original": "http://www.archive.org/download/Sou-MarceloCamelo/Sou.mp3",
           "url": "https://archive.org/download/Sou-MarceloCamelo/Sou.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Sou-MarceloCamelo/Sou.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Sou-MarceloCamelo/Sou.mp3"
+          }
         }
       ]
     },
@@ -2782,7 +3307,7 @@
           "bodyLength": 1318
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -2790,19 +3315,34 @@
           "original": "http://www.archive.org/download/LastRomance/LastRomance.mp3",
           "url": "https://archive.org/download/LastRomance/LastRomance.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/LastRomance/LastRomance.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/LastRomance/LastRomance.mp3"
+          }
         },
         {
           "original": "http://rapidshare.com/files/168469338/04__ltimo_Romance.mp3",
           "url": "https://rapidshare.com/files/168469338/04__ltimo_Romance.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "legacy-host-not-probed",
+          "playback": {
+            "url": null,
+            "type": "legacy-host-not-probed",
+            "original": "https://rapidshare.com/files/168469338/04__ltimo_Romance.mp3"
+          }
         },
         {
           "original": "http://rapidshare.com/files/168867547/09_Al_m_do_Que_Se_V_.mp3",
           "url": "https://rapidshare.com/files/168867547/09_Al_m_do_Que_Se_V_.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "legacy-host-not-probed",
+          "playback": {
+            "url": null,
+            "type": "legacy-host-not-probed",
+            "original": "https://rapidshare.com/files/168867547/09_Al_m_do_Que_Se_V_.mp3"
+          }
         }
       ]
     },
@@ -2841,7 +3381,7 @@
           "bodyLength": 1504
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -2849,13 +3389,23 @@
           "original": "http://www.archive.org/download/UltimoRomance_417/ltimoRomance.mp3",
           "url": "https://archive.org/download/UltimoRomance_417/ltimoRomance.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/UltimoRomance_417/ltimoRomance.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/UltimoRomance_417/ltimoRomance.mp3"
+          }
         },
         {
           "original": "http://rapidshare.com/files/168469338/04__ltimo_Romance.mp3",
           "url": "https://rapidshare.com/files/168469338/04__ltimo_Romance.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "legacy-host-not-probed",
+          "playback": {
+            "url": null,
+            "type": "legacy-host-not-probed",
+            "original": "https://rapidshare.com/files/168469338/04__ltimo_Romance.mp3"
+          }
         }
       ]
     },
@@ -2898,7 +3448,7 @@
           "bodyLength": 1124
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -2915,7 +3465,12 @@
           "original": "http://www.archive.org/download/Camelo-Lisboa/Camelo.mp3",
           "url": "https://archive.org/download/Camelo-Lisboa/Camelo.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Camelo-Lisboa/Camelo.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Camelo-Lisboa/Camelo.mp3"
+          }
         }
       ]
     },
@@ -2953,7 +3508,7 @@
           "bodyLength": 5933
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -2962,7 +3517,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxoupUcytCj8d2Kq0JDmS1oPG9g62UNwRQVGwbb3LJhEOI8ujBLM-W0fJQ3ms9mXq2qaFGoOgqABC4I3k9SNwCoX8j2zxAcnxKxhy6YYhsztgc8dQ6O9GSLezoB7O5wAZILopFWzJYZZOV/s400/sou.jpg",
           "photoId": "5276719152534155586",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -2970,31 +3530,68 @@
           "original": "http://www.archive.org/download/LastPhoneCall-MarceloCamelo-Sou/LastPhoneCall-MarceloCamelo-Sou_vbr.m3u",
           "url": "https://archive.org/download/LastPhoneCall-MarceloCamelo-Sou/LastPhoneCall-MarceloCamelo-Sou_vbr.m3u",
           "format": "m3u",
-          "status": "unverified"
+          "status": "playlist-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/LastPhoneCall-MarceloCamelo-Sou/ns.mp3",
+            "type": "verified-playlist",
+            "tracks": [
+              {
+                "url": "https://archive.org/download/LastPhoneCall-MarceloCamelo-Sou/ns.mp3",
+                "format": "mp3"
+              }
+            ],
+            "original": "https://archive.org/download/LastPhoneCall-MarceloCamelo-Sou/LastPhoneCall-MarceloCamelo-Sou_vbr.m3u"
+          }
         },
         {
           "original": "http://rapidshare.com/files/169309465/01_T_o_e_a_Gaivota.mp3",
           "url": "https://rapidshare.com/files/169309465/01_T_o_e_a_Gaivota.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "legacy-host-not-probed",
+          "playback": {
+            "url": null,
+            "type": "legacy-host-not-probed",
+            "original": "https://rapidshare.com/files/169309465/01_T_o_e_a_Gaivota.mp3"
+          }
         },
         {
           "original": "http://rapidshare.com/files/169310024/02_Tudo_Passa.mp3",
           "url": "https://rapidshare.com/files/169310024/02_Tudo_Passa.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "legacy-host-not-probed",
+          "playback": {
+            "url": null,
+            "type": "legacy-host-not-probed",
+            "original": "https://rapidshare.com/files/169310024/02_Tudo_Passa.mp3"
+          }
         },
         {
           "original": "http://rapidshare.com/files/169310365/09_Saudade.mp3",
           "url": "https://rapidshare.com/files/169310365/09_Saudade.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "legacy-host-not-probed",
+          "playback": {
+            "url": null,
+            "type": "legacy-host-not-probed",
+            "original": "https://rapidshare.com/files/169310365/09_Saudade.mp3"
+          }
         },
         {
           "original": "http://www.archive.org/download/TudoPassa/TudoPassa_vbr.m3u",
           "url": "https://archive.org/download/TudoPassa/TudoPassa_vbr.m3u",
           "format": "m3u",
-          "status": "unverified"
+          "status": "playlist-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/TudoPassa/TudoPassa.mp3",
+            "type": "verified-playlist",
+            "tracks": [
+              {
+                "url": "https://archive.org/download/TudoPassa/TudoPassa.mp3",
+                "format": "mp3"
+              }
+            ],
+            "original": "https://archive.org/download/TudoPassa/TudoPassa_vbr.m3u"
+          }
         }
       ]
     },
@@ -3025,7 +3622,7 @@
           "bodyLength": 1065
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -3058,7 +3655,7 @@
           "bodyLength": 2129
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3100,7 +3697,7 @@
           "bodyLength": 3966
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3117,7 +3714,12 @@
           "original": "http://www.archive.org/download/Felippa/01.wma",
           "url": "https://archive.org/download/Felippa/01.wma",
           "format": "wma",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Felippa/01.mp3",
+            "type": "verified-derivative",
+            "original": "https://archive.org/download/Felippa/01.wma"
+          }
         }
       ]
     },
@@ -3149,7 +3751,7 @@
           "bodyLength": 3662
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3174,7 +3776,12 @@
           "original": "http://www.archive.org/download/MarchaParaACerimniaDosTurcos/02.wma",
           "url": "https://archive.org/download/MarchaParaACerimniaDosTurcos/02.wma",
           "format": "wma",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/MarchaParaACerimniaDosTurcos/02.mp3",
+            "type": "verified-derivative",
+            "original": "https://archive.org/download/MarchaParaACerimniaDosTurcos/02.wma"
+          }
         }
       ]
     },
@@ -3206,7 +3813,7 @@
           "bodyLength": 3978
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3247,7 +3854,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh10TJuKRCkV8AKTxsvtSD8-3rUlbQIR8dp9LNVFy97X8OhW7u9-EFPYWazNulnYSqaVhnpOtvLXBRtJ3aLbfaKq9d4FpHI5ICrAx5FPAC1S0ZyvnIwy0LIa_65GZTwILMvQjybQuUmkGAu/s200/12.jpg",
           "photoId": "5366140575084497522",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "14.jpg",
@@ -3301,7 +3913,7 @@
           "bodyLength": 5771
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3356,7 +3968,7 @@
           "bodyLength": 2844
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3419,7 +4031,7 @@
           "bodyLength": 3692
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3461,7 +4073,7 @@
           "bodyLength": 3434
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -3503,7 +4115,7 @@
           "bodyLength": 5505
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3512,7 +4124,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG0oa9xh1Y72hV7uflNM1pZddzSz8Tp0r_SkkRz2Pza02PvG-Eyj7d1E6oLbly0SbrHhMTdcFYoYGGrr6fFmlhA25vxP3qsmQc9Y6EUf8pbaAe8Hs-EboOEpSYkAtoj6T7cyJFHFvf_4GF/s200/27.jpg",
           "photoId": "5367927217805729106",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "26.jpg",
@@ -3528,7 +4145,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimDik_0oCmWsnUXTjZPm4YIOYolH7PZ99hyP8CdOPDravOigeRv1v_KO04ceFiYvy7VMc34gthPdZLgIdu-grSC-moxMqExFmi5_cdyzlbE0BHiGu0UVHVvzx2KnA4pUztgHdwEzM5QVg8/s200/25.jpg",
           "photoId": "5367926518875060050",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "29.JPG",
@@ -3544,7 +4166,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdEraCGNOKgEBJIlYoH706f-YfqpZlSCuqX0h_tlfQAW_hfxtRKCovob9lc5E4I-Q8M19CUi0uIz7eutmsgx03Q1JQQ7g72lf8qcAu1l89EycIPVYmB1whqoMrgaq7eoce4nr1XFTZWoG3/s200/28.jpg",
           "photoId": "5367928375358931554",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -3594,7 +4221,7 @@
           "bodyLength": 3543
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3603,7 +4230,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3-cDK6a-wWeyaB-fDWbEDV9onYBhSMmXh66QVyFxKhFXUWbOINar4fgUYs_AVcjt7Q6rJDnCM8D81xW2UfXrUK68FoHL-il3y-7i2C7JJc-IY23vixwDAPFTlIsrElVtTzKm3ZMqpQJoT/s200/31.jpg",
           "photoId": "5368266376843844082",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "32.jpg",
@@ -3611,7 +4243,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXDyw_QNhI_aSTRf65uoHwyhXaG5ABCFFJ4AfNGxQEDnsvokw9z2A7xFsVivIA4Osx-7-NBnp7Bf1XIMkrji-7w_p-i81CmCMVzzobzIRhA7HIWwHrqlUngvIdo3luRYvahsdxjKQRIJRL/s200/32.jpg",
           "photoId": "5368266674625729458",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "36.jpg",
@@ -3651,7 +4288,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMj35PvArz8QsBbLQc5qVxQh0bkE-8t2IrbY9ji1e9VN3HbnFqoFr9fGWeptouirQa3ycKqppVEUDDjHAv5cAEqwQqVlO3KcLrGIInNsf0ounNaFIEdsTBOZo3AnGoezTBShfYIzq4651N/s200/43.jpg",
           "photoId": "5368269292460186050",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -3684,7 +4326,7 @@
           "bodyLength": 3028
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -3722,7 +4364,7 @@
           "bodyLength": 5781
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3764,7 +4406,7 @@
           "bodyLength": 3246
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3773,7 +4415,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcuK8A5lNR4zXU_mQJ5gCA927r8DkmrDOsigED3DxEdvYiXvSRdoP_0tWQRnIQUjg98neRkHpQmJHkvnnIhukgeGCthhrUg6kWfi32P6_uBX_4vynNerqYnDtDp4y_RtXvn6JgIj7ONz18/s200/51.jpg",
           "photoId": "5368860572255018674",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -3811,7 +4458,7 @@
           "bodyLength": 3326
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3828,7 +4475,12 @@
           "original": "http://www.archive.org/download/EmGeral/Em_geral.mp3",
           "url": "https://archive.org/download/EmGeral/Em_geral.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/EmGeral/Em_geral.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/EmGeral/Em_geral.mp3"
+          }
         }
       ]
     },
@@ -3865,7 +4517,7 @@
           "bodyLength": 3836
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -3931,7 +4583,7 @@
           "bodyLength": 4339
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -3939,7 +4591,12 @@
           "original": "http://www.archive.org/download/FelippaSinging/03.wma",
           "url": "https://archive.org/download/FelippaSinging/03.wma",
           "format": "wma",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/FelippaSinging/03.mp3",
+            "type": "verified-derivative",
+            "original": "https://archive.org/download/FelippaSinging/03.wma"
+          }
         }
       ]
     },
@@ -3971,7 +4628,7 @@
           "bodyLength": 3207
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4034,7 +4691,7 @@
           "bodyLength": 3097
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4100,7 +4757,7 @@
           "bodyLength": 3165
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -4138,7 +4795,7 @@
           "bodyLength": 2665
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4192,7 +4849,7 @@
           "bodyLength": 2878
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4201,7 +4858,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA_Q96MFDgVV4engvHnGFhnzShWyxw5EiTc3ZmcXsSzALmuYFbrVP9Q2-d9FxZg_4e6_Q0slgCvgbN1gEAGVxQ2xICkokh2OnKtFqRBQEtDfN3sI8fAiH3hh4MByrbb0krVZq5mlQhY4j-/s200/Paragem.jpg",
           "photoId": "5372038944705685282",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -4209,7 +4871,12 @@
           "original": "http://www.archive.org/download/TravessiaDaMadeira/TravessiaDaMadeira.mp3",
           "url": "https://archive.org/download/TravessiaDaMadeira/TravessiaDaMadeira.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/TravessiaDaMadeira/TravessiaDaMadeira.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/TravessiaDaMadeira/TravessiaDaMadeira.mp3"
+          }
         }
       ]
     },
@@ -4248,7 +4915,7 @@
           "bodyLength": 296
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -4256,7 +4923,12 @@
           "original": "http://www.archive.org/download/Saturdays_617/Saturdays.mp3",
           "url": "https://archive.org/download/Saturdays_617/Saturdays.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Saturdays_617/Saturdays.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Saturdays_617/Saturdays.mp3"
+          }
         }
       ]
     },
@@ -4290,7 +4962,7 @@
           "bodyLength": 2572
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -4327,7 +4999,7 @@
           "bodyLength": 152
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -4335,7 +5007,12 @@
           "original": "http://www.archive.org/download/DiasADois/TheEnd.mp3",
           "url": "https://archive.org/download/DiasADois/TheEnd.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/DiasADois/TheEnd.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/DiasADois/TheEnd.mp3"
+          }
         }
       ]
     },
@@ -4369,7 +5046,7 @@
           "bodyLength": 268
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4378,7 +5055,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlYlR2oCivdnYOOj0x0v-2TZ59mncPMcd7IpYEcjd5KWaVRx8hPx_OLQj7KeHpvFMYye4NC9mTboQ6eGCtaiaszJNT_C-YAC1m0APlEkx5C1SujM_2RBSNhOTSTt0zoXh5FngTcz0Un1go/s320/kerouaquiano1.jpg",
           "photoId": "5372173079755365906",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "kerouaquiano2.jpg",
@@ -4386,7 +5068,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjVCVavdEvAED2t-ZY5O8eHe3MyXvr5VrWd8k19uNeJ8EJam4248BtGEsTh5N07q2juP_y0NqZ8sNrTZmbQoYD5Pvg-uQ2vU3uJYOeihw6UhtR5ElizMTEIjLiPo4ACWkNU_e7P6W_zJbl/s320/kerouaquiano2.jpg",
           "photoId": "5372173069057754498",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "kerouaquiano3.jpg",
@@ -4394,7 +5081,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnMO4r452rbRpyAY0DHlV8vzErnqdVNePCe0uPTLsrZEn9m7fulzoqFiz_Umo4cgqdx6RaYR5uAbYYEhQDl1FZ_a96SP9IsWF7Pf0Rs440LmP8fM1nv6A8ngHTRwKxPOJ86SDIaKuquYd1/s320/kerouaquiano3.jpg",
           "photoId": "5372173066810926226",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -4436,7 +5128,7 @@
           "bodyLength": 1847
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -4444,7 +5136,12 @@
           "original": "http://www.archive.org/download/DiasADois/LuisGaspar.mp3",
           "url": "https://archive.org/download/DiasADois/LuisGaspar.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/DiasADois/LuisGaspar.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/DiasADois/LuisGaspar.mp3"
+          }
         }
       ]
     },
@@ -4506,7 +5203,7 @@
           "bodyLength": 5050
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4563,25 +5260,45 @@
           "original": "http://www.archive.org/download/Epistolas/01.wma",
           "url": "https://archive.org/download/Epistolas/01.wma",
           "format": "wma",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/01.mp3",
+            "type": "verified-derivative",
+            "original": "https://archive.org/download/Epistolas/01.wma"
+          }
         },
         {
           "original": "http://www.archive.org/download/Epistolas/02.wma",
           "url": "https://archive.org/download/Epistolas/02.wma",
           "format": "wma",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/02.mp3",
+            "type": "verified-derivative",
+            "original": "https://archive.org/download/Epistolas/02.wma"
+          }
         },
         {
           "original": "http://www.archive.org/download/Epistolas/03.wma",
           "url": "https://archive.org/download/Epistolas/03.wma",
           "format": "wma",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/03.mp3",
+            "type": "verified-derivative",
+            "original": "https://archive.org/download/Epistolas/03.wma"
+          }
         },
         {
           "original": "http://www.archive.org/download/Epistolas/04.wma",
           "url": "https://archive.org/download/Epistolas/04.wma",
           "format": "wma",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/04.mp3",
+            "type": "verified-derivative",
+            "original": "https://archive.org/download/Epistolas/04.wma"
+          }
         }
       ]
     },
@@ -4615,7 +5332,7 @@
           "bodyLength": 3702
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4659,7 +5376,7 @@
           "bodyLength": 3331
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4676,7 +5393,12 @@
           "original": "http://www.archive.org/download/Epistolas/05.wma",
           "url": "https://archive.org/download/Epistolas/05.wma",
           "format": "wma",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/05.mp3",
+            "type": "verified-derivative",
+            "original": "https://archive.org/download/Epistolas/05.wma"
+          }
         }
       ]
     },
@@ -4710,7 +5432,7 @@
           "bodyLength": 3492
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -4745,7 +5467,7 @@
           "bodyLength": 2856
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -4780,7 +5502,7 @@
           "bodyLength": 3719
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4824,7 +5546,7 @@
           "bodyLength": 3337
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4841,7 +5563,12 @@
           "original": "http://www.archive.org/download/Epistolas/06.wma",
           "url": "https://archive.org/download/Epistolas/06.wma",
           "format": "wma",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/06.mp3",
+            "type": "verified-derivative",
+            "original": "https://archive.org/download/Epistolas/06.wma"
+          }
         }
       ]
     },
@@ -4875,7 +5602,7 @@
           "bodyLength": 4050
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -4910,7 +5637,7 @@
           "bodyLength": 3842
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4954,7 +5681,7 @@
           "bodyLength": 2887
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -4998,7 +5725,7 @@
           "bodyLength": 7544
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -5033,7 +5760,7 @@
           "bodyLength": 3347
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -5068,7 +5795,7 @@
           "bodyLength": 2818
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -5103,7 +5830,7 @@
           "bodyLength": 2407
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -5138,7 +5865,7 @@
           "bodyLength": 2637
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -5173,7 +5900,7 @@
           "bodyLength": 3136
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -5208,7 +5935,7 @@
           "bodyLength": 3353
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -5243,7 +5970,7 @@
           "bodyLength": 4068
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -5299,7 +6026,7 @@
           "bodyLength": 3734
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -5396,7 +6123,7 @@
           "bodyLength": 3847
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -5440,7 +6167,7 @@
           "bodyLength": 3168
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -5488,7 +6215,7 @@
           "bodyLength": 4173
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -5548,7 +6275,7 @@
           "bodyLength": 3206
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -5589,7 +6316,7 @@
           "bodyLength": 3375
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -5639,7 +6366,7 @@
           "bodyLength": 3338
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -5656,7 +6383,12 @@
           "original": "http://ia311002.us.archive.org/0/items/Epistolas/07_vbr.mp3",
           "url": "https://archive.org/download/Epistolas/07_vbr.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/07_vbr.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Epistolas/07_vbr.mp3"
+          }
         }
       ]
     },
@@ -5712,7 +6444,7 @@
           "bodyLength": 3392
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -5794,7 +6526,7 @@
           "bodyLength": 3887
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -5843,7 +6575,7 @@
           "bodyLength": 2729
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -5900,7 +6632,7 @@
           "bodyLength": 3198
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -5960,7 +6692,7 @@
           "bodyLength": 2220
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -6004,7 +6736,7 @@
           "bodyLength": 3305
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -6012,7 +6744,12 @@
           "original": "http://ia311003.us.archive.org/0/items/Epistolas/08_vbr.mp3",
           "url": "https://archive.org/download/Epistolas/08_vbr.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/08_vbr.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Epistolas/08_vbr.mp3"
+          }
         }
       ]
     },
@@ -6046,7 +6783,7 @@
           "bodyLength": 4009
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -6054,7 +6791,12 @@
           "original": "http://ia311003.us.archive.org/0/items/Epistolas/09_vbr.mp3",
           "url": "https://archive.org/download/Epistolas/09_vbr.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/09_vbr.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Epistolas/09_vbr.mp3"
+          }
         }
       ]
     },
@@ -6129,7 +6871,7 @@
           "bodyLength": 4860
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -6250,7 +6992,12 @@
           "original": "http://ia311003.us.archive.org/0/items/Epistolas/10_vbr.mp3",
           "url": "https://archive.org/download/Epistolas/10_vbr.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/10_vbr.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Epistolas/10_vbr.mp3"
+          }
         }
       ]
     },
@@ -6290,7 +7037,7 @@
           "bodyLength": 2101
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -6350,7 +7097,7 @@
           "bodyLength": 5660
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -6403,7 +7150,7 @@
           "bodyLength": 3739
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -6463,7 +7210,7 @@
           "bodyLength": 2441
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -6498,7 +7245,7 @@
           "bodyLength": 3478
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -6533,7 +7280,7 @@
           "bodyLength": 3275
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -6585,7 +7332,7 @@
           "bodyLength": 5231
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -6687,7 +7434,7 @@
           "bodyLength": 3244
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -6787,7 +7534,7 @@
           "bodyLength": 1864
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -6795,7 +7542,12 @@
           "original": "http://ia311003.us.archive.org/0/items/Epistolas/11_vbr.mp3",
           "url": "https://archive.org/download/Epistolas/11_vbr.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/11_vbr.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Epistolas/11_vbr.mp3"
+          }
         }
       ]
     },
@@ -6829,7 +7581,7 @@
           "bodyLength": 2121
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -6837,7 +7589,12 @@
           "original": "http://ia311003.us.archive.org/0/items/Epistolas/12_vbr.mp3",
           "url": "https://archive.org/download/Epistolas/12_vbr.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Epistolas/12_vbr.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Epistolas/12_vbr.mp3"
+          }
         }
       ]
     },
@@ -6876,7 +7633,7 @@
           "bodyLength": 2372
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -6920,7 +7677,7 @@
           "bodyLength": 2236
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -6955,7 +7712,7 @@
           "bodyLength": 1891
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -6990,7 +7747,7 @@
           "bodyLength": 2376
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -7025,7 +7782,7 @@
           "bodyLength": 4571
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -7060,7 +7817,7 @@
           "bodyLength": 2235
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -7097,7 +7854,7 @@
           "bodyLength": 363
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -7105,7 +7862,12 @@
           "original": "http://www.archive.org/download/Ending_716/Ending.mp3",
           "url": "https://archive.org/download/Ending_716/Ending.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/Ending_716/Ending.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/Ending_716/Ending.mp3"
+          }
         }
       ]
     },
@@ -7141,7 +7903,7 @@
           "bodyLength": 178
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -7149,7 +7911,12 @@
           "original": "http://www.archive.org/download/RingingTune/Ringing_Tune.mp3",
           "url": "https://archive.org/download/RingingTune/Ringing_Tune.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/RingingTune/Ringing_Tune.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/RingingTune/Ringing_Tune.mp3"
+          }
         }
       ]
     },
@@ -7182,7 +7949,7 @@
           "bodyLength": 343
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -7191,7 +7958,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA8P1JOOoHRYpV0r8eH3RotqvjXHluRHoxWcV4LeT7wXa4QwTL52kFTUrVV3uyF2KUXOI-7GsB7qSanIWy-2rMN6NGa0gwURjXlzEc1I8W6flLgkf5frre6TKkt4z9l0WA2bvTL5e7CB2c/s200/Janela.jpg",
           "photoId": "5391836386215845538",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -7225,7 +7997,7 @@
           "bodyLength": 98
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -7234,7 +8006,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6ots7C0jZDHXh9QvZ6aVULFaCoZfnKp4BzY7Lu4nmDQDOnKgYNgN_cuBCeHl5p4DHvXhJnalONZSYlKVO_EcwGMwfq-xvcNyh15cZ-FsOoEkbUPN1-lGJtRuHLB4bQoq2G8rQs8jYZg4q/s400/Morrem.jpg",
           "photoId": "5389589748100988226",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -7269,7 +8046,7 @@
           "bodyLength": 2788
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -7302,7 +8079,7 @@
           "bodyLength": 1239
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -7311,7 +8088,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_EzcGQdMR2rOXdg1YD0LKQmDxug1l2hQ2EJfSr2jTBWAK39JsG-WAQdEoHl0223fqKudG2IKHtxkHzoLpMbVLix08JexJb3k_-LiB3XiSJJSlOhz_Qc3nxRsP5QiPLKKovJ94rpbTkUEd/s200/Complemento.gif",
           "photoId": "5391837928807768354",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "gif",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -7344,7 +8126,7 @@
           "bodyLength": 971
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -7353,7 +8135,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_EzcGQdMR2rOXdg1YD0LKQmDxug1l2hQ2EJfSr2jTBWAK39JsG-WAQdEoHl0223fqKudG2IKHtxkHzoLpMbVLix08JexJb3k_-LiB3XiSJJSlOhz_Qc3nxRsP5QiPLKKovJ94rpbTkUEd/s200/Complemento.gif",
           "photoId": "5391837928807768354",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "gif",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -7388,7 +8175,7 @@
           "bodyLength": 2171
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -7422,7 +8209,7 @@
           "bodyLength": 2021
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -7431,7 +8218,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_EzcGQdMR2rOXdg1YD0LKQmDxug1l2hQ2EJfSr2jTBWAK39JsG-WAQdEoHl0223fqKudG2IKHtxkHzoLpMbVLix08JexJb3k_-LiB3XiSJJSlOhz_Qc3nxRsP5QiPLKKovJ94rpbTkUEd/s200/Complemento.gif",
           "photoId": "5391837928807768354",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "gif",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -7470,7 +8262,7 @@
           "bodyLength": 1728
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -7479,7 +8271,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_EzcGQdMR2rOXdg1YD0LKQmDxug1l2hQ2EJfSr2jTBWAK39JsG-WAQdEoHl0223fqKudG2IKHtxkHzoLpMbVLix08JexJb3k_-LiB3XiSJJSlOhz_Qc3nxRsP5QiPLKKovJ94rpbTkUEd/s200/Complemento.gif",
           "photoId": "5391837928807768354",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "gif",
+            "http": 206
+          }
         }
       ],
       "originalAudio": [
@@ -7487,7 +8284,12 @@
           "original": "http://www.archive.org/download/K2-SilenceIsSexy/K2.mp3",
           "url": "https://archive.org/download/K2-SilenceIsSexy/K2.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/K2-SilenceIsSexy/K2.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/K2-SilenceIsSexy/K2.mp3"
+          }
         }
       ]
     },
@@ -7523,7 +8325,7 @@
           "bodyLength": 0
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -7531,7 +8333,12 @@
           "original": "http://www.archive.org/download/K2-SilenceIsSexy/Silence_Is_Sexy.mp3",
           "url": "https://archive.org/download/K2-SilenceIsSexy/Silence_Is_Sexy.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/K2-SilenceIsSexy/Silence_Is_Sexy.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/K2-SilenceIsSexy/Silence_Is_Sexy.mp3"
+          }
         }
       ]
     },
@@ -7567,7 +8374,7 @@
           "bodyLength": 1512
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -7609,7 +8416,7 @@
           "bodyLength": 0
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -7618,7 +8425,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJafwzKO7DTBQ-tOmUMRUNiLdYi2xRjy1ZCZWxAzGOEa5CaX5LJ38bWteRZkxDv1Z_YKZIB-rtybnCFmmAIiD5CpPETG739CQZbnv6RO0CXQd2KJoa4KwcAU69PHBRSTAwL2Fkl6hbOeFL/s400/1.jpg",
           "photoId": "5395001719240210818",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "2.jpg",
@@ -7626,7 +8438,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP-3CEVuMv_oSe3Ha7prEE-90PxAJm2Jlf9cHHO80EEXUU_gn2dBYztcLXIaF933qDIW-2jmNzX3lNrjisMM4BwjFN2djjcs9WDyIiVqu8eo18YldYn84eEZ3v3XdBzIWv4D_1NAzAOHr-/s400/2.jpg",
           "photoId": "5395001580858410754",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "3.jpg",
@@ -7634,7 +8451,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqsDSq5xCrDY54uFkwxhmyfCWA01e2p7Ytc4IdcPQQkXVk5cRb-UlgM4WakXeyBc8MAoJ4jBqnB6citCEB0ouZaQI1jYSK-AK43qVpjRJaoMDJaRlVBv9ECeoJzftQYsuDDFYfF1IeGw1t/s400/3.jpg",
           "photoId": "5395001450040341698",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "4.jpg",
@@ -7642,7 +8464,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgR-c3A8qnmTKgPuLdoABbL9JGas3yCM0jVPEJLm61n6bg7vg40wIufQ9d0mD27yku5r60Vvur0GKOE1iDADUeVYHFGhHq4Ex3HnsDG5uVIvGOo9qNkRc8M50378stvUr3-TxFL-Ipr6Uwm/s400/4.jpg",
           "photoId": "5395001232590484930",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "5.jpg",
@@ -7650,7 +8477,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnaprsOIItLrqDR6-dMwGOnVtNAbP_krSxDqiIqRONwpL5bZX_pO66cusZHhoY4wVZ9HB0pAG-h3dAqjG5GWgq9osJkSyNv5S4jsIlA7W9L9kOql-dXl1lOxkN01QtUCs3Vdx6oEQr7Jvi/s400/5.jpg",
           "photoId": "5395001100461189170",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -7720,7 +8552,7 @@
           "bodyLength": 0
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -7826,7 +8658,7 @@
           "bodyLength": 0
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -7835,7 +8667,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfeNxeGz2VwDjvVW5ZlkK2Rq4-8ftfaeLl0WpXJzw6NkbAnM87ha9aYhVtDYuXN_eZhP9_Lbq3pgASrlE0iM2wBb82BLrACSN0aWGc1sbe1tfS-fvZrT9gHlbGPdi1jE3iz-KMAF_-ZDcy/s400/ClaroEscuro.jpg",
           "photoId": "5395002836763133698",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "Cordas.jpg",
@@ -7843,7 +8680,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrdpOEkNYwRM5kwdb8hyqAGTrNZD2WcGVeqDuNPKY-bzM9IYZeakeklY6Hu3WzNNl_2gP7rYP36pvh4smhv6v1wVdtSGFW6-s4UVNMxDcjPhyphenhyphen-50cRWRf1xP2XzRm9mAme2ghv7BfHrBxb/s400/Cordas.jpg",
           "photoId": "5395002703145259442",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "Mais_Cordas.jpg",
@@ -7851,7 +8693,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvdgl2RWw2CzP6a-t7mD2uScziIVJGSsJU19DovMoSKnxsKPzhAW5DE7YfM8u96wIYxhYVRBQWYwk0QGRxEaeiDxgNAM6tjvgsNmJgJr0O7npt3mnUbQ1GYqkrZUQP89XXfIfih0CEZF2O/s400/Mais_Cordas.jpg",
           "photoId": "5395002545610417762",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "Lavandaria.jpg",
@@ -7859,7 +8706,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl4-v_mnrcMyP3XujojYbPsfWBHr8NxemADsJp1S3VdyY2mprKL_Bkzta2CSjiclnDR0jJttQY3lUezBTsfRGdt3OZNB4r6_jPJcarsGARhBf1tL4835FzXG6GJ3L24bjqfOa0xnUq2pMe/s400/Lavandaria.jpg",
           "photoId": "5395002390190036594",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "name": "Jarra.jpg",
@@ -7867,7 +8719,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJpvWD2_ASZ2BVUAFHJCx0ewIeHMj_lHrrXkkzG_ZMaVeJCiKsRIbdkJTm4x1D6xz2hYUxFHiVCcHq2YsQ4CxBSO-Cce40Va4wSq8WGQIFvKwzISPnpkUdCoNnDKbonWIbVwRqHibAhPL1/s400/Jarra.jpg",
           "photoId": "5395002262514795986",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -7900,7 +8757,7 @@
           "bodyLength": 734
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": []
@@ -7933,7 +8790,7 @@
           "bodyLength": 0
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -7942,7 +8799,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbdZRV1HaACHGeM4qNSXyle9fZOigrGXTK4kPUzbL4SnLG3jQU38RrlujJeWQyZJe3MV1ZdWibOfyONpanykNy9zZFb2W6ZmJorRGTIlLhlNPzPXIUMQy219EkPw_0SkdmDFq7KHqRycA_/s400/Escrita.jpg",
           "photoId": "5400527863172054370",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -7997,7 +8859,7 @@
           "bodyLength": 3944
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [
@@ -8005,7 +8867,12 @@
           "original": "http://www.archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
           "url": "https://archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
           "format": "mp3",
-          "status": "unverified"
+          "status": "audio-confirmed",
+          "playback": {
+            "url": "https://archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3"
+          }
         }
       ],
       "originalInteractiveMedia": [
@@ -8013,67 +8880,122 @@
           "label": "Ela",
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwVqUtSX4JKyriqNpaLRsKYoqToZ3b6tS9GFwoqgtbxI6lkqj-HNjgKjPM7dJP5AZm_Og9BS-c_NvtrfvlLY_HnZELQM92YrX7hLi6pvl9jPUO4uh3HGhj8vUD6bUCmATQo8SdZ0djCE4/",
           "context": "É claro que a culpa é minha. Ela,",
-          "kind": "image"
+          "kind": "image",
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "label": "ela",
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBNoF7VOQbrB31iCVgTKCA7zvG-YGzXGtTrKF0CG7NdUJ6EpOH16PB62ekwsAoEndjtyPaJSv1KNuoUvGsVnuEXEkxJD7KhFgJ5CrvpDKukyAMqKDYOerGjndK49HpVD1UyKNByAy5AEbV/",
           "context": "ela obviamente não podia",
-          "kind": "image"
+          "kind": "image",
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "label": "eu",
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmkAvHuA2gP924HhEAwsroveTIge0eIroCbnQ8JLtD0az1O3vyjF12sA-El62FwRJPFpU_HhKnHwDMMIk0YUWd11HFpMtJDNpTgakLmCaYo69gp2riCw54xZRzRXpAPwesTlNcMy4zTrEQ/",
           "context": "Como posso eu pretender",
-          "kind": "image"
+          "kind": "image",
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "label": "métrica",
           "url": "http://www.archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
           "context": "desculpa da métrica,",
-          "kind": "audio"
+          "kind": "audio",
+          "availability": {
+            "url": "https://archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3"
+          }
         },
         {
           "label": "métrica",
           "url": "http://www.archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
           "context": "raio da métrica,",
-          "kind": "audio"
+          "kind": "audio",
+          "availability": {
+            "url": "https://archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
+            "type": "verified-original",
+            "original": "https://archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3"
+          }
         },
         {
           "label": "janela",
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMwwdqihGSW4bzsxMdVUeSG9jryadmfVbekd3-l-E8EbBxrePx8jEStUEozX48nck691IQrMKStcxYljCCYms2cKzF-jwbWVgCWZWlEvOGyOlL35XRLF88l_jRcwRDSrYjOhuYhwPPbkf-/s128/Janela.jpg",
           "context": "A janela está aberta",
-          "kind": "image"
+          "kind": "image",
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "label": "este",
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvvwcrNQAIQiADQH0AjLec8Us0pBrE7Kef_cJ7BwLS2GfuNxdOkblhsR3QW1k0EqEVoeisYJk8MxrdRZBeQtLq4y8_B8gLTlRVeCpm9ncU6N8tqXFjPfghtJ-r7e4IuT9DfuXGEjWCcPrg/s128/Cartaz.jpg",
           "context": "cartaz de que lhes vamos falar é este.",
-          "kind": "image"
+          "kind": "image",
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "label": "bustos",
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioUH6zjrUXcjiMe4hF376qJZF540TwD4iRupBMqkrmz09hqb9C0I6ygToHN5H3QHGH8TyMLCphqOWL2utgEOBl_kkd8cDYj3dIaEMkpZUo7ALKgJJeMIclGgHAzO-7eg-e436jvlret6nr/s128/Bustos.jpg",
           "context": "apreciar semelhantes bustos.",
-          "kind": "image"
+          "kind": "image",
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "label": "um simples martini",
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1rLT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
           "context": "Por meio de um simples martini,",
-          "kind": "image"
+          "kind": "image",
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "label": "o homem",
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqp8R05fX5iazlLNqsgndVBB43A9WUGodhJQK1lPD8rnXwUmhqMbxYs2UJhV4-18YCT-TlON3QNDZtc_eIZHZxxamaPjig6NvOqG_WD_p3iCAkzIYVzaZQYcZa4hANYJzHKIxZvjjuSo07/s128/Homem.jpg",
           "context": "facto de ser o homem a segurar",
-          "kind": "image"
+          "kind": "image",
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         },
         {
           "label": "um qualquer martini",
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1rLT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
           "context": "mas antes um qualquer martini que",
-          "kind": "image"
+          "kind": "image",
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ]
     },
@@ -8104,7 +9026,7 @@
           "bodyLength": 0
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8113,7 +9035,12 @@
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4aUGnXBOEeyTeDy7t3MlBRqJBse9xz2qxNfKAKsEUCstb71hPCtueSkwwQsFEvqvRfWT8njbBQh_ecOMC0z2aRWosHIeFREXhG0Fwbzd0a5jqLjvA5K0qAYAiqvbQ5mOkbqrT06ir3mEw/s400/Doentes.jpg",
           "photoId": "5396682324049934802",
           "match": "external-unverified",
-          "originalName": null
+          "originalName": null,
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ],
       "originalAudio": []
@@ -8154,7 +9081,7 @@
           "bodyLength": 284
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [],
       "originalAudio": [],
@@ -8163,7 +9090,12 @@
           "label": "tão belo arranjo",
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy3HUGNfXKNHf-F5p2P4D4s9qGGgeZwIexF-i2httGa-zvYaDaYamfUVqogRwngpI8Ubpcf2JLLBbFi1h8scIZkhiTKV09obrGGtoj_yujh-zQwvSvJnO7dd59qwF3r7OAolUqt-smobZf/",
           "context": "destruir tão belo arranjo.",
-          "kind": "image"
+          "kind": "image",
+          "availability": {
+            "status": "image-confirmed",
+            "format": "jpeg",
+            "http": 206
+          }
         }
       ]
     },
@@ -8199,7 +9131,7 @@
           "bodyLength": 942
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8217,7 +9149,12 @@
           "label": "Guia Expresso o Melhor de Portugal",
           "url": "http://lh6.ggpht.com/_cfzyofDmpqY/SvfXc9K3KCI/AAAAAAAABm8/QR6eWaNhXrw/s720/2003-04-17%2011.33.5317.JPG",
           "context": "Guia Expresso o Melhor de Portugal.",
-          "kind": "image"
+          "kind": "image",
+          "availability": {
+            "status": "http-error",
+            "format": "",
+            "http": 404
+          }
         }
       ]
     },
@@ -8253,7 +9190,7 @@
           "bodyLength": 551
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8299,7 +9236,7 @@
           "bodyLength": 1135
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8345,7 +9282,7 @@
           "bodyLength": 696
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8391,7 +9328,7 @@
           "bodyLength": 521
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8437,7 +9374,7 @@
           "bodyLength": 527
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8483,7 +9420,7 @@
           "bodyLength": 59
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8529,7 +9466,7 @@
           "bodyLength": 334
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8575,7 +9512,7 @@
           "bodyLength": 543
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8621,7 +9558,7 @@
           "bodyLength": 1017
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8667,7 +9604,7 @@
           "bodyLength": 150
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8713,7 +9650,7 @@
           "bodyLength": 235
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8759,7 +9696,7 @@
           "bodyLength": 286
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8805,7 +9742,7 @@
           "bodyLength": 1466
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8862,7 +9799,7 @@
           "bodyLength": 2330
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8935,7 +9872,7 @@
           "bodyLength": 1901
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -8997,7 +9934,7 @@
           "bodyLength": 388
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -9066,7 +10003,7 @@
           "bodyLength": 2611
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -9152,7 +10089,7 @@
           "bodyLength": 0
         },
         "mediaAssociation": "source-reconciled",
-        "mediaAvailability": "external-unverified"
+        "mediaAvailability": "source-http-tested"
       },
       "recoveredImages": [
         {
@@ -9206,8 +10143,18 @@
     "newAssets": 39,
     "originalPublicReferencesWithoutLocalMatch": 92,
     "unassociatedDistinctOriginalImages": 8,
-    "externalAudioReferencesVerified": 0,
+    "externalAudioReferencesVerified": 72,
     "externalAudioCanonicalCount": 78,
-    "method": "Exact Blogger photo ID creation timestamp (upper 32 bits) and original filename, or filename with only one distinct byte sequence. No unassociated file published."
+    "method": "Exact Blogger photo ID creation timestamp (upper 32 bits) and original filename, or filename with only one distinct byte sequence. No unassociated file published.",
+    "imageConfirmed": 93,
+    "image404": 5,
+    "audioOriginalMP3": 61,
+    "audioWMAWithVerifiedMP3": 9,
+    "playlistConfirmed": 2,
+    "legacyRapidShare": 6,
+    "externalImagesConfirmed": 93,
+    "externalImages404": 5,
+    "externalImageUrlsTested": 98,
+    "availabilityRun": "https://github.com/mjaoj/diasadois/actions/runs/49103225789"
   }
 }
