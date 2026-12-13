@@ -109,3 +109,43 @@ body.focus .photo-flow-prose{padding-left:1.7rem}
  .photo-flow-field .photo-flow-controls button{min-height:24px}
 }
 body.focus #generic .field.photo-flow-field,body.focus #matins .field.photo-flow-field{display:none}
+
+/* Study 11b — optical dissolution, with zero opacity before every physical edge.
+   The mask belongs to the photograph, not the rectangular stage. */
+#generic .field.photo-flow-field .photo-flow-stage,
+#matins .field.photo-flow-field .photo-flow-stage{
+ overflow:visible;
+ -webkit-mask-image:none;
+ mask-image:none;
+}
+.photo-flow-field .photo-flow-frame{
+ --mist-x:50%;--mist-y:50%;--mist-rx:49%;--mist-ry:49%;
+ --mist-core:34%;
+}
+.photo-flow-field .photo-flow-frame[data-effect=wide]{--mist-x:49%;--mist-rx:48%;--mist-core:38%}
+.photo-flow-field .photo-flow-frame[data-effect=portrait]{--mist-x:50%;--mist-rx:49%;--mist-core:30%}
+.photo-flow-field .photo-flow-frame[data-effect=edge]{--mist-x:51%;--mist-rx:48%;--mist-core:35%}
+.photo-flow-field .photo-flow-frame[data-effect=soft]{--mist-core:32%}
+.photo-flow-field .photo-flow-frame img,
+.photo-flow-field .photo-flow-frame[data-effect=portrait] img{
+ object-fit:cover;
+ object-position:var(--x) var(--y);
+ transform:none;
+ --optical-mask:radial-gradient(ellipse var(--mist-rx) var(--mist-ry) at var(--mist-x) var(--mist-y),
+  #000 0%,#000 var(--mist-core),
+  rgba(0,0,0,.98) 43%,rgba(0,0,0,.92) 50%,
+  rgba(0,0,0,.81) 57%,rgba(0,0,0,.65) 64%,
+  rgba(0,0,0,.46) 71%,rgba(0,0,0,.27) 78%,
+  rgba(0,0,0,.12) 85%,rgba(0,0,0,.035) 92%,
+  rgba(0,0,0,0) 98%,transparent 100%);
+ -webkit-mask-image:var(--optical-mask);
+ mask-image:var(--optical-mask);
+ -webkit-mask-repeat:no-repeat;
+ mask-repeat:no-repeat;
+ mask-mode:alpha;
+}
+@media(max-width:800px){
+ .photo-flow-field .photo-flow-frame[data-effect]{
+  --mist-x:50%;--mist-y:50%;--mist-rx:49%;--mist-ry:49%;--mist-core:36%;
+ }
+}
