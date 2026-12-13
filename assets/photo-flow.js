@@ -68,7 +68,7 @@ window.DADPhotoFlow=(()=>{
   const previous=states.get(root);
   if(previous){previous.stage.remove();previous.controls.remove();states.delete(root)}
   field.classList.remove('photo-flow-field');root.classList.remove('photo-flow-prose');
-  const items=getItems(post);if(items.length<2)return false;
+  const items=getItems(post);if(!items.length)return false;
   // All records must match actual markers; never invent a position for an unmatched image.
   const original=root.innerHTML;
   if(!mark(root,items,matins)){root.innerHTML=original;return false}
@@ -79,7 +79,7 @@ window.DADPhotoFlow=(()=>{
   const prev=document.createElement('button'),next=document.createElement('button'),counter=document.createElement('span');
   for(const b of [prev,next])b.type='button';
   prev.textContent='←';next.textContent='→';prev.setAttribute('aria-label','Fotografia anterior');next.setAttribute('aria-label','Fotografia seguinte');
-  counter.className='photo-flow-count';controls.append(prev,counter,next);
+  counter.className='photo-flow-count';controls.append(prev,counter,next);if(items.length===1){prev.hidden=true;next.hidden=true;controls.classList.add('photo-flow-single');}
   const variants=['soft','wide','portrait','edge','wide','soft'];
   const frames=items.map((r,i)=>{
    const b=document.createElement('button');b.type='button';b.className='photo-flow-frame';b.dataset.effect=variants[i%variants.length];b.tabIndex=-1;b.setAttribute('aria-hidden','true');b.setAttribute('aria-label','Ver fotografia '+number(i)+' integralmente');
@@ -93,7 +93,7 @@ window.DADPhotoFlow=(()=>{
   function update(i){i=Math.max(0,Math.min(items.length-1,i));if(state.index===i)return;state.index=i;load(i);load(i+1);load(i-1);
    frames.forEach(({b},j)=>{const active=j===i;b.classList.toggle('is-current',active);b.tabIndex=active?0:-1;b.setAttribute('aria-hidden',String(!active))});
    state.buttons?.forEach((b,j)=>{b.classList.toggle('is-current',j===i);if(j===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
-   counter.textContent=number(i)+' / '+String(items.length).padStart(2,'0');prev.disabled=i===0;next.disabled=i===items.length-1;
+   counter.textContent=items.length===1?'01':number(i)+' / '+String(items.length).padStart(2,'0');prev.disabled=i===0;next.disabled=i===items.length-1;
   }
   function go(i){i=Math.max(0,Math.min(items.length-1,i));const b=state.buttons.get(i);if(!b)return;const line=readingLine(state);window.scrollTo({top:Math.max(0,window.scrollY+b.getBoundingClientRect().top-line+3),behavior:'instant'});update(i)}
   state.update=update;state.buttons=buildPassages(root,items,open,update);
