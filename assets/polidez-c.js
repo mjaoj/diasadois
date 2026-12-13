@@ -1,12 +1,12 @@
-/* Opt-in prototype: A Polidez Britânica / Proposal C. No changes outside preview. */
+/* A Polidez Britânica / approved Proposal C. Previous static composition available with ?estudo=polidez-anterior. */
 (()=>{
- if(new URLSearchParams(location.search).get('estudo')!=='polidez-c')return;
+ if(new URLSearchParams(location.search).get('estudo')==='polidez-anterior')return;
  const page=document.getElementById('polidez'),article=page?.querySelector('article'),field=page?.querySelector('.field'),original=field?.querySelector('svg.art');
  if(!page||!article||!field||!original)return;
  const segments=article.innerHTML.split(/<br\s*\/?\s*>\s*<br\s*\/?\s*>/i);
  if(segments.length!==5)return;
  const ps=segments.map((html,i)=>{const p=document.createElement('p');p.dataset.movement=String(i);p.innerHTML=html.replace(/<\/?br\s*\/?\s*>\s*$/i,'');return p});
- // The original text is retained verbatim; only paragraph boundaries are semantic in this preview.
+ // The original text is retained verbatim; only paragraph boundaries are made semantic.
  article.replaceChildren(...ps);
  page.classList.add('polidez-study-c');
  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
