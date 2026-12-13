@@ -1,0 +1,19 @@
+/* Isolated prototype: Partitura e pulsação. */
+#academias.gym-study-ca .field>.art{display:none}
+#academias.gym-study-ca .field{display:flex;flex-direction:column;overflow:visible;padding-top:clamp(36px,8vh,96px);padding-bottom:18px}
+#academias.gym-study-ca .field .title{position:relative;z-index:2;flex:none;font-size:clamp(40px,5.7vw,98px);line-height:.96;margin-bottom:24px}
+#academias.gym-study-ca .field .meta{position:relative;z-index:2;flex:none}
+#academias.gym-study-ca .gym-score{position:relative;display:block;flex:1 1 0;min-height:0;width:calc(100% + 1.2 * var(--gutter));margin:clamp(12px,3vh,30px) calc(-.6 * var(--gutter)) 0;overflow:hidden;isolation:isolate;pointer-events:none}
+#academias.gym-study-ca .gym-unit{transform-origin:0 0;transform-box:view-box;transition:transform 780ms cubic-bezier(.25,.65,.3,1),opacity 650ms ease;mix-blend-mode:multiply}
+#academias.gym-study-ca .original-prose p{margin:0 0 1.28em}
+#academias.gym-study-ca .original-prose p:last-child{margin-bottom:0}
+body.focus #academias.gym-study-ca .field{display:none}
+@media(max-width:800px){
+ #academias.gym-study-ca .field{position:sticky;top:var(--head);height:clamp(195px,40svh,340px);min-height:0;max-height:45svh;padding:12px var(--gutter) 10px;background:linear-gradient(var(--paper) 0%,var(--paper) 93%,transparent);z-index:5}
+ #academias.gym-study-ca .field .title{font-size:clamp(27px,7.5vw,46px);line-height:1.02;margin-bottom:8px}
+ #academias.gym-study-ca .field .meta{font-size:10px;line-height:1.25}
+ #academias.gym-study-ca .field .meta .author{font-size:12px;margin-bottom:3px}
+ #academias.gym-study-ca .gym-score{margin:5px 0 0;width:100%}
+ #academias.gym-study-ca .reading{padding-top:26px}
+}
+@media(prefers-reduced-motion:reduce){#academias.gym-study-ca .gym-unit{transition:none!important}}
