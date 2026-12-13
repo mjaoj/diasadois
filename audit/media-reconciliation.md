@@ -1,0 +1,12 @@
+# Reconciliação das mídias — 13/12/2026
+
+A exportação contém 151 arquivos de imagem, 141 conteúdos distintos. A associação foi reconstituída a partir dos IDs das fotos no HTML publicado e do timestamp de criação e nome nos metadados do álbum; na falta de correspondência temporal, só foi aceita uma sequência de bytes única para o nome. Não se associa um arquivo apenas por nome quando existem versões diferentes.
+
+- 134 ocorrências com correspondência temporal e nominal.
+- 13 ocorrências com nome e conteúdo único.
+- 133 imagens distintas associadas a publicações públicas (incluindo 94 já existentes e 39 novos ativos sem recompressão).
+- 8 conteúdos distintos ainda não associados à publicação pública: permanecem no ZIP privado, sem exposição automática.
+- 92 ocorrências de imagens externas sem associação local; suas fontes originais foram preservadas, com tentativa de exibição direta e aviso em caso de falha.
+- 69 publicações com referências sonoras; 78 URLs distintas após normalização de antigos servidores archive.org. URLs e formatos originais preservados. A disponibilidade externa ainda não foi verificada; não há promessa de reprodução de WMA ou playlists.
+
+Os sete layouts individualizados foram preservados. A publicação de materiais privados ou sem associação inequívoca foi evitada. Os recursos sonoros de terceiros são referenciados em suas fontes originais, não republicados como novos arquivos locais.
