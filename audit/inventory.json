@@ -3850,16 +3850,22 @@
         },
         {
           "name": "12.jpg",
-          "asset": null,
+          "asset": "photo-134",
           "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh10TJuKRCkV8AKTxsvtSD8-3rUlbQIR8dp9LNVFy97X8OhW7u9-EFPYWazNulnYSqaVhnpOtvLXBRtJ3aLbfaKq9d4FpHI5ICrAx5FPAC1S0ZyvnIwy0LIa_65GZTwILMvQjybQuUmkGAu/s200/12.jpg",
           "photoId": "5366140575084497522",
-          "match": "external-unverified",
-          "originalName": null,
+          "match": "visual-confirmed-original-versus-public-rendition",
+          "originalName": "12(1).jpg",
           "availability": {
             "status": "image-confirmed",
             "format": "jpeg",
             "http": 206
-          }
+          },
+          "originalDimensions": [
+            400,
+            300
+          ],
+          "originalSha256": "c52471fe70be32d75e3189bcda1dd967de09d3f4ac39f8a30f435500562ce65e",
+          "renditionSha256": "4ca8f51458db017d0d4917921fe3548b7f4778d13578b98dea99cc419ec4b16c"
         },
         {
           "name": "14.jpg",
@@ -10139,10 +10145,10 @@
     "distinctOriginalImages": 141,
     "publicImageReferencesMatchedByTimestamp": 134,
     "publicImageReferencesMatchedByUniqueContent": 13,
-    "distinctPublicImagesAssociated": 133,
-    "newAssets": 39,
-    "originalPublicReferencesWithoutLocalMatch": 92,
-    "unassociatedDistinctOriginalImages": 8,
+    "distinctPublicImagesAssociated": 134,
+    "newAssets": 40,
+    "originalPublicReferencesWithoutLocalMatch": 91,
+    "unassociatedDistinctOriginalImages": 7,
     "externalAudioReferencesVerified": 72,
     "externalAudioCanonicalCount": 78,
     "method": "Exact Blogger photo ID creation timestamp (upper 32 bits) and original filename, or filename with only one distinct byte sequence. No unassociated file published.",
@@ -10155,6 +10161,7 @@
     "externalImagesConfirmed": 93,
     "externalImages404": 5,
     "externalImageUrlsTested": 98,
-    "availabilityRun": "https://github.com/mjaoj/diasadois/actions/runs/49103225789"
+    "availabilityRun": "https://github.com/mjaoj/diasadois/actions/runs/49103225789",
+    "publicImageReferencesMatchedByVisualComparison": 1
   }
 }

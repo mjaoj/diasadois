@@ -33,8 +33,13 @@ def fmt(b):
     if b.startswith(b'OggS'):return 'ogg'
     if b.startswith(b'\x30\x26\xb2\x75\x8e\x66\xcf\x11'):return 'wma'
     return ''
+prior=json.loads((root/'data/media-local.js').read_text().removeprefix('window.DAD_LOCAL=').strip().removesuffix(';'))
 def store(u,kind,limit):
     try:
+        old=prior.get(kind,{}).get(canonical(u))
+        if old and (root/old['path']).exists():
+            b=(root/old['path']).read_bytes()
+            if hashlib.sha256(b).hexdigest()==old['sha256'] and len(b)==old['size']:return old
         b=get(u,limit); ext=fmt(b)
         if ext not in (('jpg','png','gif','webp') if kind=='images' else ('mp3','ogg','wma')):raise ValueError('file signature inconsistent')
         sha=hashlib.sha256(b).hexdigest()
@@ -78,7 +83,7 @@ def author_ok(creator):
     c=normalize(creator)
     return any(re.search(r'(?<![a-z])'+re.escape(n)+r'(?![a-z])',c) for n in author_names)
 def own_item(item):
-    return item in ('Epistolas','RegistosDeVoz','MetricModulation','UmaOpinioFonolgicaSobreONovoAcordo') or item.startswith('TheProsodyOfEpExpressiveSpeech')
+    return item in ('Epistolas','RegistosDeVoz','MetricModulation','UmaOpinioFonolgicaSobreONovoAcordo','NinguemMerece') or item.startswith('TheProsodyOfEpExpressiveSpeech')
 allitems=sorted({audio_item(k) for k in data['playback'] if audio_item(k)})
 with cf.ThreadPoolExecutor(max_workers=8) as pool:meta=dict(zip(allitems,pool.map(metadata,allitems)))
 audios={}
@@ -91,7 +96,8 @@ for u,v in data['playback'].items():
     provenance[u]={'item':item,'creator':creator,'license':licenseurl,'title':title,'status':'external-only'}
     # Creator must match a project author AND the item must be one of the
     # original speech/voice/epistle works, not an album, cover or music excerpt.
-    if not own_item(item) or not author_ok(creator):continue
+    pd=item in ('RegistosDeVoz','NinguemMerece') and str(licenseurl).rstrip('/') in ('http://creativecommons.org/licenses/publicdomain','https://creativecommons.org/licenses/publicdomain','https://creativecommons.org/publicdomain/zero/1.0','https://creativecommons.org/publicdomain/mark/1.0')
+    if not own_item(item) or not (author_ok(creator) or pd):continue
     for source in (u,v['url']):
         if not source.lower().endswith(('.mp3','.ogg','.wma')):continue
         todo[canonical(source)]={'creator':creator,'license':licenseurl,'item':item}
@@ -102,7 +108,7 @@ def recover_audio(u):
     return u,r
 with cf.ThreadPoolExecutor(max_workers=6) as pool:
     audios.update(dict(pool.map(recover_audio,todo)))
-local={'images':{k:v for k,v in images.items() if v['status']=='local'},'audio':{k:v for k,v in audios.items() if v['status']=='local'}}
+local={'images':{**prior.get('images',{}),**{k:v for k,v in images.items() if v['status']=='local'}},'audio':{k:v for k,v in audios.items() if v['status']=='local'}}
 report={'date':datetime.datetime.now(datetime.timezone.utc).isoformat(),'images':images,'audio':audios,'audioProvenance':provenance,'policy':'Only published embedded Blogger images other than possible third-party art/maps; interactive/uncertain material remains linked. Local audio only original speech/epistle works whose Archive.org metadata explicitly identifies a project author. No rascunhos, private or unmatched Takeout materials.'}
 (root/'data/media-local.js').write_text('window.DAD_LOCAL='+json.dumps(local,ensure_ascii=False,separators=(',',':'))+';\n')
 (root/'audit/media-local-archive.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')

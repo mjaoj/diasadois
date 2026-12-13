@@ -15,12 +15,14 @@ jobs:
       - uses: actions/checkout@v4
       - name: Recover verified files and document provenance
         run: python3 audit/recover-media.py
+      - name: Verify corpus and local file SHA-256
+        run: node audit/check.mjs
       - name: Store recovered files in a review branch
         run: |
           git config user.name "dias-a-dois-media"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c media-recovery-20261213
+          git switch -c media-recovery-final-20261213
           git add media/local data/media-local.js audit/media-local-archive.json
           git diff --cached --quiet && exit 0
           git commit -m "Preservar cópias verificadas das mídias públicas recuperadas"
-          git push origin HEAD:refs/heads/media-recovery-20261213
+          git push origin HEAD:refs/heads/media-recovery-final-20261213
