@@ -104,7 +104,7 @@ window.DADPhotoFlow=(()=>{
  function sync(){
   scheduled=false;const active=[...document.querySelectorAll('.photo-flow-prose')].find(x=>!x.closest('.page')?.hidden);
   const s=active&&states.get(active);if(!s||document.body.classList.contains('focus')||document.getElementById('viewer')?.open)return;
-  const line=readingLine(s);let i=0;for(const [j,b] of s.buttons){if(b.getBoundingClientRect().top<=line)i=j;else break}s.update(i);
+  if(window.scrollY<=3){s.update(0);return}const line=readingLine(s);let i=0;for(const [j,b] of s.buttons){const rect=b.getBoundingClientRect();if(rect.height>0&&rect.top<=line)i=j;else break}s.update(i);
  }
  function queue(){if(!scheduled){scheduled=true;requestAnimationFrame(sync)}}
  window.addEventListener('scroll',queue,{passive:true});window.addEventListener('resize',queue);window.addEventListener('popstate',queue);
