@@ -30,3 +30,15 @@ body.focus #letter.letter-study-voice .field{display:none}
  #letter.letter-study-voice .field .title span{transform:none!important;letter-spacing:inherit!important;will-change:auto}
  #letter.letter-study-voice .letter-rule{transform:none}
 }
+
+/* Audit refinements: documentary dates, safe width, narrow/short viewport fallback. */
+#letter.letter-study-voice .letter-written{display:block;font-size:.9em;margin-top:.35em;letter-spacing:0}
+#letter.letter-study-voice .field .title{font-size:clamp(30px,5vw,86px)}
+#letter.letter-study-voice .field .title span{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+@media(max-width:800px){
+ #letter.letter-study-voice .field .title{font-size:clamp(24px,6.6vw,43px)}
+ #letter.letter-study-voice .field .title span{transform:none!important;letter-spacing:inherit!important;will-change:auto}
+ #letter.letter-study-voice .field{max-height:none}
+}
+@media(max-height:500px){#letter.letter-study-voice .field{position:relative;height:auto;max-height:none;min-height:0}#letter.letter-study-voice .letter-notation{display:none}}
+@media(prefers-reduced-motion:reduce){#letter.letter-study-voice[data-voice-phase="4"] .letter-mark{font-size:clamp(32px,6vw,86px)}}
