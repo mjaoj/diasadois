@@ -15,3 +15,5 @@ Conciliação com o ZIP: ver audit/source-reconciliation.md.
 Reconciliação de mídias: audit/media-reconciliation.md; verificação externa: audit/media-availability.md.
 
 Fontes externas verificadas: 93 imagens e 72 referências sonoras; 77 rendições de imagens recuperadas como arquivos locais. Os direitos de materiais de terceiros permanecem em avaliação. Ver audit/media-local-archive.json.
+
+Preservação local: 77 rendições recuperadas do Blogger e 3 áudios com proveniência documentada. 72 referências sonoras confirmadas, das quais 69 dependem da fonte original. Sete imagens distintas do Takeout permanecem em reserva privada e cinco endereços externos de imagem retornaram 404. Ver audit/media-availability.md.

@@ -10162,6 +10162,11 @@
     "externalImages404": 5,
     "externalImageUrlsTested": 98,
     "availabilityRun": "https://github.com/mjaoj/diasadois/actions/runs/49103225789",
-    "publicImageReferencesMatchedByVisualComparison": 1
+    "publicImageReferencesMatchedByVisualComparison": 1,
+    "localExternalImageRenditions": 77,
+    "externalOnlyVerifiedImages": 16,
+    "localAudioFiles": 3,
+    "verifiedRemoteOnlyAudioReferences": 69,
+    "localArchiveRun": "https://github.com/mjaoj/diasadois/actions/runs/49103873611"
   }
 }

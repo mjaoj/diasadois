@@ -9,3 +9,7 @@ Execução: https://github.com/mjaoj/diasadois/actions/runs/49103225789
 - As cinco imagens com HTTP 404 continuam indicadas no inventário, sem substituições inventadas.
 
 Detalhes de cada URL em media-availability.json.
+
+## Preservação local complementar
+
+40 novos arquivos originais do Takeout foram incorporados sem recompressão (134 de 141 conteúdos distintos). Sete conteúdos do ZIP sem associação pública segura permanecem no acervo privado. Além disso, 77 rendições verificadas do Blogger foram arquivadas localmente; 16 imagens verificadas permanecem em suas fontes por prudência de proveniência/direitos, e cinco links retornaram 404. Foram arquivados três áudios (Ninguém Merece, Registos de Voz, e The Prosody of EP Expressive Speech in SPPs to Direct Complaints – Pt2), com autoria ou declaração de domínio público verificadas na fonte. Outras 69 referências sonoras confirmadas reproduzem pelas fontes externas; seis referências RapidShare não recuperadas. Teste automatizado do corpus e SHA-256 das cópias locais concluído com sucesso: https://github.com/mjaoj/diasadois/actions/runs/49103873611. Nenhuma mídia privada foi publicada. Workflow temporário com permissão de escrita retirado após a recuperação.
