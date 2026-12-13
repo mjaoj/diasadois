@@ -113,3 +113,5 @@ Miguel aprovou expressamente o grafismo contextual da revisão privada 03 (matin
 | O Pavão Está Solto | `p-8022878925331180324` | 1 | 1 | A estudar |
 | Nós | `p-8493091643744715237` | 1 | 5 | A estudar |
 | Arnold Antunes, Live in the Studio: 5* | `p-8812773331083856423` | 1 | 1 | A estudar |
+
+- Revisão de integração posterior: a checagem estrutural identificou uma regra CSS de movimento reduzido sem fechamento na primeira portabilidade. Corrigida no commit a68cf5091217a4b229e6dbdf7ed943bf17d4d857 e referência atualizada no f24ad07810424e8a32c5abec475f5f0d18b4b28c (CSS v2, JS v2). A estrutura de chaves passou na nova checagem. O primeiro acesso público ainda servia a revisão anterior; a execução de Pages 49174243701 estava pendente. Não declarar a publicação confirmada sem verificar a versão final no site.
