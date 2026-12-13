@@ -1,0 +1,64 @@
+/* Dois no Rio — Contrapontos em trânsito II, approved private composition.
+   Scoped to the canonical post; prior studies remain independently accessible. */
+#generic.rio-composition{--rio-blue:#345c77;--rio-rust:#97502e;--rio-energy:0}
+body[data-page="p-4886652728371841982"]:not(.focus) #generic.rio-composition{grid-template-columns:minmax(0,46%) minmax(0,54%)}
+#generic.rio-composition .field.photo-flow-field{--dois:#292a30;--rio:#345c77;--track:-.07em;--track2:-.06em;--offset:15%;--tilt:0deg;--weight:700;--rsize:.83em;--sound-align:center;padding:clamp(24px,5vh,55px) 2vw 15px var(--gutter)}
+#generic.rio-composition .field.photo-flow-field .title{font:400 clamp(55px,7.4vw,110px)/.87 Georgia,serif;letter-spacing:-.07em;min-height:1.72em;margin:0;flex:none}
+#generic.rio-composition .title .rio-dois,#generic.rio-composition .title .rio-name{display:block;width:max-content;max-width:100%;transition:color .55s,letter-spacing .65s,transform .65s,margin .65s,font-weight .65s}
+#generic.rio-composition .title .rio-dois{font-weight:var(--weight);color:var(--dois);letter-spacing:calc(var(--track) + var(--rio-energy)*.035em);transform:translateX(var(--dx,0%))}
+#generic.rio-composition .title .rio-name{font-style:italic;color:var(--rio);font-size:var(--rsize);margin-left:var(--offset);letter-spacing:var(--track2);transform:rotate(var(--tilt));transform-origin:left center;max-width:calc(100% - var(--offset));white-space:nowrap}
+#generic.rio-composition .field.photo-flow-field .meta{margin:20px 0 7px}
+#generic.rio-composition .field.photo-flow-field .photo-flow-stage{margin:8px 0 0;container-type:size;isolation:isolate;min-height:0}
+#generic.rio-composition .photo-flow-frame[data-rio-index]{inset:auto;left:var(--px);top:var(--py);width:min(calc(100cqw * var(--scale)),calc(100cqh * var(--ratio) * .96));height:auto;aspect-ratio:var(--ratio);transform:translate(-50%,-50%);overflow:visible;transition:opacity .6s ease,width .5s,left .5s,top .5s}
+#generic.rio-composition .photo-flow-frame[data-rio-index] img{object-fit:contain;width:100%;height:100%;transform:none;mask-image:var(--organic-mask);-webkit-mask-image:var(--organic-mask);mask-size:100% 100%;mask-repeat:no-repeat;mask-mode:alpha}
+#generic.rio-composition .photo-flow-frame:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+#generic.rio-composition .rio-sound{border:0;background:none;min-height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--rio);padding:0 0 4px;align-self:var(--sound-align);width:min(76%,320px);text-align:center;flex:none;cursor:pointer}
+#generic.rio-composition .rio-sound[hidden]{display:none!important}
+#generic.rio-composition .rio-sound svg{width:100%;height:clamp(60px,10vh,96px);overflow:visible;flex:none}
+#generic.rio-composition .rio-sound .line-a{fill:var(--dois);transform-origin:center;transform-box:fill-box;transform:translateY(calc(-1px - var(--rio-energy)*12px)) rotate(calc(var(--rio-energy)*-5deg))}
+#generic.rio-composition .rio-sound .line-b{fill:var(--rio);transform-origin:center;transform-box:fill-box;transform:translateY(calc(1px + var(--rio-energy)*12px)) rotate(calc(var(--rio-energy)*5deg))}
+#generic.rio-composition .rio-sound-label{font:italic 17px/1.2 Georgia,serif;display:flex;gap:9px;align-items:baseline}
+#generic.rio-composition .rio-action{font:12px Arial,sans-serif;color:var(--ink)}
+#generic.rio-composition .rio-sound[aria-pressed=true] .rio-sound-label{text-decoration:underline;text-underline-offset:4px}
+#generic.rio-composition .rio-sound:focus-visible,#generic.rio-composition .rio-inline:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+#generic.rio-composition .rio-inline{border:0;background:none;color:var(--rio-blue);font:17px Arial,sans-serif;min-width:44px;min-height:44px;vertical-align:middle;cursor:pointer}
+#generic.rio-composition .photo-flow-rail{gap:12px}
+#generic.rio-composition .photo-flow-number{min-width:36px;min-height:44px;font-variant-numeric:tabular-nums}
+#generic.rio-composition .photo-flow-controls{justify-content:center;gap:14px}
+#generic.rio-composition .photo-flow-controls button{min-height:44px;min-width:44px}
+#generic.rio-composition .rio-language{display:none;flex:1;min-height:0;flex-direction:column;justify-content:center;gap:.1em;overflow:hidden;padding:8px 0 10px;font:italic clamp(32px,5vw,76px)/1.03 Georgia,serif}
+#generic.rio-composition .rio-language span{overflow-wrap:anywhere;max-width:100%}
+#generic.rio-composition .rio-language .word-a{color:var(--dois);letter-spacing:-.05em;align-self:flex-start}
+#generic.rio-composition .rio-language .word-b{color:var(--rio);letter-spacing:.035em;align-self:flex-end;text-align:right}
+#generic.rio-composition .field[data-chapter=language] .photo-flow-stage,#generic.rio-composition .field[data-chapter=language] .photo-flow-controls{display:none}
+#generic.rio-composition .field[data-chapter=language] .rio-language{display:flex}
+#generic.rio-composition .field[data-chapter=language] .rio-sound{width:55%}
+@media(max-width:800px){
+ #generic.rio-composition .field.photo-flow-field{position:sticky;top:var(--head);height:clamp(280px,37svh,332px);max-height:none;padding:10px var(--gutter) 12px;z-index:5;background:var(--paper);box-shadow:0 8px 0 var(--paper);display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);grid-template-rows:47px auto minmax(0,1fr) 44px;column-gap:10px}
+ #generic.rio-composition .field.photo-flow-field .title{font-size:clamp(32px,9vw,43px);grid-column:1/-1;line-height:1.1;min-height:0;display:flex;align-items:center;gap:clamp(7px,3vw,19px)}
+ #generic.rio-composition .title .rio-dois{transform:none}
+ #generic.rio-composition .title .rio-name{margin-left:0;transform:translateX(var(--mx,0px));max-width:none}
+ #generic.rio-composition .field.photo-flow-field .meta{grid-column:1/-1;margin:0 0 8px;font-size:10px;line-height:1.3;display:flex;flex-wrap:wrap;gap:1px 6px}
+ #generic.rio-composition .field.photo-flow-field .meta .author{display:inline;font-size:11px;margin:0}
+ #generic.rio-composition .field.photo-flow-field .photo-flow-stage{grid-column:1;grid-row:3;margin:8px 0 3px;min-width:0;min-height:0}
+ #generic.rio-composition .photo-flow-frame[data-rio-index]{left:50%;top:50%;width:min(100cqw,calc(100cqh * var(--ratio)))}
+ #generic.rio-composition .rio-sound{grid-column:2;grid-row:3;align-self:center;width:100%;padding:0;min-width:0}
+ #generic.rio-composition .rio-sound svg{height:49px}
+ #generic.rio-composition .rio-sound-label{font-size:13px;text-align:center;display:block}
+ #generic.rio-composition .rio-action{margin-left:4px}
+ #generic.rio-composition .field:has(.rio-sound[hidden]) .photo-flow-stage{grid-column:1/-1}
+ #generic.rio-composition .photo-flow-controls{grid-column:1/-1;grid-row:4;gap:10px;margin-top:4px;background:var(--paper)}
+ #generic.rio-composition .reading{padding-top:31px}
+ #generic.rio-composition .rio-language{grid-column:1/-1;grid-row:3/5;font-size:clamp(25px,8vw,41px);padding:8px}
+ #generic.rio-composition .field[data-chapter=language]:has(.rio-sound:not([hidden])) .rio-language{grid-column:1;grid-row:3/5;font-size:clamp(19px,5.7vw,30px)}
+ #generic.rio-composition .field[data-chapter=language] .rio-sound{width:100%;grid-row:3/5}
+}
+@media(max-width:800px) and (max-height:650px){
+ #generic.rio-composition .field.photo-flow-field{position:relative;top:auto;height:300px;box-shadow:none}
+ #generic.rio-composition .field:has(.rio-sound[aria-pressed=true]) .rio-sound{position:fixed;bottom:0;left:0;right:0;width:100%;height:56px;flex-direction:row;justify-content:center;background:var(--paper);z-index:10;border-top:1px solid #292a3020}
+ #generic.rio-composition .field:has(.rio-sound[aria-pressed=true]) .rio-sound svg{width:108px;height:38px}
+ #generic.rio-composition .field:has(.rio-sound[aria-pressed=true]) :is(.photo-flow-stage,.rio-language){grid-column:1/-1}
+ #generic.rio-composition .reading{padding-bottom:95px}
+}
+body.focus #generic.rio-composition .field.photo-flow-field{display:none}
+@media(prefers-reduced-motion:reduce){#generic.rio-composition :is(.rio-dois,.rio-name,.photo-flow-frame){transition:none!important}#generic.rio-composition .rio-sound :is(.line-a,.line-b){transform:none!important}}
