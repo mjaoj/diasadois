@@ -1,0 +1,47 @@
+/* Dias a Dois — numbered photographic reading. Applies only to text + multi-image compositions. */
+.photo-flow-field{isolation:isolate}
+#generic .field.photo-flow-field,#matins .field.photo-flow-field{padding-top:clamp(32px,6vh,72px)}
+#generic .photo-flow-field .title,#matins .photo-flow-field .title{position:relative;z-index:3;font-size:clamp(32px,4.8vw,80px);line-height:.96;letter-spacing:-.045em;max-width:100%;text-wrap:balance;pointer-events:none;text-shadow:0 0 12px var(--paper),0 0 26px var(--paper),0 0 42px var(--paper)}
+#generic .photo-flow-field .meta,#matins .photo-flow-field .meta{position:relative;z-index:3;pointer-events:none;text-shadow:0 0 8px var(--paper),0 0 16px var(--paper)}
+.photo-flow-stage{position:absolute;inset:3% 0 6%;z-index:0;isolation:isolate;overflow:hidden;mask-image:linear-gradient(0deg,transparent 0%,#000 12%,#000 82%,transparent 100%);-webkit-mask-image:linear-gradient(0deg,transparent 0%,#000 12%,#000 82%,transparent 100%)}
+.photo-flow-frame{position:absolute;inset:0;width:100%;height:100%;display:grid;place-items:center;opacity:0;pointer-events:none;overflow:hidden;transition:opacity .85s ease-in-out;cursor:zoom-in;--fade-left:9%;--fade-right:14%;--zoom:1.035;--x:50%;--y:55%}
+.photo-flow-frame.is-current{opacity:1;z-index:1;pointer-events:auto}
+.photo-flow-frame img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:var(--x) var(--y);transform:scale(var(--zoom));mask-image:linear-gradient(90deg,transparent 0%,#000 var(--fade-left),#000 calc(100% - var(--fade-right)),transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 var(--fade-left),#000 calc(100% - var(--fade-right)),transparent 100%)}
+.photo-flow-frame[data-effect=wide]{--fade-left:4%;--fade-right:23%;--zoom:1.02;--x:42%;--y:59%}
+.photo-flow-frame[data-effect=portrait]{--fade-left:16%;--fade-right:12%;--zoom:1;--x:50%;--y:47%}
+.photo-flow-frame[data-effect=portrait] img{object-fit:contain}
+.photo-flow-frame[data-effect=edge]{--fade-left:24%;--fade-right:6%;--zoom:1.06;--x:65%;--y:45%}
+.photo-flow-frame[data-effect=soft]{--fade-left:13%;--fade-right:16%;--x:50%;--y:55%}
+.photo-flow-frame img[hidden],.photo-flow-unavailable[hidden]{display:none}
+.photo-flow-unavailable{position:relative;z-index:2;max-width:70%;font:12px/1.4 var(--ui);background:var(--paper);padding:.55rem .8rem;color:var(--ink)}
+.photo-flow-controls{position:absolute;bottom:12px;left:var(--gutter);right:var(--gutter);z-index:4;display:flex;align-items:center;gap:16px;font:12px/1.4 var(--ui);letter-spacing:.12em}
+.photo-flow-controls button{min-width:32px;min-height:32px;font-size:21px;line-height:1;background:var(--paper);color:var(--ink)}
+.photo-flow-controls button:disabled{opacity:.3;cursor:default}
+.photo-flow-count{background:var(--paper);padding:3px 6px;font-variant-numeric:tabular-nums}
+.photo-flow-prose{--rail-width:2.2rem;--rail-gap:.65rem}
+.photo-flow-passage{position:relative;display:block;margin:0 0 1.55em;min-width:0}
+.photo-flow-passage:last-child{margin-bottom:0}
+.photo-flow-passage.has-photo-refs{display:grid;grid-template-columns:var(--rail-width) minmax(0,1fr);gap:var(--rail-gap);margin-left:calc(-1 * (var(--rail-width) + var(--rail-gap)));align-items:start}
+.photo-flow-copy{min-width:0}
+.photo-flow-copy>p:last-child{margin-bottom:0}
+.photo-flow-rail{display:flex;flex-direction:column;align-items:flex-end;gap:2px;padding-top:.22em}
+.photo-flow-number{font:11px/1 var(--ui);font-variant-numeric:tabular-nums;display:grid;place-items:center;min-width:30px;min-height:27px;color:var(--ink);border-bottom:1px solid transparent;cursor:zoom-in;opacity:.7}
+.photo-flow-number.is-current{font-weight:700;border-bottom-color:currentColor;opacity:1}
+.photo-flow-number:hover,.photo-flow-number:focus-visible{opacity:1;border-bottom-color:currentColor}
+.photo-flow-anchor{display:none!important}
+body.focus .photo-flow-field{display:none}
+body.focus .photo-flow-prose{padding-left:1.7rem}
+@media(max-width:800px){
+ #generic .field.photo-flow-field,#matins .field.photo-flow-field{position:sticky;top:var(--head);height:clamp(190px,38svh,360px);min-height:0;max-height:44svh;padding:12px var(--gutter) 35px;z-index:5;background:var(--paper)}
+ #generic .photo-flow-field .title,#matins .photo-flow-field .title{font-size:clamp(24px,6.8vw,43px);margin-bottom:6px;max-width:95%}
+ #generic .photo-flow-field .meta,#matins .photo-flow-field .meta{font-size:9px;line-height:1.25}
+ .photo-flow-field .meta .author{font-size:12px;margin-bottom:2px}
+ .photo-flow-stage{inset:0 0 2%;mask-image:linear-gradient(0deg,transparent,#000 10%,#000 80%,transparent);-webkit-mask-image:linear-gradient(0deg,transparent,#000 10%,#000 80%,transparent)}
+ .photo-flow-controls{bottom:4px;left:var(--gutter);gap:10px;font-size:10px}
+ .photo-flow-controls button{font-size:18px;min-width:28px;min-height:30px}
+ #generic:has(.photo-flow-field) .reading,#matins:has(.photo-flow-field) .reading{padding-left:max(42px,10vw);padding-right:5vw;padding-top:24px}
+ .photo-flow-prose{--rail-width:1.85rem;--rail-gap:.4rem}
+ .photo-flow-number{min-width:29px;min-height:34px}
+ body.focus #generic .field.photo-flow-field,body.focus #matins .field.photo-flow-field{display:none}
+}
+@media(prefers-reduced-motion:reduce){.photo-flow-frame{transition:none!important}}
