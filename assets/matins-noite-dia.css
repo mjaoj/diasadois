@@ -1,0 +1,37 @@
+/* Tout Les Matins — Between night and day, opt-in. No recoloring of source photographs. */
+#matins.matins-study-c{--matins-tone:#62563B;--matins-spacing:-.055em}
+#matins.matins-study-c .field.photo-flow-field{padding-top:clamp(25px,5vh,62px);padding-bottom:15px}
+#matins.matins-study-c .field.photo-flow-field .title{font-size:clamp(34px,5vw,82px);line-height:.97;letter-spacing:var(--matins-spacing);margin-bottom:clamp(12px,2vh,22px);transition:letter-spacing 1.4s ease}
+#matins.matins-study-c .field .title span{display:block;margin:0}
+#matins.matins-study-c .field .title .matins-title-light{color:var(--matins-tone);font-style:italic;margin-left:.15em;transition:color 1.4s ease}
+#matins.matins-study-c .matins-written{display:block;margin-top:4px;letter-spacing:0;font-size:.9em}
+#matins.matins-study-c .photo-flow-stage{margin-top:clamp(8px,1.5vh,20px);isolation:isolate}
+#matins.matins-study-c .photo-flow-frame{inset:auto;left:var(--photo-x,0%);top:var(--photo-y,3%);width:var(--photo-w,100%);height:var(--photo-h,94%)}
+#matins.matins-study-c .photo-flow-frame[data-matins-photo="1"]{--photo-x:0%;--photo-y:4%;--photo-w:100%;--photo-h:90%;--x:44%;--y:52%}
+#matins.matins-study-c .photo-flow-frame[data-matins-photo="2"]{--photo-x:0%;--photo-y:30%;--photo-w:100%;--photo-h:40%;--x:50%;--y:50%}
+#matins.matins-study-c .photo-flow-frame[data-matins-photo="3"]{--photo-x:5%;--photo-y:4%;--photo-w:83%;--photo-h:92%;--x:50%;--y:50%}
+#matins.matins-study-c .photo-flow-frame[data-matins-photo="4"]{--photo-x:0%;--photo-y:0%;--photo-w:95%;--photo-h:100%;--x:48%;--y:50%}
+#matins.matins-study-c .photo-flow-frame[data-matins-photo="5"]{--photo-x:0%;--photo-y:8%;--photo-w:100%;--photo-h:86%;--x:50%;--y:53%}
+#matins.matins-study-c .photo-flow-frame[data-matins-photo="6"]{--photo-x:0%;--photo-y:0%;--photo-w:100%;--photo-h:100%;--x:50%;--y:43%}
+#matins.matins-study-c .photo-flow-controls{color:var(--ink)}
+#matins.matins-study-c .photo-flow-number.is-current{color:var(--matins-tone)}
+#matins.matins-study-c .matins-score{flex:none;display:flex;align-items:center;gap:12px;margin-top:7px;min-height:20px;max-width:100%;font:10px/1.3 var(--ui);color:var(--ink)}
+#matins.matins-study-c .matins-score-credit{flex:none}
+#matins.matins-study-c .matins-score-track{display:flex;align-items:center;gap:5px;flex:1;min-width:55px}
+#matins.matins-study-c .matins-score-part{height:2px;position:relative;flex-basis:0;background:color-mix(in srgb,var(--ink) 25%,transparent)}
+#matins.matins-study-c .matins-score-part.is-near{background:var(--matins-tone)}
+#matins.matins-study-c .matins-score-part.is-playing{height:3px;background:color-mix(in srgb,var(--matins-tone) 35%,transparent)}
+#matins.matins-study-c .matins-score-part::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--played);background:var(--matins-tone)}
+#matins.matins-study-c .sound-cue{color:var(--matins-tone);min-width:26px;min-height:26px}
+#matins.matins-study-c .sound-cue.matins-playing{box-shadow:inset 0 -1px currentColor}
+@media(max-width:800px){
+ #matins.matins-study-c .field.photo-flow-field{height:clamp(220px,43svh,375px);max-height:48svh;padding:10px var(--gutter) 9px}
+ #matins.matins-study-c .field.photo-flow-field .title{font-size:clamp(23px,6vw,39px);line-height:1.03;margin-bottom:5px}
+ #matins.matins-study-c .field .title span{display:inline}
+ #matins.matins-study-c .field .title .matins-title-light{margin-left:0}
+ #matins.matins-study-c .matins-written{margin-top:2px}
+ #matins.matins-study-c .photo-flow-stage{margin-top:3px}
+ #matins.matins-study-c .matins-score{margin-top:2px;min-height:15px;font-size:9px;gap:8px}
+}
+@media(max-height:500px){#matins.matins-study-c .field.photo-flow-field{position:relative;top:auto;height:360px;max-height:none}#matins.matins-study-c .field.photo-flow-field .title{font-size:clamp(23px,4vw,40px)}}
+@media(prefers-reduced-motion:reduce){#matins.matins-study-c .field .title,#matins.matins-study-c .field .title .matins-title-light{transition:none!important;letter-spacing:-.045em}#matins.matins-study-c .matins-score-part::after{display:none}}
