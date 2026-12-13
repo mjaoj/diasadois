@@ -19,3 +19,7 @@ Estado em 13/12/2026. Inventário de origem documentado: 170 publicações, 42 c
 - Otimização do carregamento, migração de Base64 para ativos individuais após verificação de hashes, teste de desempenho e acessibilidade.
 
 O arquivo inventory.json é uma fotografia do estado do corpus, não um certificado de migração. Não contém novos materiais privados.
+
+## Conciliação posterior
+
+Ver [source-reconciliation.md](source-reconciliation.md) e o campo sourceComparison de inventory.json. ZIP acessado; a comparação estrutural e o rastreio de texto foram executados. A conferência integral continua aberta.

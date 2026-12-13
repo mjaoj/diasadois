@@ -9,3 +9,5 @@ Estudo 10 — continuidade do Estudo 09. A URL raiz abre uma publicação aleat�
 - Estudo 09 preservado no commit 9ee5cf0433dd239d3c73302320f5067b81051e8d.
 
 Sem serviços pagos ou backend.
+
+Conciliação com o ZIP: ver audit/source-reconciliation.md.

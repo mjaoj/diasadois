@@ -31,7 +31,7 @@
     }
   },
   "limitations": [
-    "Original ZIP not compared byte by byte",
+    "Source ZIP accessed and structural fingerprints compared; complete HTML and comment comparison remains pending",
     "External media availability not tested",
     "No unpublished material imported",
     "Families are provisional and visual review remains pending"
@@ -63,9 +63,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 64,
+          "bodyLength": 64
+        }
       }
     },
     {
@@ -93,9 +97,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1863,
+          "bodyLength": 1863
+        }
       }
     },
     {
@@ -122,9 +130,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2487,
+          "bodyLength": 2487
+        }
       }
     },
     {
@@ -152,9 +164,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1976,
+          "bodyLength": 1976
+        }
       }
     },
     {
@@ -182,9 +198,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1553,
+          "bodyLength": 1553
+        }
       }
     },
     {
@@ -212,9 +232,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1801,
+          "bodyLength": 1801
+        }
       }
     },
     {
@@ -242,9 +266,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2100,
+          "bodyLength": 2100
+        }
       }
     },
     {
@@ -271,9 +299,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 118,
+          "bodyLength": 118
+        }
       }
     },
     {
@@ -300,9 +332,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 241,
+          "bodyLength": 241
+        }
       }
     },
     {
@@ -329,9 +365,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 209,
+          "bodyLength": 209
+        }
       }
     },
     {
@@ -359,9 +399,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 570,
+          "bodyLength": 570
+        }
       }
     },
     {
@@ -388,9 +432,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2323,
+          "bodyLength": 2323
+        }
       }
     },
     {
@@ -417,9 +465,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1214,
+          "bodyLength": 1214
+        }
       }
     },
     {
@@ -446,9 +498,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3217,
+          "bodyLength": 3217
+        }
       }
     },
     {
@@ -475,9 +531,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1291,
+          "bodyLength": 1291
+        }
       }
     },
     {
@@ -504,9 +564,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2078,
+          "bodyLength": 2078
+        }
       }
     },
     {
@@ -534,9 +598,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1692,
+          "bodyLength": 1692
+        }
       }
     },
     {
@@ -563,9 +631,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1633,
+          "bodyLength": 1633
+        }
       }
     },
     {
@@ -592,9 +664,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 108,
+          "bodyLength": 108
+        }
       }
     },
     {
@@ -628,9 +704,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3245,
+          "bodyLength": 3245
+        }
       }
     },
     {
@@ -657,9 +737,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2263,
+          "bodyLength": 2263
+        }
       }
     },
     {
@@ -686,9 +770,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1871,
+          "bodyLength": 1871
+        }
       }
     },
     {
@@ -716,9 +804,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3250,
+          "bodyLength": 3250
+        }
       }
     },
     {
@@ -741,9 +833,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2939,
+          "bodyLength": 2939
+        }
       }
     },
     {
@@ -771,9 +867,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 497,
+          "bodyLength": 497
+        }
       }
     },
     {
@@ -801,9 +901,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 504,
+          "bodyLength": 504
+        }
       }
     },
     {
@@ -832,9 +936,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1960,
+          "bodyLength": 1960
+        }
       }
     },
     {
@@ -862,9 +970,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1254,
+          "bodyLength": 1254
+        }
       }
     },
     {
@@ -892,9 +1004,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1108,
+          "bodyLength": 1108
+        }
       }
     },
     {
@@ -921,9 +1037,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 7588,
+          "bodyLength": 7588
+        }
       }
     },
     {
@@ -950,9 +1070,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 5267,
+          "bodyLength": 5267
+        }
       }
     },
     {
@@ -980,9 +1104,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 189,
+          "bodyLength": 189
+        }
       }
     },
     {
@@ -1010,9 +1138,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 130,
+          "bodyLength": 130
+        }
       }
     },
     {
@@ -1034,9 +1166,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 4791,
+          "bodyLength": 4791
+        }
       }
     },
     {
@@ -1064,9 +1200,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 699,
+          "bodyLength": 699
+        }
       }
     },
     {
@@ -1094,9 +1234,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3359,
+          "bodyLength": 3359
+        }
       }
     },
     {
@@ -1123,9 +1267,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 5106,
+          "bodyLength": 5106
+        }
       }
     },
     {
@@ -1147,9 +1295,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1847,
+          "bodyLength": 1847
+        }
       }
     },
     {
@@ -1177,9 +1329,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2018,
+          "bodyLength": 2018
+        }
       }
     },
     {
@@ -1201,9 +1357,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2216,
+          "bodyLength": 2216
+        }
       }
     },
     {
@@ -1225,9 +1385,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2787,
+          "bodyLength": 2787
+        }
       }
     },
     {
@@ -1256,9 +1420,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2685,
+          "bodyLength": 2685
+        }
       }
     },
     {
@@ -1288,9 +1456,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1702,
+          "bodyLength": 1702
+        }
       }
     },
     {
@@ -1317,9 +1489,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2344,
+          "bodyLength": 2344
+        }
       }
     },
     {
@@ -1347,9 +1523,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 4605,
+          "bodyLength": 4605
+        }
       }
     },
     {
@@ -1377,9 +1557,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 650,
+          "bodyLength": 650
+        }
       }
     },
     {
@@ -1401,9 +1585,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1633,
+          "bodyLength": 1633
+        }
       }
     },
     {
@@ -1425,9 +1613,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 4200,
+          "bodyLength": 4200
+        }
       }
     },
     {
@@ -1454,9 +1646,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2156,
+          "bodyLength": 2156
+        }
       }
     },
     {
@@ -1484,9 +1680,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 983,
+          "bodyLength": 983
+        }
       }
     },
     {
@@ -1514,9 +1714,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1161,
+          "bodyLength": 1161
+        }
       }
     },
     {
@@ -1543,9 +1747,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1318,
+          "bodyLength": 1318
+        }
       }
     },
     {
@@ -1575,9 +1783,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1504,
+          "bodyLength": 1504
+        }
       }
     },
     {
@@ -1611,9 +1823,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1124,
+          "bodyLength": 1124
+        }
       }
     },
     {
@@ -1642,9 +1858,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 5933,
+          "bodyLength": 5933
+        }
       }
     },
     {
@@ -1666,9 +1886,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1065,
+          "bodyLength": 1065
+        }
       }
     },
     {
@@ -1691,9 +1915,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2129,
+          "bodyLength": 2129
+        }
       }
     },
     {
@@ -1716,9 +1944,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3966,
+          "bodyLength": 3966
+        }
       }
     },
     {
@@ -1741,9 +1973,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3662,
+          "bodyLength": 3662
+        }
       }
     },
     {
@@ -1766,9 +2002,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3978,
+          "bodyLength": 3978
+        }
       }
     },
     {
@@ -1796,9 +2036,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 5771,
+          "bodyLength": 5771
+        }
       }
     },
     {
@@ -1834,9 +2078,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2844,
+          "bodyLength": 2844
+        }
       }
     },
     {
@@ -1864,9 +2112,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3692,
+          "bodyLength": 3692
+        }
       }
     },
     {
@@ -1889,9 +2141,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3434,
+          "bodyLength": 3434
+        }
       }
     },
     {
@@ -1923,9 +2179,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 5505,
+          "bodyLength": 5505
+        }
       }
     },
     {
@@ -1965,9 +2225,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3543,
+          "bodyLength": 3543
+        }
       }
     },
     {
@@ -1990,9 +2254,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3028,
+          "bodyLength": 3028
+        }
       }
     },
     {
@@ -2020,9 +2288,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 5781,
+          "bodyLength": 5781
+        }
       }
     },
     {
@@ -2045,9 +2317,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3246,
+          "bodyLength": 3246
+        }
       }
     },
     {
@@ -2075,9 +2351,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3326,
+          "bodyLength": 3326
+        }
       }
     },
     {
@@ -2105,9 +2385,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3836,
+          "bodyLength": 3836
+        }
       }
     },
     {
@@ -2130,9 +2414,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 4339,
+          "bodyLength": 4339
+        }
       }
     },
     {
@@ -2155,9 +2443,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3207,
+          "bodyLength": 3207
+        }
       }
     },
     {
@@ -2185,9 +2477,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3097,
+          "bodyLength": 3097
+        }
       }
     },
     {
@@ -2210,9 +2506,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3165,
+          "bodyLength": 3165
+        }
       }
     },
     {
@@ -2240,9 +2540,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2665,
+          "bodyLength": 2665
+        }
       }
     },
     {
@@ -2269,9 +2573,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2878,
+          "bodyLength": 2878
+        }
       }
     },
     {
@@ -2301,9 +2609,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 296,
+          "bodyLength": 296
+        }
       }
     },
     {
@@ -2328,9 +2640,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2572,
+          "bodyLength": 2572
+        }
       }
     },
     {
@@ -2357,9 +2673,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 152,
+          "bodyLength": 152
+        }
       }
     },
     {
@@ -2384,9 +2704,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 268,
+          "bodyLength": 268
+        }
       }
     },
     {
@@ -2418,9 +2742,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1847,
+          "bodyLength": 1847
+        }
       }
     },
     {
@@ -2473,9 +2801,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 5050,
+          "bodyLength": 5050
+        }
       }
     },
     {
@@ -2500,9 +2832,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3702,
+          "bodyLength": 3702
+        }
       }
     },
     {
@@ -2527,9 +2863,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3331,
+          "bodyLength": 3331
+        }
       }
     },
     {
@@ -2554,9 +2894,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3492,
+          "bodyLength": 3492
+        }
       }
     },
     {
@@ -2581,9 +2925,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2856,
+          "bodyLength": 2856
+        }
       }
     },
     {
@@ -2608,9 +2956,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3719,
+          "bodyLength": 3719
+        }
       }
     },
     {
@@ -2635,9 +2987,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3337,
+          "bodyLength": 3337
+        }
       }
     },
     {
@@ -2662,9 +3018,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 4050,
+          "bodyLength": 4050
+        }
       }
     },
     {
@@ -2689,9 +3049,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3842,
+          "bodyLength": 3842
+        }
       }
     },
     {
@@ -2716,9 +3080,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2887,
+          "bodyLength": 2887
+        }
       }
     },
     {
@@ -2743,9 +3111,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 7544,
+          "bodyLength": 7544
+        }
       }
     },
     {
@@ -2770,9 +3142,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3347,
+          "bodyLength": 3347
+        }
       }
     },
     {
@@ -2797,9 +3173,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2818,
+          "bodyLength": 2818
+        }
       }
     },
     {
@@ -2824,9 +3204,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2407,
+          "bodyLength": 2407
+        }
       }
     },
     {
@@ -2851,9 +3235,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2637,
+          "bodyLength": 2637
+        }
       }
     },
     {
@@ -2878,9 +3266,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3136,
+          "bodyLength": 3136
+        }
       }
     },
     {
@@ -2905,9 +3297,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3353,
+          "bodyLength": 3353
+        }
       }
     },
     {
@@ -2932,9 +3328,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 4068,
+          "bodyLength": 4068
+        }
       }
     },
     {
@@ -2980,9 +3380,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3734,
+          "bodyLength": 3734
+        }
       }
     },
     {
@@ -3012,9 +3416,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3847,
+          "bodyLength": 3847
+        }
       }
     },
     {
@@ -3039,9 +3447,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3168,
+          "bodyLength": 3168
+        }
       }
     },
     {
@@ -3079,9 +3491,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 4173,
+          "bodyLength": 4173
+        }
       }
     },
     {
@@ -3106,9 +3522,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3206,
+          "bodyLength": 3206
+        }
       }
     },
     {
@@ -3139,9 +3559,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3375,
+          "bodyLength": 3375
+        }
       }
     },
     {
@@ -3172,9 +3596,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3338,
+          "bodyLength": 3338
+        }
       }
     },
     {
@@ -3221,9 +3649,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3392,
+          "bodyLength": 3392
+        }
       }
     },
     {
@@ -3254,9 +3686,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3887,
+          "bodyLength": 3887
+        }
       }
     },
     {
@@ -3286,9 +3722,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2729,
+          "bodyLength": 2729
+        }
       }
     },
     {
@@ -3326,9 +3766,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3198,
+          "bodyLength": 3198
+        }
       }
     },
     {
@@ -3353,9 +3797,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2220,
+          "bodyLength": 2220
+        }
       }
     },
     {
@@ -3380,9 +3828,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3305,
+          "bodyLength": 3305
+        }
       }
     },
     {
@@ -3407,9 +3859,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 4009,
+          "bodyLength": 4009
+        }
       }
     },
     {
@@ -3475,9 +3931,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 4860,
+          "bodyLength": 4860
+        }
       }
     },
     {
@@ -3508,9 +3968,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2101,
+          "bodyLength": 2101
+        }
       }
     },
     {
@@ -3535,9 +3999,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 5660,
+          "bodyLength": 5660
+        }
       }
     },
     {
@@ -3571,9 +4039,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3739,
+          "bodyLength": 3739
+        }
       }
     },
     {
@@ -3598,9 +4070,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2441,
+          "bodyLength": 2441
+        }
       }
     },
     {
@@ -3625,9 +4101,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3478,
+          "bodyLength": 3478
+        }
       }
     },
     {
@@ -3652,9 +4132,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3275,
+          "bodyLength": 3275
+        }
       }
     },
     {
@@ -3696,9 +4180,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 5231,
+          "bodyLength": 5231
+        }
       }
     },
     {
@@ -3757,9 +4245,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3244,
+          "bodyLength": 3244
+        }
       }
     },
     {
@@ -3784,9 +4276,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1864,
+          "bodyLength": 1864
+        }
       }
     },
     {
@@ -3811,9 +4307,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2121,
+          "bodyLength": 2121
+        }
       }
     },
     {
@@ -3843,9 +4343,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2372,
+          "bodyLength": 2372
+        }
       }
     },
     {
@@ -3870,9 +4374,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2236,
+          "bodyLength": 2236
+        }
       }
     },
     {
@@ -3897,9 +4405,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1891,
+          "bodyLength": 1891
+        }
       }
     },
     {
@@ -3924,9 +4436,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2376,
+          "bodyLength": 2376
+        }
       }
     },
     {
@@ -3951,9 +4467,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 4571,
+          "bodyLength": 4571
+        }
       }
     },
     {
@@ -3978,9 +4498,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2235,
+          "bodyLength": 2235
+        }
       }
     },
     {
@@ -4007,9 +4531,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 363,
+          "bodyLength": 363
+        }
       }
     },
     {
@@ -4036,9 +4564,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 178,
+          "bodyLength": 178
+        }
       }
     },
     {
@@ -4062,9 +4594,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 343,
+          "bodyLength": 343
+        }
       }
     },
     {
@@ -4088,9 +4624,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 98,
+          "bodyLength": 98
+        }
       }
     },
     {
@@ -4115,9 +4655,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2788,
+          "bodyLength": 2788
+        }
       }
     },
     {
@@ -4140,9 +4684,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1239,
+          "bodyLength": 1239
+        }
       }
     },
     {
@@ -4165,9 +4713,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 971,
+          "bodyLength": 971
+        }
       }
     },
     {
@@ -4192,9 +4744,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2171,
+          "bodyLength": 2171
+        }
       }
     },
     {
@@ -4218,9 +4774,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2021,
+          "bodyLength": 2021
+        }
       }
     },
     {
@@ -4249,9 +4809,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1728,
+          "bodyLength": 1728
+        }
       }
     },
     {
@@ -4278,9 +4842,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 0,
+          "bodyLength": 0
+        }
       }
     },
     {
@@ -4307,9 +4875,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1512,
+          "bodyLength": 1512
+        }
       }
     },
     {
@@ -4332,9 +4904,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 0,
+          "bodyLength": 0
+        }
       }
     },
     {
@@ -4394,9 +4970,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 0,
+          "bodyLength": 0
+        }
       }
     },
     {
@@ -4419,9 +4999,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 0,
+          "bodyLength": 0
+        }
       }
     },
     {
@@ -4444,9 +5028,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 734,
+          "bodyLength": 734
+        }
       }
     },
     {
@@ -4469,9 +5057,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 0,
+          "bodyLength": 0
+        }
       }
     },
     {
@@ -4516,9 +5108,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 3944,
+          "bodyLength": 3944
+        }
       }
     },
     {
@@ -4540,9 +5136,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 0,
+          "bodyLength": 0
+        }
       }
     },
     {
@@ -4573,9 +5173,13 @@
         }
       ],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 284,
+          "bodyLength": 284
+        }
       }
     },
     {
@@ -4602,9 +5206,13 @@
       ],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 942,
+          "bodyLength": 942
+        }
       }
     },
     {
@@ -4631,9 +5239,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 551,
+          "bodyLength": 551
+        }
       }
     },
     {
@@ -4660,9 +5272,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1135,
+          "bodyLength": 1135
+        }
       }
     },
     {
@@ -4689,9 +5305,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 696,
+          "bodyLength": 696
+        }
       }
     },
     {
@@ -4718,9 +5338,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 521,
+          "bodyLength": 521
+        }
       }
     },
     {
@@ -4747,9 +5371,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 527,
+          "bodyLength": 527
+        }
       }
     },
     {
@@ -4776,9 +5404,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 59,
+          "bodyLength": 59
+        }
       }
     },
     {
@@ -4805,9 +5437,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 334,
+          "bodyLength": 334
+        }
       }
     },
     {
@@ -4834,9 +5470,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 543,
+          "bodyLength": 543
+        }
       }
     },
     {
@@ -4863,9 +5503,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1017,
+          "bodyLength": 1017
+        }
       }
     },
     {
@@ -4892,9 +5536,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 150,
+          "bodyLength": 150
+        }
       }
     },
     {
@@ -4921,9 +5569,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 235,
+          "bodyLength": 235
+        }
       }
     },
     {
@@ -4950,9 +5602,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 286,
+          "bodyLength": 286
+        }
       }
     },
     {
@@ -4979,9 +5635,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1466,
+          "bodyLength": 1466
+        }
       }
     },
     {
@@ -5019,9 +5679,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2330,
+          "bodyLength": 2330
+        }
       }
     },
     {
@@ -5059,9 +5723,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 1901,
+          "bodyLength": 1901
+        }
       }
     },
     {
@@ -5088,9 +5756,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 388,
+          "bodyLength": 388
+        }
       }
     },
     {
@@ -5140,9 +5812,13 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 2611,
+          "bodyLength": 2611
+        }
       }
     },
     {
@@ -5169,10 +5845,43 @@
       "externalImages": [],
       "media": [],
       "audit": {
-        "sourceText": "pending",
+        "sourceText": "normalized-text-match",
         "visual": "pending",
-        "rights": "pending"
+        "rights": "pending",
+        "sourceTextComparison": {
+          "sourceLength": 0,
+          "bodyLength": 0
+        }
       }
     }
-  ]
+  ],
+  "sourceComparison": {
+    "originalZipRead": true,
+    "original": {
+      "published": 170,
+      "drafts": 5,
+      "comments": 42,
+      "imageFiles": 151,
+      "distinctImages": 141,
+      "externalAudioPlaylistReferences": 89,
+      "publicationsWithAudioPlaylistReferences": 69,
+      "rawAudioExtensions": {
+        "mp3": 69,
+        "m3u": 11,
+        "wma": 9
+      }
+    },
+    "comparison": {
+      "sourceIdFingerprint": "f2904092",
+      "repositoryIdFingerprint": "f2904092",
+      "sourceMetadataFingerprint": "2ea1da55",
+      "repositoryMetadataFingerprint": "2ea1da55",
+      "repositoryPhotoAssets": 94,
+      "matchingImageFingerprints": 94,
+      "distinctSourceImagesNotRepresented": 47,
+      "normalizedTextMatches": 170,
+      "normalizedTextReviewRequired": 0
+    },
+    "method": "FNV-1a over sorted original IDs, metadata tuples, Base64 image bytes and NFC plain text without whitespace or migration placeholders; preliminary screening, not cryptographic certification. Text body HTML stripped using a simple tag/entity parser; review all formatting, media positions, and comments separately."
+  }
 }
