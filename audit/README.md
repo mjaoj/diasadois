@@ -1,4 +1,4 @@
-# Protocolo de auditoria — Estudo 10
+# Protocolo de auditoria — Estudo 11
 
 Estado em 13/12/2026. Inventário de origem documentado: 170 publicações, 42 comentários, 151 arquivos de imagem (141 distintos), 5 rascunhos e 2 temas. GitHub: 170 registros, 42 comentários, 94 ativos fotográficos; 89 nomes no mapa geral e cinco ativos extras em Tout Les Matins. Não confundir correspondência de contagens com equivalência integral.
 
@@ -30,3 +30,24 @@ Ver [source-reconciliation.md](source-reconciliation.md) e o campo sourceCompari
 - A Polidez Britânica: Proposta C aprovada pelo autor como direção estética; cinco estados geométricos sincronizados aos parágrafos, cores responsivas à paleta, sem alteração textual. A composição anterior permanece acessível com `?estudo=polidez-anterior#polidez`. Aprovação estética não equivale à homologação funcional integral: teclado, zoom, dispositivos e leitores de tela permanecem a conferir. Comentários e lapsos históricos não foram editados.
 - Mobilidade vinculada à rolagem passa a orientar as próximas composições. Formas, cores, escalas e ritmos variam segundo a obra. Não generalizar a geometria de A Polidez Britânica. Submeter cada protótipo a avaliação antes de adotá-lo.
 - Próxima obra do laboratório: As Academias de Ginástica.
+
+## Gramática visual e protocolo de experimentação — aprovado para testes em 13/12/2026
+
+### Invariantes e variáveis
+
+| Invariantes | Variáveis |
+| --- | --- |
+| Identidade tipográfica geral | Peso, itálico, espaçamento, escala, deslocamento e ritmo tipográfico |
+| Navegação coerente; Deriva como entrada aleatória; Home autônoma | Distribuição espacial e relação entre campo fixo e texto |
+| Legibilidade e acessibilidade | Geometria, textura, transparência, sobreposição |
+| Paleta de referência | Predominância monocromática, duas cores ou contrastes seletivos; adaptação às preferências |
+| Relação entre leitura e temporalidade | Movimento contínuo, estados discretos, pausas, cortes e silêncio |
+| Integridade documental | Composição individual de cada obra |
+
+1. Ler integralmente a publicação e identificar suas vozes, inflexões, ritmos, pausas, rupturas e relações com os materiais originais.
+2. Selecionar formas, cores e tipografia motivadas pelo conteúdo. A paleta é repertório, não obrigação de usar todas as cores. Variar a composição espacial; não repetir automaticamente título acima, geometria abaixo e texto à direita.
+3. Ensaios podem explorar geometria argumentativa; epístolas e literatura, tipografia, vozes e pausas; música e voz, partituras e análise acústica de gravações originais quando disponíveis; fotografia e viagens, imagens autênticas como matéria expressiva. São modalidades combináveis, não templates rígidos por categoria. Não inventar medições acústicas nem inserir mídia não original como documento.
+4. Vincular o movimento ao percurso do leitor. Experimentar continuidade, cortes, suspensão e mudanças de escala, sem animação autônoma ou efeitos gratuitos. Imobilidade é opção expressiva. Preservar acesso integral ao texto, às mídias e aos controles; respeitar movimento reduzido, modo foco, zoom e teclado.
+5. Criar variante isolada, comparar com a composição vigente e pedir aprovação estética individual antes da promoção. Verificar no navegador desktop e móvel, integridade do conteúdo e interação, registrar alterações, decisões e limitações; preservar a versão anterior. Aprovação de uma direção não constitui homologação funcional nem autorização para generalização indiscriminada.
+
+Experimento C+A de As Academias de Ginástica: publicado como variante; aprovação final da composição específica ainda aberta. Próximo teste transversal: Trezentos Ferrinhos Na Boca, priorizando tipografia, assimetria espacial, economia cromática e ritmos contínuos/discretos. Tout Les Matins permanece na sequência de auditoria fotográfica e sonora.
