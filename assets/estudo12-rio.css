@@ -1,0 +1,84 @@
+
+/* Estudo 12 / Dois no Rio — spatial composition.
+   Opt-in only. The original publication and the other compositions are unchanged. */
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic{
+ grid-template-columns:minmax(0,43%) minmax(0,57%);
+}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .field.photo-flow-field{
+ padding:clamp(24px,5.2vh,68px) 2.4vw 20px var(--gutter);
+}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .field.photo-flow-field .title{
+ font-size:clamp(49px,6.3vw,105px);line-height:.93;letter-spacing:-.064em;
+ margin:0 0 20px;text-wrap:balance;
+}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .field.photo-flow-field .meta{font-size:12px;letter-spacing:.035em}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .reading{padding:clamp(58px,12vh,140px) 6.3vw 80px 8.6vw}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .field.photo-flow-field .photo-flow-stage{
+ margin:clamp(12px,2.5vh,28px) -8.8vw 0 calc(-1 * var(--gutter));
+ min-height:0;overflow:visible;
+}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame{
+ /* The photograph's position and proportions shift with the subject. */
+ --fx:0%;--fy:9%;--fw:100%;--fh:74%;--sx:50%;--sy:50%;
+ inset:auto;left:var(--fx);top:var(--fy);width:var(--fw);height:var(--fh);
+ transition:opacity .82s ease-in-out;overflow:visible;
+}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame img,
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame[data-effect=portrait] img{
+ object-fit:cover;object-position:var(--sx) var(--sy);transform:none;
+}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(1){--fx:0%;--fy:10%;--fw:100%;--fh:70%;--sy:48%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(2){--fx:5%;--fy:20%;--fw:93%;--fh:58%;--sy:58%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(3){--fx:11%;--fy:4%;--fw:72%;--fh:88%;--sx:52%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(4){--fx:18%;--fy:14%;--fw:68%;--fh:76%;--sx:50%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(5){--fx:0%;--fy:4%;--fw:92%;--fh:84%;--sx:44%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(6){--fx:12%;--fy:1%;--fw:74%;--fh:92%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(7){--fx:0%;--fy:11%;--fw:100%;--fh:65%;--sy:42%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(8){--fx:6%;--fy:17%;--fw:83%;--fh:69%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(9){--fx:18%;--fy:7%;--fw:70%;--fh:84%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(10){--fx:0%;--fy:25%;--fw:93%;--fh:60%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(11){--fx:0%;--fy:18%;--fw:100%;--fh:67%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(12){--fx:11%;--fy:5%;--fw:76%;--fh:88%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(13){--fx:24%;--fy:15%;--fw:60%;--fh:72%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(14){--fx:0%;--fy:4%;--fw:88%;--fh:92%;--sx:52%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(15){--fx:10%;--fy:18%;--fw:79%;--fh:67%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(16){--fx:26%;--fy:2%;--fw:57%;--fh:92%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(17){--fx:3%;--fy:23%;--fw:90%;--fh:57%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(18){--fx:0%;--fy:12%;--fw:99%;--fh:73%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(19){--fx:10%;--fy:17%;--fw:83%;--fh:72%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(20){--fx:0%;--fy:13%;--fw:100%;--fh:70%;--sy:57%}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-controls{
+ gap:12px;align-items:center;
+}
+/* Three strokes form a moving score, not a frame around the image. */
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-controls::before{
+ content:"";width:clamp(36px,5vw,78px);height:9px;flex:none;margin-right:7px;
+ background:
+  linear-gradient(var(--a),var(--a)) 0 0/68% 2px no-repeat,
+  linear-gradient(var(--b),var(--b)) 38% 4px/52% 2px no-repeat,
+  linear-gradient(var(--c),var(--c)) 100% 8px/36% 1px no-repeat;
+}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-count{font-size:13px;letter-spacing:.09em}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-prose{--rail-width:2.3rem;--rail-gap:.9rem}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-number{
+ min-width:29px;min-height:27px;font-size:12px;opacity:.75;border-bottom:0;
+ font-variant-numeric:tabular-nums;
+}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-number.is-current{
+ color:var(--ink);opacity:1;font-weight:700;
+ box-shadow:inset -2px 0 var(--a);
+}
+html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-passage{margin-bottom:1.4em}
+@media(max-width:800px){
+ html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic{display:block}
+ html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .field.photo-flow-field{padding:12px var(--gutter) 15px;height:clamp(205px,40svh,350px)}
+ html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .field.photo-flow-field .title{font-size:clamp(32px,8.5vw,49px);margin:0 0 6px}
+ html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .field.photo-flow-field .meta{font-size:10px}
+ html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .field.photo-flow-field .photo-flow-stage{margin:2px calc(-1 * var(--gutter)) 0}
+ html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame:nth-child(n){left:var(--fx);top:0;width:var(--fw);height:100%}
+ html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .reading{padding:24px 5vw 75px max(44px,11vw)}
+ html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-prose{--rail-width:1.9rem;--rail-gap:.45rem}
+ html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-count{font-size:10px}
+ html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-controls::before{width:28px}
+}
+@media(prefers-reduced-motion:reduce){html[data-photo-study="12"] body[data-page="p-4886652728371841982"]:not(.focus) #generic .photo-flow-frame{transition:none}}
