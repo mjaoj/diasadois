@@ -1,7 +1,7 @@
-/* Música e Silêncio — estudo de escuta por navegação; não altera a versão padrão. */
+/* Música e Silêncio — composição aprovada; anterior: ?estudo=musica-anterior. */
 (()=>{
 'use strict';
-if(new URLSearchParams(location.search).get('estudo')!=='musica-escuta')return;
+if(new URLSearchParams(location.search).get('estudo')==='musica-anterior')return;
 const page=document.getElementById('musica'),field=page?.querySelector('.field'),article=page?.querySelector('.original-prose'),player=page?.querySelector('.listen-line'),audio=player?.querySelector('audio'),post=window.DAD_POSTS?.find(p=>p.id==='musica');
 if(!field||!article||!player||!audio||!post)return;
 const source='https://archive.org/download/K2-SilenceIsSexy/K2.mp3';
