@@ -78,7 +78,7 @@ with sync_playwright() as p:
                 page.evaluate("scrollTo(0,0)");page.wait_for_timeout(200)
                 loaded=[]
                 for i in range(14):
-                    page.wait_for_function("(n)=>document.querySelector('.photo-flow-frame.is-current')?.dataset.sorrirIndex===String(n)",i)
+                    page.wait_for_function("(n)=>document.querySelector('.photo-flow-frame.is-current')?.dataset.sorrirIndex===String(n)",arg=i)
                     page.wait_for_function("document.querySelector('.photo-flow-frame.is-current img')?.naturalWidth>0")
                     loaded.append(i+1)
                     if i<13:page.locator(".photo-flow-controls button").nth(1).click();page.wait_for_timeout(180)
