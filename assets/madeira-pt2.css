@@ -1,0 +1,109 @@
+/* Isolated Pt2, based on approved private preview. */
+#generic.larano-active{display:block}
+#generic.larano-active > .field,#generic.larano-active > .reading{display:none!important}
+
+#generic #dad-larano{--larano-blue:#305b8c;--larano-muted:#4b4b50;color:var(--ink);font:14px/1.5 var(--ui);min-width:0;min-height:calc(100svh - var(--head))}
+#generic #dad-larano .larano-layout{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,.87fr);gap:clamp(28px,6vw,100px);max-width:1620px;margin:auto;padding:0 5vw;align-items:start}
+#generic #dad-larano .larano-stage{position:sticky;top:var(--head);height:calc(100svh - var(--head));display:flex;flex-direction:column;padding:clamp(18px,3vh,40px) 0 10px;min-width:0;background:var(--paper);z-index:3}
+#generic #dad-larano .larano-stage h1{font-family:var(--display);font-size:clamp(38px,6.7vw,102px);line-height:.87;letter-spacing:-.07em;margin:0;font-weight:500;display:flex;flex-direction:column;align-items:flex-start;transition:color .4s;overflow-wrap:anywhere}
+#generic #dad-larano .larano-word{margin-left:clamp(20px,5vw,90px);font-weight:600;transition:margin .6s,letter-spacing .6s,font-weight .6s;line-height:.87}
+#generic #dad-larano .larano-series{font-size:clamp(12px,1.25vw,16px);margin:13px 0 7px;line-height:1.2;max-width:380px;font-weight:500}
+#generic #dad-larano .larano-meta{font-size:12px;color:var(--larano-muted);margin:0 0 8px}
+#generic #dad-larano .larano-field{flex:1;min-height:0;position:relative;display:flex;align-items:center;justify-content:center;gap:clamp(4px,1vw,14px);overflow:hidden;padding:8px 0}
+#generic #dad-larano .larano-picture{display:flex;align-items:center;justify-content:center;min-height:0;min-width:0;height:100%;max-height:100%;width:100%;position:relative;transition:width .6s,transform .6s;cursor:zoom-in}
+#generic #dad-larano .larano-picture img{width:100%;height:100%;object-fit:contain;display:block}
+#generic #dad-larano .larano-picture[hidden],#generic #dad-larano [hidden]{display:none!important}
+#generic #dad-larano .failure{font-size:13px;line-height:1.3;max-width:200px;text-align:center;display:none}
+#generic #dad-larano .larano-picture.failed img{display:none}
+#generic #dad-larano .larano-picture.failed .failure{display:block}
+#generic #dad-larano .larano-field[data-layout=edge] .larano-picture{width:65%;transform:translateX(19%)}
+#generic #dad-larano .larano-field[data-layout=tight] .larano-picture{width:48%;transform:translateX(-26%)}
+#generic #dad-larano .larano-field[data-layout=doc] .larano-picture{width:75%}
+#generic #dad-larano .larano-field[data-layout=wide] .larano-picture{width:93%;height:90%;transform:translateY(3%)}
+#generic #dad-larano .larano-field[data-layout=open] .larano-picture,#generic #dad-larano .larano-field[data-layout=blue] .larano-picture{width:100%}
+#generic #dad-larano .larano-field[data-layout=center] .larano-picture{width:67%}
+#generic #dad-larano .larano-field[data-layout=detail] .larano-picture{width:72%;transform:translateX(-15%)}
+#generic #dad-larano .larano-field[data-layout=quiet] .larano-picture{width:55%;transform:translateX(16%)}
+#generic #dad-larano .larano-field[data-layout=pair] .larano-picture{width:calc(50% - 7px);height:89%;transform:none}
+#generic #dad-larano .larano-field[data-layout=pair] .larano-picture:nth-child(2){transform:translateY(5%)}
+#generic #dad-larano .larano-stage[data-layout=open] h1,#generic #dad-larano .larano-stage[data-layout=pair] h1,#generic #dad-larano .larano-stage[data-layout=blue] h1{color:var(--larano-blue)}
+#generic #dad-larano .larano-stage[data-layout=open] .larano-word,#generic #dad-larano .larano-stage[data-layout=pair] .larano-word,#generic #dad-larano .larano-stage[data-layout=blue] .larano-word{margin-left:0;letter-spacing:-.045em;font-weight:500}
+#generic #dad-larano .larano-stage[data-layout=tight] .larano-word,#generic #dad-larano .larano-stage[data-layout=edge] .larano-word{margin-left:clamp(15px,4vw,80px);letter-spacing:-.085em;font-weight:600}
+#generic #dad-larano .larano-stage[data-layout=quiet] .larano-word{margin-left:clamp(18px,3vw,50px);font-weight:400}
+#generic #dad-larano .larano-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid #292a3030;padding:4px 0;min-height:52px}
+#generic #dad-larano .larano-controls{display:flex;align-items:center;gap:2px}
+#generic #dad-larano .larano-controls button{min-width:44px;min-height:44px;font-size:23px}
+#generic #dad-larano .larano-controls button:disabled{opacity:.45;cursor:default}
+#generic #dad-larano .count{font-size:12px;font-variant-numeric:tabular-nums;min-width:44px;text-align:center}
+#generic #dad-larano .resume{font-size:12px;text-decoration:underline;min-height:44px;min-width:44px}
+#generic #dad-larano .larano-audio{display:flex;align-items:center;gap:7px;min-width:0;flex-wrap:wrap}
+#generic #dad-larano .larano-audio button{font-size:13px;min-height:44px;min-width:44px;text-decoration:underline;text-underline-offset:3px}
+#generic #dad-larano .audio-status{font-size:11px;color:var(--larano-muted)}
+#generic #dad-larano .larano-audio audio{display:none}
+#generic #dad-larano .larano-audio button[aria-pressed=true]{color:var(--larano-blue)}
+#generic #dad-larano .larano-reading{min-width:0;padding:clamp(38px,10vh,120px) 0 15vh;max-width:710px;font:400 var(--size)/1.47 var(--body);overflow-wrap:break-word}
+#generic #dad-larano .larano-reading h2{font:600 12px/1.4 var(--ui);letter-spacing:.14em;margin:2.5em 0 1em}
+#generic #dad-larano .larano-reading a:not(.larano-anchor){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+#generic #dad-larano .editorial{font:12px/1.5 var(--ui);color:var(--larano-muted);margin:0 0 36px;max-width:420px}
+#generic #dad-larano .larano-anchor{display:inline-flex;vertical-align:middle;align-items:center;justify-content:center;text-decoration:none;font:500 13px var(--ui);font-variant-numeric:tabular-nums;color:var(--larano-blue);min-width:44px;min-height:44px;margin:-6px 0 8px;border-bottom:1px solid var(--larano-blue)}
+#generic #dad-larano .larano-anchor[aria-current=true]{font-weight:800;border-bottom:3px solid var(--larano-blue)}
+#generic #dad-larano .larano-comment{margin-top:60px;border-top:1px solid #292a3030;padding-top:20px}
+#generic #dad-larano .larano-comment p{font:20px var(--body)}
+#generic #dad-larano .source-links{font:13px/1.5 var(--ui);margin-top:35px}
+#generic #dad-larano .source-links a{display:inline-block;padding:12px 4px}
+#generic #dad-larano .larano-dialog{position:fixed;inset:0;margin:auto;width:min(96vw,1000px);max-height:96svh;padding:15px;background:var(--paper);color:var(--ink);border:0}
+#generic #dad-larano .larano-dialog::backdrop{background:#292a30db}
+#generic #dad-larano .larano-dialog img{display:block;width:100%;height:min(75svh,700px);object-fit:contain}
+#generic #dad-larano .dialogbar{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px}
+#generic #dad-larano .dialogbar button{min-height:44px;min-width:44px}
+#generic #dad-larano .larano-dialog a{word-break:break-word;text-decoration:underline}
+#generic #dad-larano .dialog-error{font-size:12px;color:var(--larano-muted)}
+#generic #dad-larano .larano-footer{margin-top:40px}
+@media(max-width:900px){
+#generic #dad-larano .larano-layout{display:block;padding:0 4vw}
+#generic #dad-larano .larano-stage{height:auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px;top:var(--head);padding:14px 0 0;box-shadow:0 8px var(--paper)}
+#generic #dad-larano .larano-head{min-width:0;grid-column:1}
+#generic #dad-larano .larano-stage h1{font-size:clamp(29px,8.1vw,66px)}
+#generic #dad-larano .larano-word{margin-left:12px}
+#generic #dad-larano .larano-series{font-size:12px;margin-top:9px}
+#generic #dad-larano .larano-meta{font-size:10px}
+#generic #dad-larano .larano-field{grid-column:2;grid-row:1;min-height:140px;height:clamp(140px,23vw,210px);align-self:center}
+#generic #dad-larano .larano-field[data-layout=pair]{gap:3px}
+#generic #dad-larano .larano-field[data-layout=pair] .larano-picture{width:calc(50% - 2px);transform:none}
+#generic #dad-larano .larano-field[data-layout=edge] .larano-picture{width:82%;transform:translateX(9%)}
+#generic #dad-larano .larano-field[data-layout=tight] .larano-picture{width:72%;transform:translateX(-13%)}
+#generic #dad-larano .larano-field[data-layout=quiet] .larano-picture{width:72%;transform:translateX(8%)}
+#generic #dad-larano .larano-bottom{grid-column:1/-1;margin-top:8px;min-height:50px}
+#generic #dad-larano .larano-stage[data-layout=tight] .larano-word,#generic #dad-larano .larano-stage[data-layout=edge] .larano-word,#generic #dad-larano .larano-stage[data-layout=quiet] .larano-word{margin-left:12px}
+#generic #dad-larano .larano-reading{max-width:650px;padding:22px 0 70px;margin:auto}
+#generic #dad-larano .editorial{margin-bottom:26px}
+#generic #dad-larano .resume{font-size:11px}
+#generic #dad-larano .audio-status:empty{display:none}
+}
+@media(max-width:420px){
+#generic #dad-larano .larano-stage{gap:0 8px}
+#generic #dad-larano .larano-bottom{gap:1px;flex-wrap:wrap}
+#generic #dad-larano .larano-controls{gap:0}
+#generic #dad-larano .count{min-width:35px}
+#generic #dad-larano .larano-audio button{font-size:12px;padding:0 4px}
+#generic #dad-larano .resume{padding:0 3px}
+#generic #dad-larano .larano-stage h1{font-size:clamp(26px,8vw,35px)}
+#generic #dad-larano .larano-series{font-size:11px}
+#generic #dad-larano .larano-field{min-height:125px;height:140px}
+}
+@media(max-width:340px){
+#generic #dad-larano .larano-stage{grid-template-columns:minmax(0,1fr) minmax(0,.8fr)}
+#generic #dad-larano .larano-field{height:120px;min-height:120px}
+}
+@media(max-height:550px) and (max-width:900px){
+#generic #dad-larano .larano-stage{position:relative;top:auto;box-shadow:none}
+#generic #dad-larano .larano-field{height:145px}
+}
+@media(min-width:901px) and (max-height:650px){
+#generic #dad-larano .larano-stage{padding-top:10px}
+#generic #dad-larano .larano-stage h1{font-size:clamp(36px,5vw,65px)}
+#generic #dad-larano .larano-series{margin-top:8px}
+}
+@media(min-width:901px) and (max-height:420px){#generic #dad-larano .larano-stage{position:relative;height:420px;top:auto}}
+@media(prefers-reduced-motion:reduce){#generic #dad-larano *,#generic #dad-larano *::before,#generic #dad-larano *::after{transition:none!important;scroll-behavior:auto!important}}
+@media print{#generic #dad-larano .larano-stage,#generic #dad-larano .larano-anchor,#generic #dad-larano .source-links{display:none}#generic #dad-larano .larano-layout{display:block}#generic #dad-larano .larano-reading{padding:0;max-width:none}}
