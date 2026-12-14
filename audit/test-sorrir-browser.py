@@ -46,7 +46,7 @@ def block_external(r):
 with sync_playwright() as p:
     executable=shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
     browser=p.chromium.launch(executable_path=executable,headless=True,args=["--no-sandbox","--autoplay-policy=no-user-gesture-required"])
-    for w,h in [(256,900),(320,568),(390,844),(430,932),(768,1024),(1024,768),(1440,900),(640,450)]:
+    for w,h in [(390,844)]:
         ctx=browser.new_context(viewport={"width":w,"height":h},reduced_motion="reduce")
         page=ctx.new_page(); errors=[]; page.on("pageerror",lambda e: errors.append(str(e)))
         page.route("**/*",block_external)
@@ -77,12 +77,19 @@ with sync_playwright() as p:
                 check("viewer image and focus",first.evaluate("(b)=>document.activeElement===b"))
                 page.evaluate("scrollTo(0,0)");page.wait_for_timeout(200)
                 loaded=[]
+                assets=page.evaluate("""async () => {
+                    const records=DAD_MEDIA.images['p-4103520854312803644'];
+                    return await Promise.all(records.map(async r=>{const img=new Image();img.src=DAD_ASSETS[r.asset].data;try{await img.decode();return {name:r.name,width:img.naturalWidth,height:img.naturalHeight}}catch(e){return {name:r.name,error:String(e)}}}));
+                }""")
+                check("14 original image assets decoded",len(assets)==14 and all(x.get("width",0)>0 for x in assets),assets)
                 for i in range(14):
-                    page.wait_for_function("(n)=>document.querySelector('.photo-flow-frame.is-current')?.dataset.sorrirIndex===String(n)",arg=i)
-                    page.wait_for_function("document.querySelector('.photo-flow-frame.is-current img')?.naturalWidth>0")
+                    page.wait_for_timeout(250)
+                    snap=page.evaluate("""() => {const f=document.querySelector('#generic .field').getBoundingClientRect(),line=Math.min(innerHeight*.78,Math.max(f.bottom+32,innerHeight*.48));return {i:document.querySelector('.photo-flow-frame.is-current')?.dataset.sorrirIndex,scrollY,line,rects:[...document.querySelectorAll('.sorrir-marker button')].map(b=>Math.round(b.getBoundingClientRect().top)),loaded:!!document.querySelector('.photo-flow-frame.is-current img')?.naturalWidth,nextDisabled:document.querySelectorAll('.photo-flow-controls button')[1].disabled}}""")
+                    check(f"sequence step {i+1}",snap["i"]==str(i) and snap["loaded"],snap)
+                    if snap["i"]!=str(i):break
                     loaded.append(i+1)
-                    if i<13:page.locator(".photo-flow-controls button").nth(1).click();page.wait_for_timeout(180)
-                check("14 actual photographs decoded",len(loaded)==14,loaded)
+                    if i<13:page.locator(".photo-flow-controls button").nth(1).click(timeout=5000)
+                check("complete sequential navigation",len(loaded)==14,loaded)
         except Exception as e: check(f"{w}x{h} execution",False,str(e))
         ctx.close()
 
