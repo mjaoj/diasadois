@@ -1,0 +1,73 @@
+/* Estudo 03 — Travessia e Paragem. Local styles only. */
+#generic.madeira-composition{grid-template-columns:minmax(0,46%) minmax(0,54%);--md-forest:#29382d;--md-ochre:#806124}
+#generic.madeira-composition .field.photo-flow-field{--md-x:72%;--md-y:43%;--md-w:200px;--md-stage:#e4e8dc;--md-a:6%;--md-b:72%;--md-trace-y:69%;--md-opacity:.75;--md-angle:-9deg;--md-shift:8%;--md-track:-.055em;--md-weight:460;--md-gap:.18em;position:sticky;top:var(--head);height:calc(100svh - var(--head));min-height:0;display:flex;flex-direction:column;padding:clamp(24px,8vh,100px) var(--gutter) 20px;background:var(--paper);color:var(--md-forest);overflow:hidden}
+#generic.madeira-composition .field:after{display:none}
+#generic.madeira-composition .field.photo-flow-field .title{font:var(--md-weight) clamp(40px,5.8vw,96px)/.9 var(--display);letter-spacing:var(--md-track);margin:0;max-width:100%;overflow:visible;flex:none;transition:letter-spacing .35s,font-weight .35s}
+#generic.madeira-composition .title .madeira-first,#generic.madeira-composition .title .madeira-second{display:block;white-space:nowrap}
+#generic.madeira-composition .title .madeira-second{font-style:normal;margin-left:var(--md-shift);margin-top:var(--md-gap);transition:margin .4s}
+#generic.madeira-composition .madeira-small{font-size:.54em;font-weight:400;margin-right:.15em;letter-spacing:-.035em}
+#generic.madeira-composition .field.photo-flow-field .meta{margin:18px 0 8px;color:var(--ink);flex:none}
+#generic.madeira-composition .madeira-written{display:block;font-size:11px;margin-top:3px}
+#generic.madeira-composition .field.photo-flow-field .photo-flow-stage{position:relative;inset:auto;min-height:142px;max-height:330px;height:clamp(166px,32vh,330px);flex:0 1 auto;width:100%;margin:20px 0 0;isolation:isolate;overflow:hidden;background:var(--md-stage);mask-image:none;-webkit-mask-image:none;transition:background .35s}
+#generic.madeira-composition .photo-flow-frame[data-madeira-photo]{position:absolute;inset:auto;left:clamp(calc(var(--md-w)/2 + 8px),var(--md-x),calc(100% - var(--md-w)/2 - 8px));top:clamp(67px,var(--md-y),calc(100% - 67px));width:var(--md-w);max-width:calc(100% - 16px);height:auto;aspect-ratio:200/134;transform:translate(-50%,-50%);opacity:1;overflow:visible;transition:left .45s,top .45s;z-index:2;mask-image:none;-webkit-mask-image:none}
+#generic.madeira-composition .photo-flow-frame[data-madeira-photo] img{display:block;width:100%;height:auto;max-width:200px;aspect-ratio:200/134;object-fit:contain;object-position:center;transform:none;mask-image:none!important;-webkit-mask-image:none!important}
+#generic.madeira-composition .photo-flow-frame[data-madeira-photo]:focus-visible{outline-offset:4px}
+#generic.madeira-composition .madeira-trace{position:absolute;left:var(--md-a);right:calc(100% - var(--md-b));top:var(--md-trace-y);height:1px;background:#49634c;opacity:var(--md-opacity);transform:rotate(var(--md-angle));transition:left .4s,right .4s,top .4s,opacity .3s,transform .4s;z-index:1;pointer-events:none}
+#generic.madeira-composition .photo-flow-controls{display:none!important}
+#generic.madeira-composition .madeira-caption{display:flex;justify-content:space-between;gap:8px;margin:9px 0 16px;font:11px/1.4 var(--ui);letter-spacing:.035em;color:var(--md-forest);flex:none}
+#generic.madeira-composition .madeira-year,#generic.madeira-composition .madeira-clock{font-variant-numeric:tabular-nums}
+#generic.madeira-composition .madeira-listen{display:flex;align-items:center;gap:12px;min-height:48px;border-top:1px solid #29382d45;color:var(--md-forest);flex:none}
+#generic.madeira-composition .madeira-play{display:flex;align-items:center;gap:12px;min-width:44px;min-height:44px;text-align:left;color:var(--md-forest)}
+#generic.madeira-composition .madeira-mark{width:34px;height:34px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;flex:none}
+#generic.madeira-composition .madeira-mark svg{width:12px;height:12px;fill:currentColor}
+#generic.madeira-composition .madeira-play[aria-pressed=true] .madeira-mark{background:var(--md-forest);color:var(--paper)}
+#generic.madeira-composition .madeira-play[aria-pressed=true] .madeira-triangle,#generic.madeira-composition .madeira-play[aria-pressed=false] .madeira-pause{display:none}
+#generic.madeira-composition .madeira-soundline{height:1px;background:#29382d55;position:relative;flex:1;min-width:12px}
+#generic.madeira-composition .madeira-played{position:absolute;height:2px;top:-.5px;left:0;background:var(--md-forest);width:0}
+#generic.madeira-composition .madeira-clock{font-size:11px;white-space:nowrap}
+#generic.madeira-composition .madeira-status{font:11px/1.35 var(--ui);margin:3px 0 0}
+#generic.madeira-composition .generic-audio{display:none!important}
+#generic.madeira-composition .madeira-source{max-width:65ch;margin:1.8em auto 0;font:12px/1.5 var(--ui);color:var(--md-forest)}
+#generic.madeira-composition .madeira-source a{text-decoration:underline;text-underline-offset:4px}
+#generic.madeira-composition .madeira-source .madeira-play{display:none}
+#generic.madeira-composition .photo-flow-prose .photo-flow-passage.has-photo-refs{display:block;margin-left:0}
+#generic.madeira-composition .photo-flow-rail{display:flex;justify-content:flex-start;margin:0 0 .8em}
+#generic.madeira-composition .photo-flow-number.madeira-anchor{width:auto;min-height:44px;min-width:44px;padding:0 8px 0 0;color:#49634c;text-decoration:underline;text-underline-offset:4px;font:12px/1.4 var(--ui)}
+#generic.madeira-composition .madeira-written-date{text-align:right;color:var(--md-forest)}
+#generic.madeira-composition .madeira-note{border-top:1px solid #29382d65;padding-top:1.3em;margin-top:2.8em}
+#generic.madeira-composition .madeira-note-heading{font:500 12px/1.5 var(--ui);letter-spacing:.045em;margin:0 0 1.1em;color:var(--md-ochre)}
+#generic.madeira-composition .field[data-madeira-phase="1"]{--md-x:28%;--md-y:57%;--md-stage:#d6ded1;--md-a:28%;--md-b:94%;--md-trace-y:35%;--md-shift:0%;--md-track:-.067em;--md-weight:650;--md-gap:.08em}
+#generic.madeira-composition .field[data-madeira-phase="2"]{--md-x:79%;--md-y:50%;--md-stage:#ece9df;--md-a:6%;--md-b:41%;--md-trace-y:50%;--md-opacity:.45;--md-angle:0deg;--md-shift:16%;--md-track:-.025em;--md-weight:400;--md-gap:.26em}
+#generic.madeira-composition .field[data-madeira-phase="3"]{--md-x:50%;--md-y:50%;--md-stage:#29382d;--md-opacity:0;--md-shift:7%;--md-track:0em;--md-weight:400;--md-gap:.15em}
+#generic.madeira-composition .field[data-madeira-phase="3"] .photo-flow-frame:focus-visible{outline-color:#f5f3ed}
+#generic.madeira-composition .field[data-madeira-phase="3"] .photo-flow-unavailable{color:#f5f3ed}
+#generic.madeira-composition .field[data-madeira-phase="4"]{--md-x:65%;--md-y:47%;--md-stage:#e9e4d2;--md-a:21%;--md-b:93%;--md-trace-y:75%;--md-opacity:.65;--md-angle:9deg;--md-shift:13%;--md-track:-.035em;--md-gap:.21em}
+#generic.madeira-composition .field[data-madeira-phase="5"]{--md-x:24%;--md-y:50%;--md-stage:#e5e2d6;--md-a:60%;--md-b:96%;--md-trace-y:50%;--md-opacity:.4;--md-angle:0deg;--md-shift:0%;--md-weight:420;--md-gap:.12em}
+body.focus #generic.madeira-composition .field.photo-flow-field{display:none!important}
+body.focus #generic.madeira-composition .madeira-source .madeira-play{display:flex}
+@media(min-width:801px) and (max-height:720px){#generic.madeira-composition .field.photo-flow-field{padding-top:clamp(12px,4vh,36px)}#generic.madeira-composition .field.photo-flow-field .title{font-size:clamp(36px,5.3vw,84px)}#generic.madeira-composition .field.photo-flow-field .photo-flow-stage{height:clamp(142px,29vh,230px)}}
+@media(max-width:800px){
+ #generic.madeira-composition{display:block}
+ #generic.madeira-composition .field.photo-flow-field{--md-w:clamp(82px,35vw,200px);height:auto;max-height:none;min-height:0;position:sticky;top:var(--head);display:grid;grid-template-columns:minmax(0,1fr) minmax(85px,39%);column-gap:9px;grid-template-rows:auto auto auto auto;align-items:start;padding:12px var(--gutter) 4px;z-index:5;box-shadow:0 4px 0 var(--paper);border-bottom:1px solid #29382d30}
+ #generic.madeira-composition .field.photo-flow-field .title{font-size:clamp(28px,8.5vw,62px);grid-column:1;grid-row:1;line-height:.88;letter-spacing:-.045em}
+ #generic.madeira-composition .title .madeira-second{margin-left:min(var(--md-shift),4%);margin-top:.14em}
+ #generic.madeira-composition .field.photo-flow-field .meta{grid-column:1;grid-row:2;margin:8px 0 0;font-size:10px;line-height:1.45}
+ #generic.madeira-composition .meta .author{display:inline;font-size:12px;margin:0 5px 0 0}
+ #generic.madeira-composition .madeira-written{font-size:10px;margin-top:1px}
+ #generic.madeira-composition .field.photo-flow-field .photo-flow-stage{grid-column:2;grid-row:1/3;align-self:center;margin:0;height:clamp(78px,28vw,145px);min-height:0;width:100%;flex:none}
+ #generic.madeira-composition .photo-flow-frame[data-madeira-photo]{left:50%;top:50%;max-width:calc(100% - 6px);width:var(--md-w);transition:transform .35s;transform:translate(-50%,-50%) scale(.88)}
+ #generic.madeira-composition .field[data-madeira-phase="1"] .photo-flow-frame{transform:translate(-55%,-50%) scale(.88)}
+ #generic.madeira-composition .field[data-madeira-phase="2"] .photo-flow-frame{transform:translate(-45%,-50%) scale(.79)}
+ #generic.madeira-composition .field[data-madeira-phase="3"] .photo-flow-frame{transform:translate(-50%,-50%);width:min(200px,100%);max-width:calc(100% - 6px)}
+ #generic.madeira-composition .field[data-madeira-phase="4"] .photo-flow-frame{transform:translate(-47%,-50%) scale(.9)}
+ #generic.madeira-composition .field[data-madeira-phase="5"] .photo-flow-frame{transform:translate(-55%,-50%) scale(.85)}
+ #generic.madeira-composition .madeira-caption{grid-column:2;grid-row:3;margin:4px 0 0;font-size:9px}
+ #generic.madeira-composition .madeira-listen{grid-column:1/-1;grid-row:4;margin-top:8px;min-height:44px}
+ #generic.madeira-composition .madeira-mark{width:30px;height:30px}
+ #generic.madeira-composition .madeira-status{grid-column:1/-1}
+ #generic.madeira-composition .reading{padding-top:24px}
+}
+@media(max-width:350px){#generic.madeira-composition .field.photo-flow-field{grid-template-columns:minmax(0,1fr) minmax(70px,36%)}#generic.madeira-composition .field.photo-flow-field .title{font-size:clamp(24px,8.7vw,31px)}}
+@media(max-height:530px) and (min-width:801px){#generic.madeira-composition .field.photo-flow-field{--md-w:120px;padding:8px var(--gutter);display:grid;grid-template-columns:minmax(0,1fr) minmax(85px,36%);height:auto;gap:4px 8px}#generic.madeira-composition .field.photo-flow-field .title{font-size:clamp(27px,4vw,46px);grid-column:1;grid-row:1}#generic.madeira-composition .field.photo-flow-field .meta{grid-column:1;grid-row:2;margin:4px 0}#generic.madeira-composition .field.photo-flow-field .photo-flow-stage{grid-column:2;grid-row:1/3;align-self:center;margin:0;height:86px;min-height:0}#generic.madeira-composition .photo-flow-frame[data-madeira-photo]{top:50%;left:50%;max-width:calc(100% - 6px)}#generic.madeira-composition .madeira-caption{grid-column:2;grid-row:3;margin:0;font-size:9px}#generic.madeira-composition .madeira-listen{grid-column:1/-1;grid-row:4}#generic.madeira-composition .madeira-status{grid-column:1/-1}}
+@media(max-height:300px){#generic.madeira-composition .field.photo-flow-field{position:relative;top:0}}
+@media(prefers-reduced-motion:reduce){#generic.madeira-composition *{transition:none!important;animation:none!important}}
