@@ -1,0 +1,78 @@
+/* A fresta e o limiar — local composition; Study 11 shell unchanged. */
+#generic.limiar-composition{grid-template-columns:minmax(0,46%) minmax(0,54%);--lim-threshold:#34594b}
+#generic.limiar-composition .field.photo-flow-field{--lim-gap:clamp(15px,5vh,52px);--lim-indent:6%;--lim-tone:#292a30;--lim-letter:-.055em;--lim-scale:1;--lim-weight:400;display:flex;flex-direction:column;padding:clamp(26px,5vh,55px) 2vw 15px var(--gutter);background:var(--paper)}
+#generic.limiar-composition .field.photo-flow-field .title{font:400 clamp(38px,5.4vw,84px)/.95 var(--display);letter-spacing:-.06em;min-height:0;margin:0;display:flex;flex-direction:column;gap:var(--lim-gap);align-items:flex-start;transition:gap .7s;overflow:visible;padding-bottom:.12em;max-width:100%;flex:none}
+#generic.limiar-composition .title .lim-a{display:block;font-weight:400;max-width:100%;color:var(--ink);white-space:normal;overflow-wrap:anywhere}
+#generic.limiar-composition .title .lim-b{display:block;font-size:calc(.91em * var(--lim-scale));font-weight:var(--lim-weight);font-style:italic;color:var(--lim-tone);margin-left:var(--lim-indent);max-width:calc(100% - var(--lim-indent));letter-spacing:var(--lim-letter);line-height:1.04;transition:margin .7s,letter-spacing .7s,color .7s,font-size .7s;overflow-wrap:anywhere}
+#generic.limiar-composition .field.photo-flow-field .meta{margin:12px 0 5px;flex:none}
+#generic.limiar-composition .field[data-limiar-phase=waiting] .title{margin-top:clamp(15px,9vh,110px)}
+#generic.limiar-composition .field[data-limiar-phase=quiet] .title{margin-top:clamp(14px,6vh,70px)}
+#generic.limiar-composition .field.photo-flow-field .photo-flow-stage{position:relative;inset:auto;flex:1;container-type:size;isolation:isolate;margin:14px 0 0;min-height:0;overflow:hidden;mask-image:none;-webkit-mask-image:none}
+#generic.limiar-composition .photo-flow-frame[data-limiar-index]{inset:auto;left:var(--lim-x);top:var(--lim-y);width:min(var(--lim-w),calc(100cqh * var(--lim-ratio)*.96));height:auto;aspect-ratio:var(--lim-ratio);transform:translate(-50%,-50%);overflow:visible;transition:opacity .65s,left .65s,top .65s,width .65s}
+#generic.limiar-composition .photo-flow-frame[data-limiar-index] img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transform:none;mask-image:var(--lim-mask);-webkit-mask-image:var(--lim-mask);mask-repeat:no-repeat;mask-size:100% 100%}
+#generic.limiar-composition .field:is([data-limiar-phase=waiting],[data-limiar-phase=quiet]) .photo-flow-stage{visibility:hidden;pointer-events:none}
+#generic.limiar-composition .field:is([data-limiar-phase=waiting],[data-limiar-phase=quiet]) .photo-flow-controls{visibility:hidden}
+#generic.limiar-composition .field.photo-flow-field .photo-flow-controls{position:relative;inset:auto;display:flex;justify-content:center;gap:14px;min-height:44px;background:var(--paper);margin:0;flex:none}
+#generic.limiar-composition .photo-flow-controls button{min-width:44px;min-height:44px;font-size:21px}
+#generic.limiar-composition .lim-score{display:flex;flex:none;flex-direction:column;align-items:center;justify-content:center;width:min(85%,400px);align-self:flex-end;color:var(--lim-threshold);min-height:44px;gap:0;margin:4px 0 0;padding:4px 0 0}
+#generic.limiar-composition .lim-score svg{display:block;width:100%;height:clamp(55px,11vh,104px);overflow:visible}
+#generic.limiar-composition .lim-label{font:italic clamp(14px,1.45vw,20px)/1.25 var(--display);display:block;text-align:center;max-width:28ch}
+#generic.limiar-composition .lim-action{font:14px var(--ui);margin-left:6px}
+#generic.limiar-composition .lim-score :is(.lim-upper,.lim-lower){transition:transform .6s ease;transform-box:fill-box;transform-origin:left center}
+#generic.limiar-composition .lim-score[aria-pressed=true] .lim-upper{transform:translateY(-3px)}
+#generic.limiar-composition .lim-score[aria-pressed=true] .lim-lower{transform:translateY(3px)}
+#generic.limiar-composition .lim-score[aria-pressed=true] .lim-label{text-decoration:underline;text-underline-offset:5px}
+#generic.limiar-composition .lim-status{font:11px/1.3 var(--ui);color:var(--lim-threshold);text-align:right;margin:0;flex:none}
+#generic.limiar-composition .reading{padding-left:max(5.4vw,48px)}
+#generic.limiar-composition .photo-flow-prose{--rail-width:44px;--rail-gap:4px}
+#generic.limiar-composition .photo-flow-passage{margin-bottom:1.35em}
+#generic.limiar-composition .photo-flow-number{min-width:44px;min-height:44px;display:grid;place-items:center}
+#generic.limiar-composition .lim-cue{min-width:44px;min-height:44px;font:16px var(--ui);color:var(--lim-threshold);vertical-align:middle}
+#generic.limiar-composition .lim-cue-link{color:var(--lim-threshold);text-decoration:underline;text-decoration-thickness:1px}
+#generic.limiar-composition .lim-compact{display:none}
+#generic.limiar-composition .endnote{margin-bottom:22vh}
+body.focus #generic.limiar-composition .field.photo-flow-field,body.focus #generic.limiar-composition .lim-compact{display:none!important}
+body.focus #generic.limiar-composition .readhead .title{overflow-wrap:anywhere}
+body.focus #generic.limiar-composition .photo-flow-passage.has-photo-refs{margin-left:0;grid-template-columns:44px minmax(0,1fr)}
+@media(max-width:800px){
+ #generic.limiar-composition{display:block}
+ #generic.limiar-composition .field.photo-flow-field{position:sticky;top:var(--head);height:clamp(248px,34svh,310px);max-height:none;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) 44px;column-gap:10px;padding:9px var(--gutter) 8px;background:var(--paper);box-shadow:0 7px 0 var(--paper);z-index:5}
+ #generic.limiar-composition .field.photo-flow-field .title{grid-column:1/-1;display:flex;flex-direction:column;gap:2px;font-size:clamp(27px,7.4vw,40px);white-space:normal;line-height:.98;margin:0;align-items:flex-start}
+ #generic.limiar-composition .title .lim-a{max-width:100%;line-height:1.04}
+ #generic.limiar-composition .title .lim-b{margin-left:min(var(--lim-indent),20%);line-height:1.04;font-size:calc(.87em * var(--lim-scale));max-width:80%}
+ #generic.limiar-composition .field[data-limiar-phase=waiting] .title,#generic.limiar-composition .field[data-limiar-phase=quiet] .title{margin-top:12px;gap:clamp(12px,3vh,24px)}
+ #generic.limiar-composition .field.photo-flow-field .meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:1px 6px;margin:6px 0 1px;font-size:10px;line-height:1.3}
+ #generic.limiar-composition .meta .author{display:inline;margin:0;font-size:11px}
+ #generic.limiar-composition .field.photo-flow-field .photo-flow-stage{grid-column:1/-1;grid-row:3;margin:4px 0;min-width:0}
+ #generic.limiar-composition .photo-flow-frame[data-limiar-index]{left:50%;top:50%}
+ #generic.limiar-composition .field:has(.lim-score:not([hidden])) .photo-flow-stage{grid-column:1}
+ #generic.limiar-composition .lim-score{grid-column:2;grid-row:3;width:100%;align-self:center;margin:0;padding:0;gap:0;min-width:0}
+ #generic.limiar-composition .lim-score svg{height:42px}
+ #generic.limiar-composition .lim-label{font-size:12px;line-height:1.2}
+ #generic.limiar-composition .lim-action{font-size:11px;margin-left:3px}
+ #generic.limiar-composition .field[data-limiar-phase=quiet] .lim-score{grid-column:1/-1;max-width:210px;justify-self:center}
+ #generic.limiar-composition .field.photo-flow-field .photo-flow-controls{grid-column:1/-1;grid-row:4;margin:0}
+ #generic.limiar-composition .lim-status{position:absolute;top:100%;left:var(--gutter);right:var(--gutter);background:var(--paper);padding:3px 0}
+ #generic.limiar-composition .reading{padding:28px 5vw 80px max(48px,11vw)}
+ #generic.limiar-composition .endnote{margin-bottom:36vh}
+}
+@media(max-width:800px) and (max-height:650px){
+ #generic.limiar-composition .field.photo-flow-field{position:relative;top:auto;height:295px;box-shadow:none}
+ #generic.limiar-composition .lim-compact.visible{position:fixed;display:block;top:var(--head);left:0;right:0;font:italic clamp(17px,5vw,22px)/1.15 var(--display);padding:7px var(--gutter);background:var(--paper);z-index:18}
+ #generic.limiar-composition .field.limiar-past .lim-score:not([hidden]){position:fixed;bottom:0;left:0;right:0;min-height:60px;width:100%;max-width:none;flex-direction:row;gap:8px;padding:5px 6vw;background:var(--paper);z-index:19;border-top:1px solid #292a3030}
+ #generic.limiar-composition .field.limiar-past .lim-score svg{width:85px;height:34px;flex:none}
+ #generic.limiar-composition .field.limiar-past .lim-label{font-size:14px;text-align:left}
+ #generic.limiar-composition .field.limiar-past .lim-status{position:fixed;top:auto;bottom:60px;z-index:19}
+ #generic.limiar-composition .reading{padding-bottom:110px}
+}
+@media(max-width:300px){#generic.limiar-composition .field.photo-flow-field .title{font-size:25px}#generic.limiar-composition .lim-label{font-size:11px}#generic.limiar-composition .lim-score svg{height:36px}}
+@media(min-width:801px) and (max-height:500px){#generic.limiar-composition .field.photo-flow-field{padding-top:6px}#generic.limiar-composition .field.photo-flow-field .title{font-size:clamp(30px,4.3vw,57px);gap:5px}#generic.limiar-composition .field:is([data-limiar-phase=waiting],[data-limiar-phase=quiet]) .title{margin-top:0}#generic.limiar-composition .field.photo-flow-field .meta{margin:4px 0}#generic.limiar-composition .lim-score svg{height:42px}#generic.limiar-composition .lim-label{font-size:14px}}
+@media(prefers-reduced-motion:reduce){#generic.limiar-composition :is(.title,.lim-b,.lim-upper,.lim-lower,.photo-flow-frame){transition:none!important}}
+
+/* Revised contextual feedback: no visual message or redundant control in authorial prose. */
+#generic.limiar-composition .lim-cue-link{text-decoration-thickness:1px;text-underline-offset:.16em;cursor:pointer}
+#generic.limiar-composition .lim-cue-link[aria-pressed=true]{text-decoration-thickness:2px;text-decoration-color:var(--lim-threshold)}
+#generic.limiar-composition .lim-cue-link:focus-visible{outline:2px solid var(--lim-threshold);outline-offset:3px}
+#generic.limiar-composition .lim-source-note{max-width:65ch;margin:1.4em auto 0;font:12px/1.5 var(--ui);color:var(--ink);overflow-wrap:anywhere}
+#generic.limiar-composition :is(.lim-status,.lim-source-note) a{text-decoration:underline;text-underline-offset:3px}
+#generic.limiar-composition .lim-live{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
