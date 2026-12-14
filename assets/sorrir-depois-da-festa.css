@@ -1,0 +1,57 @@
+/* A Sorrir — approved local composition, shared Study 11 shell. */
+#generic.sorrir-composition{grid-template-columns:minmax(0,46%) minmax(0,54%);--sorrir-ink:#93472f}
+#generic.sorrir-composition .field.photo-flow-field{--sorrir-tone:#4e5c35;--sorrir-offset:9%;--sorrir-tracking:-.035em;--sorrir-weight:420;--sorrir-slant:0deg;--sorrir-size:1em;--sorrir-shift:0;padding:clamp(24px,5vh,55px) 2vw 15px var(--gutter);background:var(--paper)}
+#generic.sorrir-composition .field.photo-flow-field .title{font:400 clamp(52px,7vw,104px)/.88 var(--display);letter-spacing:-.065em;margin:0;min-height:1.9em;max-width:100%;flex:none}
+#generic.sorrir-composition .title .sorrir-a{display:block;width:max-content;color:var(--ink);font-weight:400;transform:translateX(var(--sorrir-shift));transition:transform .65s}
+#generic.sorrir-composition .title .sorrir-word{display:block;width:max-content;max-width:calc(100% - var(--sorrir-offset));margin-left:var(--sorrir-offset);color:var(--sorrir-tone);font-size:var(--sorrir-size);font-weight:var(--sorrir-weight);font-style:italic;letter-spacing:var(--sorrir-tracking);transform:rotate(var(--sorrir-slant));transform-origin:left center;transition:margin .7s,letter-spacing .7s,color .7s,transform .7s,font-weight .7s}
+#generic.sorrir-composition .field.photo-flow-field .meta{margin:8px 0;font:12px/1.55 var(--ui);letter-spacing:.045em}
+#generic.sorrir-composition .sorrir-written{display:block;font-size:.9em;margin-top:2px}
+#generic.sorrir-composition .field.photo-flow-field .photo-flow-stage{position:relative;inset:auto;flex:1;min-height:0;margin:8px 0 0;container-type:size;isolation:isolate;overflow:hidden;mask-image:none;-webkit-mask-image:none}
+#generic.sorrir-composition .photo-flow-frame[data-sorrir-index]{inset:auto;left:var(--sx);top:var(--sy);width:min(var(--sw),calc(100cqh * var(--sr) * .94));height:auto;aspect-ratio:var(--sr);transform:translate(-50%,-50%);overflow:visible;transition:opacity .65s,left .65s,top .65s,width .65s}
+#generic.sorrir-composition .photo-flow-frame[data-sorrir-index] img{object-fit:contain;object-position:center;transform:none;width:100%;height:100%;mask-image:var(--smask);-webkit-mask-image:var(--smask);mask-repeat:no-repeat;mask-size:100% 100%}
+#generic.sorrir-composition .field.photo-flow-field .photo-flow-controls{position:relative;inset:auto;display:flex;align-items:center;justify-content:center;gap:14px;min-height:44px;background:var(--paper);margin:0;z-index:6}
+#generic.sorrir-composition .photo-flow-controls button{min-width:44px;min-height:44px;font-size:21px}
+#generic.sorrir-composition .sorrir-score{flex:none;align-self:flex-end;width:min(66%,340px);min-height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--sorrir-ink);padding:0 0 5px;position:relative}
+#generic.sorrir-composition .sorrir-score svg{width:100%;height:clamp(65px,11vh,110px);display:block;overflow:visible}
+#generic.sorrir-composition .sorrir-label{font:italic 19px/1.25 var(--display);display:flex;align-items:center;gap:9px}
+#generic.sorrir-composition .sorrir-score[aria-pressed=true] .sorrir-label{text-decoration:underline;text-underline-offset:5px}
+#generic.sorrir-composition .sorrir-score[aria-pressed=true] .sorrir-line2{stroke-width:2.5}
+#generic.sorrir-composition .reading{padding:clamp(58px,12vh,140px) 6.3vw 80px max(5.4vw,48px);min-width:0}
+#generic.sorrir-composition .sorrir-passage{margin:0 0 1.28em;position:relative}
+#generic.sorrir-composition .sorrir-marker{display:inline-block;position:relative;width:0;height:0;vertical-align:baseline}
+#generic.sorrir-composition .sorrir-marker .photo-flow-number{position:absolute;left:var(--sorrir-rail,-48px);top:-.55em;min-width:44px;min-height:44px;display:grid;place-items:center}
+#generic.sorrir-composition .sorrir-cue{min-width:44px;min-height:44px;font:16px var(--ui);color:var(--sorrir-ink);vertical-align:middle}
+#generic.sorrir-composition .sorrir-compact{display:none}
+#generic.sorrir-composition .endnote{margin-bottom:22vh}
+body.focus #generic.sorrir-composition .field{display:none}
+body.focus #generic.sorrir-composition .sorrir-marker{width:auto;height:auto;display:inline}
+body.focus #generic.sorrir-composition .sorrir-marker .photo-flow-number{position:static;display:inline-grid;vertical-align:middle}
+@media(max-width:800px){
+ #generic.sorrir-composition{display:block}
+ #generic.sorrir-composition .field.photo-flow-field{position:sticky;top:var(--head);height:clamp(275px,37svh,332px);max-height:none;padding:10px var(--gutter) 8px;box-shadow:0 8px 0 var(--paper);display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) 44px;column-gap:10px;z-index:5}
+ #generic.sorrir-composition .field.photo-flow-field .title{grid-column:1/-1;min-height:0;font-size:clamp(32px,9vw,44px);line-height:1.08;display:flex;align-items:baseline;gap:clamp(8px,3vw,19px);white-space:nowrap}
+ #generic.sorrir-composition .title .sorrir-a,#generic.sorrir-composition .title .sorrir-word{display:inline;margin-left:0;transform:none;max-width:100%}
+ #generic.sorrir-composition .field.photo-flow-field .meta{grid-column:1/-1;margin:0 0 8px;font-size:10px;line-height:1.3;display:flex;flex-wrap:wrap;gap:1px 6px}
+ #generic.sorrir-composition .meta .author{display:inline;font-size:11px;margin:0}
+ #generic.sorrir-composition .sorrir-written{display:inline;margin:0}
+ #generic.sorrir-composition .field.photo-flow-field .photo-flow-stage{grid-column:1/-1;grid-row:3;margin:8px 0 3px;min-width:0}
+ #generic.sorrir-composition .field:has(.sorrir-score:not([hidden])) .photo-flow-stage{grid-column:1}
+ #generic.sorrir-composition .photo-flow-frame[data-sorrir-index]{left:50%;top:50%}
+ #generic.sorrir-composition .sorrir-score{grid-column:2;grid-row:3;align-self:center;width:100%;padding:0;min-width:0}
+ #generic.sorrir-composition .sorrir-score svg{height:66px}
+ #generic.sorrir-composition .sorrir-label{font-size:14px;gap:4px}
+ #generic.sorrir-composition .field.photo-flow-field .photo-flow-controls{grid-column:1/-1;grid-row:4;margin-top:4px}
+ #generic.sorrir-composition .reading{padding:34px 5vw 70px max(48px,11vw)}
+ #generic.sorrir-composition .endnote{margin-bottom:32vh}
+}
+@media(max-width:800px) and (max-height:650px){
+ #generic.sorrir-composition .field.photo-flow-field{position:relative;top:auto;height:300px;box-shadow:none}
+ #generic.sorrir-composition .sorrir-compact.visible{position:fixed;display:block;top:var(--head);left:0;right:0;padding:4px var(--gutter);background:var(--paper);font:italic 22px/1.3 var(--display);z-index:18}
+ #generic.sorrir-composition .field.sorrir-past .sorrir-score:not([hidden]){position:fixed;bottom:0;left:0;right:0;min-height:52px;width:100%;background:var(--paper);z-index:19;flex-direction:row;border-top:1px solid #292a3030}
+ #generic.sorrir-composition .field.sorrir-past .sorrir-score svg{width:100px;height:38px}
+ #generic.sorrir-composition .reading{padding-bottom:100px}
+}
+@media(max-width:300px){#generic.sorrir-composition .field.photo-flow-field .title{font-size:29px}#generic.sorrir-composition .sorrir-score svg{height:48px}#generic.sorrir-composition .sorrir-label{font-size:12px}}
+@media(min-width:801px) and (max-height:500px){#generic.sorrir-composition .field.photo-flow-field{height:calc(100svh - var(--head));padding-top:8px}#generic.sorrir-composition .field.photo-flow-field .title{font-size:clamp(32px,5vw,60px);min-height:1.8em}#generic.sorrir-composition .sorrir-score svg{height:45px}}
+@media(prefers-reduced-motion:reduce){#generic.sorrir-composition :is(.sorrir-a,.sorrir-word,.photo-flow-frame){transition:none!important}}
+body.focus #generic.sorrir-composition .field.photo-flow-field,body.focus #generic.sorrir-composition .sorrir-compact{display:none!important}
