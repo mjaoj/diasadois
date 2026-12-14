@@ -1,0 +1,27 @@
+name: Auditoria isolada A Linguagem Esquecida
+on:
+  push:
+    branches: [audit/linguagem-estudo01-20261214]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Playwright Python
+        run: python -m pip install --disable-pip-version-check playwright
+      - name: Test complete website and public assets
+        run: python audit/test-limiar-browser.py
+      - name: Preserve diagnostic results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-limiar-result
+          path: |
+            audit-limiar-result.json
+            limiar-*.png
+          if-no-files-found: warn
