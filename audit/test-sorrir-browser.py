@@ -84,11 +84,11 @@ with sync_playwright() as p:
                 check("14 original image assets decoded",len(assets)==14 and all(x.get("width",0)>0 for x in assets),assets)
                 for i in range(14):
                     page.wait_for_timeout(250)
-                    snap=page.evaluate("""() => {const f=document.querySelector('#generic .field').getBoundingClientRect(),line=Math.min(innerHeight*.78,Math.max(f.bottom+32,innerHeight*.48));return {i:document.querySelector('.photo-flow-frame.is-current')?.dataset.sorrirIndex,scrollY,line,rects:[...document.querySelectorAll('.sorrir-marker button')].map(b=>Math.round(b.getBoundingClientRect().top)),loaded:!!document.querySelector('.photo-flow-frame.is-current img')?.naturalWidth,nextDisabled:document.querySelectorAll('.photo-flow-controls button')[1].disabled}}""")
+                    snap=page.evaluate("""() => {const f=document.querySelector('#generic .field').getBoundingClientRect(),line=Math.min(innerHeight*.78,Math.max(f.bottom+32,innerHeight*.48));return {i:document.querySelector('#generic .photo-flow-frame.is-current')?.dataset.sorrirIndex,scrollY,line,rects:[...document.querySelectorAll('.sorrir-marker button')].map(b=>Math.round(b.getBoundingClientRect().top)),loaded:!!document.querySelector('#generic .photo-flow-frame.is-current img')?.naturalWidth,nextDisabled:document.querySelectorAll('#generic .photo-flow-controls button')[1].disabled}}""")
                     check(f"sequence step {i+1}",snap["i"]==str(i) and snap["loaded"],snap)
                     if snap["i"]!=str(i):break
                     loaded.append(i+1)
-                    if i<13:page.locator(".photo-flow-controls button").nth(1).click(timeout=5000)
+                    if i<13:page.locator("#generic .photo-flow-controls button").nth(1).click(timeout=5000)
                 check("complete sequential navigation",len(loaded)==14,loaded)
         except Exception as e: check(f"{w}x{h} execution",False,str(e))
         ctx.close()
