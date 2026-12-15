@@ -2731,7 +2731,7 @@
       "title": "Luminosidade (Tripe i-iv)",
       "author": "Angelus",
       "publication_date": "2009-11-12",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2739,7 +2739,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-02",
+      "candidate": {
+        "version": "Estudo 01 — Contraste simultâneo",
+        "preview": "luminosidade-estudo-01.html",
+        "sha256": "0b77fc4f5c2be176a59b45ead0323728450d11457c89c4ed3e8beb9b4521ea1e",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-6.js (photo-065); Direção artística v0.1; Lugar Como Imaginado",
+        "validation": "Texto em dois parágrafos, 857 caracteres com espaço separador; fotografia 640×480 comum a Tripe i-ii examinada via conector, não alterada. Planos amarelo/azul variam ao redor da foto, sem inferir alterações perceptivas no documento. Links Tripe i-iii/i-v e i-ii; comentários zero e seção reservada. Chromium 11/11 dimensões com JPEG sintético; sem overflow/exceções JS, modal Enter/Escape, só conteúdo, movimento reduzido, progressos 0 e 1 atingidos após ajuste do alcance em telas altas. Carregamento autêntico, Newsreader, inspeção visual intermediária, Safari, zoom e leitores de tela pendentes. Não integrado."
+      }
     },
     {
       "id": "p-4380000098845683355",
