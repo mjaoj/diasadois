@@ -1,0 +1,31 @@
+#generic.rutila-active:not([hidden]){display:block}
+#generic.rutila-active > .field,#generic.rutila-active > .reading{display:none!important}
+#generic #dad-rutila{--rv-paper:#f5f3ed;--rv-ink:#292a30;--rv-red:#a3313e;--rv-ui:'Bricolage Grotesque',Arial,sans-serif;--rv-body:Newsreader,Georgia,serif;background:var(--rv-paper);color:var(--rv-ink);font:14px/1.5 var(--rv-ui);min-width:0;min-height:calc(100svh - var(--head))}
+#generic #dad-rutila .rv-layout{display:grid;grid-template-columns:minmax(0,52fr) minmax(0,48fr);grid-template-areas:'text title';align-items:start;gap:clamp(24px,5vw,84px);max-width:1600px;margin:auto;padding:0 4.4vw}
+#generic #dad-rutila .rv-field{grid-area:title;position:sticky;top:var(--head);padding:clamp(28px,8vh,96px) 0 20px;min-width:0;--place:0%;--paper2:var(--rv-paper)}
+#generic #dad-rutila .rv-field[data-phase="1"]{--place:8%}
+#generic #dad-rutila .rv-field[data-phase="2"]{--place:4%}
+#generic #dad-rutila .rv-field[data-phase="3"]{--place:13%}
+#generic #dad-rutila .rv-field[data-phase="4"]{--place:0%}
+#generic #dad-rutila .rv-field:is([data-phase="5"],[data-phase="6"]){--place:0%;--paper2:var(--rv-red)}
+#generic #dad-rutila h1{margin:0;display:grid;gap:clamp(10px,2vh,24px);font-weight:400;min-width:0}
+#generic #dad-rutila .rv-first{font:italic 400 clamp(56px,8vw,124px)/.95 var(--rv-body);letter-spacing:-.055em;margin-left:var(--place);transition:margin .6s ease;overflow-wrap:anywhere;padding:.14em .06em .16em}
+#generic #dad-rutila .rv-second{display:block;font:600 clamp(35px,4.65vw,82px)/1.06 var(--rv-ui);letter-spacing:-.075em;padding:.22em .08em .26em;background:var(--paper2);color:var(--rv-ink);transition:color .5s,background-color .5s;overflow-wrap:anywhere}
+#generic #dad-rutila .rv-field:is([data-phase="5"],[data-phase="6"]) .rv-second{color:var(--rv-paper)}
+#generic #dad-rutila .rv-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;font-size:12px;line-height:1.5;margin:14px 0}
+#generic #dad-rutila .rv-meta p{margin:0;min-width:0;overflow-wrap:anywhere}
+#generic #dad-rutila .rv-meta strong{font-size:14px}
+#generic #dad-rutila .rv-mode{min-height:44px;text-decoration:underline;text-underline-offset:4px;padding:0}
+#generic #dad-rutila .rv-read{grid-area:text;padding:clamp(38px,10vh,110px) 0 80px;max-width:62ch;font:400 var(--size,21px)/1.56 var(--body,var(--rv-body));min-width:0;overflow-wrap:break-word;scroll-margin-top:calc(var(--head) + 14px)}
+#generic #dad-rutila .rv-passage{margin:0 0 1.4em}
+#generic #dad-rutila .rv-passage em{font-style:italic}
+#generic #dad-rutila .rv-photo{margin:0 0 1.1em;width:min(100%,400px)}
+#generic #dad-rutila .rv-photo img{display:block;width:100%;height:auto;object-fit:contain}
+#generic #dad-rutila .rv-photo a{display:block}
+#generic #dad-rutila .rv-photo-status{font:12px/1.5 var(--rv-ui);padding:8px 0}
+#generic #dad-rutila .rv-sources{border-top:1px solid #292a3033;margin:38px 0 0;padding:18px 0 0;display:flex;flex-wrap:wrap;gap:12px 22px;font:12px/1.5 var(--rv-ui)}
+#generic #dad-rutila .rv-sources a{padding:8px 0;text-decoration:underline;text-underline-offset:3px}
+#generic #dad-rutila a:focus-visible,#generic #dad-rutila button:focus-visible,#generic #dad-rutila [tabindex]:focus-visible{outline:2px solid #305b8c;outline-offset:4px}
+@media(max-width:800px){#generic #dad-rutila .rv-layout{display:flex;flex-direction:column;gap:0;padding:0 5vw}#generic #dad-rutila .rv-field{order:0;position:static;width:100%;padding:20px 0 0}#generic #dad-rutila .rv-read{order:1;width:100%;margin:auto;padding:24px 0 60px}#generic #dad-rutila .rv-first{font-size:clamp(45px,13vw,85px);margin-left:0!important}#generic #dad-rutila h1{gap:3px}#generic #dad-rutila .rv-second{font-size:clamp(28px,8.2vw,56px);background:var(--rv-paper)!important;color:var(--rv-ink)!important;padding:.16em .06em .19em}#generic #dad-rutila .rv-meta{font-size:11px;margin:8px 0 0}#generic #dad-rutila .rv-meta strong{font-size:12px}#generic #dad-rutila .rv-anchor{color:var(--rv-red)}}
+@media(max-height:680px){#generic #dad-rutila .rv-field{position:static}}
+@media(prefers-reduced-motion:reduce){#generic #dad-rutila .rv-first{margin-left:0!important;transition:none!important}#generic #dad-rutila .rv-second{transition:none!important;background:var(--rv-paper)!important;color:var(--rv-ink)!important}}
