@@ -2150,13 +2150,13 @@
       "title": "Não Sou Eu",
       "author": "Saavedra",
       "publication_date": "2009-10-27",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — A não coincidência",
+      "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
+      "approved_html_sha256": "4d4d1605ba5f1f96325137c0e155ea33d86cb1ffa2e36b67e8ee542c6c773474",
       "integrated": false,
       "module": null,
-      "deployment": "not_applicable",
+      "deployment": "pending_batch",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
@@ -2166,7 +2166,10 @@
         "source_fnv1a": "26793739",
         "source_length": 2713,
         "validation": "66/66 estados em amostras dirigidas, 11 dimensões, modo só texto e movimento reduzido em todas, capturas desktop inicial/final"
-      }
+      },
+      "approved_artifact_sha256_verified": false,
+      "integration_prepared": false,
+      "approved_artifact_library": "nao-sou-eu-estudo-01.html (biblioteca; bytes não recuperados nesta sessão)"
     },
     {
       "id": "p-2946436963052576179",
