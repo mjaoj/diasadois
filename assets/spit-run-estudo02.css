@@ -1,0 +1,32 @@
+#generic.spit-active:not([hidden]){display:block}
+#generic.spit-active > .field,#generic.spit-active > .reading{display:none!important}
+#generic #dad-spit{--sr-paper:#f5f3ed;--sr-ink:#292a30;--sr-blue:#305b8c;--sr-yellow:#e0bf43;--sr-ui:'Bricolage Grotesque',Arial,sans-serif;--sr-body:Newsreader,Georgia,serif;color:var(--sr-ink);background:var(--sr-paper);font:14px/1.5 var(--sr-ui);min-width:0}
+#generic #dad-spit .sr-layout{display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);gap:clamp(32px,6vw,100px);max-width:1600px;margin:auto;padding:0 4.4vw 70px;align-items:start}
+#generic #dad-spit .sr-field{position:sticky;top:var(--head);padding:clamp(20px,4vh,46px) 0 12px;min-width:0}
+#generic #dad-spit h1{font:700 clamp(42px,min(6vw,9vh),95px)/1.02 var(--sr-ui);letter-spacing:-.078em;margin:0;padding:.08em 0 .12em;overflow-wrap:anywhere}
+#generic #dad-spit h1 span{display:block}
+#generic #dad-spit h1 span:last-child{padding-left:15%}
+#generic #dad-spit .sr-meta{display:flex;align-items:center;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;font-size:12px}
+#generic #dad-spit .sr-meta p{margin:0;min-width:0;overflow-wrap:anywhere}
+#generic #dad-spit :is(.sr-mode,.sr-expand){min-height:44px;text-decoration:underline;text-underline-offset:3px;padding:0 4px}
+#generic #dad-spit .sr-expand:disabled{opacity:.5;cursor:default}
+#generic #dad-spit .sr-article{font:400 var(--size,21px)/1.6 var(--body,var(--sr-body));padding:clamp(34px,9vh,96px) 0 0;min-width:0;overflow-wrap:break-word;scroll-margin-top:calc(var(--head) + 12px)}
+#generic #dad-spit .sr-document{margin:12px 0 0;padding:0;font:12px/1.5 var(--sr-ui);width:100%;--sr-aperture:0}
+#generic #dad-spit .sr-aperture{position:relative;isolation:isolate;display:grid;place-items:center;padding:0 0 3px;min-height:80px}
+#generic #dad-spit .sr-aperture:before,#generic #dad-spit .sr-aperture:after{content:'';position:absolute;top:6%;bottom:6%;width:clamp(12px,5.3%,38px);pointer-events:none;z-index:-1;border-block:5px solid var(--sr-yellow);background:var(--sr-blue);transform:translateX(calc(var(--sr-aperture)*1px));left:0}
+#generic #dad-spit .sr-aperture:after{left:auto;right:0;transform:translateX(calc(var(--sr-aperture)*-1px));border-block-color:var(--sr-blue);background:var(--sr-yellow)}
+#generic #dad-spit .sr-frame{position:relative;display:block;width:min(72%,290px,calc((100svh - 392px)*.6667));min-width:80px;min-height:40px}
+#generic #dad-spit .sr-document img{display:block;width:100%;height:auto;object-fit:contain}
+#generic #dad-spit .sr-doc-meta{display:flex;justify-content:space-between;align-items:center;gap:3px 10px;flex-wrap:wrap;margin-top:3px}
+#generic #dad-spit .sr-passage{margin:0 0 1.55em;max-width:65ch}
+#generic #dad-spit .sr-sources{border-top:1px solid #292a3044;padding-top:18px;font:12px/1.5 var(--sr-ui);display:flex;gap:18px;flex-wrap:wrap}
+#generic #dad-spit .sr-sources a{text-decoration:underline;text-underline-offset:3px}
+#generic #dad-spit .sr-reading{min-width:0}
+#generic #dad-spit .sr-dialog{position:fixed;inset:0;margin:auto;max-width:95vw;max-height:95svh;background:var(--sr-paper);color:var(--sr-ink);border:0;padding:12px;overflow:auto}
+#generic #dad-spit .sr-dialog::backdrop{background:#292a30cc}
+#generic #dad-spit .sr-dialog img{display:block;max-width:min(82vw,700px);max-height:78svh;width:auto;height:auto;margin:auto;object-fit:contain}
+#generic #dad-spit .sr-close{display:block;margin:0 0 6px auto;min-height:44px;text-decoration:underline}
+#generic #dad-spit .sr-photo-status{display:block;overflow-wrap:anywhere}
+#generic #dad-spit :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--sr-blue);outline-offset:4px}
+@media(max-width:800px),(max-height:680px){#generic #dad-spit .sr-layout{display:block;max-width:780px;padding:0 5vw 56px}#generic #dad-spit .sr-field{position:static;padding:22px 0 0}#generic #dad-spit h1{font-size:clamp(40px,10vw,80px)}#generic #dad-spit h1 span{display:inline;padding:0}#generic #dad-spit .sr-document{max-width:460px;margin-top:15px}#generic #dad-spit .sr-frame{width:min(72%,280px)}#generic #dad-spit .sr-aperture:before,#generic #dad-spit .sr-aperture:after{transform:none!important}#generic #dad-spit .sr-article{padding-top:24px}#generic #dad-spit .sr-meta{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#generic #dad-spit .sr-aperture:before,#generic #dad-spit .sr-aperture:after{transform:none!important}}
