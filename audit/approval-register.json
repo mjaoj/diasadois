@@ -2360,7 +2360,8 @@
         "sha256": "6da957b49a25ebbf27b7462c81df43d1d362497d4c16176c2cf31bc61d2ec466",
         "integration": "pending",
         "target_route": "#p-8329847561649905661",
-        "aesthetic_relation": "Composição aprovada intacta; apenas caminho relativo atualizado. Estado final torna-se abertura de Últimas."
+        "aesthetic_relation": "Composição aprovada intacta; apenas caminho relativo atualizado. Estado final torna-se abertura de Últimas.",
+        "approved_on": "2026-12-15"
       }
     },
     {
@@ -2393,10 +2394,10 @@
       "title": "Últimas Impressões",
       "author": "Angelus",
       "publication_date": "2009-11-03",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 02 — Contraponto entre impressões",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação do contraponto visual e vínculo recíproco.",
+      "approved_html_sha256": "bc25aed8947dad56e44dbdb63acd54ac492e2ba08624aa4dd9a2b45348879df5",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2428,7 +2429,9 @@
           "related_work": "p-2743500895237122204",
           "related_route": "#p-2743500895237122204"
         }
-      ]
+      ],
+      "integration_status": "pending_port",
+      "archive_status": "local_hash_verified_remote_pending"
     },
     {
       "id": "p-6819072598240742381",
