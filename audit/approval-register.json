@@ -2465,11 +2465,11 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 02 — Escrita sobre a escrita, revisão 4",
-        "preview": "escrita-estudo-02-rev4.html",
-        "sha256": "163964b2324d19d43dc4256eb1a912b879d322864752f63bfe7cb78ea9e3bebf",
+        "version": "Estudo 02 — Escrita sobre a escrita, revisão 5 — variante de auditoria",
+        "preview": "escrita-estudo-02-rev5.html",
+        "sha256": "d549841b190dfd23b2894ede145756a3abb3495175b886c3ab0fc19e310952fd",
         "source": "Fac-símile WebP enviado por Miguel, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7; transcrição de leitura da prévia anterior mantida literalmente; data/posts-3.js para comentário.",
-        "validation": "Conferidos assets/site.css, index.html e assets/site.js: padrão Newsreader 21px, peso 400, entrelinha 1.67, fallback Georgia. Prévia usa mesma URL Google Fonts e variáveis --body/--size; na integração herdar preferências globais. Comparação DOM confirma igualdade de transcrição, fac-símile/grafismos, comentários e JS com revisão 3. Chromium 11/11 dimensões com imagem incorporada: CSS computado 21px/35.07px, família declarada Newsreader, sem overflow ou exceções. Rede bloqueada deliberadamente nos testes: renderização efetiva da fonte web não verificada. Transcrição não certificada; integração/homologação pendentes."
+        "validation": "Revisão isolada: opacidade integral do texto (12,89:1), hierarquia do título reduzida, fac-símile integral ajustado à altura em desktop alto, grafismos com menor acumulação, sem sombra, modo só conteúdo restaurado. Sem controles de realce. Chromium 11/11 dimensões: imagem autêntica, ausência de overflow/erros, campo sticky cabe na janela nas seis dimensões em que ativado, modal Enter/Escape, modo só conteúdo, movimento reduzido oculta grafismos. Captura 1440×900 inspecionada. Igualdade dos textos e imagem verificada na primeira geração, ajuste final apenas de altura CSS. Newsreader declarada, rede bloqueada: carregamento real pendente. Alcance perceptivo de todos os estados de rolagem, Safari, leitor de tela, integração e transcrição definitiva pendentes."
       },
       "previous_candidates": [
         {
@@ -2510,6 +2510,14 @@
           "preview": "escrita-estudo-02-rev3.html",
           "sha256": "46d96fc7c8727c962b375a416d4e8c24c6cf770b5e970f572871b58422636b13",
           "feedback": "Miguel: «Está bom, mas precisa colocar a transcrição no tamanho e fonte padrão das outras postagens»."
+        },
+        {
+          "version": "Estudo 02 — Escrita sobre a escrita, revisão 4",
+          "preview": "escrita-estudo-02-rev4.html",
+          "sha256": "163964b2324d19d43dc4256eb1a912b879d322864752f63bfe7cb78ea9e3bebf",
+          "source": "Fac-símile WebP enviado por Miguel, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7; transcrição de leitura da prévia anterior mantida literalmente; data/posts-3.js para comentário.",
+          "validation": "Conferidos assets/site.css, index.html e assets/site.js: padrão Newsreader 21px, peso 400, entrelinha 1.67, fallback Georgia. Prévia usa mesma URL Google Fonts e variáveis --body/--size; na integração herdar preferências globais. Comparação DOM confirma igualdade de transcrição, fac-símile/grafismos, comentários e JS com revisão 3. Chromium 11/11 dimensões com imagem incorporada: CSS computado 21px/35.07px, família declarada Newsreader, sem overflow ou exceções. Rede bloqueada deliberadamente nos testes: renderização efetiva da fonte web não verificada. Transcrição não certificada; integração/homologação pendentes.",
+          "audit_verdict": "Auditoria de 15/12: texto esmaecido 2,63:1, campo mais alto que viewport, perda de modo só conteúdo; não promover sem ajustes."
         }
       ]
     },
