@@ -1,0 +1,27 @@
+#generic.voos-active:not([hidden]){display:block}
+#generic.voos-active>.field,#generic.voos-active>.reading{display:none!important}
+#generic #dad-voos{--vo-paper:#f5f3ed;--vo-ink:#292a30;--vo-blue:#305b8c;--vo-yellow:#e0bf43;--vo-ui:'Bricolage Grotesque',Arial,sans-serif;--vo-serif:Newsreader,Georgia,serif;background:var(--vo-paper);color:var(--vo-ink);font:14px/1.5 var(--vo-ui);min-width:0}
+#generic #dad-voos .vo-layout{display:grid;grid-template-columns:minmax(0,47fr) minmax(0,53fr);gap:clamp(32px,7vw,110px);max-width:1530px;padding:0 5vw 65px;margin:auto;align-items:start}
+#generic #dad-voos .vo-field{position:sticky;top:var(--head);min-width:0;padding:clamp(18px,4vh,55px) 0 12px;--vo-angle:-7deg;--vo-move:0%;--vo-other:0px}
+#generic #dad-voos .vo-composition{position:relative;isolation:isolate;margin:0 0 22px;padding:0 0 12px;min-width:0}
+#generic #dad-voos .vo-composition h1{margin:0;font:600 clamp(30px,min(5.1vw,7.5vh),83px)/1.02 var(--vo-ui);letter-spacing:-.065em;position:relative;min-width:0;overflow-wrap:anywhere}
+#generic #dad-voos .vo-composition h1 span{display:block}
+#generic #dad-voos .vo-lead{font-size:.68em;letter-spacing:-.04em;padding:0 0 .12em 5%;font-weight:400}
+#generic #dad-voos .vo-hinge{position:relative;margin:clamp(26px,4.2vw,62px) 8% clamp(30px,4.8vw,68px) 5%;background:var(--vo-blue);color:var(--vo-paper);padding:.13em .09em .19em;transform:translateX(var(--vo-move)) rotate(var(--vo-angle));transform-origin:50% 50%;font:italic 400 1.43em/1.03 var(--vo-serif);letter-spacing:-.065em;z-index:2;text-align:center}
+#generic #dad-voos .vo-hinge:before{content:'';position:absolute;inset:9% -4% -16% 27%;background:var(--vo-yellow);z-index:-1;transform:translateY(var(--vo-other));mix-blend-mode:normal}
+#generic #dad-voos .vo-hinge:after{content:'';position:absolute;inset:0;background:var(--vo-blue);z-index:-1}
+#generic #dad-voos .vo-rest{font-size:.49em;font-weight:400;letter-spacing:.015em;padding-left:28%;margin:.25em 0 .12em}
+#generic #dad-voos .vo-end{font-size:.78em;font-weight:700;line-height:1.06;text-align:right;padding:0 3% .14em 0}
+#generic #dad-voos .vo-lower-plane{height:clamp(22px,4.5vh,54px);width:64%;margin:10px 0 0 13%;background:var(--vo-ink);clip-path:polygon(0 0,100% 0,88% 100%,0 100%);transform:translateX(var(--vo-other))}
+#generic #dad-voos .vo-meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 14px;font-size:12px;border-top:1px solid #292a3033;padding-top:8px}
+#generic #dad-voos .vo-meta p{margin:0}
+#generic #dad-voos .vo-mode{min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:4px}
+#generic #dad-voos .vo-read{padding:clamp(28px,7vh,86px) 0 0;font:400 var(--size,clamp(20px,1.6vw,26px))/1.57 var(--body,var(--vo-serif));min-width:0;overflow-wrap:break-word;scroll-margin-top:calc(var(--head) + 12px)}
+#generic #dad-voos .vo-passage{margin:0 0 1.45em;max-width:62ch}
+#generic #dad-voos .vo-original>div{margin:2em 0}
+#generic #dad-voos .vo-sources{border-top:1px solid #292a3033;padding-top:18px;display:flex;flex-wrap:wrap;gap:14px;font:12px/1.5 var(--vo-ui)}
+#generic #dad-voos .vo-sources a{padding:8px 0;text-decoration:underline}
+#generic #dad-voos :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--vo-blue);outline-offset:4px}
+@media(max-width:800px),(max-height:680px){#generic #dad-voos .vo-layout{display:block;max-width:780px;padding:0 5vw 60px}#generic #dad-voos .vo-field{position:static;padding:22px 0 0}#generic #dad-voos .vo-composition{max-width:540px;padding-bottom:10px}#generic #dad-voos .vo-composition h1{font-size:clamp(32px,8vw,66px)}#generic #dad-voos .vo-hinge{transform:rotate(-7deg)}#generic #dad-voos .vo-hinge:before,#generic #dad-voos .vo-lower-plane{transform:none}#generic #dad-voos .vo-read{padding-top:26px}}
+@media(max-width:340px){#generic #dad-voos .vo-meta{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#generic #dad-voos .vo-hinge{transform:rotate(-7deg)}#generic #dad-voos .vo-hinge:before,#generic #dad-voos .vo-lower-plane{transform:none}}
