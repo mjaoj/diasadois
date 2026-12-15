@@ -2295,7 +2295,7 @@
       "title": "Primeiras Impressões",
       "author": "Angelus",
       "publication_date": "2009-11-01",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2303,7 +2303,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — A luz que muda",
+        "preview": "primeiras-impressoes-estudo-01.html",
+        "sha256": "65c87472efdc83eebb4b2bcc1574ccdc94da3ead3e620340797cee96db68d074",
+        "validation": "55/55 estados dirigidos, 11 dimensões Chromium; modo só conteúdo, movimento reduzido, ampliação por Enter e fechamento Escape; sem overflow ou erros JS. Imagens simuladas no navegador por bloqueio DNS; cinco rendições locais autênticas examinadas visualmente pelo conector GitHub, sem revalidar hashes dos bytes. Comentário histórico e ordem 1–5 preservados. Sem homologação integral.",
+        "source": "data/posts-3.js, audit/inventory.json, data/media-local.js; cinco imagens locais vinculadas por URL e SHA-256 registrado; histórico consultado sem aprovação anterior localizada."
+      }
     },
     {
       "id": "chambre",
