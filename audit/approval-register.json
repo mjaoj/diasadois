@@ -1931,13 +1931,13 @@
       "title": "Venha Me Buscar",
       "author": "Saavedra",
       "publication_date": "2009-10-15",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 02 — O intervalo permanece",
+      "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
+      "approved_html_sha256": "185b609294e98dbb44a3c7a347b1c7efe90a9230259dfad0cdd6da596308d9e2",
       "integrated": false,
       "module": null,
-      "deployment": "not_applicable",
+      "deployment": "pending_batch",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
@@ -1958,7 +1958,8 @@
           "validation": "88/88 verificações Chromium local, 11 viewports, sem exceções na bateria final",
           "audit_verdict": "revisão recomendada: estado 5 não alcançado em 1440×900 e 390×844; desfecho sugere resolução"
         }
-      ]
+      ],
+      "approved_artifact_drive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view"
     },
     {
       "id": "p-156143166709419981",
@@ -1995,7 +1996,7 @@
       "title": "Um Forte Sabor de Anonas Frescas",
       "author": "Saavedra",
       "publication_date": "2009-10-18",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_study",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2003,7 +2004,7 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-01"
     },
     {
       "id": "p-1591240737388023824",
