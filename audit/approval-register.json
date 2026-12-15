@@ -2856,7 +2856,7 @@
       "title": "Um Azul (Tripe i-ix)",
       "author": "Saavedra",
       "publication_date": "2009-11-17",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2864,7 +2864,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-02",
+      "candidate": {
+        "version": "Estudo 01 — Um campo de cor",
+        "preview": "um-azul-estudo-01.html",
+        "sha256": "b2d29373532883940810e0b4cedb86d9f3c55168602cc186d6e48b13cd684274",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-070); direção artística v0.1; Sincronia aprovado",
+        "validation": "Foto autêntica 720×482 examinada via conector; mesma imagem de Sincronia, sem alteração. Texto integral em parágrafo único, título, autor, data, categoria, links Tripe i-viii/i-x e seção editorial reservada. Campo persistente à direita; área vermelha cresce e recua, plano azul se expande e sofre corte final; amarelo e grafite pontuais. Vermelho hipótese cromática local motivada pelo texto, sem alterar paleta geral. Chromium 11/11 dimensões com JPEG sintético: parágrafo único, sem overflow/exceções, campo fixo contido, progressos 0 e 1, modal Enter/Escape e retorno de foco, só conteúdo e movimento reduzido. Não testados carregamento da imagem autêntica ou fonte web, estados intermediários por inspeção visual, zoom, Safari, leitores de tela, integração e publicação."
+      }
     },
     {
       "id": "p-1819860714327341383",
