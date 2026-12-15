@@ -2882,7 +2882,7 @@
       "title": "O Que é Que Vieram Cá Fazer? (Tripe i-x)",
       "author": "Angelus",
       "publication_date": "2009-11-18",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2890,7 +2890,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-03",
+      "candidate": {
+        "version": "Estudo 01 — Perspectivas reversíveis",
+        "preview": "o-que-e-que-vieram-ca-fazer-estudo-01.html",
+        "sha256": "41d1fc18b6119e087c0906654fb117d916bb49f2b49f5802ea39044f0365b923",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-071); direção artística v0.1; Um Azul aprovado",
+        "validation": "Foto autêntica 720×482 examinada via conector, praia e helicóptero; sem alteração. Quatro parágrafos originais, título, autor, data, categoria, links Tripe i-ix/i-xi e seção editorial reservada. Campo persistente à esquerda. Dois contornos azul e prateado passam por quatro configurações: abertura, expansão widescreen, inversão de perspectiva e contração/desaparecimento parcial. Grafismo interpretativo independente da foto, sem simular alucinação ou medir som. Chromium 11/11 dimensões com JPEG sintético: ausência de overflow horizontal/exceções, quatro parágrafos, campo sticky contido, progressos 0 e 1, modal Enter/Escape e foco, só conteúdo e movimento reduzido. Corrigida altura em 1366×768 e 1440×900. Captura inicial 1440×900 examinada. Não testados imagem autêntica no navegador, fonte web, inspeção integral dos estados intermediários, zoom, Safari, leitores de tela, integração e publicação."
+      }
     },
     {
       "id": "p-7128867155722858038",
