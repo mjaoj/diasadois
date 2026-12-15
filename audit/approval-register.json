@@ -2306,12 +2306,11 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 02 — Continuidade fotográfica, revisão 2",
-        "preview": "primeiras-impressoes-estudo-02-rev2.html",
-        "sha256": "f9ed19dc732760904b115119dac240c91825139dbdbd50eb5c05158b2910930b",
-        "source": "data/posts-3.js; data/media-local.js; protótipo aprovado index.html#chambre e assets/site.css",
-        "validation": "HTML revisão 1 reaberto, SHA-256 confirmado. Revisão 2: fundo papel #f5f3ed, atmosfera fotográfica discreta sem escurecimento, ampliações e aproximações, máscaras mais estreitas, área de comentários inalterada. Chromium com JPEGs sintéticos nas proporções originais, 11/11 dimensões, 44/44 sobreposições consecutivas, ordem galeria/comentários, sequência, abertura Enter e fechamento Escape, movimento reduzido, sem overflow/exceções. DNS não permite carregar fotografias autênticas; avaliação visual com mídia real pendente.",
-        "status": "aguarda aprovação individual"
+        "version": "Estudo 01 — Rearranjo em dípticos",
+        "preview": "primeiras-impressoes-estudo-01-dipticos.html",
+        "sha256": "744d91fef63704ebedc45ffeba7ea58a86191e2dab3919ede2485b5ee188712d",
+        "source": "HTML exato enviado por Miguel primeiras-impressoes-estudo-01(1).html, SHA-256 65c87472efdc83eebb4b2bcc1574ccdc94da3ead3e620340797cee96db68d074",
+        "validation": "Coluna fixa e SVG idênticos ao HTML enviado; duas duplas assimétricas no desktop, desdobramento alternado em mobile, quinta fotografia ampliada; cinco URLs e comentário idênticos; área de comentários conforme regra já estabelecida. Chromium com imagens sintéticas: 11/11 dimensões, 55/55 estados de rolagem, sem overflow ou exceções, modo só conteúdo. Ajuste na linha de disparo após detectar salto do estado inicial em 801px; repetição aprovada. DNS impede renderização local das imagens autênticas."
       },
       "previous_candidates": [
         {
@@ -2339,6 +2338,15 @@
           "validation": "HTML exato do Estudo 02 reaberto e hash confirmado. 11/11 viewports Chromium com JPEGs sintéticos nas proporções originais: 44/44 sobreposições consecutivas, seção comentários após galeria e antes do rodapé em todas, sem overflow/exceções; sequência sem máscara, visualizador por Enter/Escape e retorno de foco, movimento reduzido; cinco URLs na ordem e texto integral do comentário idênticos ao Estudo 02. Área para novos comentários com controles explicitamente desabilitados; envio público não implementado. Fotos autênticas anteriormente examinadas individualmente; renderização autêntica em navegador e contraste sobre fotos pendentes.",
           "status": "aguarda aprovação individual",
           "audit_verdict": "Miguel manifestou reserva estética em relação aos espaços vazios em cinza; revisão solicitada."
+        },
+        {
+          "version": "Estudo 02 — Continuidade fotográfica, revisão 2",
+          "preview": "primeiras-impressoes-estudo-02-rev2.html",
+          "sha256": "f9ed19dc732760904b115119dac240c91825139dbdbd50eb5c05158b2910930b",
+          "source": "data/posts-3.js; data/media-local.js; protótipo aprovado index.html#chambre e assets/site.css",
+          "validation": "HTML revisão 1 reaberto, SHA-256 confirmado. Revisão 2: fundo papel #f5f3ed, atmosfera fotográfica discreta sem escurecimento, ampliações e aproximações, máscaras mais estreitas, área de comentários inalterada. Chromium com JPEGs sintéticos nas proporções originais, 11/11 dimensões, 44/44 sobreposições consecutivas, ordem galeria/comentários, sequência, abertura Enter e fechamento Escape, movimento reduzido, sem overflow/exceções. DNS não permite carregar fotografias autênticas; avaliação visual com mídia real pendente.",
+          "status": "aguarda aprovação individual",
+          "audit_verdict": "Miguel retomou explicitamente a estrutura original do Estudo 01 e solicitou apenas rearranjo fotográfico; primeira tentativa de rearranjo não satisfez a solicitação."
         }
       ]
     },
