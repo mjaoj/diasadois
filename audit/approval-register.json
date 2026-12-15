@@ -2465,12 +2465,21 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 01 — O vestígio do traço",
-        "preview": "escrita-estudo-01.html",
-        "sha256": "9c0bb3b7cd1ec34829297f3b48ac94cb5dbe9121e8bb7e703112709914b61883",
+        "version": "Estudo 01 — O vestígio do traço, revisão documental",
+        "preview": "escrita-estudo-01-revisao-documental.html",
+        "sha256": "e8005f0fbcdea2cfd2a004e4ffe30b32a2276bb8696abcd3bbf28d7f5a955181",
         "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1",
-        "validation": "Manuscrito autêntico examinado via GitHub; uma imagem, sem corpo textual transcrito, um comentário com metadado de autor vazio e assinatura Paula preservada no corpo. Chromium 11/11 dimensões com JPEG sintético 193×400: sem overflow/exceções, comentários após obra, contraste opcional e reversível, Enter/Escape, modo só conteúdo, movimento reduzido. DNS bloqueia imagem autêntica no navegador; contraste de leitura sobre a mídia real, zoom nativo e leitor de tela pendentes."
-      }
+        "validation": "JPEG do repositório decodificado para luminância: 193×400, 17475 bytes; percentis 1%=200, 5%=230, 50%=252, 99%=255. Realce determinístico (preto 185, branco 250), ampliação 3× para inspeção; traços mais visíveis, transcrição integral não confiável. Filtro SVG reversível, níveis reguláveis, fonte e comentários iguais ao HTML anterior. Chromium com imagem de controle: 11/11 dimensões, controles de níveis/reinicialização, original, ampliação, Escape, sem overflow ou exceções. Não renderizada mídia autêntica no navegador local por bloqueio de DNS. Busca Drive Escrita.jpg e acervo sem versão maior; s0 do Blogger inacessível, não conclui inexistência de original de maior resolução."
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — O vestígio do traço",
+          "preview": "escrita-estudo-01.html",
+          "sha256": "9c0bb3b7cd1ec34829297f3b48ac94cb5dbe9121e8bb7e703112709914b61883",
+          "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1",
+          "validation": "Manuscrito autêntico examinado via GitHub; uma imagem, sem corpo textual transcrito, um comentário com metadado de autor vazio e assinatura Paula preservada no corpo. Chromium 11/11 dimensões com JPEG sintético 193×400: sem overflow/exceções, comentários após obra, contraste opcional e reversível, Enter/Escape, modo só conteúdo, movimento reduzido. DNS bloqueia imagem autêntica no navegador; contraste de leitura sobre a mídia real, zoom nativo e leitor de tela pendentes."
+        }
+      ]
     },
     {
       "id": "p-990727968734429900",
