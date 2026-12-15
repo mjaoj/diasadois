@@ -2781,10 +2781,10 @@
       "title": "Será Que Já São Três Horas? (Tripe i-vi)",
       "author": "Angelus",
       "publication_date": "2009-11-14",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Dois percursos, um instante",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
+      "approved_html_sha256": "a815ee842889999ab6d2aec5b2a02f74025cf100bf898493b7b4a86693882e22",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2796,7 +2796,10 @@
         "sha256": "a815ee842889999ab6d2aec5b2a02f74025cf100bf898493b7b4a86693882e22",
         "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-068); Direção artística v0.1; Os Bonequinhos aprovado",
         "validation": "Foto autêntica 640×480 examinada via conector (mão escrevendo com caneta azul); imagem intacta, fonte Blogger e recuperação via script. Dois parágrafos transcritos do corpus, autoria/data/categoria preservadas, comentários zero e seção reservada. Dois planos interrompidos em contraponto e eixo móvel, quatro configurações por rolagem, sem relógio ou áudio inventado. Chromium 11/11 dimensões com JPEG sintético: dois parágrafos, sem overflow/exceções, campo persistente contido, progressos 0 e 1, modal Enter/Escape com foco, só conteúdo e movimento reduzido. Corrigido excesso de altura em 1366×768 antes da bateria final. Foto autêntica e fonte web não renderizadas no navegador; estados intermediários, Safari, zoom, leitor de tela, integração e publicação pendentes."
-      }
+      },
+      "integration_status": "pending_port",
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/1pugSyItdCGksxUAvUUshA5XUbl7303yL/view?usp=drivesdk"
     },
     {
       "id": "p-6957404488293942450",
