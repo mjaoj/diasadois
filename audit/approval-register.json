@@ -2356,10 +2356,11 @@
         "date": "2026-12-15",
         "scope": "Ligação recíproca solicitada por Miguel; preservar composição aprovada e hash original.",
         "target_id": "p-8329847561649905661",
-        "preview": "primeiras-impressoes-vinculo.html",
-        "sha256": "43eae3b6a2e386d027050e271d6f0a9b24ed675c81ead83eaf88e3d56be3b8b0",
+        "preview": "primeiras-impressoes-contraponto.html",
+        "sha256": "6da957b49a25ebbf27b7462c81df43d1d362497d4c16176c2cf31bc61d2ec466",
         "integration": "pending",
-        "target_route": "#p-8329847561649905661"
+        "target_route": "#p-8329847561649905661",
+        "aesthetic_relation": "Composição aprovada intacta; apenas caminho relativo atualizado. Estado final torna-se abertura de Últimas."
       }
     },
     {
@@ -2402,11 +2403,11 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 01 — Linhas de luz, revisão com vínculo",
-        "preview": "ultimas-impressoes-vinculo.html",
-        "sha256": "0ee3aa18683fe9a5add86625e8fe9d12fd56e2ddf25bde2fbfd01fed88a3bb24",
+        "version": "Estudo 02 — Contraponto entre impressões",
+        "preview": "ultimas-impressoes-contraponto.html",
+        "sha256": "bc25aed8947dad56e44dbdb63acd54ac492e2ba08624aa4dd9a2b45348879df5",
         "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; estrutura em duas zonas aprovada de Primeiras Impressões",
-        "validation": "Cinco JPEGs autênticos examinados no GitHub, ordem e proporções preservadas; sem comentários históricos. Área editorial comum com espaço reservado, envio indisponível. Chromium com JPEGs sintéticos: 11/11 viewports, 55/55 estados alcançados por rolagem, sem overflow/exceções; modo só conteúdo, Enter/Escape e movimento reduzido. Renderização autêntica no navegador, contraste integral, zoom e leitor de tela pendentes. Adição exclusiva de nav e CSS; 22/22 verificações de layout e destinos relativos das duas prévias, área de toque >=44px, comentários mantidos. Navegação efetiva bloqueada pelo ambiente (ERR_BLOCKED_BY_ADMINISTRATOR). Integração com rotas reais pendente.",
+        "validation": "22/22 combinações página/dimensão Chromium, 110/110 estados alcançados por rolagem, sem overflow inicial ou erros JS; modo só conteúdo e movimento reduzido, destinos relativos e comentários. Fotografias sintéticas no navegador; URLs e comentários idênticos às prévias anteriores. Abertura de Últimas reproduz coordenadas efetivas e cores finais de Primeiras; três planos transformam-se em faixas horizontais e retornam à geometria inicial de Primeiras. Carregamento autêntico, transições em tempo real, navegação efetiva e homologação integral pendentes.",
         "related_work": "p-2743500895237122204",
         "related_route": "#p-2743500895237122204"
       },
@@ -2417,6 +2418,15 @@
           "sha256": "311883144e4f9cd4b7bf5e2641e93c53773984716646f1f46ac32d111810a8ce",
           "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; estrutura em duas zonas aprovada de Primeiras Impressões",
           "validation": "Cinco JPEGs autênticos examinados no GitHub, ordem e proporções preservadas; sem comentários históricos. Área editorial comum com espaço reservado, envio indisponível. Chromium com JPEGs sintéticos: 11/11 viewports, 55/55 estados alcançados por rolagem, sem overflow/exceções; modo só conteúdo, Enter/Escape e movimento reduzido. Renderização autêntica no navegador, contraste integral, zoom e leitor de tela pendentes."
+        },
+        {
+          "version": "Estudo 01 — Linhas de luz, revisão com vínculo",
+          "preview": "ultimas-impressoes-vinculo.html",
+          "sha256": "0ee3aa18683fe9a5add86625e8fe9d12fd56e2ddf25bde2fbfd01fed88a3bb24",
+          "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; estrutura em duas zonas aprovada de Primeiras Impressões",
+          "validation": "Cinco JPEGs autênticos examinados no GitHub, ordem e proporções preservadas; sem comentários históricos. Área editorial comum com espaço reservado, envio indisponível. Chromium com JPEGs sintéticos: 11/11 viewports, 55/55 estados alcançados por rolagem, sem overflow/exceções; modo só conteúdo, Enter/Escape e movimento reduzido. Renderização autêntica no navegador, contraste integral, zoom e leitor de tela pendentes. Adição exclusiva de nav e CSS; 22/22 verificações de layout e destinos relativos das duas prévias, área de toque >=44px, comentários mantidos. Navegação efetiva bloqueada pelo ambiente (ERR_BLOCKED_BY_ADMINISTRATOR). Integração com rotas reais pendente.",
+          "related_work": "p-2743500895237122204",
+          "related_route": "#p-2743500895237122204"
         }
       ]
     },
