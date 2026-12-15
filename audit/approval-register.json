@@ -2806,7 +2806,7 @@
       "title": "Cor-de-Rosa (Tripe i-vii)",
       "author": "Saavedra",
       "publication_date": "2009-11-15",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2814,7 +2814,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-02",
+      "candidate": {
+        "version": "Estudo 01 — Repetição interrompida",
+        "preview": "cor-de-rosa-estudo-01.html",
+        "sha256": "7c213c93d3dc3ea67aa6785078424daccacb6ac69ae7d6a0853cd6df9beddfcd",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-069); direção artística v0.1; estudo Tripe i-vi aprovado",
+        "validation": "Foto autêntica 640×480 examinada via conector, embalagem de marshmallows e aparelho preto; preservada sem filtros. Texto integral em parágrafo único, barra final, autoria, título, data, categoria, vínculos Tripe i-vi/i-viii; seção editorial com comentários zero. Campo persistente à direita, texto breve ampliado à esquerda; seis módulos rosa e corte grafite, variação de fase por rolagem e contração final do último módulo; rosa hipótese local motivada pelo texto, não nova paleta nem cor medida. Chromium 11/11 dimensões com JPEG sintético: sem overflow/erros, campo persistente contido, progressos 0 e 1, modal Enter/Escape com foco, só conteúdo e movimento reduzido. Captura desktop inicial inspecionada com JPEG sintético. Fonte web e foto autêntica não renderizadas no navegador, estados intermediários, zoom, Safari, leitores de tela, integração e publicação pendentes."
+      }
     },
     {
       "id": "p-8834523172710499224",
