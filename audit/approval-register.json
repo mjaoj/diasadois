@@ -2465,11 +2465,11 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 01 — O vestígio do traço, revisão documental",
-        "preview": "escrita-estudo-01-revisao-documental.html",
-        "sha256": "e8005f0fbcdea2cfd2a004e4ffe30b32a2276bb8696abcd3bbf28d7f5a955181",
-        "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1",
-        "validation": "JPEG do repositório decodificado para luminância: 193×400, 17475 bytes; percentis 1%=200, 5%=230, 50%=252, 99%=255. Realce determinístico (preto 185, branco 250), ampliação 3× para inspeção; traços mais visíveis, transcrição integral não confiável. Filtro SVG reversível, níveis reguláveis, fonte e comentários iguais ao HTML anterior. Chromium com imagem de controle: 11/11 dimensões, controles de níveis/reinicialização, original, ampliação, Escape, sem overflow ou exceções. Não renderizada mídia autêntica no navegador local por bloqueio de DNS. Busca Drive Escrita.jpg e acervo sem versão maior; s0 do Blogger inacessível, não conclui inexistência de original de maior resolução."
+        "version": "Estudo 02 — Escrita, interrupção, reescrita — revisão 1",
+        "preview": "escrita-estudo-02-rev1.html",
+        "sha256": "e877d287c4585add2a54651ce0fb77543f55aef6be53c3c73ad464f4f45f08a2",
+        "source": "Fac-símile WebP enviado por Miguel, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7; transcrição de leitura da prévia anterior mantida literalmente; data/posts-3.js para comentário.",
+        "validation": "Chromium 11/11 dimensões com imagem autêntica incorporada, níveis abertos e realce ativo na abertura, alternância reversível, ajuste/reset, Enter/Escape, modo só conteúdo, rolagem e movimento reduzido, sem overflow ou erros JS. Captura desktop 1440×900 examinada. Transcrição ainda provisória documentalmente; notas técnicas removidas da interface a pedido de Miguel. Não homologados Safari, leitor de tela, integração."
       },
       "previous_candidates": [
         {
@@ -2478,6 +2478,18 @@
           "sha256": "9c0bb3b7cd1ec34829297f3b48ac94cb5dbe9121e8bb7e703112709914b61883",
           "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1",
           "validation": "Manuscrito autêntico examinado via GitHub; uma imagem, sem corpo textual transcrito, um comentário com metadado de autor vazio e assinatura Paula preservada no corpo. Chromium 11/11 dimensões com JPEG sintético 193×400: sem overflow/exceções, comentários após obra, contraste opcional e reversível, Enter/Escape, modo só conteúdo, movimento reduzido. DNS bloqueia imagem autêntica no navegador; contraste de leitura sobre a mídia real, zoom nativo e leitor de tela pendentes."
+        },
+        {
+          "version": "Estudo 01 — O vestígio do traço, revisão documental",
+          "preview": "escrita-estudo-01-revisao-documental.html",
+          "sha256": "e8005f0fbcdea2cfd2a004e4ffe30b32a2276bb8696abcd3bbf28d7f5a955181",
+          "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1",
+          "validation": "JPEG do repositório decodificado para luminância: 193×400, 17475 bytes; percentis 1%=200, 5%=230, 50%=252, 99%=255. Realce determinístico (preto 185, branco 250), ampliação 3× para inspeção; traços mais visíveis, transcrição integral não confiável. Filtro SVG reversível, níveis reguláveis, fonte e comentários iguais ao HTML anterior. Chromium com imagem de controle: 11/11 dimensões, controles de níveis/reinicialização, original, ampliação, Escape, sem overflow ou exceções. Não renderizada mídia autêntica no navegador local por bloqueio de DNS. Busca Drive Escrita.jpg e acervo sem versão maior; s0 do Blogger inacessível, não conclui inexistência de original de maior resolução."
+        },
+        {
+          "version": "Estudo 02 — Fac-símile e transcrição",
+          "preview": "escrita-estudo-02-facsimile-transcricao.html",
+          "sha256": "17af51386c1b9c0d89bd1658ccf6f36cde59a3ecc7702d1aaf826bd7a7892642"
         }
       ]
     },
