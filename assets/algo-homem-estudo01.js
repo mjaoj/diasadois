@@ -2,7 +2,7 @@
 const ID='p-4050297181759723321',generic=document.getElementById('generic'),mode=new URLSearchParams(location.search).get('estudo');if(!generic)return;let current=null;
 function fnv(t){let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619);return(h>>>0).toString(16)}
 function unmount(){if(!current)return;const {root,controller}=current;current=null;controller.abort();root.remove();generic.classList.remove('algo-homem-active')}
-function update(){if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||(mode&&mode!=='algo-homem-estudo-01')){unmount();return}if(current)return;
+function update(){if(document.body.dataset.page===ID&&(!mode||mode==='algo-homem-estudo-01')){const details=generic.querySelector('#generic-comments details');if(details){details.open=true;const strong=details.querySelector('strong');if(strong&&!strong.textContent)strong.textContent='Autoria não identificada'}}if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||(mode&&mode!=='algo-homem-estudo-01')){unmount();return}if(current)return;
 const post=window.DAD_POSTS?.find(p=>p.id===ID),oldFooter=generic.querySelector(':scope > .reading .endnote');if(!post||post.body.length!==3455||fnv(post.body)!=='282f5184'||!oldFooter||post.pics?.length||post.media?.length)return;
 const blocks=post.body.split('<br><br>'),c=post.comments?.[0];if(blocks.length!==11||post.comments.length!==1||c.author!==''||c.date!=='2009-10-24'||c.body.length!==102||fnv(c.body)!=='a1489af1')return;
 const root=document.createElement('section');root.id='dad-algo-homem';root.lang='pt';root.setAttribute('aria-label',post.title);
