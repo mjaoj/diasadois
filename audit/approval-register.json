@@ -1936,7 +1936,7 @@
       "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
       "approved_html_sha256": "185b609294e98dbb44a3c7a347b1c7efe90a9230259dfad0cdd6da596308d9e2",
       "integrated": false,
-      "module": null,
+      "module": "assets/venha-estudo02.js",
       "deployment": "pending_batch",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
@@ -1959,7 +1959,12 @@
           "audit_verdict": "revisão recomendada: estado 5 não alcançado em 1440×900 e 390×844; desfecho sugere resolução"
         }
       ],
-      "approved_artifact_drive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view"
+      "approved_artifact_drive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view",
+      "approved_artifact_sha256_verified": true,
+      "integration_prepared": true,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "de13de3e77217b15382dd5c51ed6fade649f08ef",
+      "css_blob": "ad1fdba8183ff25c73079f5cccce6646cc259595"
     },
     {
       "id": "p-156143166709419981",
@@ -1996,7 +2001,7 @@
       "title": "Um Forte Sabor de Anonas Frescas",
       "author": "Saavedra",
       "publication_date": "2009-10-18",
-      "study_state": "in_study",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2004,7 +2009,15 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": "lote-01"
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — Da ordem às reticências",
+        "preview": "um-forte-sabor-de-anonas-frescas-estudo-01.html",
+        "sha256": "80bc7b4175656dd41d6c929f36878c1962ee321deaa34eb4b27d81d659b50b26",
+        "source_fnv1a": "86950990",
+        "source_length": 5451,
+        "validation": "66/66 estados completos em 11 dimensões; texto DOM normalizado igual, movimento reduzido e modo só texto em todas; capturas desktop e mobile inspecionadas"
+      }
     },
     {
       "id": "p-1591240737388023824",
