@@ -2361,7 +2361,8 @@
         "integration": "pending",
         "target_route": "#p-8329847561649905661",
         "aesthetic_relation": "Composição aprovada intacta; apenas caminho relativo atualizado. Estado final torna-se abertura de Últimas.",
-        "approved_on": "2026-12-15"
+        "approved_on": "2026-12-15",
+        "archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view?usp=drivesdk"
       }
     },
     {
@@ -2431,7 +2432,8 @@
         }
       ],
       "integration_status": "pending_port",
-      "archive_status": "local_hash_verified_remote_pending"
+      "archive_status": "uploaded_remote_hash_pending",
+      "approved_html_archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view?usp=drivesdk"
     },
     {
       "id": "p-6819072598240742381",
@@ -2453,7 +2455,7 @@
       "title": "Escrita",
       "author": "Angelus",
       "publication_date": "2009-11-05",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2461,7 +2463,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — O vestígio do traço",
+        "preview": "escrita-estudo-01.html",
+        "sha256": "9c0bb3b7cd1ec34829297f3b48ac94cb5dbe9121e8bb7e703112709914b61883",
+        "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1",
+        "validation": "Manuscrito autêntico examinado via GitHub; uma imagem, sem corpo textual transcrito, um comentário com metadado de autor vazio e assinatura Paula preservada no corpo. Chromium 11/11 dimensões com JPEG sintético 193×400: sem overflow/exceções, comentários após obra, contraste opcional e reversível, Enter/Escape, modo só conteúdo, movimento reduzido. DNS bloqueia imagem autêntica no navegador; contraste de leitura sobre a mídia real, zoom nativo e leitor de tela pendentes."
+      }
     },
     {
       "id": "p-990727968734429900",
