@@ -23,7 +23,8 @@
     "Hashes históricos não transcritos quando não verificados; consultar audit/README.md.",
     "15/12/2026: aprovação histórica estrutural de Joana Isabel e Au Tour de Ma Chambre ratificada por Miguel; seções vigentes conferidas idênticas em main e lote 01. Sem nova publicação nem contagem no lote; não presumir aprovação histórica de outras obras sem evidência. Estudo 11 como base não homologa individualmente todas as obras.",
     "15/12/2026: regra transversal expressa de Miguel — comentários são paratexto editorial, não corpo autoral; localização consistente após a obra e antes da navegação final, com espaço para novos comentários públicos, inclusive quando não houver comentários históricos. Implementação global e mecanismo de publicação/moderação pendentes; não alterar Blogger histórico nem introduzir custos ou serviços sem autorização.",
-    "15/12/2026: lote 01 atingiu dez aprovações. Nove arquivos aprovados preservados e verificados por SHA-256 (oito HTMLs individuais e ZIP das Impressões com membros locais conferidos). Quatro portabilidades no ramo (Festa, Venha, Anonas, Doentes), seis pendentes. Não Sou Eu: recuperação de bytes bloqueada pela biblioteca; manter aprovação e não reconstruir silenciosamente. Corrigida condição de título de Festa; Doentes testado em fixture isolada. Não promover lote incompleto nem declarar Pages/homologação. Continuidade: Flowers For Me em avaliação no lote 02; produção intacta."
+    "15/12/2026: lote 01 atingiu dez aprovações. Nove arquivos aprovados preservados e verificados por SHA-256 (oito HTMLs individuais e ZIP das Impressões com membros locais conferidos). Quatro portabilidades no ramo (Festa, Venha, Anonas, Doentes), seis pendentes. Não Sou Eu: recuperação de bytes bloqueada pela biblioteca; manter aprovação e não reconstruir silenciosamente. Corrigida condição de título de Festa; Doentes testado em fixture isolada. Não promover lote incompleto nem declarar Pages/homologação. Continuidade: Flowers For Me em avaliação no lote 02; produção intacta.",
+    "15/12/2026: lote 02 atingiu dez aprovações com arquivo remoto verificado por SHA-256. Nenhuma das dez portabilidades concluída; Primeira Viagem bloqueada por divergência documental. Lote 01 ainda com quatro portabilidades preparadas, seis pendentes; Não Sou Eu sem HTML exato. Não promover lotes incompletos. Continuidade no lote 03 sem aguardar resolução das pendências."
   ],
   "entries": [
     {
@@ -2856,10 +2857,10 @@
       "title": "Um Azul (Tripe i-ix)",
       "author": "Saavedra",
       "publication_date": "2009-11-17",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Um campo de cor",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
+      "approved_html_sha256": "b2d29373532883940810e0b4cedb86d9f3c55168602cc186d6e48b13cd684274",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2871,7 +2872,10 @@
         "sha256": "b2d29373532883940810e0b4cedb86d9f3c55168602cc186d6e48b13cd684274",
         "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-070); direção artística v0.1; Sincronia aprovado",
         "validation": "Foto autêntica 720×482 examinada via conector; mesma imagem de Sincronia, sem alteração. Texto integral em parágrafo único, título, autor, data, categoria, links Tripe i-viii/i-x e seção editorial reservada. Campo persistente à direita; área vermelha cresce e recua, plano azul se expande e sofre corte final; amarelo e grafite pontuais. Vermelho hipótese cromática local motivada pelo texto, sem alterar paleta geral. Chromium 11/11 dimensões com JPEG sintético: parágrafo único, sem overflow/exceções, campo fixo contido, progressos 0 e 1, modal Enter/Escape e retorno de foco, só conteúdo e movimento reduzido. Não testados carregamento da imagem autêntica ou fonte web, estados intermediários por inspeção visual, zoom, Safari, leitores de tela, integração e publicação."
-      }
+      },
+      "integration_status": "pending_port",
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/1NE8puRMUG_RBAZbjkMCJfl1Fki6adM7A/view?usp=drivesdk"
     },
     {
       "id": "p-1819860714327341383",
