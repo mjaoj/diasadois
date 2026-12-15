@@ -2296,10 +2296,10 @@
       "title": "Primeiras Impressões",
       "author": "Angelus",
       "publication_date": "2009-11-01",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Rearranjo em dípticos",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado», em resposta ao HTML final Estudo 01 — Rearranjo em dípticos.",
+      "approved_html_sha256": "744d91fef63704ebedc45ffeba7ea58a86191e2dab3919ede2485b5ee188712d",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2348,7 +2348,9 @@
           "status": "aguarda aprovação individual",
           "audit_verdict": "Miguel retomou explicitamente a estrutura original do Estudo 01 e solicitou apenas rearranjo fotográfico; primeira tentativa de rearranjo não satisfez a solicitação."
         }
-      ]
+      ],
+      "integration_status": "pending_port",
+      "archive_status": "local_hash_verified_remote_pending"
     },
     {
       "id": "chambre",
