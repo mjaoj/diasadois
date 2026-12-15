@@ -2831,7 +2831,7 @@
       "title": "Sincronia (Tripe i-viii)",
       "author": "Angelus",
       "publication_date": "2009-11-16",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2839,7 +2839,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-02",
+      "candidate": {
+        "version": "Estudo 01 — Convergência de ritmos",
+        "preview": "sincronia-estudo-01.html",
+        "sha256": "4e4508d36a39548cfb9eb44154b17229e78687d6083d6c1b2a87d8333f548a28",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-070); direção artística v0.1; Cor-de-Rosa aprovado",
+        "validation": "Foto autêntica 720×482 examinada via conector (praia, mar, estrutura de madeira). Dois parágrafos integrais, metadados, links Tripe i-vii/i-ix, comentários zero e seção reservada. Duas sequências de sete módulos azul/amarelo com diferenças de posição e altura convergem em fase durante rolagem, com interseções verdes. Interpretação gráfica, não representação medida da música Contrast ou do mar; nenhum áudio anexado ao corpus. Chromium 11/11 dimensões com JPEG de controle: sem overflow/exceções, campo sticky contido, progressos 0 e 1, modal Enter/Escape e retorno de foco, só conteúdo e movimento reduzido; ajuste de altura após falha inicial 1366×768. Capturas sintéticas iniciais e intermediárias em 1440×900 examinadas. DNS impediu renderização autêntica e Newsreader; zoom, Safari, leitores de tela, integração e publicação pendentes."
+      }
     },
     {
       "id": "p-2676870487441968633",
