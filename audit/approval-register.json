@@ -2465,11 +2465,11 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 02 — Escrita, interrupção, reescrita — revisão 1",
-        "preview": "escrita-estudo-02-rev1.html",
-        "sha256": "e877d287c4585add2a54651ce0fb77543f55aef6be53c3c73ad464f4f45f08a2",
+        "version": "Estudo 02 — Escrita sobre a escrita, revisão 2",
+        "preview": "escrita-estudo-02-rev2.html",
+        "sha256": "d9a3c953b5b11376ec2e18b1fd4a0fb781305d0a105c79af0babd1850a5613ba",
         "source": "Fac-símile WebP enviado por Miguel, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7; transcrição de leitura da prévia anterior mantida literalmente; data/posts-3.js para comentário.",
-        "validation": "Chromium 11/11 dimensões com imagem autêntica incorporada, níveis abertos e realce ativo na abertura, alternância reversível, ajuste/reset, Enter/Escape, modo só conteúdo, rolagem e movimento reduzido, sem overflow ou erros JS. Captura desktop 1440×900 examinada. Transcrição ainda provisória documentalmente; notas técnicas removidas da interface a pedido de Miguel. Não homologados Safari, leitor de tela, integração."
+        "validation": "Duas colunas: título, fac-símile e controles à esquerda, transcrição à direita. Cinco gestos SVG em azul/amarelo sobre imagem, desenhados progressivamente na rolagem, sem alterar bytes; ocultos em original, só conteúdo, ampliação e movimento reduzido. Realce e níveis abertos inicialmente. Transcrição, comentário e bytes do fac-símile iguais à revisão 1. Chromium 11/11 dimensões com mídia autêntica incorporada, duas zonas, progressão de rolagem, controles, reset, modal Enter/Escape, movimento reduzido, ausência de overflow e exceções. Desktop 1440×900 inspecionado. Transcrição não certificada, Safari/leitores de tela/integração pendentes."
       },
       "previous_candidates": [
         {
@@ -2490,6 +2490,13 @@
           "version": "Estudo 02 — Fac-símile e transcrição",
           "preview": "escrita-estudo-02-facsimile-transcricao.html",
           "sha256": "17af51386c1b9c0d89bd1658ccf6f36cde59a3ecc7702d1aaf826bd7a7892642"
+        },
+        {
+          "version": "Estudo 02 — Escrita, interrupção, reescrita — revisão 1",
+          "preview": "escrita-estudo-02-rev1.html",
+          "sha256": "e877d287c4585add2a54651ce0fb77543f55aef6be53c3c73ad464f4f45f08a2",
+          "source": "Fac-símile WebP enviado por Miguel, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7; transcrição de leitura da prévia anterior mantida literalmente; data/posts-3.js para comentário.",
+          "validation": "Chromium 11/11 dimensões com imagem autêntica incorporada, níveis abertos e realce ativo na abertura, alternância reversível, ajuste/reset, Enter/Escape, modo só conteúdo, rolagem e movimento reduzido, sem overflow ou erros JS. Captura desktop 1440×900 examinada. Transcrição ainda provisória documentalmente; notas técnicas removidas da interface a pedido de Miguel. Não homologados Safari, leitor de tela, integração."
         }
       ]
     },
