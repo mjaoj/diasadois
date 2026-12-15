@@ -2006,7 +2006,7 @@
       "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
       "approved_html_sha256": "80bc7b4175656dd41d6c929f36878c1962ee321deaa34eb4b27d81d659b50b26",
       "integrated": false,
-      "module": null,
+      "module": "assets/anonas-estudo01.js",
       "deployment": "pending_batch",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
@@ -2019,7 +2019,11 @@
         "validation": "66/66 estados completos em 11 dimensões; texto DOM normalizado igual, movimento reduzido e modo só texto em todas; capturas desktop e mobile inspecionadas"
       },
       "approved_artifact_drive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view?usp=drivesdk",
-      "approved_artifact_sha256_verified": true
+      "approved_artifact_sha256_verified": true,
+      "integration_prepared": true,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "63de3980b90d5adba67e640cc2c34d1ecc9fb6b1",
+      "css_blob": "a5fad9ea039a97a7002b05bfe5b8a34ab946e0a3"
     },
     {
       "id": "p-1591240737388023824",
@@ -2146,7 +2150,7 @@
       "title": "Não Sou Eu",
       "author": "Saavedra",
       "publication_date": "2009-10-27",
-      "study_state": "in_study",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2154,7 +2158,15 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": "lote-01"
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — A não coincidência",
+        "preview": "nao-sou-eu-estudo-01.html",
+        "sha256": "4d4d1605ba5f1f96325137c0e155ea33d86cb1ffa2e36b67e8ee542c6c773474",
+        "source_fnv1a": "26793739",
+        "source_length": 2713,
+        "validation": "66/66 estados em amostras dirigidas, 11 dimensões, modo só texto e movimento reduzido em todas, capturas desktop inicial/final"
+      }
     },
     {
       "id": "p-2946436963052576179",
