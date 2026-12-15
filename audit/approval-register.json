@@ -2530,10 +2530,10 @@
       "title": "Janela",
       "author": "Angelus",
       "publication_date": "2009-11-06",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Abertura e enquadramento",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação de Janela — Abertura e enquadramento.",
+      "approved_html_sha256": "70fdf2aebb9c0ad6b6cfa36822ae01f45a5793fa44b8b00febbf0dcf53ceb9d7",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2545,7 +2545,9 @@
         "sha256": "70fdf2aebb9c0ad6b6cfa36822ae01f45a5793fa44b8b00febbf0dcf53ceb9d7",
         "source": "data/posts-3.js; audit/inventory.json; audit/media-local-archive.json; Direção artística v0.1",
         "validation": "Texto 4797 caracteres, FNV-1a c4a0ceb8, 11 parágrafos, 11 vínculos interativos restituídos (9 imagens, 2 ocorrências de áudio). Oito imagens distintas mantidas externas por direitos/procedência pendentes; gravação externa original. Chromium 11/11 dimensões: sem overflow/exceções, modal e retorno de foco, áudio simulado e fechamento, só conteúdo e movimento reduzido. 98/99 estados amostrados: 8/9 em 2560×1440; demais 9/9. Captura desktop inspecionada. Rede bloqueada, não verificados carregamento autêntico, fonte web, áudio efetivo, transições contínuas ou Safari/leitor de tela. Comentários zero e espaço reservado."
-      }
+      },
+      "integration_status": "pending_port",
+      "archive_status": "remote_pending"
     },
     {
       "id": "p-1276500696245752926",
