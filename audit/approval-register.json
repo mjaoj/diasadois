@@ -2555,10 +2555,10 @@
       "title": "Doentes",
       "author": "Angelus",
       "publication_date": "2009-11-07",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 06 — Apagamento",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» em resposta ao Estudo 06 — Apagamento.",
+      "approved_html_sha256": "182ccaf70136d5878916bf919a94058258cf84246b1d28fdec10486a6d0fe929",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2605,7 +2605,9 @@
           "source": "Doentes.jpg e comentário em data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1; gramática visual audit/README.md",
           "validation": "Imagem integral limitada a 400 CSS px, sem recorte, 288–400px em 12 dimensões Chromium; mesma URL e comentário, planos ampliados no espaço negativo, modo só conteúdo e movimento reduzido ocultam planos. 12/12 testes com JPEG sintético 400×266: proporção, imagem contida na área, ausência de overflow e exceções, modal Enter/Escape e retorno de foco. Captura desktop de controle examinada. DNS continua bloqueado; não verificada nitidez perceptiva com JPEG autêntico no navegador, densidade física de pixels, fonte de maior resolução ou homologação integral."
         }
-      ]
+      ],
+      "integration_status": "pending_port",
+      "archive_status": "local_hash_verified_remote_pending"
     },
     {
       "id": "p-8829597443547141797",
