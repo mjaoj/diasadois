@@ -1,0 +1,24 @@
+#generic.ipod-active:not([hidden]){display:block}
+#generic.ipod-active > .field,#generic.ipod-active > .reading{display:none!important}
+#generic #dad-ipod{--ip-paper:#f5f3ed;--ip-ink:#292a30;--ip-blue:#305b8c;--ip-pale:#c8d9e6;--ip-ui:'Bricolage Grotesque',Arial,sans-serif;--ip-serif:Newsreader,Georgia,serif;background:var(--ip-paper);color:var(--ip-ink);font:14px/1.5 var(--ip-ui);max-width:1280px;margin:auto;padding:0 5vw 70px;min-width:0}
+#generic #dad-ipod .ip-opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:end;gap:20px;padding:clamp(52px,11vh,140px) 0 clamp(28px,6vh,70px)}
+#generic #dad-ipod h1{grid-column:2;grid-row:1;font:600 clamp(76px,19vw,240px)/1.05 var(--ip-ui);letter-spacing:-.115em;margin:0;padding:.07em .12em .1em 0;justify-self:end;color:var(--ip-blue);max-width:100%;overflow-wrap:anywhere}
+#generic #dad-ipod .ip-meta{grid-column:1;grid-row:1;align-self:end;padding-bottom:1.5em;font:12px/1.55 var(--ip-ui)}
+#generic #dad-ipod .ip-meta p{margin:0 0 8px}
+#generic #dad-ipod .ip-meta strong{font-size:14px}
+#generic #dad-ipod .ip-mode{min-height:44px;text-decoration:underline;text-underline-offset:4px;padding:0}
+#generic #dad-ipod .ip-essay{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(6px,1.2vw,18px);scroll-margin-top:calc(var(--head) + 16px);font:400 var(--size,21px)/1.59 var(--body,var(--ip-serif));min-width:0;overflow-wrap:break-word}
+#generic #dad-ipod .ip-p{margin:0 0 1.35em;max-width:63ch;min-width:0}
+#generic #dad-ipod :is(.ip-p1,.ip-p2){grid-column:1/9}
+#generic #dad-ipod :is(.ip-p3,.ip-p4){grid-column:3/11}
+#generic #dad-ipod :is(.ip-p5,.ip-p6){grid-column:5/13}
+#generic #dad-ipod :is(.ip-p3,.ip-p5){margin-top:clamp(24px,4vw,54px)}
+#generic #dad-ipod .ip-p5{border-left:4px solid var(--ip-pale);padding-left:clamp(10px,2vw,24px)}
+#generic #dad-ipod .ip-p7{grid-column:1/10;max-width:26ch;margin:clamp(62px,12vw,150px) 0 1.5em;font:400 clamp(32px,5.4vw,70px)/1.14 var(--body,var(--ip-serif));letter-spacing:-.035em}
+#generic #dad-ipod :is(.ip-essay,.ip-sources,.ip-link-note) a{text-decoration:underline;text-underline-offset:4px}
+#generic #dad-ipod .ip-link-note{font:12px/1.6 var(--ip-ui);max-width:63ch;color:var(--ip-ink);margin:0 0 18px}
+#generic #dad-ipod .ip-link-note p{margin:0}
+#generic #dad-ipod .ip-sources{border-top:1px solid #292a3033;padding:18px 0;display:flex;flex-wrap:wrap;gap:16px;font:12px/1.6 var(--ip-ui)}
+#generic #dad-ipod .ip-sources a{padding:8px 0}
+#generic #dad-ipod :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--ip-blue);outline-offset:4px}
+@media(max-width:800px){#generic #dad-ipod .ip-opening{padding:32px 0 22px;grid-template-columns:1fr;gap:8px}#generic #dad-ipod h1{grid-column:1;grid-row:1;justify-self:end;font-size:clamp(76px,29vw,172px);padding-right:.12em}#generic #dad-ipod .ip-meta{grid-row:2;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}#generic #dad-ipod .ip-meta p{margin:0}#generic #dad-ipod .ip-essay{display:block}#generic #dad-ipod :is(.ip-p3,.ip-p5){margin-top:24px}#generic #dad-ipod .ip-p7{margin-top:58px;font-size:clamp(32px,8vw,50px)}#generic #dad-ipod .ip-p5{padding-left:12px}}
