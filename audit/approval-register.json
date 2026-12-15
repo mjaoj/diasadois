@@ -2547,14 +2547,15 @@
         "validation": "Texto 4797 caracteres, FNV-1a c4a0ceb8, 11 parágrafos, 11 vínculos interativos restituídos (9 imagens, 2 ocorrências de áudio). Oito imagens distintas mantidas externas por direitos/procedência pendentes; gravação externa original. Chromium 11/11 dimensões: sem overflow/exceções, modal e retorno de foco, áudio simulado e fechamento, só conteúdo e movimento reduzido. 98/99 estados amostrados: 8/9 em 2560×1440; demais 9/9. Captura desktop inspecionada. Rede bloqueada, não verificados carregamento autêntico, fonte web, áudio efetivo, transições contínuas ou Safari/leitor de tela. Comentários zero e espaço reservado."
       },
       "integration_status": "pending_port",
-      "archive_status": "remote_pending"
+      "archive_status": "uploaded_remote_hash_pending",
+      "approved_html_archive": "https://drive.google.com/file/d/17krKyCF79yWSQdTrxdWrFh-qPSoYLzKu/view"
     },
     {
       "id": "p-1276500696245752926",
       "title": "Doentes",
       "author": "Angelus",
       "publication_date": "2009-11-07",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2562,7 +2563,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — Entre colchetes",
+        "preview": "doentes-estudo-01.html",
+        "sha256": "0b8b6b725834de750b768f2144cfb98f5b20952f253a96db8c6f13e1fb7fddc5",
+        "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; audit/media-local-archive.json; direção artística v0.1",
+        "validation": "JPEG autêntico 400×266 examinado via conector, associado ao hash 88bc88243de4723e94f5bc42d1033bad54f0f9e8711de34ba0ba8668ff9e25fa do manifesto, bytes não re-hasheados localmente. Inventário ainda assinala referência externa, manifesto posterior local; divergência registrada. Colchetes gráficos azul/amarelo separados do fac-símile; comentário De certeza? mantido com autoria vazia nos metadados. Chromium 11/11 dimensões com JPEG sintético de mesmas proporções: sem overflow/exceções, modal Enter/Escape e retorno de foco, modo só conteúdo, progressão de rolagem e movimento reduzido. DNS bloqueado, carregamento autêntico na prévia e avaliação visual integral pendentes; sem homologação Safari/leitor de tela."
+      }
     },
     {
       "id": "p-8829597443547141797",
