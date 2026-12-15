@@ -19,7 +19,7 @@ function update(){
  const marker=document.createElement('div');marker.innerHTML=blocks[8];if(marker.querySelector('img')?.dataset.pic!=='gentileza.jpg')return;
  const fig=document.createElement('figure');fig.className='g-original-image';
  const link=document.createElement('a');link.href='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxOKOoRv7cptLo9XdgRe4vC3xPpIRI5A28cAujOik-KkM-7xx4uogpl-FUa_aoNoFazl5ajT9Uj7ycuEyyIEgvU9YM5uTTpTD8To2ZTxkoP2oqnS7jbrm3kSffqZSmYHR8sfYxGiOtK7A/s400/gentileza.jpg';
- const photo=document.createElement('img');photo.alt='Montagem original com inscrições coloridas e dois retratos do Profeta Gentileza.';photo.decoding='async';photo.loading='lazy';
+ const photo=document.createElement('img');photo.alt='Montagem original com inscrições coloridas e dois retratos do Profeta Gentileza.';photo.decoding='async';
  const note=document.createElement('span');note.className='g-photo-status';note.lang='pt-BR';note.textContent='Carregando fotografia do acervo…';photo.hidden=true;link.append(photo,note);fig.append(link);original.append(fig);
  const footer=oldFooter.cloneNode(true);footer.classList.add('g-footer');footer.lang='pt-BR';for(const b of footer.querySelectorAll('[data-step]'))b.onclick=()=>oldFooter.querySelector('[data-step="'+b.dataset.step+'"]')?.click();q('.g-read').append(footer);
  for(const a of root.querySelectorAll('a[href^="http"]')){a.target='_blank';a.rel='noopener noreferrer'}
