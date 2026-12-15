@@ -1,0 +1,26 @@
+#generic.rr-active:not([hidden]){display:block}
+#generic.rr-active>.field,#generic.rr-active>.reading{display:none!important}
+#generic #dad-reis{--rr-paper:#f5f3ed;--rr-ink:#292a30;--rr-blue:#305b8c;--rr-yellow:#e0bf43;--rr-ui:'Bricolage Grotesque',Arial,sans-serif;--rr-serif:Newsreader,Georgia,serif;background:var(--rr-paper);color:var(--rr-ink);font:14px/1.5 var(--rr-ui);min-width:0}
+#generic #dad-reis .rr-layout{display:grid;grid-template-columns:minmax(0,48fr) minmax(0,52fr);grid-template-areas:'reading field';max-width:1530px;margin:auto;gap:clamp(30px,8vw,126px);padding:0 5vw 75px;align-items:start}
+#generic #dad-reis .rr-field{grid-area:field;position:sticky;top:var(--head);padding:clamp(24px,6vh,68px) 0 12px;min-width:0;max-width:650px}
+#generic #dad-reis h1{font:700 clamp(40px,min(6.4vw,9vh),96px)/.98 var(--rr-ui);letter-spacing:-.08em;margin:0 0 12px;padding:.12em .04em .17em;overflow-wrap:anywhere}
+#generic #dad-reis h1 span{display:block}
+#generic #dad-reis h1 span+span{font:italic 400 .88em/1.04 var(--rr-serif);letter-spacing:-.04em;padding:.07em .06em .12em 0;text-align:right}
+#generic #dad-reis .rr-meta{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 16px;font-size:12px}
+#generic #dad-reis .rr-meta p{margin:0;min-width:0}
+#generic #dad-reis .rr-mode{min-height:44px;min-width:44px;text-decoration:underline;text-underline-offset:4px;padding:0 3px}
+#generic #dad-reis .rr-graphic{margin:clamp(15px,3vh,35px) 0 0}
+#generic #dad-reis .rr-graphic svg{display:block;width:100%;height:clamp(125px,calc(100svh - 428px),300px);overflow:visible}
+#generic #dad-reis .rr-graphic figcaption{font-size:11px;letter-spacing:.06em;margin-top:8px}
+#generic #dad-reis .rr-hour{opacity:1}
+#generic #dad-reis .rr-trace{shape-rendering:geometricPrecision}
+#generic #dad-reis .rr-read{grid-area:reading;padding:clamp(28px,7vh,86px) 0 0;font:400 var(--size,clamp(21px,2vw,29px))/1.49 var(--body,var(--rr-serif));min-width:0;overflow-wrap:break-word;scroll-margin-top:calc(var(--head) + 12px)}
+#generic #dad-reis .rr-letterhead{font:12px/1.6 var(--rr-ui);margin:0 0 clamp(38px,7vh,80px);overflow-wrap:anywhere}
+#generic #dad-reis .rr-stanza{margin:0 0 clamp(32px,5.8vh,68px);width:fit-content;max-width:100%}
+#generic #dad-reis .rr-stanza:nth-of-type(even){margin-left:clamp(12px,4vw,65px)}
+#generic #dad-reis .rr-sources{border-top:1px solid #292a3033;padding-top:18px;display:flex;flex-wrap:wrap;gap:16px;font:12px/1.5 var(--rr-ui)}
+#generic #dad-reis .rr-sources a{padding:8px 0;text-decoration:underline}
+#generic #dad-reis :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--rr-blue);outline-offset:4px}
+@media(max-width:800px),(max-height:680px){#generic #dad-reis .rr-layout{display:block;max-width:780px;padding:0 5vw 60px}#generic #dad-reis .rr-field{position:static;padding:22px 0 0}#generic #dad-reis h1{font-size:clamp(40px,10vw,72px)}#generic #dad-reis h1 span+span{text-align:left;padding-left:8%}#generic #dad-reis .rr-graphic{width:min(100%,390px);margin:14px 0 0}#generic #dad-reis .rr-graphic svg{height:auto;max-height:210px}#generic #dad-reis .rr-read{padding-top:28px}#generic #dad-reis .rr-stanza:nth-of-type(even){margin-left:clamp(8px,5vw,40px)}}
+@media(max-width:340px){#generic #dad-reis .rr-meta{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#generic #dad-reis .rr-hour{transition:none!important}}
