@@ -2216,12 +2216,22 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 01 — O intervalo da escuta",
-        "preview": "silence-estudo-01.html",
-        "sha256": "1cb912f514899e9c403e05798a126739e0d64bb5c83a3a8cef71436c7b9b49f0",
-        "validation": "11/11 dimensões Chromium, controle de conteúdo por Enter, tempo simulado e movimento reduzido, dois comentários presentes, sem overflow e exceções JS; reprodução externa não testada",
+        "version": "Estudo 02 — Som / silêncio",
+        "preview": "silence-estudo-02.html",
+        "sha256": "e0fd615ad92259a4774039e20444a6af175e251619be4c55c38653d50e83a461",
+        "validation": "11 dimensões Chromium com mídia simulada: rolagem, pausa persistente, retomada por Enter, movimento reduzido, comentários e overflow; fallback de bloqueio de autoplay testado. Fonte externa não acessível no ambiente.",
         "source": "data/posts-3.js e audit/inventory.json"
-      }
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — O intervalo da escuta",
+          "preview": "silence-estudo-01.html",
+          "sha256": "1cb912f514899e9c403e05798a126739e0d64bb5c83a3a8cef71436c7b9b49f0",
+          "validation": "11/11 dimensões Chromium, controle de conteúdo por Enter, tempo simulado e movimento reduzido, dois comentários presentes, sem overflow e exceções JS; reprodução externa não testada",
+          "source": "data/posts-3.js e audit/inventory.json",
+          "audit_verdict": "Reformulação solicitada por Miguel: áudio no campo fixo, acionamento por rolagem e grafismo som/silêncio."
+        }
+      ]
     },
     {
       "id": "joana",
