@@ -2882,22 +2882,34 @@
       "title": "O Que é Que Vieram Cá Fazer? (Tripe i-x)",
       "author": "Angelus",
       "publication_date": "2009-11-18",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 02 — Tempos da percepção",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após revisão solicitada dos tempos internos da narrativa.",
+      "approved_html_sha256": "731df47fc82709e842e20ae8db9f52fbc7c466738fe61c5397b825527077bbf7",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
       "batch": "lote-03",
       "candidate": {
-        "version": "Estudo 01 — Perspectivas reversíveis",
-        "preview": "o-que-e-que-vieram-ca-fazer-estudo-01.html",
-        "sha256": "41d1fc18b6119e087c0906654fb117d916bb49f2b49f5802ea39044f0365b923",
+        "version": "Estudo 02 — Tempos da percepção",
+        "preview": "o-que-e-que-vieram-ca-fazer-estudo-02.html",
+        "sha256": "731df47fc82709e842e20ae8db9f52fbc7c466738fe61c5397b825527077bbf7",
         "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-071); direção artística v0.1; Um Azul aprovado",
-        "validation": "Foto autêntica 720×482 examinada via conector, praia e helicóptero; sem alteração. Quatro parágrafos originais, título, autor, data, categoria, links Tripe i-ix/i-xi e seção editorial reservada. Campo persistente à esquerda. Dois contornos azul e prateado passam por quatro configurações: abertura, expansão widescreen, inversão de perspectiva e contração/desaparecimento parcial. Grafismo interpretativo independente da foto, sem simular alucinação ou medir som. Chromium 11/11 dimensões com JPEG sintético: ausência de overflow horizontal/exceções, quatro parágrafos, campo sticky contido, progressos 0 e 1, modal Enter/Escape e foco, só conteúdo e movimento reduzido. Corrigida altura em 1366×768 e 1440×900. Captura inicial 1440×900 examinada. Não testados imagem autêntica no navegador, fonte web, inspeção integral dos estados intermediários, zoom, Safari, leitores de tela, integração e publicação."
-      }
+        "validation": "Revisão solicitada por Miguel: oito passagens narrativas com traçados, planos azul/prateado, desfocalização, sinais figurais, expansão widescreen, contraponto da escrita, inversão Emboss e desaparecimento. Interpolação por progresso global, não sincronização exata por frase. Fotografia e quatro parágrafos preservados. SHA-256 remoto coincide com prévia. Bateria de testes do Estudo 01 não se transfere ao Estudo 02; integração e homologação pendentes."
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — Perspectivas reversíveis",
+          "preview": "o-que-e-que-vieram-ca-fazer-estudo-01.html",
+          "sha256": "41d1fc18b6119e087c0906654fb117d916bb49f2b49f5802ea39044f0365b923",
+          "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-071); direção artística v0.1; Um Azul aprovado",
+          "validation": "Foto autêntica 720×482 examinada via conector, praia e helicóptero; sem alteração. Quatro parágrafos originais, título, autor, data, categoria, links Tripe i-ix/i-xi e seção editorial reservada. Campo persistente à esquerda. Dois contornos azul e prateado passam por quatro configurações: abertura, expansão widescreen, inversão de perspectiva e contração/desaparecimento parcial. Grafismo interpretativo independente da foto, sem simular alucinação ou medir som. Chromium 11/11 dimensões com JPEG sintético: ausência de overflow horizontal/exceções, quatro parágrafos, campo sticky contido, progressos 0 e 1, modal Enter/Escape e foco, só conteúdo e movimento reduzido. Corrigida altura em 1366×768 e 1440×900. Captura inicial 1440×900 examinada. Não testados imagem autêntica no navegador, fonte web, inspeção integral dos estados intermediários, zoom, Safari, leitores de tela, integração e publicação."
+        }
+      ],
+      "integration_status": "pending_port",
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/1nSvt0JsDnAhOPllQDOD5rcK9cMelVmEK/view?usp=drivesdk"
     },
     {
       "id": "p-7128867155722858038",
