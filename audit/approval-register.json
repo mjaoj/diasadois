@@ -2756,7 +2756,7 @@
       "title": "Os Bonequinhos (Tripe i-v)",
       "author": "Saavedra",
       "publication_date": "2009-11-13",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2764,7 +2764,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-02",
+      "candidate": {
+        "version": "Estudo 01 — O desaparecimento das formas",
+        "preview": "os-bonequinhos-estudo-01.html",
+        "sha256": "f4f76551595d9d79c8f13e8dd7c1b4e6629da7e74286ddc4f6257dab3bf091e1",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-067); Direção artística v0.1; Luminosidade",
+        "validation": "Texto integral em parágrafo único, foto-067 examinada via conector, sem alteração; sete formas em faixa separada da foto, rolagem reversível com vestígio final. Chromium 11/11 dimensões com JPEG sintético 720×482: sem overflow ou exceções, progressos 0 e 1, modal Enter/Escape, só conteúdo e movimento reduzido. Renderização autêntica, fonte web, inspeção visual integral dos estados, Safari, zoom, leitor de tela, integração pendentes."
+      }
     },
     {
       "id": "p-4679678341478645279",
