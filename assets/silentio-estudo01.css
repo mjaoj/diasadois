@@ -1,0 +1,33 @@
+#generic.silentio-active:not([hidden]){display:block}
+#generic.silentio-active>.field,#generic.silentio-active>.reading{display:none!important}
+#generic #dad-silentio{--si-paper:#f5f3ed;--si-ink:#292a30;--si-blue:#305b8c;--si-yellow:#e0bf43;--si-ui:'Bricolage Grotesque',Arial,sans-serif;--si-body:Newsreader,Georgia,serif;background:var(--si-paper);color:var(--si-ink);font:14px/1.5 var(--si-ui)}
+#generic #dad-silentio .si-layout{display:grid;grid-template-columns:minmax(0,49fr) minmax(0,51fr);gap:clamp(32px,6vw,96px);max-width:1530px;padding:0 5vw 65px;margin:auto;align-items:start}
+#generic #dad-silentio .si-field{position:sticky;top:var(--head,64px);min-width:0;padding:clamp(16px,4vh,45px) 0 12px}
+#generic #dad-silentio .si-composition{background:var(--si-ink);color:var(--si-paper);padding:clamp(16px,2.4vw,34px);overflow:hidden}
+#generic #dad-silentio .si-composition h1{margin:0;font:600 clamp(27px,min(4.2vw,6.1vh),70px)/1.04 var(--si-ui);letter-spacing:-.07em;overflow-wrap:anywhere}
+#generic #dad-silentio .si-composition h1 span{display:block}
+#generic #dad-silentio .si-argumentum{padding:.04em .03em .15em 0}
+#generic #dad-silentio .si-silentio{font:italic 400 1.24em/1.04 var(--si-body);letter-spacing:-.055em;text-align:right;padding:.04em .04em .12em 0;color:var(--si-paper)}
+#generic #dad-silentio .si-graphic{margin:8px 0 0}
+#generic #dad-silentio .si-graphic svg{display:block;width:100%;height:clamp(105px,calc(100svh - 405px),280px)}
+#generic #dad-silentio .si-phrase{transition:transform .75s cubic-bezier(.22,.68,.24,1)}
+#generic #dad-silentio .si-composed .si-l1{transform:translate(0,27px)}
+#generic #dad-silentio .si-composed .si-l2{transform:translate(0,-13px)}
+#generic #dad-silentio .si-composed .si-l3{transform:translate(0,19px)}
+#generic #dad-silentio .si-composed .si-r1{transform:translate(0,-15px)}
+#generic #dad-silentio .si-composed .si-r2{transform:translate(0,16px)}
+#generic #dad-silentio .si-composed .si-r3{transform:translate(0,-23px)}
+#generic #dad-silentio .si-controls{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:11px;letter-spacing:.04em;padding-top:8px}
+#generic #dad-silentio .si-change{min-height:44px;color:var(--si-paper);background:none;border:0;font:inherit;text-decoration:underline;text-underline-offset:4px;padding:0 4px}
+#generic #dad-silentio .si-meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 14px;font-size:12px;padding-top:10px}
+#generic #dad-silentio .si-meta p{margin:0}
+#generic #dad-silentio .si-mode{min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:4px}
+#generic #dad-silentio .si-read{padding:clamp(28px,8vh,92px) 0 0;font:400 var(--size,clamp(20px,1.6vw,26px))/1.64 var(--body,var(--si-body));min-width:0;overflow-wrap:break-word;scroll-margin-top:calc(var(--head,64px) + 12px)}
+#generic #dad-silentio .si-passage{margin:0 0 1.65em;max-width:60ch}
+#generic #dad-silentio .si-sources{border-top:1px solid #292a3033;padding-top:18px;display:flex;flex-wrap:wrap;gap:14px;font:12px/1.5 var(--si-ui)}
+#generic #dad-silentio .si-sources a{padding:8px 0}
+#generic #dad-silentio :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--si-blue);outline-offset:4px}
+#generic #dad-silentio .si-change:focus-visible{outline-color:var(--si-yellow)}
+@media(max-width:800px),(max-height:680px){#generic #dad-silentio .si-layout{display:block;max-width:780px;padding:0 5vw 60px}#generic #dad-silentio .si-field{position:static;padding:22px 0 0}#generic #dad-silentio .si-composition{max-width:600px}#generic #dad-silentio .si-composition h1{font-size:clamp(27px,7vw,55px)}#generic #dad-silentio .si-graphic svg{height:auto;max-height:200px}#generic #dad-silentio .si-read{padding-top:28px}}
+@media(max-width:340px){#generic #dad-silentio .si-meta{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#generic #dad-silentio .si-phrase{transition:none}}
