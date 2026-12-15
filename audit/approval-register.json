@@ -2350,7 +2350,8 @@
         }
       ],
       "integration_status": "pending_port",
-      "archive_status": "local_hash_verified_remote_pending"
+      "archive_status": "uploaded_remote_hash_pending",
+      "approved_html_archive": "https://drive.google.com/file/d/10JD3smCcy5EAbTg6YSfzdjM5T-_lJF5J/view?usp=drivesdk"
     },
     {
       "id": "chambre",
@@ -2382,7 +2383,7 @@
       "title": "Últimas Impressões",
       "author": "Angelus",
       "publication_date": "2009-11-03",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2390,7 +2391,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — Linhas de luz",
+        "preview": "ultimas-impressoes-estudo-01.html",
+        "sha256": "311883144e4f9cd4b7bf5e2641e93c53773984716646f1f46ac32d111810a8ce",
+        "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; estrutura em duas zonas aprovada de Primeiras Impressões",
+        "validation": "Cinco JPEGs autênticos examinados no GitHub, ordem e proporções preservadas; sem comentários históricos. Área editorial comum com espaço reservado, envio indisponível. Chromium com JPEGs sintéticos: 11/11 viewports, 55/55 estados alcançados por rolagem, sem overflow/exceções; modo só conteúdo, Enter/Escape e movimento reduzido. Renderização autêntica no navegador, contraste integral, zoom e leitor de tela pendentes."
+      }
     },
     {
       "id": "p-6819072598240742381",
