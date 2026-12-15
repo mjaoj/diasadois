@@ -1,0 +1,36 @@
+#generic.some-silence-active:not([hidden]){display:block}
+#generic.some-silence-active>.field,#generic.some-silence-active>.reading{display:none!important}
+#generic #dad-some-silence{--sm-paper:#f5f3ed;--sm-ink:#292a30;--sm-blue:#305b8c;--sm-yellow:#e0bf43;--sm-ui:Arial,sans-serif;--sm-serif:Georgia,serif;background:var(--sm-paper);color:var(--sm-ink);font:14px/1.5 var(--sm-ui)}
+#generic #dad-some-silence *{box-sizing:border-box}
+#generic #dad-some-silence .sm-layout{display:grid;grid-template-columns:minmax(0,53fr) minmax(0,47fr);grid-template-areas:'read field';gap:clamp(26px,7vw,110px);padding:0 5vw 65px;max-width:1500px;margin:auto;align-items:start}
+#generic #dad-some-silence .sm-field{grid-area:field;position:sticky;top:var(--head,65px);padding:clamp(24px,6vh,65px) 0 16px;min-width:0;--sm-p:0}
+#generic #dad-some-silence .sm-composition{isolation:isolate;position:relative;padding:0 0 20px;overflow:hidden}
+#generic #dad-some-silence .sm-title{font:700 clamp(28px,min(4.25vw,6.6vh),73px)/1.02 var(--sm-ui);letter-spacing:-.075em;margin:0;position:relative;overflow-wrap:anywhere}
+#generic #dad-some-silence .sm-first{display:block;position:relative;width:91%;padding:.22em .3em .28em;background:var(--sm-yellow);transform:translateX(calc(0px - var(--sm-p)*12px));margin-left:12px}
+#generic #dad-some-silence .sm-first span{display:block}
+#generic #dad-some-silence .sm-first span+span{margin-left:18%}
+#generic #dad-some-silence .sm-second{display:block;width:94%;margin-left:6%;position:relative;margin-top:calc(-.12em + var(--sm-p)*.72em);padding:.14em .16em .24em;background:var(--sm-blue);color:var(--sm-paper);font:italic 400 1.15em/1.05 var(--sm-serif);letter-spacing:-.07em;text-align:right}
+#generic #dad-some-silence .sm-on{display:block;font:400 .34em/1.2 var(--sm-ui);letter-spacing:.015em;text-align:left;padding-left:8%;margin-bottom:.15em}
+#generic #dad-some-silence .sm-silence{display:block}
+#generic #dad-some-silence .sm-first:after{content:'';position:absolute;top:0;right:0;width:12%;height:100%;background:var(--sm-ink)}
+#generic #dad-some-silence .sm-second:before{content:'';position:absolute;top:0;left:0;width:4%;height:100%;background:var(--sm-paper)}
+#generic #dad-some-silence .sm-trace{width:89%;height:clamp(42px,9vh,80px);margin:13px 0 0 11%;position:relative;display:grid;grid-template-columns:1fr 1fr;gap:calc(2px + var(--sm-p)*25px);align-items:start}
+#generic #dad-some-silence .sm-trace span:first-child{height:68%;background:var(--sm-ink);clip-path:polygon(0 0,100% 0,100% 62%,25% 62%,25% 100%,0 100%)}
+#generic #dad-some-silence .sm-trace span:last-child{height:68%;background:var(--sm-yellow);margin-top:calc(15px - var(--sm-p)*12px);clip-path:polygon(0 0,100% 0,100% 100%,75% 100%,75% 38%,0 38%)}
+#generic #dad-some-silence .sm-caption{margin:8px 0 0;font-size:11px;letter-spacing:.075em}
+#generic #dad-some-silence .sm-meta{border-top:1px solid #292a3033;padding-top:10px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 15px;font-size:12px}
+#generic #dad-some-silence .sm-meta p{margin:0}
+#generic #dad-some-silence .sm-mode{min-height:44px;padding:0 5px;text-decoration:underline;text-underline-offset:4px}
+#generic #dad-some-silence .sm-read{grid-area:read;min-width:0;padding:clamp(32px,8vh,94px) 0 0;font:var(--size,clamp(19px,1.5vw,25px))/1.63 var(--body,var(--sm-serif));overflow-wrap:break-word;scroll-margin-top:calc(var(--head,65px) + 12px)}
+#generic #dad-some-silence .sm-read p{margin:0 0 1.45em}
+#generic #dad-some-silence .sm-poem{margin:2em 0;font-size:.93em;line-height:1.48;padding-left:clamp(0px,3vw,35px);border-left:2px solid var(--sm-yellow)}
+#generic #dad-some-silence .sm-poem .sm-stanza{margin:0 0 1.3em}
+#generic #dad-some-silence .sm-poem .sm-stanza:last-child{margin-bottom:0}
+#generic #dad-some-silence .sm-comment{margin-top:3.3em;padding:1.5em 0 0;border-top:1px solid var(--sm-ink)}
+#generic #dad-some-silence .sm-label{font:12px/1.5 var(--sm-ui);letter-spacing:.06em;margin-bottom:1.25em;color:var(--sm-blue)}
+#generic #dad-some-silence .sm-label strong{font-size:14px;letter-spacing:0;display:block;color:var(--sm-ink)}
+#generic #dad-some-silence .sm-source{margin:3em 0 0;border-top:1px solid #292a3033;padding:12px 0;font:12px/1.5 var(--sm-ui)}
+#generic #dad-some-silence :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--sm-blue);outline-offset:5px}
+@media(max-width:800px),(max-height:680px){#generic #dad-some-silence .sm-layout{display:block;max-width:800px}#generic #dad-some-silence .sm-field{position:static;padding-top:22px;--sm-p:0!important}#generic #dad-some-silence .sm-composition{max-width:520px}#generic #dad-some-silence .sm-title{font-size:clamp(29px,8vw,58px)}#generic #dad-some-silence .sm-trace{height:45px}#generic #dad-some-silence .sm-read{padding-top:26px}#generic #dad-some-silence .sm-poem{padding-left:12px}}
+@media(prefers-reduced-motion:reduce){#generic #dad-some-silence .sm-field{--sm-p:0!important}}
+@media(max-width:360px){#generic #dad-some-silence .sm-meta{font-size:11px}#generic #dad-some-silence .sm-title{font-size:clamp(26px,8vw,34px)}#generic #dad-some-silence .sm-first{margin-left:0}#generic #dad-some-silence .sm-poem{padding-left:8px}}
