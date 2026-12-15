@@ -2967,7 +2967,7 @@
       "title": "Exercícios (Tripe i-xiii)",
       "author": "Saavedra",
       "publication_date": "2009-11-21",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2975,7 +2975,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-03",
+      "candidate": {
+        "version": "Estudo 01 — Ritmo interrompido",
+        "preview": "exercicios-estudo-01.html",
+        "sha256": "b63a6c1eeee60aeeb9b49f08e8f9aba4166651753ed06d9d0dc3efe96ba797b0",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-8.js (photo-074); direção artística v0.1; A Guerra aprovado",
+        "validation": "Foto autêntica 720×482 examinada via conector: pessoa com câmera, bongós e caderno. Dois parágrafos preservados com sete âncoras; módulos dispersos tornam-se alinhados, registro ausente, deslocamento de mistura, contraponto, alongamento e corte. Sem som ou medida inventados. Chromium 12 dimensões com JPEG sintético: 77/77 estados nos 11 formatos animados, 844×390 estático, ausência de overflow, campo fixo contido, modal Enter/Escape e foco, só conteúdo, movimento reduzido, dois parágrafos. Corrigida declaração JS duplicada antes da bateria final; etiqueta de navegação corrigida depois da bateria e conferida estaticamente. Foto autêntica e fonte web não renderizadas no teste; inspeção visual integral, Safari, zoom, leitor de tela, motor integrado e publicação pendentes."
+      }
     },
     {
       "id": "p-899124692656639173",
