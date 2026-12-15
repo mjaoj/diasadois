@@ -2305,13 +2305,23 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 01 — A luz que muda",
-        "preview": "primeiras-impressoes-estudo-01.html",
-        "sha256": "65c87472efdc83eebb4b2bcc1574ccdc94da3ead3e620340797cee96db68d074",
-        "validation": "55/55 estados dirigidos, 11 dimensões Chromium; modo só conteúdo, movimento reduzido, ampliação por Enter e fechamento Escape; sem overflow ou erros JS. Imagens simuladas no navegador por bloqueio DNS; cinco rendições locais autênticas examinadas visualmente pelo conector GitHub, sem revalidar hashes dos bytes. Comentário histórico e ordem 1–5 preservados. Sem homologação integral.",
-        "source": "data/posts-3.js, audit/inventory.json, data/media-local.js; cinco imagens locais vinculadas por URL e SHA-256 registrado; histórico consultado sem aprovação anterior localizada.",
-        "audit_verdict": "Revisão necessária: Miguel questionou correspondência ao protótipo fotográfico aprovado. Confronto com Au Tour de Ma Chambre (index.html#chambre): campo geométrico independente diverge do protagonismo das fotografias, continuidade e sobreposição aprovadas. Não recomendar promoção; preservar estudo para comparação. Não tratar pergunta como rejeição expressa."
-      }
+        "version": "Estudo 02 — Continuidade fotográfica",
+        "preview": "primeiras-impressoes-estudo-02.html",
+        "sha256": "82c9fa38d6390e4ef442974dd731158424c61bd39ea7889e768fbd69e782726b",
+        "source": "data/posts-3.js; data/media-local.js; protótipo aprovado index.html#chambre e assets/site.css",
+        "validation": "11/11 viewports Chromium com JPEGs sintéticos nas proporções originais: 4/4 sobreposições consecutivas em cada, sequência sem máscara, visualizador, navegação, Escape, movimento reduzido, sem overflow ou exceções. Igualdade de URLs/ordem e comentário com Estudo 01. Cinco fotografias autênticas examinadas anteriormente via GitHub; DNS impede seu carregamento local.",
+        "status": "aguarda aprovação individual"
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — A luz que muda",
+          "preview": "primeiras-impressoes-estudo-01.html",
+          "sha256": "65c87472efdc83eebb4b2bcc1574ccdc94da3ead3e620340797cee96db68d074",
+          "validation": "55/55 estados dirigidos, 11 dimensões Chromium; modo só conteúdo, movimento reduzido, ampliação por Enter e fechamento Escape; sem overflow ou erros JS. Imagens simuladas no navegador por bloqueio DNS; cinco rendições locais autênticas examinadas visualmente pelo conector GitHub, sem revalidar hashes dos bytes. Comentário histórico e ordem 1–5 preservados. Sem homologação integral.",
+          "source": "data/posts-3.js, audit/inventory.json, data/media-local.js; cinco imagens locais vinculadas por URL e SHA-256 registrado; histórico consultado sem aprovação anterior localizada.",
+          "audit_verdict": "Revisão necessária: Miguel questionou correspondência ao protótipo fotográfico aprovado. Confronto com Au Tour de Ma Chambre (index.html#chambre): campo geométrico independente diverge do protagonismo das fotografias, continuidade e sobreposição aprovadas. Não recomendar promoção; preservar estudo para comparação. Não tratar pergunta como rejeição expressa."
+        }
+      ]
     },
     {
       "id": "chambre",
