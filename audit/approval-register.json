@@ -2565,12 +2565,32 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 01 — Entre colchetes",
-        "preview": "doentes-estudo-01.html",
-        "sha256": "0b8b6b725834de750b768f2144cfb98f5b20952f253a96db8c6f13e1fb7fddc5",
-        "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; audit/media-local-archive.json; direção artística v0.1",
-        "validation": "JPEG autêntico 400×266 examinado via conector, associado ao hash 88bc88243de4723e94f5bc42d1033bad54f0f9e8711de34ba0ba8668ff9e25fa do manifesto, bytes não re-hasheados localmente. Inventário ainda assinala referência externa, manifesto posterior local; divergência registrada. Colchetes gráficos azul/amarelo separados do fac-símile; comentário De certeza? mantido com autoria vazia nos metadados. Chromium 11/11 dimensões com JPEG sintético de mesmas proporções: sem overflow/exceções, modal Enter/Escape e retorno de foco, modo só conteúdo, progressão de rolagem e movimento reduzido. DNS bloqueado, carregamento autêntico na prévia e avaliação visual integral pendentes; sem homologação Safari/leitor de tela."
-      }
+        "version": "Estudo 04 — Entre dois planos",
+        "preview": "doentes-estudo-04.html",
+        "sha256": "ff1d54d42be86be09b0290030a13ffaab22827a83c5094a08e54d91ef8b1a9fd",
+        "source": "Doentes.jpg e comentário em data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1; gramática visual audit/README.md",
+        "validation": "Chromium 12/12 dimensões com JPEG sintético 400×266, sem overflow horizontal ou exceções JS; 11 configurações com rolagem atingiram 5/5 estados (55/55), paisagem 844×390 estática; modal Enter/Escape e retorno de foco, só conteúdo e movimento reduzido, fallback de imagem e âncora de comentários testados. Capturas sintéticas 1440×900 e 390×844 examinadas. Largura da imagem 94% do viewport em 11 dimensões, com recorte apenas pretendido das margens pretas verticais; conteúdo integral no modal. Contraste textual 18,37:1; metadados secundários >=10,62:1, planos 5,72:1 e 11,36:1 sobre #050505. URL original e comentário preservados. JPEG autêntico examinado separadamente via GitHub, não renderizado no navegador por DNS, hash de bytes local não revalidado. Verificação do enquadramento autêntico, direitos, zoom nativo, leitores de tela, Safari, integração e homologação pendentes."
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — Entre colchetes",
+          "preview": "doentes-estudo-01.html",
+          "sha256": "0b8b6b725834de750b768f2144cfb98f5b20952f253a96db8c6f13e1fb7fddc5",
+          "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; audit/media-local-archive.json; direção artística v0.1",
+          "validation": "JPEG autêntico 400×266 examinado via conector, associado ao hash 88bc88243de4723e94f5bc42d1033bad54f0f9e8711de34ba0ba8668ff9e25fa do manifesto, bytes não re-hasheados localmente. Inventário ainda assinala referência externa, manifesto posterior local; divergência registrada. Colchetes gráficos azul/amarelo separados do fac-símile; comentário De certeza? mantido com autoria vazia nos metadados. Chromium 11/11 dimensões com JPEG sintético de mesmas proporções: sem overflow/exceções, modal Enter/Escape e retorno de foco, modo só conteúdo, progressão de rolagem e movimento reduzido. DNS bloqueado, carregamento autêntico na prévia e avaliação visual integral pendentes; sem homologação Safari/leitor de tela."
+        },
+        {
+          "version": "Estudo 02 — tela preta",
+          "preview": "doentes-estudo-02.html",
+          "sha256": "6693af1fbbbc27605bf715040e031ea60bbbc2dc74c80502c7689f7a2ee6bdcf"
+        },
+        {
+          "version": "Estudo 03 — ecos e marcas",
+          "preview": "doentes-estudo-03.html",
+          "sha256": "0bf632019d2a7f1a9dea6379e020c262a7dc787f0d0c8157cc1a82d2a8fea019",
+          "audit_verdict": "Não recomendado: camadas ocultam grafismos, largura limitada (65,4% em 1440×900), só conteúdo não oculta marcas, redundância de sinais e linha de medição sem base documental."
+        }
+      ]
     },
     {
       "id": "p-8829597443547141797",
