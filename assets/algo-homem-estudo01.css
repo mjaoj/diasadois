@@ -1,0 +1,20 @@
+#generic.algo-homem-active:not([hidden]){display:block}
+#generic.algo-homem-active>.field,#generic.algo-homem-active>.reading{display:none!important}
+#generic #dad-algo-homem{background:#f5f3ed;color:#292a30;font:14px/1.5 Arial,sans-serif}
+#generic #dad-algo-homem *{box-sizing:border-box}
+#generic #dad-algo-homem .ah-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);grid-template-areas:"reading fixed";gap:clamp(2rem,6vw,7rem);max-width:1500px;margin:auto;padding:clamp(1rem,4vw,4rem);align-items:start}
+#generic #dad-algo-homem .ah-fixed{grid-area:fixed;position:sticky;top:calc(var(--head,65px) + 1rem);align-self:start;min-width:0;display:flex;flex-direction:column;max-height:calc(100dvh - var(--head,65px) - 2rem)}
+#generic #dad-algo-homem .ah-meta{font:.82rem/1.5 Arial,sans-serif;letter-spacing:.03em;flex:none}
+#generic #dad-algo-homem .ah-title{font:700 clamp(2rem,4.2vw,4.3rem)/.95 Arial,sans-serif;letter-spacing:-.06em;margin:.9rem 0 1.4rem;overflow-wrap:anywhere;flex:none}
+#generic #dad-algo-homem .ah-fixed svg{display:block;width:100%;min-height:0;flex:1 1 auto;max-height:min(64vh,520px)}
+#generic #dad-algo-homem .ah-mode{align-self:flex-start;min-height:44px;padding:0 5px;text-decoration:underline;text-underline-offset:4px;flex:none}
+#generic #dad-algo-homem .ah-reading{grid-area:reading;min-width:0;max-width:40rem;scroll-margin-top:calc(var(--head,65px) + 12px)}
+#generic #dad-algo-homem .ah-original{font:var(--size,1.16rem)/1.72 var(--body,Georgia,serif);overflow-wrap:anywhere}
+#generic #dad-algo-homem .ah-original p{margin:0 0 1.35em}
+#generic #dad-algo-homem .ah-written{font-style:italic;margin-top:2rem}
+#generic #dad-algo-homem .ah-comment{border-top:1px solid #292a30;padding-top:1.2rem;margin-top:3rem}
+#generic #dad-algo-homem .ah-comment h2{font:700 .85rem/1.4 Arial,sans-serif;margin:0 0 .8rem}
+#generic #dad-algo-homem .ah-comment p{font:1rem/1.6 var(--body,Georgia,serif);margin:0}
+#generic #dad-algo-homem :is(button,a,[tabindex]):focus-visible{outline:3px solid #305b8c;outline-offset:4px}
+@media(max-width:800px),(max-height:650px){#generic #dad-algo-homem .ah-layout{display:flex;flex-direction:column;gap:2rem}#generic #dad-algo-homem .ah-fixed{position:static;max-height:none;width:100%;align-self:stretch}#generic #dad-algo-homem .ah-title{font-size:clamp(2rem,7vw,3.5rem)}#generic #dad-algo-homem .ah-fixed svg{max-height:45vh;width:min(100%,28rem);align-self:center;flex:none}#generic #dad-algo-homem .ah-reading{width:100%}}
+body[data-page="p-4050297181759723321"].focus #generic-comments details{display:block}
