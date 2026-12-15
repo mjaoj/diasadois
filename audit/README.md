@@ -839,3 +839,8 @@ Saavedra, p-1952829215101036996, 27/10/2009, escrita Lisboa 27/10/2002, Epíst(o
 ### Não Sou Eu — aprovação do Estudo 01 — 15/12/2026
 
 Miguel aprovou expressamente A não coincidência. Quarta aprovação do lote 01. SHA-256 anteriormente registrado 4d4d1605ba5f1f96325137c0e155ea33d86cb1ffa2e36b67e8ee542c6c773474; HTML exato localizado na biblioteca, mas recuperação de bytes impedida nesta sessão. Não foi recalculado o hash, arquivada nova cópia no Drive ou preparada a portabilidade; manter essas pendências independentes da aprovação e da continuidade. Main e produção inalterados. Próxima obra: Silence (Angelus, 30/10/2009), após saltar Sinceridade e Silêncio e Música e Silêncio já aprovadas e integradas.
+
+
+### Silence — aprovação do Estudo 03, revisão 1 — 15/12/2026
+
+Miguel aprovou o campo de escuta rolável, com comandos som/silêncio, e solicitou remover o link visível Fonte sonora original e iniciar o áudio na abertura. Revisão preserva a URL no elemento audio, usa preload auto, atributo autoplay e chamada play() imediata. Chromium com mídia simulada: início, bloqueio NotAllowedError, pausa persistente na rolagem e retomada passaram. Navegação externa bloqueada no ambiente e DNS archive.org indisponível; gravação original não ouvida. Autoplay audível depende da política do navegador, sem garantia universal. HTML revisão 1 SHA-256 local 9258a7eb29584fcb47c8b1cfd595fe79433e943d07f53e7f796ed4d51b2d6100, arquivado em https://drive.google.com/file/d/1G49M-unZOs3phkJspb4GmcPtz67UeLq8/view; hash remoto ainda não conferido. Quinta aprovação do lote 01. Portabilidade e homologação funcional pendentes; main e publicação inalterados. Próxima obra: Joana Isabel.
