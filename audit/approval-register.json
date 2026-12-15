@@ -2916,7 +2916,7 @@
       "title": "Tudo Muda (Tripe i-xi)",
       "author": "Saavedra",
       "publication_date": "2009-11-19",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2924,7 +2924,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-03",
+      "candidate": {
+        "version": "Estudo 01 — Alternância, ruptura e retorno",
+        "preview": "tudo-muda-estudo-01.html",
+        "sha256": "03775070267ceb5a9cf6a18d36e19f79c076c62bf10add39e5e292d8c4a11106",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-8.js (photo-072); direção artística v0.1; feedback sobre tempos narrativos de Tripe i-x",
+        "validation": "Foto autêntica 640×480 examinada via conector: mãos sobre dois bongós. Três parágrafos e seis âncoras por expressão, dois planos azul/amarelo passam de alternância a expansão, rotação/troca, fragmentação, retorno com eco e corte final. Sem áudio ou medição inventada. Chromium 11/11 dimensões com JPEG sintético: progressos inicial 0/final 1, três parágrafos, ausência de overflow horizontal/exceções, campo sticky contido, modal Enter/Escape e retorno de foco, só conteúdo e movimento reduzido. Corrigidas altura em 1024×768 e 1440×900 e posição inicial. Em compactos o campo deixa de ser persistente; acompanhamento gráfico durante leitura limitada. Foto autêntica no navegador, estados intermediários, fontes web, zoom, Safari, leitores de tela, integração e publicação pendentes."
+      }
     },
     {
       "id": "p-8547289000665143467",
