@@ -2706,7 +2706,7 @@
       "title": "Os Bongós (Tripe i-iii)",
       "author": "Saavedra",
       "publication_date": "2009-11-11",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2714,7 +2714,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-02",
+      "candidate": {
+        "version": "Estudo 01 — Da percussão ao silêncio",
+        "preview": "os-bongos-estudo-01.html",
+        "sha256": "71ca7c1bfa3eac923aa297b9900075a5718590450e5632525d76dbbb8a8c5263",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-6.js (photo-066); Direção artística v0.1",
+        "validation": "Fotografia autêntica 720×482 examinada via conector, referência original e recuperação pelo script do acervo. Texto em parágrafo único, grafia preservada, comentário zero e área reservada, links cronológicos Tripe i-ii/i-iv. Sete planos transformam-se em linha no trecho Desistiu dos bangós. Chromium 11/11 dimensões com JPEG de controle: sem overflow ou erros JS, modal Enter/Escape, só conteúdo, silêncio final atingido e movimento reduzido. Renderização autêntica, fonte web, inspeção de todos estados intermediários, Safari, leitor de tela, integração pendentes."
+      }
     },
     {
       "id": "p-723692448273492729",
