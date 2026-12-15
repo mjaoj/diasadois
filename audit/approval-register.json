@@ -2206,7 +2206,7 @@
       "title": "Silence",
       "author": "Angelus",
       "publication_date": "2009-10-30",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2214,7 +2214,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — O intervalo da escuta",
+        "preview": "silence-estudo-01.html",
+        "sha256": "1cb912f514899e9c403e05798a126739e0d64bb5c83a3a8cef71436c7b9b49f0",
+        "validation": "11/11 dimensões Chromium, controle de conteúdo por Enter, tempo simulado e movimento reduzido, dois comentários presentes, sem overflow e exceções JS; reprodução externa não testada",
+        "source": "data/posts-3.js e audit/inventory.json"
+      }
     },
     {
       "id": "joana",
