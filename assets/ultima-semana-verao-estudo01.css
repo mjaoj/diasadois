@@ -1,0 +1,24 @@
+#generic.summer-active:not([hidden]){display:block}
+#generic.summer-active>.field,#generic.summer-active>.reading{display:none!important}
+#generic #dad-summer{--su-paper:#f5f3ed;--su-ink:#292a30;--su-blue:#305b8c;--su-ui:'Bricolage Grotesque',Arial,sans-serif;--su-serif:Newsreader,Georgia,serif;background:var(--su-paper);color:var(--su-ink);font:14px/1.5 var(--su-ui);min-width:0}
+#generic #dad-summer .su-layout{display:grid;grid-template-columns:minmax(0,51fr) minmax(0,49fr);grid-template-areas:'reading field';gap:clamp(28px,7vw,110px);max-width:1530px;padding:0 5vw 65px;margin:auto;align-items:start}
+#generic #dad-summer .su-field{grid-area:field;position:sticky;top:var(--head);padding:clamp(18px,4vh,48px) 0 12px;min-width:0}
+#generic #dad-summer h1{margin:0 0 10px;padding:0 0 .1em;font:600 clamp(30px,min(4.8vw,6.9vh),72px)/.99 var(--su-ui);letter-spacing:-.07em;overflow-wrap:anywhere}
+#generic #dad-summer h1 span{display:block}
+#generic #dad-summer h1 .su-mainword{font-size:1.13em;font-weight:700;letter-spacing:-.085em;color:var(--su-ink);padding:.1em 0}
+#generic #dad-summer h1 .su-last{font:italic 400 1.22em/.96 var(--su-serif);letter-spacing:-.06em;text-align:right;color:var(--su-ink);padding:.07em .08em .11em 0}
+#generic #dad-summer .su-meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 14px;font-size:12px}
+#generic #dad-summer .su-meta p{margin:0}
+#generic #dad-summer .su-mode{min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:4px}
+#generic #dad-summer .su-graphic{margin:clamp(12px,3vh,28px) 0 0}
+#generic #dad-summer .su-graphic svg{width:100%;height:clamp(128px,calc(100svh - 455px),300px);display:block}
+#generic #dad-summer .su-graphic figcaption{font-size:11px;letter-spacing:.06em;margin-top:8px}
+#generic #dad-summer .su-read{grid-area:reading;padding:clamp(28px,7vh,86px) 0 0;font:400 var(--size,clamp(20px,1.6vw,26px))/1.57 var(--body,var(--su-serif));min-width:0;overflow-wrap:break-word;scroll-margin-top:calc(var(--head) + 12px)}
+#generic #dad-summer .su-passage{margin:0 0 1.45em;max-width:62ch}
+#generic #dad-summer .su-slash{color:#305b8c;font-weight:600}
+#generic #dad-summer .su-original>div{margin:2em 0}
+#generic #dad-summer .su-sources{border-top:1px solid #292a3033;padding-top:18px;display:flex;flex-wrap:wrap;gap:14px;font:12px/1.5 var(--su-ui)}
+#generic #dad-summer .su-sources a{padding:8px 0;text-decoration:underline}
+#generic #dad-summer :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--su-blue);outline-offset:4px}
+@media(max-width:800px),(max-height:680px){#generic #dad-summer .su-layout{display:block;max-width:780px;padding:0 5vw 60px}#generic #dad-summer .su-field{position:static;padding:20px 0 0}#generic #dad-summer h1{font-size:clamp(30px,7.7vw,52px)}#generic #dad-summer h1 .su-last{text-align:left;padding-left:16%}#generic #dad-summer .su-graphic{width:min(100%,460px);margin:12px 0 0}#generic #dad-summer .su-graphic svg{height:auto;max-height:205px}#generic #dad-summer .su-read{padding-top:26px}}
+@media(max-width:340px){#generic #dad-summer .su-meta{font-size:11px}}
