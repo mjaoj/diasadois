@@ -2941,10 +2941,10 @@
       "title": "A Guerra (Tripe i-xii)",
       "author": "Angelus",
       "publication_date": "2009-11-20",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Aparição, ameaça, horizonte",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
+      "approved_html_sha256": "d51a3dcb8353e69ade58a21eb1e1f8d3b50725f70ca9f1c7cc1837b8ef53a395",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2957,7 +2957,10 @@
         "source": "data/posts-3.js; audit/inventory.json; media/photos-8.js (photo-073); direção artística v0.1; direção compositiva aprovada por Miguel",
         "validation": "Fotografia autêntica 720×482 examinada via conector (helicóptero sobre o mar e reflexo luminoso); preservada sem filtros, imagem recuperada via script. Um parágrafo com seis frases preservadas; cada frase em bloco visual, texto contínuo no modo só conteúdo. Seis âncoras de leitura: perspectiva da folha, aparições, continuidade, Sol Niger, sinais no horizonte, compressão. Sem áudio ou dados inventados. Chromium 12/12 dimensões com JPEG sintético: sem overflow horizontal/exceções; 11 formatos animados atingiram 6/6 estados, 844×390 estático por escolha de acessibilidade; campo desktop contido após correção de altura; modal Enter/Escape, retorno de foco, só conteúdo e movimento reduzido. Em compactos campo gráfico sticky independente. Foto autêntica e fonte web não renderizadas localmente por DNS; zoom, Safari, leitor de tela, motor integrado e publicação pendentes."
       },
-      "direction_approval": "Miguel aprovou a direção Aparição, ameaça, horizonte; prévia agora apresentada para aprovação estética individual."
+      "direction_approval": "Miguel aprovou a direção Aparição, ameaça, horizonte; prévia agora apresentada para aprovação estética individual.",
+      "integration_status": "pending_port",
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/1quU0wRMhPBj_PJCVp4Xcrq1qqzX8S7GS/view?usp=drivesdk"
     },
     {
       "id": "p-4579250933649195539",
