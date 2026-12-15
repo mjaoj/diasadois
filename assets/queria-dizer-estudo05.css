@@ -1,0 +1,63 @@
+/* Estudo 05 — independent scope; common shell and native focus preserved. */
+#generic.intervalo-active:not([hidden]){display:block}
+#generic.intervalo-active > .field,#generic.intervalo-active > .reading{display:none!important}
+
+#generic #dad-intervalo{--intervalo-blue:#305b8c;--intervalo-yellow:#e0bf43;--intervalo-serif:Newsreader,Georgia,serif;--intervalo-ui:"Bricolage Grotesque",Arial,sans-serif;color:var(--ink);font:14px/1.5 var(--intervalo-ui);min-width:0;min-height:calc(100svh - var(--head))}
+#generic #dad-intervalo .intervalo-layout{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:clamp(28px,5vw,80px);max-width:1660px;margin:auto;padding:0 4.4vw;align-items:start}
+#generic #dad-intervalo .intervalo-field{position:sticky;top:var(--head);padding:clamp(20px,7vh,76px) 0 16px;min-width:0;background:var(--paper);--cut:9%;--gap:5px;--tone:var(--intervalo-blue)}
+#generic #dad-intervalo h1{font:500 clamp(35px,4.65vw,79px)/.94 var(--intervalo-serif);letter-spacing:-.055em;margin:0;display:grid;gap:var(--gap);width:100%;color:var(--ink)}
+#generic #dad-intervalo .clause,#generic #dad-intervalo .fact{position:relative;isolation:isolate;min-width:0;display:flex;align-items:center;overflow-wrap:normal}
+#generic #dad-intervalo .clause{color:var(--paper);padding:clamp(22px,4vw,58px) 25% clamp(26px,4vw,64px) 6%;min-height:clamp(155px,29vh,320px)}
+#generic #dad-intervalo .clause::before,#generic #dad-intervalo .fact::before{position:absolute;content:"";z-index:-1;inset:0;pointer-events:none;transition:clip-path .45s ease,background-color .35s ease}
+#generic #dad-intervalo .clause::before{background:var(--tone);clip-path:polygon(0 0,100% 0,calc(100% - var(--cut)) 100%,0 100%)}
+#generic #dad-intervalo .clause span{display:block;max-width:100%;overflow-wrap:anywhere}
+#generic #dad-intervalo .fact{font:600 .94em/1 var(--intervalo-ui);letter-spacing:-.068em;padding:clamp(19px,3vw,44px) 6% clamp(20px,3vw,46px) 25%;min-height:clamp(94px,17vh,170px);justify-content:flex-end}
+#generic #dad-intervalo .fact::before{background:var(--intervalo-yellow);clip-path:polygon(var(--cut) 0,100% 0,100% 100%,0 100%)}
+#generic #dad-intervalo .fact span{max-width:100%;overflow-wrap:anywhere;margin-right:0;color:var(--ink)}
+#generic #dad-intervalo .intervalo-field[data-phase="0"],#generic #dad-intervalo .intervalo-field[data-phase="7"]{--cut:5%;--gap:5px}
+#generic #dad-intervalo .intervalo-field[data-phase="1"]{--cut:13%;--gap:8px}
+#generic #dad-intervalo .intervalo-field[data-phase="2"]{--cut:23%;--gap:18px}
+#generic #dad-intervalo .intervalo-field[data-phase="3"]{--cut:7%;--gap:5px}
+#generic #dad-intervalo .intervalo-field[data-phase="4"]{--cut:23%;--gap:22px;--tone:#344d6b}
+#generic #dad-intervalo .intervalo-field[data-phase="5"]{--cut:16%;--gap:12px;--tone:#344d6b}
+#generic #dad-intervalo .intervalo-field[data-phase="6"]{--cut:11%;--gap:9px}
+#generic #dad-intervalo .intervalo-meta{display:flex;justify-content:space-between;gap:12px;align-items:start;margin:15px 0 0;font:12px/1.5 var(--intervalo-ui)}
+#generic #dad-intervalo .intervalo-meta p{margin:0;min-width:0;overflow-wrap:anywhere}
+#generic #dad-intervalo .intervalo-meta strong{font-size:14px}
+#generic #dad-intervalo .intervalo-meta .date{text-align:right;color:#51545a}
+#generic #dad-intervalo .intervalo-mode{font-size:12px;min-height:44px;text-decoration:underline;text-underline-offset:3px;padding:0}
+#generic #dad-intervalo .feedback{font:12px/1.4 var(--intervalo-ui);margin:0;color:var(--intervalo-blue)}
+#generic #dad-intervalo .feedback:empty{display:none}
+#generic #dad-intervalo .intervalo-reading{padding:clamp(25px,8vh,88px) 0 12vh;max-width:64ch;min-width:0;font:400 var(--size,21px)/1.59 var(--body,var(--intervalo-serif));overflow-wrap:break-word;scroll-margin-top:calc(var(--head) + 20px)}
+#generic #dad-intervalo .passage{margin:0 0 1.38em}
+#generic #dad-intervalo .salute{font-style:italic}
+#generic #dad-intervalo .original-photo{margin:0 0 1.1em;width:min(100%,300px)}
+#generic #dad-intervalo .original-photo a{display:block}
+#generic #dad-intervalo .original-photo img{width:100%;height:auto;display:block;object-fit:contain}
+#generic #dad-intervalo .sound{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--intervalo-blue)}
+#generic #dad-intervalo .sound[aria-pressed="true"]{color:var(--intervalo-blue);text-decoration-thickness:2px}
+#generic #dad-intervalo .intervalo-field.playing .clause::before{background:#24476d}
+#generic #dad-intervalo .intervalo-field.playing .fact::before{background:#f2cd55}
+#generic #dad-intervalo .intervalo-source{border-top:1px solid #292a3033;max-width:65ch;font:12px/1.5 var(--intervalo-ui);padding:20px 0 0;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px}
+#generic #dad-intervalo .intervalo-source a{padding:10px 0;text-decoration:underline}
+#generic #dad-intervalo .intervalo-footer{margin-top:20px}
+#generic #dad-intervalo .audio-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+#generic #dad-intervalo a:focus-visible,#generic #dad-intervalo button:focus-visible,#generic #dad-intervalo [tabindex]:focus-visible{outline:2px solid var(--intervalo-blue);outline-offset:4px}
+@media(max-width:800px){
+#generic #dad-intervalo .audio-live:not(:empty){position:static;width:auto;height:auto;clip-path:none;overflow:visible;font:12px/1.5 var(--intervalo-ui);color:var(--intervalo-blue);margin:-.6em 0 1em}
+#generic #dad-intervalo .feedback{display:none!important}
+#generic #dad-intervalo .intervalo-field{--cut:8%!important;--gap:5px!important;--tone:var(--intervalo-blue)!important;position:relative;top:auto;padding:14px 0 6px}
+#generic #dad-intervalo .intervalo-layout{display:block;padding:0 4vw}
+#generic #dad-intervalo .intervalo-field h1{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:5px;font-size:clamp(25px,5.8vw,43px)}
+#generic #dad-intervalo .clause{padding:16px 13% 18px 7%;min-height:120px}
+#generic #dad-intervalo .clause::before{clip-path:polygon(0 0,100% 0,calc(100% - var(--cut)) 100%,0 100%)}
+#generic #dad-intervalo .fact{padding:16px 8% 18px 12%;min-height:120px;align-items:flex-end;font-size:.98em;justify-content:flex-end}
+#generic #dad-intervalo .fact::before{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+#generic #dad-intervalo .intervalo-meta{font-size:10px;margin-top:9px}
+#generic #dad-intervalo .intervalo-meta strong{font-size:12px}
+#generic #dad-intervalo .intervalo-reading{max-width:65ch;margin:auto;padding:24px 0 60px}
+#generic #dad-intervalo .original-photo{width:min(100%,230px)}
+}
+@media(max-width:360px){#generic #dad-intervalo .intervalo-field h1{font-size:clamp(21px,6.3vw,25px)}#generic #dad-intervalo .clause,#generic #dad-intervalo .fact{min-height:106px;padding-top:14px;padding-bottom:14px}}
+@media(max-height:620px){#generic #dad-intervalo .intervalo-field{position:relative;top:auto}}
+@media(prefers-reduced-motion:reduce){#generic #dad-intervalo .intervalo-field{--cut:5%!important;--gap:5px!important;--tone:var(--intervalo-blue)!important}#generic #dad-intervalo .clause::before,#generic #dad-intervalo .fact::before{transition:none}}
