@@ -1813,13 +1813,13 @@
       "title": "A Alegria de Poder Aproveitar Uma Festa",
       "author": "Saavedra",
       "publication_date": "2009-10-08",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Da ordem ao vazio",
+      "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
+      "approved_html_sha256": "da61d598bd059ce85aefa2f5444d72b75ba3d27d64208334321bf46273e3a585",
       "integrated": false,
       "module": null,
-      "deployment": "not_applicable",
+      "deployment": "pending_batch",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
@@ -1829,7 +1829,8 @@
         "source_fnv1a": "36e08ac4",
         "source_length": 4295,
         "validation": "88/88 verificações em Chromium local; sete estados atingidos na varredura desktop; não homologado"
-      }
+      },
+      "approved_artifact_drive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view"
     },
     {
       "id": "p-4252390715712230970",
@@ -1926,7 +1927,7 @@
       "title": "Venha Me Buscar",
       "author": "Saavedra",
       "publication_date": "2009-10-15",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_study",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -1934,7 +1935,7 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-01"
     },
     {
       "id": "p-156143166709419981",
