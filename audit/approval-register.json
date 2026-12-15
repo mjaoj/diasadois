@@ -22,7 +22,8 @@
     "Implantação confirmada pelo Pages não constitui verificação individual no navegador ou homologação funcional.",
     "Hashes históricos não transcritos quando não verificados; consultar audit/README.md.",
     "15/12/2026: aprovação histórica estrutural de Joana Isabel e Au Tour de Ma Chambre ratificada por Miguel; seções vigentes conferidas idênticas em main e lote 01. Sem nova publicação nem contagem no lote; não presumir aprovação histórica de outras obras sem evidência. Estudo 11 como base não homologa individualmente todas as obras.",
-    "15/12/2026: regra transversal expressa de Miguel — comentários são paratexto editorial, não corpo autoral; localização consistente após a obra e antes da navegação final, com espaço para novos comentários públicos, inclusive quando não houver comentários históricos. Implementação global e mecanismo de publicação/moderação pendentes; não alterar Blogger histórico nem introduzir custos ou serviços sem autorização."
+    "15/12/2026: regra transversal expressa de Miguel — comentários são paratexto editorial, não corpo autoral; localização consistente após a obra e antes da navegação final, com espaço para novos comentários públicos, inclusive quando não houver comentários históricos. Implementação global e mecanismo de publicação/moderação pendentes; não alterar Blogger histórico nem introduzir custos ou serviços sem autorização.",
+    "15/12/2026: lote 01 atingiu dez aprovações. Nove arquivos aprovados preservados e verificados por SHA-256 (oito HTMLs individuais e ZIP das Impressões com membros locais conferidos). Quatro portabilidades no ramo (Festa, Venha, Anonas, Doentes), seis pendentes. Não Sou Eu: recuperação de bytes bloqueada pela biblioteca; manter aprovação e não reconstruir silenciosamente. Corrigida condição de título de Festa; Doentes testado em fixture isolada. Não promover lote incompleto nem declarar Pages/homologação. Continuidade: Flowers For Me em avaliação no lote 02; produção intacta."
   ],
   "entries": [
     {
@@ -1836,7 +1837,11 @@
       "integration_prepared": true,
       "integration_branch": "curadoria/lote-01",
       "module_blob": "2f5b1accd1d9f2d4e500dfc40a888d11c12d9c91",
-      "css_blob": "99e31037fbbab88b7cd149a3e55deffd49cc001f"
+      "css_blob": "99e31037fbbab88b7cd149a3e55deffd49cc001f",
+      "approved_html_archive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "port_prepared_guard_corrected",
+      "port_validation": "Guard title fixed in 5d44a8b6f3bb883a1442acfdcbea597808169d3d; source ID/title/length/FNV/blocks verified. Full motor test pending."
     },
     {
       "id": "p-4252390715712230970",
@@ -1966,7 +1971,10 @@
       "integration_prepared": true,
       "integration_branch": "curadoria/lote-01",
       "module_blob": "de13de3e77217b15382dd5c51ed6fade649f08ef",
-      "css_blob": "ad1fdba8183ff25c73079f5cccce6646cc259595"
+      "css_blob": "ad1fdba8183ff25c73079f5cccce6646cc259595",
+      "approved_html_archive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "port_prepared_guard_verified"
     },
     {
       "id": "p-156143166709419981",
@@ -2025,7 +2033,10 @@
       "integration_prepared": true,
       "integration_branch": "curadoria/lote-01",
       "module_blob": "63de3980b90d5adba67e640cc2c34d1ecc9fb6b1",
-      "css_blob": "a5fad9ea039a97a7002b05bfe5b8a34ab946e0a3"
+      "css_blob": "a5fad9ea039a97a7002b05bfe5b8a34ab946e0a3",
+      "approved_html_archive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "port_prepared_guard_verified"
     },
     {
       "id": "p-1591240737388023824",
@@ -2171,7 +2182,9 @@
       },
       "approved_artifact_sha256_verified": false,
       "integration_prepared": false,
-      "approved_artifact_library": "nao-sou-eu-estudo-01.html (biblioteca; bytes não recuperados nesta sessão)"
+      "approved_artifact_library": "nao-sou-eu-estudo-01.html (biblioteca; bytes não recuperados nesta sessão)",
+      "archive_status": "exact_html_recovery_blocked",
+      "integration_status": "blocked_exact_html_unavailable"
     },
     {
       "id": "p-2946436963052576179",
@@ -2252,7 +2265,9 @@
       ],
       "approved_artifact_drive": "https://drive.google.com/file/d/1G49M-unZOs3phkJspb4GmcPtz67UeLq8/view?usp=drivesdk",
       "approved_artifact_sha256_verified": false,
-      "integration_prepared": false
+      "integration_prepared": false,
+      "approved_html_archive": "https://drive.google.com/file/d/1G49M-unZOs3phkJspb4GmcPtz67UeLq8/view",
+      "archive_status": "sha256_remote_verified"
     },
     {
       "id": "joana",
@@ -2350,8 +2365,8 @@
         }
       ],
       "integration_status": "pending_port",
-      "archive_status": "uploaded_remote_hash_pending",
-      "approved_html_archive": "https://drive.google.com/file/d/10JD3smCcy5EAbTg6YSfzdjM5T-_lJF5J/view?usp=drivesdk",
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/10JD3smCcy5EAbTg6YSfzdjM5T-_lJF5J/view",
       "authorized_editorial_addendum": {
         "date": "2026-12-15",
         "scope": "Ligação recíproca solicitada por Miguel; preservar composição aprovada e hash original.",
@@ -2362,7 +2377,8 @@
         "target_route": "#p-8329847561649905661",
         "aesthetic_relation": "Composição aprovada intacta; apenas caminho relativo atualizado. Estado final torna-se abertura de Últimas.",
         "approved_on": "2026-12-15",
-        "archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view?usp=drivesdk"
+        "archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view?usp=drivesdk",
+        "archive_status": "zip_remote_hash_and_local_member_hash_verified"
       }
     },
     {
@@ -2432,8 +2448,8 @@
         }
       ],
       "integration_status": "pending_port",
-      "archive_status": "uploaded_remote_hash_pending",
-      "approved_html_archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view?usp=drivesdk"
+      "archive_status": "zip_remote_hash_and_local_member_hash_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view"
     },
     {
       "id": "p-6819072598240742381",
@@ -2521,7 +2537,7 @@
         }
       ],
       "integration_status": "pending_port",
-      "archive_status": "uploaded_remote_hash_pending",
+      "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/17t2LMTWnGPkZlTGMuJlaYhddJoDgcup8/view",
       "facsimile_archive": "https://drive.google.com/file/d/1ZSgGidyH75fC44ylRngT-PgCUio5GuJN/view"
     },
@@ -2547,7 +2563,7 @@
         "validation": "Texto 4797 caracteres, FNV-1a c4a0ceb8, 11 parágrafos, 11 vínculos interativos restituídos (9 imagens, 2 ocorrências de áudio). Oito imagens distintas mantidas externas por direitos/procedência pendentes; gravação externa original. Chromium 11/11 dimensões: sem overflow/exceções, modal e retorno de foco, áudio simulado e fechamento, só conteúdo e movimento reduzido. 98/99 estados amostrados: 8/9 em 2560×1440; demais 9/9. Captura desktop inspecionada. Rede bloqueada, não verificados carregamento autêntico, fonte web, áudio efetivo, transições contínuas ou Safari/leitor de tela. Comentários zero e espaço reservado."
       },
       "integration_status": "pending_port",
-      "archive_status": "uploaded_remote_hash_pending",
+      "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/17krKyCF79yWSQdTrxdWrFh-qPSoYLzKu/view"
     },
     {
@@ -2560,7 +2576,7 @@
       "approval_evidence": "Miguel, 15/12/2026: «aprovado» em resposta ao Estudo 06 — Apagamento.",
       "approved_html_sha256": "182ccaf70136d5878916bf919a94058258cf84246b1d28fdec10486a6d0fe929",
       "integrated": false,
-      "module": null,
+      "module": "assets/doentes-estudo06.js",
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
@@ -2606,15 +2622,17 @@
           "validation": "Imagem integral limitada a 400 CSS px, sem recorte, 288–400px em 12 dimensões Chromium; mesma URL e comentário, planos ampliados no espaço negativo, modo só conteúdo e movimento reduzido ocultam planos. 12/12 testes com JPEG sintético 400×266: proporção, imagem contida na área, ausência de overflow e exceções, modal Enter/Escape e retorno de foco. Captura desktop de controle examinada. DNS continua bloqueado; não verificada nitidez perceptiva com JPEG autêntico no navegador, densidade física de pixels, fonte de maior resolução ou homologação integral."
         }
       ],
-      "integration_status": "pending_port",
-      "archive_status": "local_hash_verified_remote_pending"
+      "integration_status": "port_prepared_isolated_fixture_tested",
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/1h8HifBlqOwjQkQxMJR_OGb8kT-JkFSZ4/view",
+      "port_validation": "CSS/JS derived from exact approved HTML; namespaces and shared navigation adapted; 12/12 Chromium fixture viewports, synthetic JPEG, exact black screenshots, Escape, modal, focus and unmount. Full engine and deployment pending."
     },
     {
       "id": "p-8829597443547141797",
       "title": "Flowers For Me",
       "author": "Angelus",
       "publication_date": "2009-11-08",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2622,7 +2640,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-02",
+      "candidate": {
+        "version": "Estudo 01 — Arranjo",
+        "preview": "flowers-for-me-estudo-01.html",
+        "sha256": "bd521de44a1fc275847cc39f226a7b90c15d2c40f97399416b1d639ed848f030",
+        "source": "data/posts-3.js; audit/inventory.json; audit/media-local-archive.json; direção artística v0.1",
+        "validation": "Chromium 11/11 dimensions: layout without overflow, initial and gathered graphic states, keyboard focus and Enter/Escape, fallback on unavailable external image, only-content and reduced motion, no JS exceptions. Original external image not fetched; third-party rights/provenance unresolved. No local image copy. Text and original writing date retained, source link attached to original words."
+      }
     },
     {
       "id": "p-8295708312011776020",
