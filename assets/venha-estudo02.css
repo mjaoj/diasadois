@@ -1,0 +1,30 @@
+#generic.venha-active:not([hidden]){display:block}
+#generic.venha-active>.field,#generic.venha-active>.reading{display:none!important}
+#generic #dad-venha{--vb-paper:#f5f3ed;--vb-ink:#292a30;background:var(--vb-paper);color:var(--vb-ink);font:14px/1.5 Arial,sans-serif}
+#generic #dad-venha *{box-sizing:border-box}
+#generic #dad-venha .vb-layout{max-width:1540px;margin:auto;padding:clamp(24px,4vw,64px) 4vw 85px;display:grid;grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr);gap:clamp(34px,7vw,110px);align-items:start}
+#generic #dad-venha .vb-field{position:sticky;top:calc(var(--head,65px) + 20px);min-width:0;height:calc(100svh - var(--head,65px) - 145px);display:flex;flex-direction:column;align-items:stretch;padding-top:clamp(8px,3vh,28px)}
+#generic #dad-venha .vb-title{font:700 clamp(38px,5.6vw,93px)/.94 Arial,sans-serif;letter-spacing:-.08em;margin:0 0 18px;overflow-wrap:anywhere;flex:none}
+#generic #dad-venha .vb-title span{display:block}
+#generic #dad-venha .vb-title span:last-child{font:italic 400 1.02em/.99 Georgia,serif;letter-spacing:-.07em;margin-left:7%}
+#generic #dad-venha .vb-meta{font-size:12px;letter-spacing:.025em;flex:none;margin-bottom:12px}
+#generic #dad-venha .vb-art{display:block;width:100%;flex:1 1 0;min-height:0;overflow:hidden;isolation:isolate}
+#generic #dad-venha .vb-plane{mix-blend-mode:multiply}
+#generic #dad-venha .vb-mode{align-self:flex-start;flex:none;min-height:44px;padding:0 5px;text-decoration:underline;text-underline-offset:4px}
+#generic #dad-venha .vb-reading{min-width:0;max-width:42rem;font:var(--size,clamp(18px,1.5vw,24px))/1.68 var(--body,Georgia,serif);overflow-wrap:anywhere;padding-top:clamp(10px,4vh,40px);scroll-margin-top:calc(var(--head,65px) + 20px)}
+#generic #dad-venha .vb-original p{margin:0 0 1.48em}
+#generic #dad-venha .vb-written{font-style:italic;font-size:.9em;margin-top:1.7em}
+#generic #dad-venha :is(a,button,[tabindex]):focus-visible{outline:3px solid #305b8c;outline-offset:3px}
+@media(max-width:800px){#generic #dad-venha .vb-layout{display:block;padding:0 4vw 60px}#generic #dad-venha .vb-field{position:sticky;top:var(--head,65px);height:clamp(210px,37svh,330px);background:var(--vb-paper);z-index:5;padding:14px 4vw 10px;margin:0 -4vw;border-bottom:1px solid #292a3020}#generic #dad-venha .vb-title{font-size:clamp(28px,7.5vw,48px);margin:0 0 8px;letter-spacing:-.06em}#generic #dad-venha .vb-title span{display:inline}#generic #dad-venha .vb-title span:last-child{margin:0;font-size:1em}#generic #dad-venha .vb-meta{font-size:10px;margin-bottom:4px}#generic #dad-venha .vb-reading{padding-top:26px;width:100%;scroll-margin-top:calc(var(--head,65px) + 37svh + 20px)}}
+@media(max-height:590px),(min-width:801px) and (max-height:680px){#generic #dad-venha .vb-field{position:static;height:auto}#generic #dad-venha .vb-art{flex:none;height:clamp(130px,40vh,300px)}#generic #dad-venha .vb-reading{scroll-margin-top:calc(var(--head,65px) + 12px)}}
+@media(max-width:300px){#generic #dad-venha .vb-mode{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#generic #dad-venha *{scroll-behavior:auto!important}}
+
+#generic #dad-venha .vb-field{height:calc(100svh - var(--head,65px) - 165px)}
+#generic #dad-venha .vb-title{font-size:clamp(40px,6.3vw,104px);line-height:.9;letter-spacing:-.06em}
+#generic #dad-venha .vb-title span:nth-child(2){font-size:.72em;margin-left:25%;font-weight:400;letter-spacing:-.055em}
+#generic #dad-venha .vb-title span:last-child{margin-left:5%;font-size:1.02em}
+#generic #dad-venha .vb-art{margin-top:18px}
+#generic #dad-venha .vb-reading{padding-bottom:calc(52svh + 36px)}
+@media(max-width:800px){#generic #dad-venha .vb-title{font-size:clamp(28px,7.5vw,48px)}#generic #dad-venha .vb-title span:nth-child(2),#generic #dad-venha .vb-title span:last-child{font-size:1em;margin:0}#generic #dad-venha .vb-art{margin-top:4px}#generic #dad-venha .vb-field{height:clamp(200px,36svh,320px)}#generic #dad-venha .vb-reading{padding-bottom:calc(50svh + 36px);scroll-margin-top:calc(var(--head,65px) + 36svh + 20px)}}
+@media(max-height:590px),(min-width:801px) and (max-height:680px){#generic #dad-venha .vb-field{height:auto}}
