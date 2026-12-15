@@ -2681,10 +2681,10 @@
       "title": "Lugar Como Imaginado (Tripe i-ii)",
       "author": "Angelus",
       "publication_date": "2009-11-10",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Quase coincidente",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação do Estudo 01 — Quase coincidente.",
+      "approved_html_sha256": "840a5a8f4c950d8339d0278c09970e2370b368e576b669b5d985f6ab9649dc8a",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2696,7 +2696,10 @@
         "sha256": "840a5a8f4c950d8339d0278c09970e2370b368e576b669b5d985f6ab9649dc8a",
         "source": "data/posts-3.js; audit/inventory.json; media/photos-6.js (photo-065); Direção artística v0.1",
         "validation": "Texto e comentário de Joana Serrado transpostos do corpus. Fotografia autêntica 640×480 examinada no conector; referência original e recuperação via script de acervo; navegador testado com JPEG sintético, rede bloqueada. 11/11 dimensões sem overflow/exceções, modal por Enter/Escape, modo só conteúdo e movimento reduzido. Carregamento da imagem autêntica, estados completos da rolagem, Newsreader, Safari e integração pendentes. Vínculo cronológico com Tripe i-i."
-      }
+      },
+      "integration_status": "pending_port",
+      "approved_html_archive": "https://drive.google.com/file/d/1LviADHmasFUalqeT-StNJwFaUCFyysiQ/view?usp=drivesdk",
+      "archive_status": "sha256_remote_verified"
     },
     {
       "id": "p-8493380267995414069",
