@@ -1941,13 +1941,24 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 01 — A distância e o apelo",
-        "preview": "venha-me-buscar-estudo-01.html",
-        "sha256": "d2730b6d666a0e105865852dbce5772812408511d9948a1ef8bdbcf1a6881a84",
+        "version": "Estudo 02 — O intervalo permanece",
+        "preview": "venha-me-buscar-estudo-02.html",
+        "sha256": "185b609294e98dbb44a3c7a347b1c7efe90a9230259dfad0cdd6da596308d9e2",
         "source_fnv1a": "ab949323",
         "source_length": 2802,
-        "validation": "88/88 verificações Chromium local, 11 viewports, sem exceções na bateria final"
-      }
+        "validation": "7/7 estados completos em 11 viewports (77/77), modo texto e movimento reduzido em todos; sem overflow ou exceção; inspeção da captura final desktop"
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — A distância e o apelo",
+          "preview": "venha-me-buscar-estudo-01.html",
+          "sha256": "d2730b6d666a0e105865852dbce5772812408511d9948a1ef8bdbcf1a6881a84",
+          "source_fnv1a": "ab949323",
+          "source_length": 2802,
+          "validation": "88/88 verificações Chromium local, 11 viewports, sem exceções na bateria final",
+          "audit_verdict": "revisão recomendada: estado 5 não alcançado em 1440×900 e 390×844; desfecho sugere resolução"
+        }
+      ]
     },
     {
       "id": "p-156143166709419981",
