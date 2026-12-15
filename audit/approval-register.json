@@ -2455,10 +2455,10 @@
       "title": "Escrita",
       "author": "Angelus",
       "publication_date": "2009-11-05",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 02 — Escrita sobre a escrita, revisão 5 — variante de auditoria",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após auditoria gráfica e apresentação da revisão 5.",
+      "approved_html_sha256": "d549841b190dfd23b2894ede145756a3abb3495175b886c3ab0fc19e310952fd",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2519,7 +2519,9 @@
           "validation": "Conferidos assets/site.css, index.html e assets/site.js: padrão Newsreader 21px, peso 400, entrelinha 1.67, fallback Georgia. Prévia usa mesma URL Google Fonts e variáveis --body/--size; na integração herdar preferências globais. Comparação DOM confirma igualdade de transcrição, fac-símile/grafismos, comentários e JS com revisão 3. Chromium 11/11 dimensões com imagem incorporada: CSS computado 21px/35.07px, família declarada Newsreader, sem overflow ou exceções. Rede bloqueada deliberadamente nos testes: renderização efetiva da fonte web não verificada. Transcrição não certificada; integração/homologação pendentes.",
           "audit_verdict": "Auditoria de 15/12: texto esmaecido 2,63:1, campo mais alto que viewport, perda de modo só conteúdo; não promover sem ajustes."
         }
-      ]
+      ],
+      "integration_status": "pending_port",
+      "archive_status": "local_hash_verified_remote_pending"
     },
     {
       "id": "p-990727968734429900",
