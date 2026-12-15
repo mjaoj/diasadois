@@ -1,0 +1,30 @@
+#generic.camisa-active:not([hidden]){display:block}
+#generic.camisa-active>.field,#generic.camisa-active>.reading{display:none!important}
+#generic #dad-camisa{--ca-paper:#f5f3ed;--ca-ink:#292a30;--ca-blue:#305b8c;--ca-ui:'Bricolage Grotesque',Arial,sans-serif;--ca-serif:Newsreader,Georgia,serif;background:var(--ca-paper);color:var(--ca-ink);font:14px/1.5 var(--ca-ui);min-width:0}
+#generic #dad-camisa .ca-layout{display:grid;grid-template-columns:minmax(0,48fr) minmax(0,52fr);gap:clamp(28px,7vw,110px);max-width:1530px;padding:0 5vw 65px;margin:auto;align-items:start}
+#generic #dad-camisa .ca-field{position:sticky;top:var(--head);min-width:0;padding:clamp(16px,3vh,38px) 0 12px}
+#generic #dad-camisa h1{font:600 clamp(30px,min(4.4vw,6.5vh),74px)/1.04 var(--ca-ui);letter-spacing:-.065em;margin:0 0 10px;padding:0 .05em .1em;overflow-wrap:anywhere}
+#generic #dad-camisa h1 span{display:block}
+#generic #dad-camisa h1 .ca-minor{font-size:.56em;letter-spacing:-.025em;padding-left:22%;font-weight:400}
+#generic #dad-camisa h1 .ca-major{font:italic 400 1.28em/1.02 var(--ca-serif);letter-spacing:-.06em;color:var(--ca-blue);text-align:right;padding:.07em .08em .12em}
+#generic #dad-camisa h1 .ca-word{display:inline-block;transform:translateX(var(--ca-offset,0px));will-change:transform}
+#generic #dad-camisa .ca-meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 14px;font-size:12px}
+#generic #dad-camisa .ca-meta p{margin:0}
+#generic #dad-camisa .ca-mode,#generic #dad-camisa .ca-reveal{min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:4px}
+#generic #dad-camisa .ca-graphic{margin:clamp(10px,2vh,22px) 0 0}
+#generic #dad-camisa .ca-graphic svg{display:block;width:100%;height:clamp(112px,calc(100svh - 470px),328px)}
+#generic #dad-camisa .ca-controls{display:flex;align-items:center;justify-content:space-between;gap:5px 14px;flex-wrap:wrap;font-size:11px}
+#generic #dad-camisa .ca-controls span{letter-spacing:.055em}
+#generic #dad-camisa .ca-cover,#generic #dad-camisa .ca-under{transform:translate(0,0);transition:transform .65s cubic-bezier(.23,.8,.24,1)}
+#generic #dad-camisa .ca-open .ca-cover{transform:translate(91px,-29px)}
+#generic #dad-camisa .ca-open .ca-under{transform:translate(-17px,11px)}
+#generic #dad-camisa .ca-read{padding:clamp(28px,7vh,86px) 0 0;font:400 var(--size,clamp(20px,1.6vw,26px))/1.57 var(--body,var(--ca-serif));min-width:0;overflow-wrap:break-word;scroll-margin-top:calc(var(--head) + 12px)}
+#generic #dad-camisa .ca-passage{margin:0 0 1.45em;max-width:62ch}
+#generic #dad-camisa .ca-original>div{margin:2em 0}
+#generic #dad-camisa .ca-sources{border-top:1px solid #292a3033;padding-top:18px;display:flex;flex-wrap:wrap;gap:14px;font:12px/1.5 var(--ca-ui)}
+#generic #dad-camisa .ca-sources a{padding:8px 0;text-decoration:underline}
+#generic #dad-camisa :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--ca-blue);outline-offset:4px}
+@media(max-width:800px),(max-height:680px){#generic #dad-camisa .ca-layout{display:block;max-width:780px;padding:0 5vw 60px}#generic #dad-camisa .ca-field{position:static;padding:20px 0 0}#generic #dad-camisa h1{font-size:clamp(28px,7.7vw,52px)}#generic #dad-camisa h1 .ca-major{text-align:left;padding-left:28%}#generic #dad-camisa .ca-graphic{width:min(100%,460px);margin:12px 0 0}#generic #dad-camisa .ca-graphic svg{height:auto;max-height:215px}#generic #dad-camisa .ca-read{padding-top:26px}}
+@media(max-width:340px){#generic #dad-camisa .ca-meta{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#generic #dad-camisa .ca-cover,#generic #dad-camisa .ca-under{transition:none}}
+@media(max-width:800px),(max-height:680px),(prefers-reduced-motion:reduce){#generic #dad-camisa h1 .ca-word{transform:none;will-change:auto}}
