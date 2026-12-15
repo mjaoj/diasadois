@@ -2216,10 +2216,10 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 02 — Som / silêncio",
-        "preview": "silence-estudo-02.html",
-        "sha256": "e0fd615ad92259a4774039e20444a6af175e251619be4c55c38653d50e83a461",
-        "validation": "11 dimensões Chromium com mídia simulada: rolagem, pausa persistente, retomada por Enter, movimento reduzido, comentários e overflow; fallback de bloqueio de autoplay testado. Fonte externa não acessível no ambiente.",
+        "version": "Estudo 03 — Som como conteúdo",
+        "preview": "silence-estudo-03.html",
+        "sha256": "35bed25cd25c63cc93588f4fef2d4ae8ca5ed9749cde96b63f8a669ceb0a84b4",
+        "validation": "11/11 dimensões em Chromium com HTML injetado e mídia simulada: tentativa de reprodução imediata, pausa, persistência durante rolagem, retomada por Enter, movimento reduzido, modo só conteúdo, dois comentários, sem overflow ou exceções; fallback NotAllowedError aprovado. Navegação file/https bloqueada pelo ambiente; áudio externo não ouvido.",
         "source": "data/posts-3.js e audit/inventory.json"
       },
       "previous_candidates": [
@@ -2230,6 +2230,14 @@
           "validation": "11/11 dimensões Chromium, controle de conteúdo por Enter, tempo simulado e movimento reduzido, dois comentários presentes, sem overflow e exceções JS; reprodução externa não testada",
           "source": "data/posts-3.js e audit/inventory.json",
           "audit_verdict": "Reformulação solicitada por Miguel: áudio no campo fixo, acionamento por rolagem e grafismo som/silêncio."
+        },
+        {
+          "version": "Estudo 02 — Som / silêncio",
+          "preview": "silence-estudo-02.html",
+          "sha256": "e0fd615ad92259a4774039e20444a6af175e251619be4c55c38653d50e83a461",
+          "validation": "11 dimensões Chromium com mídia simulada: rolagem, pausa persistente, retomada por Enter, movimento reduzido, comentários e overflow; fallback de bloqueio de autoplay testado. Fonte externa não acessível no ambiente.",
+          "source": "data/posts-3.js e audit/inventory.json",
+          "audit_verdict": "Miguel solicitou restituir o som ao campo de conteúdo rolável, dois comandos Som/Silêncio e reprodução na abertura."
         }
       ]
     },
