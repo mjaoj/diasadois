@@ -44,7 +44,7 @@
 #generic #dad-gentileza .g-wordmark{gap:3px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center}
 #generic #dad-gentileza .g-title{font-size:clamp(31px,8.3vw,61px);grid-column:1/-1;padding:.22em .1em}
 #generic #dad-gentileza .g-verb{font-size:clamp(27px,7vw,45px);margin:0;padding:.15em .25em}
-#generic #dad-gentileza .g-echo{font-size:clamp(20px,5.3vw,38px);margin:0;padding:0;text-align:right}
+#generic #dad-gentileza .g-echo{font-size:clamp(20px,5.3vw,38px);margin:0;padding:3px 0;text-align:right}
 #generic #dad-gentileza .g-meta{font-size:11px;margin-top:10px}
 #generic #dad-gentileza .g-meta strong{font-size:12px}
 #generic #dad-gentileza .g-tools{margin-top:3px}
