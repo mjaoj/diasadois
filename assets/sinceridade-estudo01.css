@@ -1,0 +1,22 @@
+#generic.sinceridade-active:not([hidden]){display:block}
+#generic.sinceridade-active>.field,#generic.sinceridade-active>.reading{display:none!important}
+#generic #dad-sinceridade{--sn-paper:#f5f3ed;--sn-ink:#292a30;--sn-blue:#305b8c;--sn-yellow:#e0bf43;--sn-ui:Arial,sans-serif;--sn-serif:Georgia,serif;background:var(--sn-paper);color:var(--sn-ink);font:14px/1.5 var(--sn-ui)}
+#generic #dad-sinceridade *{box-sizing:border-box}
+#generic #dad-sinceridade .sn-layout{display:grid;grid-template-columns:minmax(0,48fr) minmax(0,52fr);gap:clamp(26px,6vw,100px);padding:0 5vw 65px;max-width:1510px;margin:auto;align-items:start}
+#generic #dad-sinceridade .sn-field{position:sticky;top:var(--head,65px);padding:clamp(22px,5vh,55px) 0 14px;min-width:0}
+#generic #dad-sinceridade .sn-composition{margin-bottom:12px}
+#generic #dad-sinceridade .sn-title{font:700 clamp(28px,min(4.8vw,6.8vh),78px)/.98 var(--sn-ui);letter-spacing:-.08em;margin:0;overflow-wrap:anywhere}
+#generic #dad-sinceridade .sn-title span{display:block}
+#generic #dad-sinceridade .sn-first{padding:0 .04em .16em 0}
+#generic #dad-sinceridade .sn-second{font:italic 400 1.13em/1.03 var(--sn-serif);letter-spacing:-.045em;margin-left:14%;text-align:right;padding:.06em .05em .14em 0;color:var(--sn-blue)}
+#generic #dad-sinceridade .sn-art{margin:4px 0 0}
+#generic #dad-sinceridade .sn-art svg{width:100%;height:clamp(145px,calc(100svh - 355px),370px);display:block}
+#generic #dad-sinceridade .sn-caption{margin:8px 0 0;font-size:11px;letter-spacing:.075em}
+#generic #dad-sinceridade .sn-meta{border-top:1px solid #292a3033;padding-top:10px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 15px;font-size:12px}
+#generic #dad-sinceridade .sn-meta p{margin:0}
+#generic #dad-sinceridade .sn-mode{min-height:44px;padding:0 5px;text-decoration:underline;text-underline-offset:4px}
+#generic #dad-sinceridade .sn-read{min-width:0;padding:clamp(28px,7vh,86px) 0 0;font:var(--size,clamp(19px,1.6vw,25px))/1.64 var(--body,var(--sn-serif));overflow-wrap:break-word;scroll-margin-top:calc(var(--head,65px) + 12px)}
+#generic #dad-sinceridade .sn-original p{margin:0 0 1.55em}
+#generic #dad-sinceridade :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--sn-blue);outline-offset:5px}
+@media(max-width:800px),(max-height:680px){#generic #dad-sinceridade .sn-layout{display:block;max-width:800px}#generic #dad-sinceridade .sn-field{position:static;padding-top:22px}#generic #dad-sinceridade .sn-composition{max-width:540px}#generic #dad-sinceridade .sn-title{font-size:clamp(29px,8vw,58px)}#generic #dad-sinceridade .sn-art svg{height:auto;max-height:240px}#generic #dad-sinceridade .sn-read{padding-top:26px}}
+@media(max-width:360px){#generic #dad-sinceridade .sn-meta{font-size:11px}#generic #dad-sinceridade .sn-title{font-size:clamp(26px,8vw,34px)}}
