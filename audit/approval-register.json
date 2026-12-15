@@ -2001,13 +2001,13 @@
       "title": "Um Forte Sabor de Anonas Frescas",
       "author": "Saavedra",
       "publication_date": "2009-10-18",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Da ordem às reticências",
+      "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
+      "approved_html_sha256": "80bc7b4175656dd41d6c929f36878c1962ee321deaa34eb4b27d81d659b50b26",
       "integrated": false,
       "module": null,
-      "deployment": "not_applicable",
+      "deployment": "pending_batch",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
@@ -2017,7 +2017,9 @@
         "source_fnv1a": "86950990",
         "source_length": 5451,
         "validation": "66/66 estados completos em 11 dimensões; texto DOM normalizado igual, movimento reduzido e modo só texto em todas; capturas desktop e mobile inspecionadas"
-      }
+      },
+      "approved_artifact_drive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view?usp=drivesdk",
+      "approved_artifact_sha256_verified": true
     },
     {
       "id": "p-1591240737388023824",
@@ -2144,7 +2146,7 @@
       "title": "Não Sou Eu",
       "author": "Saavedra",
       "publication_date": "2009-10-27",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_study",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2152,7 +2154,7 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-01"
     },
     {
       "id": "p-2946436963052576179",
