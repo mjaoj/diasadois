@@ -2465,11 +2465,11 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 02 — Escrita sobre a escrita, revisão 2",
-        "preview": "escrita-estudo-02-rev2.html",
-        "sha256": "d9a3c953b5b11376ec2e18b1fd4a0fb781305d0a105c79af0babd1850a5613ba",
+        "version": "Estudo 02 — Escrita sobre a escrita, revisão 4",
+        "preview": "escrita-estudo-02-rev4.html",
+        "sha256": "163964b2324d19d43dc4256eb1a912b879d322864752f63bfe7cb78ea9e3bebf",
         "source": "Fac-símile WebP enviado por Miguel, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7; transcrição de leitura da prévia anterior mantida literalmente; data/posts-3.js para comentário.",
-        "validation": "Duas colunas: título, fac-símile e controles à esquerda, transcrição à direita. Cinco gestos SVG em azul/amarelo sobre imagem, desenhados progressivamente na rolagem, sem alterar bytes; ocultos em original, só conteúdo, ampliação e movimento reduzido. Realce e níveis abertos inicialmente. Transcrição, comentário e bytes do fac-símile iguais à revisão 1. Chromium 11/11 dimensões com mídia autêntica incorporada, duas zonas, progressão de rolagem, controles, reset, modal Enter/Escape, movimento reduzido, ausência de overflow e exceções. Desktop 1440×900 inspecionado. Transcrição não certificada, Safari/leitores de tela/integração pendentes."
+        "validation": "Conferidos assets/site.css, index.html e assets/site.js: padrão Newsreader 21px, peso 400, entrelinha 1.67, fallback Georgia. Prévia usa mesma URL Google Fonts e variáveis --body/--size; na integração herdar preferências globais. Comparação DOM confirma igualdade de transcrição, fac-símile/grafismos, comentários e JS com revisão 3. Chromium 11/11 dimensões com imagem incorporada: CSS computado 21px/35.07px, família declarada Newsreader, sem overflow ou exceções. Rede bloqueada deliberadamente nos testes: renderização efetiva da fonte web não verificada. Transcrição não certificada; integração/homologação pendentes."
       },
       "previous_candidates": [
         {
@@ -2497,6 +2497,19 @@
           "sha256": "e877d287c4585add2a54651ce0fb77543f55aef6be53c3c73ad464f4f45f08a2",
           "source": "Fac-símile WebP enviado por Miguel, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7; transcrição de leitura da prévia anterior mantida literalmente; data/posts-3.js para comentário.",
           "validation": "Chromium 11/11 dimensões com imagem autêntica incorporada, níveis abertos e realce ativo na abertura, alternância reversível, ajuste/reset, Enter/Escape, modo só conteúdo, rolagem e movimento reduzido, sem overflow ou erros JS. Captura desktop 1440×900 examinada. Transcrição ainda provisória documentalmente; notas técnicas removidas da interface a pedido de Miguel. Não homologados Safari, leitor de tela, integração."
+        },
+        {
+          "version": "Estudo 02 — Escrita sobre a escrita, revisão 2",
+          "preview": "escrita-estudo-02-rev2.html",
+          "sha256": "d9a3c953b5b11376ec2e18b1fd4a0fb781305d0a105c79af0babd1850a5613ba",
+          "source": "Fac-símile WebP enviado por Miguel, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7; transcrição de leitura da prévia anterior mantida literalmente; data/posts-3.js para comentário.",
+          "validation": "Duas colunas: título, fac-símile e controles à esquerda, transcrição à direita. Cinco gestos SVG em azul/amarelo sobre imagem, desenhados progressivamente na rolagem, sem alterar bytes; ocultos em original, só conteúdo, ampliação e movimento reduzido. Realce e níveis abertos inicialmente. Transcrição, comentário e bytes do fac-símile iguais à revisão 1. Chromium 11/11 dimensões com mídia autêntica incorporada, duas zonas, progressão de rolagem, controles, reset, modal Enter/Escape, movimento reduzido, ausência de overflow e exceções. Desktop 1440×900 inspecionado. Transcrição não certificada, Safari/leitores de tela/integração pendentes."
+        },
+        {
+          "version": "Estudo 02 — revisão 3",
+          "preview": "escrita-estudo-02-rev3.html",
+          "sha256": "46d96fc7c8727c962b375a416d4e8c24c6cf770b5e970f572871b58422636b13",
+          "feedback": "Miguel: «Está bom, mas precisa colocar a transcrição no tamanho e fonte padrão das outras postagens»."
         }
       ]
     },
