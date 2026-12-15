@@ -1,0 +1,23 @@
+#generic.md-active:not([hidden]){display:block}
+#generic.md-active > .field,#generic.md-active > .reading{display:none!important}
+#generic #dad-maquinas{--md-paper:#f5f3ed;--md-ink:#292a30;--md-blue:#305b8c;--md-ui:'Bricolage Grotesque',Arial,sans-serif;--md-body:Newsreader,Georgia,serif;background:var(--md-paper);color:var(--md-ink);font:14px/1.5 var(--md-ui);min-width:0}
+#generic #dad-maquinas .md-layout{max-width:1600px;margin:auto;display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);gap:clamp(30px,7vw,108px);padding:0 4.4vw 70px;align-items:start}
+#generic #dad-maquinas .md-field{position:sticky;top:var(--head);padding:clamp(20px,5vh,52px) 0 12px;max-width:680px;min-width:0}
+#generic #dad-maquinas h1{font:700 clamp(40px,min(6.15vw,9vh),101px)/.99 var(--md-ui);letter-spacing:-.085em;margin:0 0 14px;padding:.12em .05em .16em 0;overflow-wrap:anywhere}
+#generic #dad-maquinas h1 span{display:block}
+#generic #dad-maquinas h1 span+span{font:italic 400 1.05em/.98 var(--md-body);letter-spacing:-.065em;text-align:right;padding:0 .08em .12em 0}
+#generic #dad-maquinas .md-meta{display:flex;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;font-size:12px;align-items:center}
+#generic #dad-maquinas .md-meta p{margin:0}
+#generic #dad-maquinas .md-meta p:first-child{line-height:1.5}
+#generic #dad-maquinas .md-mode{min-height:44px;min-width:44px;text-decoration:underline;text-underline-offset:4px;padding:0 3px}
+#generic #dad-maquinas .md-composition{margin:clamp(18px,3.4vh,34px) 0 0;width:100%;max-width:none;padding:0;position:relative}
+#generic #dad-maquinas .md-composition svg{width:100%;height:clamp(132px,calc(100svh - 458px),360px);display:block;overflow:visible}
+#generic #dad-maquinas .md-caption{margin-top:9px;color:var(--md-ink);font-size:11px;letter-spacing:.055em;display:block}
+#generic #dad-maquinas .md-read{min-width:0;padding:clamp(36px,8vh,86px) 0 0;font:400 var(--size,21px)/1.6 var(--body,var(--md-body));scroll-margin-top:calc(var(--head) + 10px);overflow-wrap:break-word}
+#generic #dad-maquinas .md-passage{margin:0 0 1.4em;max-width:64ch}
+#generic #dad-maquinas .md-original>div{margin-top:2em}
+#generic #dad-maquinas .md-sources{margin-top:40px;padding-top:18px;border-top:1px solid #292a3033;display:flex;flex-wrap:wrap;gap:16px;font:12px/1.5 var(--md-ui)}
+#generic #dad-maquinas .md-sources a{text-decoration:underline;text-underline-offset:3px}
+#generic #dad-maquinas :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--md-blue);outline-offset:4px}
+@media(max-width:800px),(max-height:680px){#generic #dad-maquinas .md-layout{display:block;max-width:780px;padding:0 5vw 60px}#generic #dad-maquinas .md-field{position:static;padding:20px 0 0;max-width:none}#generic #dad-maquinas h1{font-size:clamp(41px,10vw,76px);margin-bottom:8px}#generic #dad-maquinas h1 span+span{text-align:left;padding-left:12%}#generic #dad-maquinas .md-composition{margin:15px 0 0;width:min(100%,420px)}#generic #dad-maquinas .md-composition svg{height:auto;max-height:210px}#generic #dad-maquinas .md-read{padding-top:28px}}
+@media(max-width:340px){#generic #dad-maquinas .md-meta{font-size:11px}#generic #dad-maquinas .md-composition svg{max-height:160px}#generic #dad-maquinas .md-caption{font-size:10px}}
