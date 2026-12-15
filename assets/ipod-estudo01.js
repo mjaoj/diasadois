@@ -1,0 +1,19 @@
+(()=>{'use strict';
+const ID='p-3790341417888999502',generic=document.getElementById('generic'),mode=new URLSearchParams(location.search).get('estudo');if(!generic)return;let current=null;
+function fnv(t){let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619);return(h>>>0).toString(16)}
+function unmount(){if(!current)return;current.observer.disconnect();current.root.remove();current=null;generic.classList.remove('ipod-active')}
+function update(){if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||(mode&&mode!=='ipod-estudo-01')){unmount();return}if(current)return;
+const post=window.DAD_POSTS?.find(p=>p.id===ID),oldFooter=generic.querySelector(':scope > .reading .endnote');if(!post||post.body.length!==2845||fnv(post.body)!=='6a88b9b4'||!oldFooter)return;
+const blocks=post.body.split('<br><br>');if(blocks.length!==7||post.pics?.length||post.media?.length||post.comments?.length)return;
+const root=document.createElement('section');root.id='dad-ipod';root.setAttribute('aria-label',post.title);
+root.innerHTML='<section class="ip-opening"><h1>iPod</h1><div class="ip-meta"><p><strong></strong><br><time></time></p><p class="ip-cats"></p><button type="button" class="ip-mode">só texto</button></div></section><article class="ip-essay" tabindex="-1"></article><aside class="ip-link-note" aria-label="Nota documental"><p>Referência histórica: o artigo citado em Sansa Clip não pôde ser recuperado. <a href="https://www.techmeme.com/080219/p141" target="_blank" rel="noopener noreferrer">Registro contemporâneo do artigo no Techmeme (19.02.2008)</a>.</p></aside><div class="ip-sources"><a href="https://diasadois.blogspot.com/2008/04/ipod.html" target="_blank" rel="noopener noreferrer">Publicação original</a></div>';
+const q=s=>root.querySelector(s),essay=q('.ip-essay');q('strong').textContent=post.author;q('time').dateTime=post.date;q('time').textContent=post.date.split('-').reverse().join('.');q('.ip-cats').textContent=post.cats.join(' · ');
+blocks.forEach((body,i)=>{const p=document.createElement('p');p.className='ip-p ip-p'+(i+1);p.innerHTML=body;essay.append(p)});
+const link=essay.querySelector('a');if(!link||link.getAttribute('href')!=='http://www.anythingbutipod.com/archives/2008/02/sandisk-sansa-clip-vs-ipod-shuffle.php')return;link.target='_blank';link.rel='noopener noreferrer';link.title='Endereço histórico; acesso não confirmado';
+const footer=oldFooter.cloneNode(true);for(const b of footer.querySelectorAll('[data-step]'))b.onclick=()=>oldFooter.querySelector('[data-step="'+b.dataset.step+'"]')?.click();root.append(footer);
+function refresh(){const p=footer.querySelector('.position'),s=oldFooter.querySelector('.position');if(p&&s)p.textContent=s.textContent;for(const b of footer.querySelectorAll('[data-step]')){const o=oldFooter.querySelector('[data-step="'+b.dataset.step+'"]');if(o){b.disabled=o.disabled;b.title=o.title}}}
+q('.ip-mode').onclick=()=>{document.getElementById('focus')?.click();const t=document.getElementById('generic-reading-title');t?.setAttribute('tabindex','-1');requestAnimationFrame(()=>t?.focus({preventScroll:true}))};
+const observer=new MutationObserver(refresh);observer.observe(oldFooter,{subtree:true,childList:true,characterData:true,attributes:true});generic.append(root);generic.classList.add('ipod-active');current={root,observer};refresh();
+}
+new MutationObserver(update).observe(document.body,{attributes:true,attributeFilter:['data-page','class']});new MutationObserver(update).observe(generic,{attributes:true,attributeFilter:['hidden']});document.querySelector('.skip')?.addEventListener('click',e=>{if(!current)return;e.preventDefault();const r=current.root.querySelector('.ip-essay');r.focus({preventScroll:true});r.scrollIntoView({block:'start'})});update();
+})();
