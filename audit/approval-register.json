@@ -2632,10 +2632,10 @@
       "title": "Flowers For Me",
       "author": "Angelus",
       "publication_date": "2009-11-08",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Arranjo",
+      "approval_evidence": "Miguel, 15/12/2026: «Aprovado. Registre e avance imediatamente.»",
+      "approved_html_sha256": "bd521de44a1fc275847cc39f226a7b90c15d2c40f97399416b1d639ed848f030",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2647,22 +2647,32 @@
         "sha256": "bd521de44a1fc275847cc39f226a7b90c15d2c40f97399416b1d639ed848f030",
         "source": "data/posts-3.js; audit/inventory.json; audit/media-local-archive.json; direção artística v0.1",
         "validation": "Chromium 11/11 dimensions: layout without overflow, initial and gathered graphic states, keyboard focus and Enter/Escape, fallback on unavailable external image, only-content and reduced motion, no JS exceptions. Original external image not fetched; third-party rights/provenance unresolved. No local image copy. Text and original writing date retained, source link attached to original words."
-      }
+      },
+      "integration_status": "pending_port",
+      "archive_status": "local_sha256_verified_remote_pending"
     },
     {
       "id": "p-8295708312011776020",
       "title": "Primeira Viagem (Tripe i-i)",
       "author": "Saavedra",
       "publication_date": "2009-11-09",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — paisagem abstrata",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação de primeira-viagem-estudo-01.html.",
+      "approved_html_sha256": "7a51e9bad38466e269d6ecfb1645d357a455048ce8d06f3f2c571a3f52544bc8",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-02",
+      "integration_status": "blocked_documentary_correction",
+      "candidate": {
+        "version": "Estudo 01 — paisagem abstrata",
+        "preview": "primeira-viagem-estudo-01.html",
+        "sha256": "7a51e9bad38466e269d6ecfb1645d357a455048ce8d06f3f2c571a3f52544bc8",
+        "validation": "Aprovação estética; prévia diverge do corpus em autoria (Angelus em vez de Saavedra), título abreviado, grafias alteradas, imagens/vínculo ausentes e data adicional; modo só conteúdo oculta seu próprio botão. Corrigir sem alterar composição aprovada, preservar versão exata."
+      },
+      "archive_status": "local_sha256_verified_remote_pending"
     },
     {
       "id": "p-6670903597393221003",
