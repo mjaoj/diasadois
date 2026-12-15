@@ -1818,7 +1818,7 @@
       "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
       "approved_html_sha256": "da61d598bd059ce85aefa2f5444d72b75ba3d27d64208334321bf46273e3a585",
       "integrated": false,
-      "module": null,
+      "module": "assets/festa-estudo01.js",
       "deployment": "pending_batch",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
@@ -1830,7 +1830,11 @@
         "source_length": 4295,
         "validation": "88/88 verificações em Chromium local; sete estados atingidos na varredura desktop; não homologado"
       },
-      "approved_artifact_drive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view"
+      "approved_artifact_drive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view",
+      "integration_prepared": true,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "2f5b1accd1d9f2d4e500dfc40a888d11c12d9c91",
+      "css_blob": "99e31037fbbab88b7cd149a3e55deffd49cc001f"
     },
     {
       "id": "p-4252390715712230970",
@@ -1927,7 +1931,7 @@
       "title": "Venha Me Buscar",
       "author": "Saavedra",
       "publication_date": "2009-10-15",
-      "study_state": "in_study",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -1935,7 +1939,15 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": "lote-01"
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — A distância e o apelo",
+        "preview": "venha-me-buscar-estudo-01.html",
+        "sha256": "d2730b6d666a0e105865852dbce5772812408511d9948a1ef8bdbcf1a6881a84",
+        "source_fnv1a": "ab949323",
+        "source_length": 2802,
+        "validation": "88/88 verificações Chromium local, 11 viewports, sem exceções na bateria final"
+      }
     },
     {
       "id": "p-156143166709419981",
