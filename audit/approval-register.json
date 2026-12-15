@@ -21,7 +21,8 @@
     "Reconciliação inicial das aprovações documentadas; ausência de registro não prova ausência de estudo histórico.",
     "Implantação confirmada pelo Pages não constitui verificação individual no navegador ou homologação funcional.",
     "Hashes históricos não transcritos quando não verificados; consultar audit/README.md.",
-    "15/12/2026: aprovação histórica estrutural de Joana Isabel e Au Tour de Ma Chambre ratificada por Miguel; seções vigentes conferidas idênticas em main e lote 01. Sem nova publicação nem contagem no lote; não presumir aprovação histórica de outras obras sem evidência. Estudo 11 como base não homologa individualmente todas as obras."
+    "15/12/2026: aprovação histórica estrutural de Joana Isabel e Au Tour de Ma Chambre ratificada por Miguel; seções vigentes conferidas idênticas em main e lote 01. Sem nova publicação nem contagem no lote; não presumir aprovação histórica de outras obras sem evidência. Estudo 11 como base não homologa individualmente todas as obras.",
+    "15/12/2026: regra transversal expressa de Miguel — comentários são paratexto editorial, não corpo autoral; localização consistente após a obra e antes da navegação final, com espaço para novos comentários públicos, inclusive quando não houver comentários históricos. Implementação global e mecanismo de publicação/moderação pendentes; não alterar Blogger histórico nem introduzir custos ou serviços sem autorização."
   ],
   "entries": [
     {
@@ -2305,11 +2306,11 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 02 — Continuidade fotográfica",
-        "preview": "primeiras-impressoes-estudo-02.html",
-        "sha256": "82c9fa38d6390e4ef442974dd731158424c61bd39ea7889e768fbd69e782726b",
+        "version": "Estudo 02 — Continuidade fotográfica, revisão 1",
+        "preview": "primeiras-impressoes-estudo-02-rev1.html",
+        "sha256": "6af53ef700eb629d4e259fca43bca76d47c6babd35964bce53f3ce1e1777a3c0",
         "source": "data/posts-3.js; data/media-local.js; protótipo aprovado index.html#chambre e assets/site.css",
-        "validation": "11/11 viewports Chromium com JPEGs sintéticos nas proporções originais: 4/4 sobreposições consecutivas em cada, sequência sem máscara, visualizador, navegação, Escape, movimento reduzido, sem overflow ou exceções. Igualdade de URLs/ordem e comentário com Estudo 01. Cinco fotografias autênticas examinadas anteriormente via GitHub; DNS impede seu carregamento local.",
+        "validation": "HTML exato do Estudo 02 reaberto e hash confirmado. 11/11 viewports Chromium com JPEGs sintéticos nas proporções originais: 44/44 sobreposições consecutivas, seção comentários após galeria e antes do rodapé em todas, sem overflow/exceções; sequência sem máscara, visualizador por Enter/Escape e retorno de foco, movimento reduzido; cinco URLs na ordem e texto integral do comentário idênticos ao Estudo 02. Área para novos comentários com controles explicitamente desabilitados; envio público não implementado. Fotos autênticas anteriormente examinadas individualmente; renderização autêntica em navegador e contraste sobre fotos pendentes.",
         "status": "aguarda aprovação individual"
       },
       "previous_candidates": [
@@ -2320,6 +2321,15 @@
           "validation": "55/55 estados dirigidos, 11 dimensões Chromium; modo só conteúdo, movimento reduzido, ampliação por Enter e fechamento Escape; sem overflow ou erros JS. Imagens simuladas no navegador por bloqueio DNS; cinco rendições locais autênticas examinadas visualmente pelo conector GitHub, sem revalidar hashes dos bytes. Comentário histórico e ordem 1–5 preservados. Sem homologação integral.",
           "source": "data/posts-3.js, audit/inventory.json, data/media-local.js; cinco imagens locais vinculadas por URL e SHA-256 registrado; histórico consultado sem aprovação anterior localizada.",
           "audit_verdict": "Revisão necessária: Miguel questionou correspondência ao protótipo fotográfico aprovado. Confronto com Au Tour de Ma Chambre (index.html#chambre): campo geométrico independente diverge do protagonismo das fotografias, continuidade e sobreposição aprovadas. Não recomendar promoção; preservar estudo para comparação. Não tratar pergunta como rejeição expressa."
+        },
+        {
+          "version": "Estudo 02 — Continuidade fotográfica",
+          "preview": "primeiras-impressoes-estudo-02.html",
+          "sha256": "82c9fa38d6390e4ef442974dd731158424c61bd39ea7889e768fbd69e782726b",
+          "source": "data/posts-3.js; data/media-local.js; protótipo aprovado index.html#chambre e assets/site.css",
+          "validation": "11/11 viewports Chromium com JPEGs sintéticos nas proporções originais: 4/4 sobreposições consecutivas em cada, sequência sem máscara, visualizador, navegação, Escape, movimento reduzido, sem overflow ou exceções. Igualdade de URLs/ordem e comentário com Estudo 01. Cinco fotografias autênticas examinadas anteriormente via GitHub; DNS impede seu carregamento local.",
+          "status": "aguarda aprovação individual",
+          "audit_verdict": "Coerência fotográfica favorável; área de comentário demasiado próxima do corpo autoral; revisão editorial requerida por Miguel."
         }
       ]
     },
