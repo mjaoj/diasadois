@@ -2649,7 +2649,8 @@
         "validation": "Chromium 11/11 dimensions: layout without overflow, initial and gathered graphic states, keyboard focus and Enter/Escape, fallback on unavailable external image, only-content and reduced motion, no JS exceptions. Original external image not fetched; third-party rights/provenance unresolved. No local image copy. Text and original writing date retained, source link attached to original words."
       },
       "integration_status": "pending_port",
-      "archive_status": "local_sha256_verified_remote_pending"
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/1jjQBpSskbpvgDMm_xWjQzPUMUtnOAI9h/view"
     },
     {
       "id": "p-8295708312011776020",
@@ -2672,14 +2673,15 @@
         "sha256": "7a51e9bad38466e269d6ecfb1645d357a455048ce8d06f3f2c571a3f52544bc8",
         "validation": "Aprovação estética; prévia diverge do corpus em autoria (Angelus em vez de Saavedra), título abreviado, grafias alteradas, imagens/vínculo ausentes e data adicional; modo só conteúdo oculta seu próprio botão. Corrigir sem alterar composição aprovada, preservar versão exata."
       },
-      "archive_status": "local_sha256_verified_remote_pending"
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/1b1-T6AXV_5oYeCdoUc8X2gmy3nkI8xLU/view"
     },
     {
       "id": "p-6670903597393221003",
       "title": "Lugar Como Imaginado (Tripe i-ii)",
       "author": "Angelus",
       "publication_date": "2009-11-10",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2687,7 +2689,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-02",
+      "candidate": {
+        "version": "Estudo 01 — Quase coincidente",
+        "preview": "lugar-como-imaginado-estudo-01.html",
+        "sha256": "840a5a8f4c950d8339d0278c09970e2370b368e576b669b5d985f6ab9649dc8a",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-6.js (photo-065); Direção artística v0.1",
+        "validation": "Texto e comentário de Joana Serrado transpostos do corpus. Fotografia autêntica 640×480 examinada no conector; referência original e recuperação via script de acervo; navegador testado com JPEG sintético, rede bloqueada. 11/11 dimensões sem overflow/exceções, modal por Enter/Escape, modo só conteúdo e movimento reduzido. Carregamento da imagem autêntica, estados completos da rolagem, Newsreader, Safari e integração pendentes. Vínculo cronológico com Tripe i-i."
+      }
     },
     {
       "id": "p-8493380267995414069",
