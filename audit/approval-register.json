@@ -2206,20 +2206,20 @@
       "title": "Silence",
       "author": "Angelus",
       "publication_date": "2009-10-30",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 03 — Som como conteúdo, revisão 1",
+      "approval_evidence": "Miguel: aprovado com ajustes, 15/12/2026; audit/README.md",
+      "approved_html_sha256": "9258a7eb29584fcb47c8b1cfd595fe79433e943d07f53e7f796ed4d51b2d6100",
       "integrated": false,
       "module": null,
-      "deployment": "not_applicable",
+      "deployment": "pending_batch",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 03 — Som como conteúdo",
-        "preview": "silence-estudo-03.html",
-        "sha256": "35bed25cd25c63cc93588f4fef2d4ae8ca5ed9749cde96b63f8a669ceb0a84b4",
-        "validation": "11/11 dimensões em Chromium com HTML injetado e mídia simulada: tentativa de reprodução imediata, pausa, persistência durante rolagem, retomada por Enter, movimento reduzido, modo só conteúdo, dois comentários, sem overflow ou exceções; fallback NotAllowedError aprovado. Navegação file/https bloqueada pelo ambiente; áudio externo não ouvido.",
+        "version": "Estudo 03 — Som como conteúdo, revisão 1",
+        "preview": "silence-estudo-03-rev1.html",
+        "sha256": "9258a7eb29584fcb47c8b1cfd595fe79433e943d07f53e7f796ed4d51b2d6100",
+        "validation": "Revisão: link visível removido; autoplay nativo + play() na inicialização, preload auto. Chromium com mídia simulada: reprodução permitida e NotAllowedError, início imediato, pausa persistente na rolagem e retomada aprovados. Navegação externa bloqueada e DNS archive.org indisponível no ambiente; áudio original não ouvido.",
         "source": "data/posts-3.js e audit/inventory.json"
       },
       "previous_candidates": [
@@ -2238,8 +2238,19 @@
           "validation": "11 dimensões Chromium com mídia simulada: rolagem, pausa persistente, retomada por Enter, movimento reduzido, comentários e overflow; fallback de bloqueio de autoplay testado. Fonte externa não acessível no ambiente.",
           "source": "data/posts-3.js e audit/inventory.json",
           "audit_verdict": "Miguel solicitou restituir o som ao campo de conteúdo rolável, dois comandos Som/Silêncio e reprodução na abertura."
+        },
+        {
+          "version": "Estudo 03 — Som como conteúdo",
+          "preview": "silence-estudo-03.html",
+          "sha256": "35bed25cd25c63cc93588f4fef2d4ae8ca5ed9749cde96b63f8a669ceb0a84b4",
+          "validation": "11/11 dimensões em Chromium com HTML injetado e mídia simulada: tentativa de reprodução imediata, pausa, persistência durante rolagem, retomada por Enter, movimento reduzido, modo só conteúdo, dois comentários, sem overflow ou exceções; fallback NotAllowedError aprovado. Navegação file/https bloqueada pelo ambiente; áudio externo não ouvido.",
+          "source": "data/posts-3.js e audit/inventory.json",
+          "audit_verdict": "Aprovado com remoção do link visível e reforço do autoplay."
         }
-      ]
+      ],
+      "approved_artifact_drive": "https://drive.google.com/file/d/1G49M-unZOs3phkJspb4GmcPtz67UeLq8/view?usp=drivesdk",
+      "approved_artifact_sha256_verified": false,
+      "integration_prepared": false
     },
     {
       "id": "joana",
