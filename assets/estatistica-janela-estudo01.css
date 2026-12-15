@@ -1,0 +1,24 @@
+#generic.ej-active:not([hidden]){display:block}
+#generic.ej-active>.field,#generic.ej-active>.reading{display:none!important}
+#generic #dad-estatistica{--ej-paper:#f5f3ed;--ej-ink:#292a30;--ej-blue:#305b8c;--ej-ui:'Bricolage Grotesque',Arial,sans-serif;--ej-serif:Newsreader,Georgia,serif;background:var(--ej-paper);color:var(--ej-ink);font:14px/1.5 var(--ej-ui);min-width:0}
+#generic #dad-estatistica .ej-layout{display:grid;grid-template-columns:minmax(0,47fr) minmax(0,53fr);gap:clamp(28px,7vw,100px);max-width:1530px;padding:0 5vw 65px;margin:auto;align-items:start}
+#generic #dad-estatistica .ej-field{position:sticky;top:var(--head);padding:clamp(18px,4vh,48px) 0 12px;min-width:0}
+#generic #dad-estatistica .ej-field h1{margin:0 0 12px;padding:0 0 .1em;font:600 clamp(27px,min(3.8vw,5vh),62px)/1.08 var(--ej-ui);letter-spacing:-.055em;overflow-wrap:anywhere}
+#generic #dad-estatistica .ej-field h1 span{display:block}
+#generic #dad-estatistica .ej-field h1 .ej-mainword{font-size:1.46em;font-weight:700;letter-spacing:-.085em;padding:.05em .02em .08em 0;color:var(--ej-blue)}
+#generic #dad-estatistica .ej-field h1 .ej-smallword{padding-left:17%;font-size:.77em;font-weight:400}
+#generic #dad-estatistica .ej-field h1 .ej-last{font:italic 400 1.05em/1.1 var(--ej-serif);text-align:right;letter-spacing:-.04em;padding:.08em 0 .12em}
+#generic #dad-estatistica .ej-meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 14px;font-size:12px}
+#generic #dad-estatistica .ej-meta p{margin:0}
+#generic #dad-estatistica .ej-mode{min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:4px}
+#generic #dad-estatistica .ej-graphic{margin:clamp(14px,3vh,28px) 0 0}
+#generic #dad-estatistica .ej-graphic svg{width:100%;height:clamp(130px,calc(100svh - 444px),300px);display:block}
+#generic #dad-estatistica .ej-graphic figcaption{font-size:11px;letter-spacing:.06em;margin-top:8px}
+#generic #dad-estatistica .ej-read{padding:clamp(28px,7vh,86px) 0 0;font:400 var(--size,clamp(20px,1.6vw,26px))/1.57 var(--body,var(--ej-serif));min-width:0;overflow-wrap:break-word;scroll-margin-top:calc(var(--head) + 12px)}
+#generic #dad-estatistica .ej-passage{margin:0 0 1.45em;max-width:62ch}
+#generic #dad-estatistica .ej-original>div{margin:2em 0}
+#generic #dad-estatistica .ej-sources{border-top:1px solid #292a3033;padding-top:18px;display:flex;flex-wrap:wrap;gap:14px;font:12px/1.5 var(--ej-ui)}
+#generic #dad-estatistica .ej-sources a{padding:8px 0;text-decoration:underline}
+#generic #dad-estatistica :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--ej-blue);outline-offset:4px}
+@media(max-width:800px),(max-height:680px){#generic #dad-estatistica .ej-layout{display:block;max-width:780px;padding:0 5vw 60px}#generic #dad-estatistica .ej-field{position:static;padding:20px 0 0}#generic #dad-estatistica .ej-field h1{font-size:clamp(23px,6vw,40px)}#generic #dad-estatistica .ej-field h1 .ej-last{text-align:left;padding-left:10%}#generic #dad-estatistica .ej-graphic{width:min(100%,460px);margin:12px 0 0}#generic #dad-estatistica .ej-graphic svg{height:auto;max-height:200px}#generic #dad-estatistica .ej-read{padding-top:26px}}
+@media(max-width:340px){#generic #dad-estatistica .ej-meta{font-size:11px}}
