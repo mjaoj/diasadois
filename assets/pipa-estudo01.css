@@ -1,0 +1,25 @@
+#generic.pipa-active:not([hidden]){display:block}
+#generic.pipa-active>.field,#generic.pipa-active>.reading{display:none!important}
+#generic #dad-pipa{--pi-paper:#f5f3ed;--pi-ink:#292a30;--pi-blue:#305b8c;--pi-yellow:#e0bf43;--pi-ui:'Bricolage Grotesque',Arial,sans-serif;--pi-serif:Newsreader,Georgia,serif;background:var(--pi-paper);color:var(--pi-ink);font:14px/1.5 var(--pi-ui);min-width:0}
+#generic #dad-pipa .pi-layout{display:grid;grid-template-columns:minmax(0,52fr) minmax(0,48fr);grid-template-areas:'reading field';gap:clamp(32px,7vw,110px);max-width:1530px;padding:0 5vw 65px;margin:auto;align-items:start}
+#generic #dad-pipa .pi-field{grid-area:field;position:sticky;top:var(--head);min-width:0;padding:clamp(18px,4vh,48px) 0 12px}
+#generic #dad-pipa .pi-composition{position:relative;isolation:isolate;margin:0 0 15px;min-width:0}
+#generic #dad-pipa .pi-composition h1{margin:0;font:600 clamp(32px,min(5.2vw,7.7vh),82px)/1.05 var(--pi-ui);letter-spacing:-.06em;overflow-wrap:anywhere}
+#generic #dad-pipa .pi-composition h1 span{display:block}
+#generic #dad-pipa .pi-lead{font:italic 400 .74em/1.06 var(--pi-serif);letter-spacing:-.045em;text-align:right;padding:.12em .1em .12em 0}
+#generic #dad-pipa .pi-middle{font-size:.39em;letter-spacing:.015em;font-weight:400;margin:.3em 0 .08em 14%}
+#generic #dad-pipa .pi-end{font:700 1.76em/.83 var(--pi-ui);letter-spacing:-.093em;padding:.03em .08em .16em 0;color:var(--pi-blue)}
+#generic #dad-pipa .pi-graphic{margin:-5px 0 0;isolation:isolate}
+#generic #dad-pipa .pi-graphic svg{display:block;width:100%;height:clamp(110px,calc(100svh - 446px),280px);overflow:hidden}
+#generic #dad-pipa .pi-graphic figcaption{margin-top:8px;font-size:11px;letter-spacing:.06em}
+#generic #dad-pipa .pi-meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 14px;font-size:12px;border-top:1px solid #292a3033;padding-top:8px}
+#generic #dad-pipa .pi-meta p{margin:0}
+#generic #dad-pipa .pi-mode{min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:4px}
+#generic #dad-pipa .pi-read{grid-area:reading;padding:clamp(28px,7vh,86px) 0 0;font:400 var(--size,clamp(20px,1.6vw,26px))/1.57 var(--body,var(--pi-serif));min-width:0;overflow-wrap:break-word;scroll-margin-top:calc(var(--head) + 12px)}
+#generic #dad-pipa .pi-passage{margin:0 0 1.45em;max-width:62ch}
+#generic #dad-pipa .pi-original>div{margin:2em 0}
+#generic #dad-pipa .pi-sources{border-top:1px solid #292a3033;padding-top:18px;display:flex;flex-wrap:wrap;gap:14px;font:12px/1.5 var(--pi-ui)}
+#generic #dad-pipa .pi-sources a{padding:8px 0}
+#generic #dad-pipa :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--pi-blue);outline-offset:4px}
+@media(max-width:800px),(max-height:680px){#generic #dad-pipa .pi-layout{display:block;max-width:780px;padding:0 5vw 60px}#generic #dad-pipa .pi-field{position:static;padding:22px 0 0}#generic #dad-pipa .pi-composition{max-width:540px}#generic #dad-pipa .pi-composition h1{font-size:clamp(32px,8vw,66px)}#generic #dad-pipa .pi-graphic svg{height:auto;max-height:205px}#generic #dad-pipa .pi-read{padding-top:26px}}
+@media(max-width:340px){#generic #dad-pipa .pi-meta{font-size:11px}}
