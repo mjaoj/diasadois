@@ -2257,7 +2257,7 @@
       "title": "Joana Isabel",
       "author": "Saavedra",
       "publication_date": "2009-10-31",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2265,7 +2265,16 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — Immutabilis",
+        "preview": "joana-isabel-estudo-01.html",
+        "sha256": "5c1522d158398cf79c5ace235eb41d1ed89d2540c00f4d8ca91110792c9b93b7",
+        "source_text_length": 1855,
+        "source_text_fnv1a": "1c416d21",
+        "validation": "44/44 amostras dirigidas de quatro estados em 11 dimensões Chromium com HTML injetado e rede bloqueada; sem overflow ou exceções JS na bateria final; modo só leitura por Enter, movimento reduzido e abertura/fechamento do diálogo em todas. Fotografia original photo-055 examinada visualmente pelo conector GitHub; carregamento externo e enquadramento com imagem real não testados no navegador local.",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-5.js"
+      }
     },
     {
       "id": "p-2743500895237122204",
