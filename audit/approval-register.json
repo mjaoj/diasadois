@@ -1813,7 +1813,7 @@
       "title": "A Alegria de Poder Aproveitar Uma Festa",
       "author": "Saavedra",
       "publication_date": "2009-10-08",
-      "study_state": "in_study",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -1821,7 +1821,15 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — Da ordem ao vazio",
+        "preview": "a-alegria-de-poder-aproveitar-uma-festa-estudo-01.html",
+        "sha256": "da61d598bd059ce85aefa2f5444d72b75ba3d27d64208334321bf46273e3a585",
+        "source_fnv1a": "36e08ac4",
+        "source_length": 4295,
+        "validation": "88/88 verificações em Chromium local; sete estados atingidos na varredura desktop; não homologado"
+      }
     },
     {
       "id": "p-4252390715712230970",
