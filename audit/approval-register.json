@@ -2565,11 +2565,11 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 05 — escala documental",
-        "preview": "doentes-estudo-05.html",
-        "sha256": "5a0547eec24a0c3753038488b3221c092f23fb3012ffd40ba5fc1addac86feaa",
+        "version": "Estudo 06 — Apagamento",
+        "preview": "doentes-estudo-06.html",
+        "sha256": "182ccaf70136d5878916bf919a94058258cf84246b1d28fdec10486a6d0fe929",
         "source": "Doentes.jpg e comentário em data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1; gramática visual audit/README.md",
-        "validation": "Imagem integral limitada a 400 CSS px, sem recorte, 288–400px em 12 dimensões Chromium; mesma URL e comentário, planos ampliados no espaço negativo, modo só conteúdo e movimento reduzido ocultam planos. 12/12 testes com JPEG sintético 400×266: proporção, imagem contida na área, ausência de overflow e exceções, modal Enter/Escape e retorno de foco. Captura desktop de controle examinada. DNS continua bloqueado; não verificada nitidez perceptiva com JPEG autêntico no navegador, densidade física de pixels, fonte de maior resolução ou homologação integral."
+        "validation": "Mantida escala máxima 400 CSS px e composição da revisão 05. Dissolução da imagem e dos planos no último 30% do percurso da obra; comentários preservados, seguidos de coda preta de uma janela. Sobreposição preta progressiva ao final da página, sem captura de ponteiro; rolagem inversa ou Escape recupera interface, foco visível e modal suprimem sobreposição. Modo só conteúdo e movimento reduzido desativam dissolução/coda. Chromium 12/12 dimensões com JPEG sintético 400×266: largura <=400, ausência de overflow/erros JS, opacidade intermediária, captura RGB integralmente (0,0,0) no fim, recuperação Escape e rolagem, modos alternativos testados. Corrigido arredondamento de scroll inferior a 2px. Imagem autêntica não renderizada nesta bateria; Safari, zoom, leitor de tela, integração e homologação pendentes."
       },
       "previous_candidates": [
         {
@@ -2597,6 +2597,13 @@
           "source": "Doentes.jpg e comentário em data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1; gramática visual audit/README.md",
           "validation": "Chromium 12/12 dimensões com JPEG sintético 400×266, sem overflow horizontal ou exceções JS; 11 configurações com rolagem atingiram 5/5 estados (55/55), paisagem 844×390 estática; modal Enter/Escape e retorno de foco, só conteúdo e movimento reduzido, fallback de imagem e âncora de comentários testados. Capturas sintéticas 1440×900 e 390×844 examinadas. Largura da imagem 94% do viewport em 11 dimensões, com recorte apenas pretendido das margens pretas verticais; conteúdo integral no modal. Contraste textual 18,37:1; metadados secundários >=10,62:1, planos 5,72:1 e 11,36:1 sobre #050505. URL original e comentário preservados. JPEG autêntico examinado separadamente via GitHub, não renderizado no navegador por DNS, hash de bytes local não revalidado. Verificação do enquadramento autêntico, direitos, zoom nativo, leitores de tela, Safari, integração e homologação pendentes.",
           "audit_verdict": "Miguel identificou perda de qualidade perceptiva com expansão da imagem."
+        },
+        {
+          "version": "Estudo 05 — escala documental",
+          "preview": "doentes-estudo-05.html",
+          "sha256": "5a0547eec24a0c3753038488b3221c092f23fb3012ffd40ba5fc1addac86feaa",
+          "source": "Doentes.jpg e comentário em data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1; gramática visual audit/README.md",
+          "validation": "Imagem integral limitada a 400 CSS px, sem recorte, 288–400px em 12 dimensões Chromium; mesma URL e comentário, planos ampliados no espaço negativo, modo só conteúdo e movimento reduzido ocultam planos. 12/12 testes com JPEG sintético 400×266: proporção, imagem contida na área, ausência de overflow e exceções, modal Enter/Escape e retorno de foco. Captura desktop de controle examinada. DNS continua bloqueado; não verificada nitidez perceptiva com JPEG autêntico no navegador, densidade física de pixels, fonte de maior resolução ou homologação integral."
         }
       ]
     },
