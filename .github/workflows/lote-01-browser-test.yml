@@ -1,4 +1,4 @@
-name: Lote 01 — ensaio integrado isolado
+name: Lote 01 — interações complementares
 on:
   push:
     branches: [curadoria/lote-01]
@@ -16,4 +16,4 @@ jobs:
           node-version: '22'
       - run: npm install --no-save playwright@1.51.1
       - run: npx playwright install --with-deps chromium
-      - run: node audit/lote-01-browser-test.mjs
+      - run: node audit/lote-01-interactions-test.mjs
