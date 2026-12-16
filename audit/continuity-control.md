@@ -33,3 +33,7 @@ Todas as fotografias das publicações do Dias a Dois, incluindo imagens interat
 ### Decisão sobre HTTP 404 — 16/12/2026
 
 Miguel autorizou ignorar os cinco HTTP 404 para prosseguir. Preservar URL, tentativas e indicação de indisponibilidade como lacuna documental; não bloquear lotes ou inventar substitutos. Run 49872338567: 16/21 referências decodificadas integralmente, 5/21 retornaram 404 nas variantes testadas. Decodificação remota não equivale a importação. Priorizar a incorporação das 16 recuperáveis e uso local. Não desativar Blogger nesta etapa.
+
+### Titularidade e autorização de migração — 16/12/2026
+
+Miguel declara manter o copyright de todo o acervo e determina não reabrir a análise de direitos a cada imagem. A declaração autoriza a incorporação integral dos materiais anteriormente publicados, incluindo fotografias, capas, mapas e recortes. Supera a retenção anterior por dúvida de direitos; não constitui perícia jurídica independente. Preservar proveniência, bytes, hashes e exclusão de materiais privados/rascunhos. 16/16 imagens recuperadas por hash e preservadas no ZIP privado do Drive (run 49875071534); cinco HTTP 404 documentados e não impeditivos. Importação ao candidato de publicação é etapa separada.
