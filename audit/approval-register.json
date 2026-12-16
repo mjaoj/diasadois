@@ -47,7 +47,8 @@
     "16/12/2026 — revalidação 49865603783 concluída: 18/18 combinações Chromium/WebKit sem issues, zero violações automáticas/exceções/overflow; 18/18 saltos de foco funcionais, aria-prohibited-attr deixou de ser inconclusivo. Contraste nominal dos títulos: 12,89:1 (8), 18,37:1 (Doentes); axe não classifica setas não alfabéticas; Silence: sobreposição parcial do título e autoplay exigem avaliação dirigida. Não declarar homologação completa. Main intacta; Escrita separada.",
     "16/12/2026 — run 49867039239: 27/27 medições de zoom nativo a 100/200/400% satisfazem critérios após reavaliação dos resultados originais (tolerância absoluta 1e-9); job original falhou exclusivamente por 3.9999999999999996 !== 4. Correção f5744165eadc6c54d377542be6660e1da0e97285; não foi repetido o ensaio. Árvores AX: nove títulos e 18 controles de navegação identificados; Silence 9/9 pontos amostrados atingem H1 sem sobreposição, pausa por teclado confirmada. Ordem da árvore AX de Janela e Doentes exige inspeção pelo leitor de tela. Não equivale a homologação de leitor de tela. Produção intacta.",
     "16/12/2026 — Candidato de publicação isolado preparado em publicacao/lote-01-a, commit 7f979fd0ff0ea62480295753ff15fb0d8d5b106a, derivado de main be3dd9f84db1346c044fb390c25ec7a65adfd810. Diferença restrita a 16 arquivos JS/CSS cujos blobs coincidem com a revalidação 2a4f622 e index.html contendo as nove ativações efetivamente utilizadas nos ensaios. Sem merge, sem publicação. Ensaio com Orca/Speech Dispatcher iniciado no run 49868074423, resultado ainda pendente nesta conferência. Escrita continua fora do candidato. Lotes 02/03 intactos.",
-    "16/12/2026 — Orca run 49868074423 concluído com failure: nove obras percorridas, porém nenhum anúncio de título/controles comprovado no log de saída de voz. Log mostra geração inicial no documento web, sem evidência suficiente de anúncio. Não classificar como falha intrínseca das nove obras nem como aprovação. Instrumentação corrigida com Openbox, saída PulseAudio virtual, prova Speech Dispatcher, navegação completa e verificação de foco, commits 1de13ace e 07971ed; novo run 49868812504 iniciado. Publicação segue condicionada à evidência do leitor de tela. Candidato 7f979fd intacto, main intacta. Lote 02: dez estudos aprovados localizados, nove pendentes de portabilidade e Primeira Viagem bloqueada por divergência documental; nenhuma ativação antecipada."
+    "16/12/2026 — Orca run 49868074423 concluído com failure: nove obras percorridas, porém nenhum anúncio de título/controles comprovado no log de saída de voz. Log mostra geração inicial no documento web, sem evidência suficiente de anúncio. Não classificar como falha intrínseca das nove obras nem como aprovação. Instrumentação corrigida com Openbox, saída PulseAudio virtual, prova Speech Dispatcher, navegação completa e verificação de foco, commits 1de13ace e 07971ed; novo run 49868812504 iniciado. Publicação segue condicionada à evidência do leitor de tela. Candidato 7f979fd intacto, main intacta. Lote 02: dez estudos aprovados localizados, nove pendentes de portabilidade e Primeira Viagem bloqueada por divergência documental; nenhuma ativação antecipada.",
+    "16/12/2026 — Miguel reafirma a Deriva obrigatória: cada entrada na raiz sem hash deve sortear uma publicação das 170, sem landing fixa; Home independente pela marca; links diretos preservados. Engine main e candidato idêntico (blob 0fa26002a0142f95dec0bcd38bf1c1d3f7e2ac8e). Teste unitário do roteador real com sorteios controlados: {\"catalogue\":170,\"unique\":170,\"randomRoutes\":170,\"directRoutes\":170,\"rootRemainsWithoutHash\":true,\"differentDraws\":true,\"brandHome\":true}. Não equivale a navegador publicado. Regressão em audit/deriva-routing-test.mjs. Lote 02: 10/10 HTML aprovados recuperados, 10/10 SHA-256 dos metadados Drive coincidentes com registros, sem recertificar bytes nem estrutura integral nesta etapa. Primeira Viagem e Sincronia mantêm divergências documentais identificadas; oito outras obras ainda exigem conferência estrutural/portabilidade. Orca 49868812504: foco e Speech Dispatcher ativos, anúncios efetivos parciais, porém nenhuma obra passou todas as três verificações de anúncio; há evidência de atrasos entre foco e registro. Sem homologação ou publicação."
   ],
   "entries": [
     {
@@ -5043,7 +5044,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_structure_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
+        "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
+        "archive_access": "HTML successfully retrieved in this session"
       }
     },
     {
@@ -5073,7 +5076,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "blocked_documentary_correction_confirmed",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
+        "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
+        "archive_access": "HTML successfully retrieved in this session"
       },
       "documentary_revision": {
         "file": "primeira-viagem-estudo-01-rev1.html",
@@ -5112,7 +5117,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
+        "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
+        "archive_access": "HTML successfully retrieved in this session"
       }
     },
     {
@@ -5143,7 +5150,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
+        "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
+        "archive_access": "HTML successfully retrieved in this session"
       }
     },
     {
@@ -5174,7 +5183,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
+        "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
+        "archive_access": "HTML successfully retrieved in this session"
       }
     },
     {
@@ -5205,7 +5216,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
+        "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
+        "archive_access": "HTML successfully retrieved in this session"
       }
     },
     {
@@ -5236,7 +5249,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
+        "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
+        "archive_access": "HTML successfully retrieved in this session"
       }
     },
     {
@@ -5267,7 +5282,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
+        "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
+        "archive_access": "HTML successfully retrieved in this session"
       }
     },
     {
@@ -5298,7 +5315,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "blocked_source_space_and_title_separator",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
+        "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
+        "archive_access": "HTML successfully retrieved in this session"
       }
     },
     {
@@ -5329,7 +5348,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
+        "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
+        "archive_access": "HTML successfully retrieved in this session"
       }
     },
     {
