@@ -1,0 +1,2 @@
+#generic.silence-estudo03-active:not([hidden]){display:block}
+#generic.silence-estudo03-active>.field,#generic.silence-estudo03-active>.reading{display:none!important}
