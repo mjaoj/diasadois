@@ -1,0 +1,19 @@
+name: Verificação do site publicado — lote 01-A
+on:
+  push:
+    branches: [publicacao/lote-01-a]
+    paths: ['.github/workflows/verify-live-01-a.yml']
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: node audit/verify-live-01-a.mjs
