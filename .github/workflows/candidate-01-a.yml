@@ -1,4 +1,4 @@
-name: Candidato 01-A — autonomia fotográfica e aceite
+name: Candidato 01-A — aceite com referência Martini corrigida
 on:
   push:
     branches: [publicacao/lote-01-a]
