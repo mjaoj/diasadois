@@ -2992,7 +2992,7 @@
       "title": "Muda Tudo (Tripe i-xiv)",
       "author": "Angelus",
       "publication_date": "2009-11-22",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -3000,7 +3000,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-03",
+      "candidate": {
+        "version": "Estudo 01 — Dentro, fora, escrever",
+        "preview": "muda-tudo-estudo-01.html",
+        "sha256": "45ffa8ef85ab415ae5f4a1b4c86eb8084b4f1e016bc112ee9a49c193f12d0c8f",
+        "source": "data/posts-3.js; audit/inventory.json; media/photos-8.js (photo-075); direção artística v0.1; feedback sobre tempos internos da narrativa",
+        "validation": "Fotografia autêntica 720×482 examinada via conector: pessoa com câmera, enquadrada pela porta iluminada. Oito parágrafos integralmente confrontados com texto-fonte; quinze âncoras por expressão, abertura, widescreen, solo, silêncio, retorno da escrita, dispersão, chuva/mar, enquadramento fotográfico, interior, som dentro/fora, saída/retorno, suspensão, deformação das paredes, mudança de escuta, escrita persistente. Grafismo separado da fotografia, sem áudio ou medição inventada. Chromium com JPEG sintético e rede bloqueada: 12 dimensões; 165/165 estados nos 11 formatos animados e 844×390 estático, texto exato, progressos 0 e 1, campo sticky contido, sem overflow horizontal/exceções, modal Enter/Escape, retorno de foco, só conteúdo e movimento reduzido. Ajustado estado inicial e amostragem das âncoras em compactos. Fonte web e foto autêntica não renderizadas no navegador, inspeção visual completa dos estados, Safari, zoom, leitores de tela, integração e publicação pendentes."
+      }
     },
     {
       "id": "p-839215230816808744",
