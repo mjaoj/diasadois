@@ -1,4 +1,4 @@
-name: Lote 01-A — leitura pelo percurso completo
+name: Lote 01-A — acessibilidade e WebKit
 on:
   push:
     branches: [curadoria/lote-01]
@@ -8,12 +8,12 @@ permissions:
 jobs:
   chromium:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --no-save playwright@1.51.1
-      - run: npx playwright install --with-deps chromium
-      - run: node audit/lote-01-focus-test.mjs
+      - run: npm install --no-save playwright@1.51.1 @axe-core/playwright@4.10.2
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node audit/lote-01-accessibility-test.mjs
