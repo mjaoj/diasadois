@@ -59,27 +59,28 @@ try{
  const read=async()=>{try{return await readFile(debug,'utf8')}catch{return ''}};
  const key=k=>execFileSync('xdotool',['key','--clearmodifiers',k]);
  const norm=s=>s.normalize('NFC').toLocaleLowerCase('pt').replace(/\s+/g,' ');
- const speech=s=>s.split('\n').filter(l=>/SPEECH OUTPUT|SPEECH:|SPEECH SERVER:|speaking |speak utterance/i.test(l));
+ // Match actual spoken text, not speech-generation metadata. Account for log buffering.
+ const utterances=s=>Array.from(s.matchAll(/SPEECH OUTPUT:\s*'([\s\S]*?)'\s*\{'established'/g),m=>m[1]);
+ async function awaitSpeech(offset,expected,timeout=12000){
+  const deadline=Date.now()+timeout;let spoken=[];
+  do{spoken=utterances((await read()).slice(offset));if(spoken.some(x=>norm(x).includes(norm(expected))))return{announced:true,spoken:spoken.slice(-12)};await sleep(250)}while(Date.now()<deadline);
+  return{announced:false,spoken:spoken.slice(-12)};
+ }
  for(let i=0;i<entries.length;i++){
-  const [id,root]=entries[i], t={id,root};try{
-   await page.goto(url+'?orcaaudit='+i+'#'+id);await page.locator('#'+root).waitFor({state:'visible',timeout:10000});await page.bringToFront();await sleep(1500);
+  const [id,root]=entries[i],t={id,root};try{
+   await page.goto(url+'?orcaaudit='+i+'#'+id);await page.locator('#'+root).waitFor({state:'visible',timeout:10000});await page.bringToFront();await sleep(1800);
    const windows=execFileSync('xdotool',['search','--onlyvisible','--class','chromium'],{encoding:'utf8'}).trim().split('\n');
-   const top=windows.find(w=>execFileSync('xdotool',['getwindowname',w],{encoding:'utf8'}).includes('dias a dois'))||windows.at(-1);execFileSync('xdotool',['windowactivate','--sync',top]);await sleep(300);t.documentFocused=await page.evaluate(()=>document.hasFocus());
-   const loc=page.locator('#'+root), heading=loc.locator('h1').first();
+   const top=windows.find(w=>execFileSync('xdotool',['getwindowname',w],{encoding:'utf8'}).includes('dias a dois'))||windows.at(-1);execFileSync('xdotool',['windowactivate','--sync',top]);await sleep(500);t.documentFocused=await page.evaluate(()=>document.hasFocus());
+   const loc=page.locator('#'+root),heading=loc.locator('h1').first();
    const start=(await read()).length;
-   // Focus the actual heading, not a synthetic text or synthesized utterance.
-   // The transient tabindex is test instrumentation, not a source modification.
-   await heading.evaluate(h=>{h.setAttribute('tabindex','-1');h.focus()});await sleep(2500);
-   const titleLines=speech((await read()).slice(start));t.headingSpeech=titleLines.slice(-18);
-   t.titleHeard=norm(titleLines.join(' ')).includes(norm(names[i]));
+   await heading.evaluate(h=>{h.setAttribute('tabindex','-1');h.focus()});
+   const title=await awaitSpeech(start,names[i]);t.titleHeard=title.announced;t.headingSpeech=title.spoken;
    const controls=[];
    for(const dir of ['-1','1']){
-    const b=loc.locator('button[data-step="'+dir+'"]');const offset=(await read()).length;await b.focus();await sleep(1800);
-    const lines=speech((await read()).slice(offset));const expected=dir==='-1'?'Publicação anterior':'Próxima publicação';
-    controls.push({expected,announced:norm(lines.join(' ')).includes(norm(expected)),speech:lines.slice(-12)});
+    const b=loc.locator('button[data-step="'+dir+'"]');const offset=(await read()).length;await b.focus();const expected=dir==='-1'?'Publicação anterior':'Próxima publicação';
+    const spoken=await awaitSpeech(offset,expected);controls.push({expected,...spoken});
    }
-   t.controls=controls;
-   t.passed=t.documentFocused&&t.titleHeard&&controls.every(x=>x.announced);
+   t.controls=controls;t.passed=t.documentFocused&&t.titleHeard&&controls.every(x=>x.announced);
   }catch(e){t.error=String(e).slice(0,1000);t.passed=false}
   report.tests.push(t);if(!t.passed)report.issues.push(id);console.log(JSON.stringify(t));
  }
