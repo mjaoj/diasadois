@@ -1,4 +1,4 @@
-name: Lote 01-A — Orca com confirmação individual de fala
+name: Lote 01-A — Orca com captura de fala em PTY
 on:
   push:
     branches: [curadoria/lote-01]
