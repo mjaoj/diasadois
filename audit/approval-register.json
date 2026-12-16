@@ -31,7 +31,8 @@
     "16/12/2026 — aprovação estética explícita de As Academias de Ginástica, Experimento C+A (Partitura e pulsação). Variante opt-in já existente identificada pelos blobs Git da main; snapshot HTML autônomo e SHA-256 ainda pendentes. Incluída como oitava aprovação no lote 03; sem promoção, sem homologação. Próxima revisão: Jukebox; reconstrução expressamente autorizada se HTML exato indisponível, com nova versão e preservação do histórico.",
     "16/12/2026 — após aprovação de Academias C+A, reconstruído Jukebox em variante Estudo 03, preservados os três candidatos anteriores. Arquivo privado confirmado por SHA-256; candidato único em avaliação, nenhuma publicação. A aprovação explícita de Não Sou Eu permanece válida, mas eventual reconstrução exigirá nova avaliação.",
     "16/12/2026 — Jukebox Estudo 03 explicitamente aprovado; hash da cópia do Drive e do HTML apresentado conferido. Nona aprovação do lote 03; 29 aprovados pendentes no total. Próxima avaliação: Não Sou Eu, versão reconstruída se original indisponível, sem revogar aprovação anterior. Nenhuma promoção.",
-    "16/12/2026 — Não Sou Eu: recuperado HTML exato do Estudo 01 aprovado na Biblioteca, SHA-256 confirmado. Estudo 02 preservado como reconstrução não adotada. Fonte Takeout verificada, autoria Saavedra, data de publicação 2009-10-27, zero comentários vinculados por in-reply-to. Diferenças estruturais anotadas. Lote 01 pendente de portabilidade. Lote 03 com nove aprovações. Sem publicação ou homologação."
+    "16/12/2026 — Não Sou Eu: recuperado HTML exato do Estudo 01 aprovado na Biblioteca, SHA-256 confirmado. Estudo 02 preservado como reconstrução não adotada. Fonte Takeout verificada, autoria Saavedra, data de publicação 2009-10-27, zero comentários vinculados por in-reply-to. Diferenças estruturais anotadas. Lote 01 pendente de portabilidade. Lote 03 com nove aprovações. Sem publicação ou homologação.",
+    "16/12/2026 — Quinto módulo preparado no lote 01, Não Sou Eu. Lote 02: dez títulos do corpus iguais ao XML; texto sem tags coincidente nas dez obras descontando somente o marcador editorial de imagem de Primeira Viagem. Preservar espaços nos módulos, inclusive Sincronia. Revisão privada de Primeira Viagem arquivada sem substituir o aprovado. Sem promoção."
   ],
   "entries": [
     {
@@ -2203,7 +2204,7 @@
       "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
       "approved_html_sha256": "4d4d1605ba5f1f96325137c0e155ea33d86cb1ffa2e36b67e8ee542c6c773474",
       "integrated": false,
-      "module": null,
+      "module": "assets/nao-sou-eu-estudo01.js",
       "deployment": "pending_batch",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
@@ -2216,17 +2217,22 @@
         "validation": "66/66 estados em amostras dirigidas, 11 dimensões, modo só texto e movimento reduzido em todas, capturas desktop inicial/final"
       },
       "approved_artifact_sha256_verified": true,
-      "integration_prepared": false,
+      "integration_prepared": true,
       "approved_artifact_library": "nao-sou-eu-estudo-01.html",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "pending_port",
+      "integration_status": "port_prepared_isolated_fixture_tested",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "XML body text identical including whitespace; 8 double breaks preserved in body string. Inline italic span becomes em; source right-aligned dateline becomes italic without right alignment. Preserve XML and approved artifact separately.",
         "xml_content_sha256": "ea7018ecf87503e50eb1e49c550805faeacc5fb52ee8cc490272f0bc36e57d34",
         "integrated_browser": "not_executed",
         "last_error": "Chromium launcher missing /usr/lib/chromium/chromium",
-        "next_action": "Portar com fonte XML intacta; conferir disposição da data antes da promoção."
+        "next_action": "Testar em navegador com o índice de trabalho e conferir disposição da data."
+      },
+      "port_check": {
+        "index_commit": "6a82a2793c84a2777220c57e6e5a8b4075e936f6",
+        "js_sha256": "7109551b09b69bfeae64e02d488eda6df3aa31122dd488e3a0126fdb092a93bb",
+        "test": "Node DOM simulado: remontagem, corpo reconstruído, fase final, movimento reduzido, foco, troca e recusa de alteração. Sem renderização."
       }
     },
     {
@@ -2765,6 +2771,14 @@
         "source_check": "blocked_documentary_correction_confirmed",
         "integrated_browser": "not_executed",
         "scope": "partial_source_audit_no_publication"
+      },
+      "documentary_revision": {
+        "file": "primeira-viagem-estudo-01-rev1.html",
+        "sha256": "74dc5776ec08f171be90c06793281fc348b8259d0fe64396c48e87e8100da889",
+        "status": "private_archive_verified_pending_visual_review",
+        "source": "Takeout feed.atom e Albums/Dias a Dois/01.jpg",
+        "checks": "Texto concatenado literal, título, autoria, remoção de data extra, nota sobre link histórico 404. Botão movido na alternância. node --check passou. Chromium ausente.",
+        "next_action": "Conferir renderização e retorno do modo só conteúdo antes de promover."
       }
     },
     {
