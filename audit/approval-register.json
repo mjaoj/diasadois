@@ -51,7 +51,8 @@
     "16/12/2026 — Miguel reafirma a Deriva obrigatória: cada entrada na raiz sem hash deve sortear uma publicação das 170, sem landing fixa; Home independente pela marca; links diretos preservados. Engine main e candidato idêntico (blob 0fa26002a0142f95dec0bcd38bf1c1d3f7e2ac8e). Teste unitário do roteador real com sorteios controlados: {\"catalogue\":170,\"unique\":170,\"randomRoutes\":170,\"directRoutes\":170,\"rootRemainsWithoutHash\":true,\"differentDraws\":true,\"brandHome\":true}. Não equivale a navegador publicado. Regressão em audit/deriva-routing-test.mjs. Lote 02: 10/10 HTML aprovados recuperados, 10/10 SHA-256 dos metadados Drive coincidentes com registros, sem recertificar bytes nem estrutura integral nesta etapa. Primeira Viagem e Sincronia mantêm divergências documentais identificadas; oito outras obras ainda exigem conferência estrutural/portabilidade. Orca 49868812504: foco e Speech Dispatcher ativos, anúncios efetivos parciais, porém nenhuma obra passou todas as três verificações de anúncio; há evidência de atrasos entre foco e registro. Sem homologação ou publicação.",
     "16/12/2026 — Miguel esclarece que a Deriva deve abranger todas as publicações atuais e futuras, sem teto de 170, sem filtro por composição homologada. Teste corrigido para tamanho dinâmico; roteador existente validado em memória com catálogo atual e expansão sintética de duas entradas: {\"current\":{\"total\":170,\"random\":170,\"direct\":170},\"expanded\":{\"total\":172,\"random\":172,\"direct\":172}}. Sem alterar motor ou produção.",
     "16/12/2026 — Miguel determina importação integral de todas as fotografias, incluindo Flowers For Me e Janela. Não manter dependência do Blogger, cuja desativação futura requer aceite separado. 16 registros external-only e cinco HTTP 404 históricos inventariados (audit/photography-migration-pending.json); números de URLs não equivalem a fotos distintas. Preservar direitos, materiais privados e proveniência. Tentativa direta de recuperação de Flowers For Me não retornou bytes nesta sessão. Sem alteração da produção.",
-    "16/12/2026 — lote 02: 8 módulos isolados com hashes HTML, texto literal, título, autoria, data e comentário confrontados com corpus e registro de mídias. Originais locais exigidos, sem carregamento remoto de fotos nos módulos. Flowers For Me retida até recuperação da fotografia. Falhas: []. Não ativados; sem teste de navegador, homologação ou publicação. Primeira Viagem e Sincronia continuam retidas."
+    "16/12/2026 — lote 02: 8 módulos isolados com hashes HTML, texto literal, título, autoria, data e comentário confrontados com corpus e registro de mídias. Originais locais exigidos, sem carregamento remoto de fotos nos módulos. Flowers For Me retida até recuperação da fotografia. Falhas: []. Não ativados; sem teste de navegador, homologação ou publicação. Primeira Viagem e Sincronia continuam retidas.",
+    "16/12/2026 — lote 02: run 49872789331 completed/success, 7/7 montagens, 35/35 viewports sem overflow, 7/7 imagens decodificadas e iguais ao ativo local DAD_ASSETS, modais e foco corretos, zero chamadas a hosts Blogger bloqueados. Escopo restrito; não é homologação integral. Miguel autorizou prosseguir apesar de cinco URLs HTTP 404; lacunas documentadas. Flowers For Me recuperável no diagnóstico 49872338567, bytes ainda não incorporados. Primeira Viagem e Sincronia retidas."
   ],
   "entries": [
     {
@@ -5120,7 +5121,7 @@
         "source": "data/posts-3.js; audit/inventory.json; media/photos-6.js (photo-065); Direção artística v0.1",
         "validation": "Texto e comentário de Joana Serrado transpostos do corpus. Fotografia autêntica 640×480 examinada no conector; referência original e recuperação via script de acervo; navegador testado com JPEG sintético, rede bloqueada. 11/11 dimensões sem overflow/exceções, modal por Enter/Escape, modo só conteúdo e movimento reduzido. Carregamento da imagem autêntica, estados completos da rolagem, Newsreader, Safari e integração pendentes. Vínculo cronológico com Tripe i-i."
       },
-      "integration_status": "port_staged_lote_02_pending_browser",
+      "integration_status": "port_tested_local_photos_pending_remaining_audit",
       "approved_html_archive": "https://drive.google.com/file/d/1LviADHmasFUalqeT-StNJwFaUCFyysiQ/view?usp=drivesdk",
       "archive_status": "sha256_remote_verified",
       "reconciliation_2026_12_16": {
@@ -5135,7 +5136,57 @@
         "local_photo_asset": "photo-065",
         "port": "assets/lugar-como-imaginado-port.js",
         "port_sha256": "c8c9966090bae16070be5d32ac927726259432384fdef87133fbbd3c51c12f7c",
-        "port_validation": "syntax only, no activation or functional homologation"
+        "port_validation": "syntax only, no activation or functional homologation",
+        "local_photo_test": {
+          "run": 49872789331,
+          "job": 153687211218,
+          "id": "p-6670903597393221003",
+          "title": "Lugar Como Imaginado (Tripe i-ii)",
+          "viewports": [
+            {
+              "width": 1440,
+              "height": 900,
+              "overflow": 0
+            },
+            {
+              "width": 1024,
+              "height": 768,
+              "overflow": 0
+            },
+            {
+              "width": 390,
+              "height": 844,
+              "overflow": 0
+            },
+            {
+              "width": 320,
+              "height": 568,
+              "overflow": 0
+            },
+            {
+              "width": 844,
+              "height": 390,
+              "overflow": 0
+            }
+          ],
+          "errors": [],
+          "requests": [],
+          "asset": {
+            "same": true,
+            "local": true,
+            "dimensions": [
+              640,
+              480
+            ]
+          },
+          "titleExact": true,
+          "genericHidden": true,
+          "modalDecoded": true,
+          "focusReturned": true,
+          "reduced": true,
+          "skip": true,
+          "noExternalImageRequests": true
+        }
       },
       "integration_prepared": true
     },
@@ -5160,7 +5211,7 @@
         "source": "data/posts-3.js; audit/inventory.json; media/photos-6.js (photo-066); Direção artística v0.1",
         "validation": "Fotografia autêntica 720×482 examinada via conector, referência original e recuperação pelo script do acervo. Texto em parágrafo único, grafia preservada, comentário zero e área reservada, links cronológicos Tripe i-ii/i-iv. Sete planos transformam-se em linha no trecho Desistiu dos bangós. Chromium 11/11 dimensões com JPEG de controle: sem overflow ou erros JS, modal Enter/Escape, só conteúdo, silêncio final atingido e movimento reduzido. Renderização autêntica, fonte web, inspeção de todos estados intermediários, Safari, leitor de tela, integração pendentes."
       },
-      "integration_status": "port_staged_lote_02_pending_browser",
+      "integration_status": "port_tested_local_photos_pending_remaining_audit",
       "approved_html_archive": "https://drive.google.com/file/d/1CtvjI8TzrJZhbMumPBHcAFJezyR_uE8i/view?usp=drivesdk",
       "archive_status": "sha256_remote_verified",
       "reconciliation_2026_12_16": {
@@ -5175,7 +5226,57 @@
         "local_photo_asset": "photo-066",
         "port": "assets/os-bongos-port.js",
         "port_sha256": "e6df6dc3440770805fba9522bc90adb8fd5b555e5759192ab830be419b7fb546",
-        "port_validation": "syntax only, no activation or functional homologation"
+        "port_validation": "syntax only, no activation or functional homologation",
+        "local_photo_test": {
+          "run": 49872789331,
+          "job": 153687211218,
+          "id": "p-8493380267995414069",
+          "title": "Os Bongós (Tripe i-iii)",
+          "viewports": [
+            {
+              "width": 1440,
+              "height": 900,
+              "overflow": 0
+            },
+            {
+              "width": 1024,
+              "height": 768,
+              "overflow": 0
+            },
+            {
+              "width": 390,
+              "height": 844,
+              "overflow": 0
+            },
+            {
+              "width": 320,
+              "height": 568,
+              "overflow": 0
+            },
+            {
+              "width": 844,
+              "height": 390,
+              "overflow": 0
+            }
+          ],
+          "errors": [],
+          "requests": [],
+          "asset": {
+            "same": true,
+            "local": true,
+            "dimensions": [
+              720,
+              482
+            ]
+          },
+          "titleExact": true,
+          "genericHidden": true,
+          "modalDecoded": true,
+          "focusReturned": true,
+          "reduced": true,
+          "skip": true,
+          "noExternalImageRequests": true
+        }
       },
       "integration_prepared": true
     },
@@ -5200,7 +5301,7 @@
         "source": "data/posts-3.js; audit/inventory.json; media/photos-6.js (photo-065); Direção artística v0.1; Lugar Como Imaginado",
         "validation": "Texto em dois parágrafos, 857 caracteres com espaço separador; fotografia 640×480 comum a Tripe i-ii examinada via conector, não alterada. Planos amarelo/azul variam ao redor da foto, sem inferir alterações perceptivas no documento. Links Tripe i-iii/i-v e i-ii; comentários zero e seção reservada. Chromium 11/11 dimensões com JPEG sintético; sem overflow/exceções JS, modal Enter/Escape, só conteúdo, movimento reduzido, progressos 0 e 1 atingidos após ajuste do alcance em telas altas. Carregamento autêntico, Newsreader, inspeção visual intermediária, Safari, zoom e leitores de tela pendentes. Não integrado."
       },
-      "integration_status": "port_staged_lote_02_pending_browser",
+      "integration_status": "port_tested_local_photos_pending_remaining_audit",
       "approved_html_archive": "https://drive.google.com/file/d/1_okqKZCYTKrM6vnGYWU9H8aqQ68igRDV/view?usp=drivesdk",
       "archive_status": "sha256_remote_verified",
       "reconciliation_2026_12_16": {
@@ -5215,7 +5316,57 @@
         "local_photo_asset": "photo-065",
         "port": "assets/luminosidade-port.js",
         "port_sha256": "7ecd93a75563c5c10665de75f0ddb588f3f411e01fa80f7313f12345951ec462",
-        "port_validation": "syntax only, no activation or functional homologation"
+        "port_validation": "syntax only, no activation or functional homologation",
+        "local_photo_test": {
+          "run": 49872789331,
+          "job": 153687211218,
+          "id": "p-723692448273492729",
+          "title": "Luminosidade (Tripe i-iv)",
+          "viewports": [
+            {
+              "width": 1440,
+              "height": 900,
+              "overflow": 0
+            },
+            {
+              "width": 1024,
+              "height": 768,
+              "overflow": 0
+            },
+            {
+              "width": 390,
+              "height": 844,
+              "overflow": 0
+            },
+            {
+              "width": 320,
+              "height": 568,
+              "overflow": 0
+            },
+            {
+              "width": 844,
+              "height": 390,
+              "overflow": 0
+            }
+          ],
+          "errors": [],
+          "requests": [],
+          "asset": {
+            "same": true,
+            "local": true,
+            "dimensions": [
+              640,
+              480
+            ]
+          },
+          "titleExact": true,
+          "genericHidden": true,
+          "modalDecoded": true,
+          "focusReturned": true,
+          "reduced": true,
+          "skip": true,
+          "noExternalImageRequests": true
+        }
       },
       "integration_prepared": true
     },
@@ -5240,7 +5391,7 @@
         "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-067); Direção artística v0.1; Luminosidade",
         "validation": "Texto integral em parágrafo único, foto-067 examinada via conector, sem alteração; sete formas em faixa separada da foto, rolagem reversível com vestígio final. Chromium 11/11 dimensões com JPEG sintético 720×482: sem overflow ou exceções, progressos 0 e 1, modal Enter/Escape, só conteúdo e movimento reduzido. Renderização autêntica, fonte web, inspeção visual integral dos estados, Safari, zoom, leitor de tela, integração pendentes."
       },
-      "integration_status": "port_staged_lote_02_pending_browser",
+      "integration_status": "port_tested_local_photos_pending_remaining_audit",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1z0ienu9PjVDAV_mWlPLIHj2-vJeU5Xf9/view",
       "reconciliation_2026_12_16": {
@@ -5255,7 +5406,57 @@
         "local_photo_asset": "photo-067",
         "port": "assets/os-bonequinhos-port.js",
         "port_sha256": "2fb416cc5ed34be2dfbd435f6f5bb37bd8c67c412a9accf1b93ceede4e3da335",
-        "port_validation": "syntax only, no activation or functional homologation"
+        "port_validation": "syntax only, no activation or functional homologation",
+        "local_photo_test": {
+          "run": 49872789331,
+          "job": 153687211218,
+          "id": "p-4380000098845683355",
+          "title": "Os Bonequinhos (Tripe i-v)",
+          "viewports": [
+            {
+              "width": 1440,
+              "height": 900,
+              "overflow": 0
+            },
+            {
+              "width": 1024,
+              "height": 768,
+              "overflow": 0
+            },
+            {
+              "width": 390,
+              "height": 844,
+              "overflow": 0
+            },
+            {
+              "width": 320,
+              "height": 568,
+              "overflow": 0
+            },
+            {
+              "width": 844,
+              "height": 390,
+              "overflow": 0
+            }
+          ],
+          "errors": [],
+          "requests": [],
+          "asset": {
+            "same": true,
+            "local": true,
+            "dimensions": [
+              720,
+              482
+            ]
+          },
+          "titleExact": true,
+          "genericHidden": true,
+          "modalDecoded": true,
+          "focusReturned": true,
+          "reduced": true,
+          "skip": true,
+          "noExternalImageRequests": true
+        }
       },
       "integration_prepared": true
     },
@@ -5280,7 +5481,7 @@
         "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-068); Direção artística v0.1; Os Bonequinhos aprovado",
         "validation": "Foto autêntica 640×480 examinada via conector (mão escrevendo com caneta azul); imagem intacta, fonte Blogger e recuperação via script. Dois parágrafos transcritos do corpus, autoria/data/categoria preservadas, comentários zero e seção reservada. Dois planos interrompidos em contraponto e eixo móvel, quatro configurações por rolagem, sem relógio ou áudio inventado. Chromium 11/11 dimensões com JPEG sintético: dois parágrafos, sem overflow/exceções, campo persistente contido, progressos 0 e 1, modal Enter/Escape com foco, só conteúdo e movimento reduzido. Corrigido excesso de altura em 1366×768 antes da bateria final. Foto autêntica e fonte web não renderizadas no navegador; estados intermediários, Safari, zoom, leitor de tela, integração e publicação pendentes."
       },
-      "integration_status": "port_staged_lote_02_pending_browser",
+      "integration_status": "port_tested_local_photos_pending_remaining_audit",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1pugSyItdCGksxUAvUUshA5XUbl7303yL/view?usp=drivesdk",
       "reconciliation_2026_12_16": {
@@ -5295,7 +5496,57 @@
         "local_photo_asset": "photo-068",
         "port": "assets/sera-tres-horas-port.js",
         "port_sha256": "b5dad41239c23c8dd0d2babc1687a087a065e6d5d16ced5c434e42757510fd9f",
-        "port_validation": "syntax only, no activation or functional homologation"
+        "port_validation": "syntax only, no activation or functional homologation",
+        "local_photo_test": {
+          "run": 49872789331,
+          "job": 153687211218,
+          "id": "p-4679678341478645279",
+          "title": "Será Que Já São Três Horas? (Tripe i-vi)",
+          "viewports": [
+            {
+              "width": 1440,
+              "height": 900,
+              "overflow": 0
+            },
+            {
+              "width": 1024,
+              "height": 768,
+              "overflow": 0
+            },
+            {
+              "width": 390,
+              "height": 844,
+              "overflow": 0
+            },
+            {
+              "width": 320,
+              "height": 568,
+              "overflow": 0
+            },
+            {
+              "width": 844,
+              "height": 390,
+              "overflow": 0
+            }
+          ],
+          "errors": [],
+          "requests": [],
+          "asset": {
+            "same": true,
+            "local": true,
+            "dimensions": [
+              640,
+              480
+            ]
+          },
+          "titleExact": true,
+          "genericHidden": true,
+          "modalDecoded": true,
+          "focusReturned": true,
+          "reduced": true,
+          "skip": true,
+          "noExternalImageRequests": true
+        }
       },
       "integration_prepared": true
     },
@@ -5320,7 +5571,7 @@
         "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-069); direção artística v0.1; estudo Tripe i-vi aprovado",
         "validation": "Foto autêntica 640×480 examinada via conector, embalagem de marshmallows e aparelho preto; preservada sem filtros. Texto integral em parágrafo único, barra final, autoria, título, data, categoria, vínculos Tripe i-vi/i-viii; seção editorial com comentários zero. Campo persistente à direita, texto breve ampliado à esquerda; seis módulos rosa e corte grafite, variação de fase por rolagem e contração final do último módulo; rosa hipótese local motivada pelo texto, não nova paleta nem cor medida. Chromium 11/11 dimensões com JPEG sintético: sem overflow/erros, campo persistente contido, progressos 0 e 1, modal Enter/Escape com foco, só conteúdo e movimento reduzido. Captura desktop inicial inspecionada com JPEG sintético. Fonte web e foto autêntica não renderizadas no navegador, estados intermediários, zoom, Safari, leitores de tela, integração e publicação pendentes."
       },
-      "integration_status": "port_staged_lote_02_pending_browser",
+      "integration_status": "port_tested_local_photos_pending_remaining_audit",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1F5Zz4GQpq7x86We8TMkbHmAwTMs8WM5y/view?usp=drivesdk",
       "reconciliation_2026_12_16": {
@@ -5335,7 +5586,57 @@
         "local_photo_asset": "photo-069",
         "port": "assets/cor-de-rosa-port.js",
         "port_sha256": "289dd52b0f827d285b64bfd460ab306dd88b1ed234eeca236e39035f93ee8e80",
-        "port_validation": "syntax only, no activation or functional homologation"
+        "port_validation": "syntax only, no activation or functional homologation",
+        "local_photo_test": {
+          "run": 49872789331,
+          "job": 153687211218,
+          "id": "p-6957404488293942450",
+          "title": "Cor-de-Rosa (Tripe i-vii)",
+          "viewports": [
+            {
+              "width": 1440,
+              "height": 900,
+              "overflow": 0
+            },
+            {
+              "width": 1024,
+              "height": 768,
+              "overflow": 0
+            },
+            {
+              "width": 390,
+              "height": 844,
+              "overflow": 0
+            },
+            {
+              "width": 320,
+              "height": 568,
+              "overflow": 0
+            },
+            {
+              "width": 844,
+              "height": 390,
+              "overflow": 0
+            }
+          ],
+          "errors": [],
+          "requests": [],
+          "asset": {
+            "same": true,
+            "local": true,
+            "dimensions": [
+              640,
+              480
+            ]
+          },
+          "titleExact": true,
+          "genericHidden": true,
+          "modalDecoded": true,
+          "focusReturned": true,
+          "reduced": true,
+          "skip": true,
+          "noExternalImageRequests": true
+        }
       },
       "integration_prepared": true
     },
@@ -5393,7 +5694,7 @@
         "source": "data/posts-3.js; audit/inventory.json; media/photos-7.js (photo-070); direção artística v0.1; Sincronia aprovado",
         "validation": "Foto autêntica 720×482 examinada via conector; mesma imagem de Sincronia, sem alteração. Texto integral em parágrafo único, título, autor, data, categoria, links Tripe i-viii/i-x e seção editorial reservada. Campo persistente à direita; área vermelha cresce e recua, plano azul se expande e sofre corte final; amarelo e grafite pontuais. Vermelho hipótese cromática local motivada pelo texto, sem alterar paleta geral. Chromium 11/11 dimensões com JPEG sintético: parágrafo único, sem overflow/exceções, campo fixo contido, progressos 0 e 1, modal Enter/Escape e retorno de foco, só conteúdo e movimento reduzido. Não testados carregamento da imagem autêntica ou fonte web, estados intermediários por inspeção visual, zoom, Safari, leitores de tela, integração e publicação."
       },
-      "integration_status": "port_staged_lote_02_pending_browser",
+      "integration_status": "port_tested_local_photos_pending_remaining_audit",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1NE8puRMUG_RBAZbjkMCJfl1Fki6adM7A/view?usp=drivesdk",
       "reconciliation_2026_12_16": {
@@ -5408,7 +5709,57 @@
         "local_photo_asset": "photo-070",
         "port": "assets/um-azul-port.js",
         "port_sha256": "23ce7107e50342faeecaf608e15247b41d8100aeaca74cb36a76461c3c826b01",
-        "port_validation": "syntax only, no activation or functional homologation"
+        "port_validation": "syntax only, no activation or functional homologation",
+        "local_photo_test": {
+          "run": 49872789331,
+          "job": 153687211218,
+          "id": "p-2676870487441968633",
+          "title": "Um Azul (Tripe i-ix)",
+          "viewports": [
+            {
+              "width": 1440,
+              "height": 900,
+              "overflow": 0
+            },
+            {
+              "width": 1024,
+              "height": 768,
+              "overflow": 0
+            },
+            {
+              "width": 390,
+              "height": 844,
+              "overflow": 0
+            },
+            {
+              "width": 320,
+              "height": 568,
+              "overflow": 0
+            },
+            {
+              "width": 844,
+              "height": 390,
+              "overflow": 0
+            }
+          ],
+          "errors": [],
+          "requests": [],
+          "asset": {
+            "same": true,
+            "local": true,
+            "dimensions": [
+              720,
+              482
+            ]
+          },
+          "titleExact": true,
+          "genericHidden": true,
+          "modalDecoded": true,
+          "focusReturned": true,
+          "reduced": true,
+          "skip": true,
+          "noExternalImageRequests": true
+        }
       },
       "integration_prepared": true
     },
