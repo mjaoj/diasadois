@@ -1,0 +1,19 @@
+name: Lote 02 — auditoria de acessibilidade
+on:
+  push:
+    branches: [curadoria/lote-02]
+    paths: ['.github/workflows/lote-02-accessibility.yml']
+permissions:
+  contents: read
+jobs:
+  accessibility:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.51.1 @axe-core/playwright@4.10.2
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node audit/lote-02-accessibility-test.mjs
