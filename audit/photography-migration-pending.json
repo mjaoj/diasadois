@@ -10,7 +10,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwVqUtSX4JKyriqNpaLRsKYoqToZ3b6tS9GFwoqgtbxI6lkqj-HNjgKjPM7dJP5AZm_Og9BS-c_NvtrfvlLY_HnZELQM92YrX7hLi6pvl9jPUO4uh3HGhj8vUD6bUCmATQo8SdZ0djCE4/",
@@ -65,7 +65,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/d2a3d3804623ca69e89860634b1b8aa451086a5a327ef60b5a099a749ddd8390.jpg",
+      "sha256": "d2a3d3804623ca69e89860634b1b8aa451086a5a327ef60b5a099a749ddd8390"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBNoF7VOQbrB31iCVgTKCA7zvG-YGzXGtTrKF0CG7NdUJ6EpOH16PB62ekwsAoEndjtyPaJSv1KNuoUvGsVnuEXEkxJD7KhFgJ5CrvpDKukyAMqKDYOerGjndK49HpVD1UyKNByAy5AEbV/",
@@ -74,7 +76,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBNoF7VOQbrB31iCVgTKCA7zvG-YGzXGtTrKF0CG7NdUJ6EpOH16PB62ekwsAoEndjtyPaJSv1KNuoUvGsVnuEXEkxJD7KhFgJ5CrvpDKukyAMqKDYOerGjndK49HpVD1UyKNByAy5AEbV/",
@@ -129,7 +131,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/5d6ea2c0b9d0458f9a13af3331e11ae1ac63c4b6ff2bff2b0e10407ba84dfbdd.jpg",
+      "sha256": "5d6ea2c0b9d0458f9a13af3331e11ae1ac63c4b6ff2bff2b0e10407ba84dfbdd"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmkAvHuA2gP924HhEAwsroveTIge0eIroCbnQ8JLtD0az1O3vyjF12sA-El62FwRJPFpU_HhKnHwDMMIk0YUWd11HFpMtJDNpTgakLmCaYo69gp2riCw54xZRzRXpAPwesTlNcMy4zTrEQ/",
@@ -138,7 +142,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmkAvHuA2gP924HhEAwsroveTIge0eIroCbnQ8JLtD0az1O3vyjF12sA-El62FwRJPFpU_HhKnHwDMMIk0YUWd11HFpMtJDNpTgakLmCaYo69gp2riCw54xZRzRXpAPwesTlNcMy4zTrEQ/",
@@ -193,7 +197,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/9a560b6cedd8dfd6de85e647098ad82dcf9f4c3042d3716902ee5a4b360b657e.jpg",
+      "sha256": "9a560b6cedd8dfd6de85e647098ad82dcf9f4c3042d3716902ee5a4b360b657e"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMwwdqihGSW4bzsxMdVUeSG9jryadmfVbekd3-l-E8EbBxrePx8jEStUEozX48nck691IQrMKStcxYljCCYms2cKzF-jwbWVgCWZWlEvOGyOlL35XRLF88l_jRcwRDSrYjOhuYhwPPbkf-/s128/Janela.jpg",
@@ -202,7 +208,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMwwdqihGSW4bzsxMdVUeSG9jryadmfVbekd3-l-E8EbBxrePx8jEStUEozX48nck691IQrMKStcxYljCCYms2cKzF-jwbWVgCWZWlEvOGyOlL35XRLF88l_jRcwRDSrYjOhuYhwPPbkf-/s128/Janela.jpg",
@@ -257,7 +263,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/7994dbc20ce0b74446c396d9a09362c311f24bb7b6555cabcba43739565d6474.jpg",
+      "sha256": "7994dbc20ce0b74446c396d9a09362c311f24bb7b6555cabcba43739565d6474"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvvwcrNQAIQiADQH0AjLec8Us0pBrE7Kef_cJ7BwLS2GfuNxdOkblhsR3QW1k0EqEVoeisYJk8MxrdRZBeQtLq4y8_B8gLTlRVeCpm9ncU6N8tqXFjPfghtJ-r7e4IuT9DfuXGEjWCcPrg/s128/Cartaz.jpg",
@@ -266,7 +274,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvvwcrNQAIQiADQH0AjLec8Us0pBrE7Kef_cJ7BwLS2GfuNxdOkblhsR3QW1k0EqEVoeisYJk8MxrdRZBeQtLq4y8_B8gLTlRVeCpm9ncU6N8tqXFjPfghtJ-r7e4IuT9DfuXGEjWCcPrg/s128/Cartaz.jpg",
@@ -321,7 +329,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/ac4efcf3d448b116ae28043699721b2c92573d4014f6e3a6a566bed746229ce9.jpg",
+      "sha256": "ac4efcf3d448b116ae28043699721b2c92573d4014f6e3a6a566bed746229ce9"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioUH6zjrUXcjiMe4hF376qJZF540TwD4iRupBMqkrmz09hqb9C0I6ygToHN5H3QHGH8TyMLCphqOWL2utgEOBl_kkd8cDYj3dIaEMkpZUo7ALKgJJeMIclGgHAzO-7eg-e436jvlret6nr/s128/Bustos.jpg",
@@ -330,7 +340,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioUH6zjrUXcjiMe4hF376qJZF540TwD4iRupBMqkrmz09hqb9C0I6ygToHN5H3QHGH8TyMLCphqOWL2utgEOBl_kkd8cDYj3dIaEMkpZUo7ALKgJJeMIclGgHAzO-7eg-e436jvlret6nr/s128/Bustos.jpg",
@@ -385,7 +395,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/95cf230c8272de394458abc068ddd439184002edf03dd02addb484e8de625cdf.jpg",
+      "sha256": "95cf230c8272de394458abc068ddd439184002edf03dd02addb484e8de625cdf"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1rLT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
@@ -394,7 +406,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1rLT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
@@ -449,7 +461,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/085c10ac8c9ed64a672ec9a11c7533a06412302f261d9cff2445f99c7432bddb.jpg",
+      "sha256": "085c10ac8c9ed64a672ec9a11c7533a06412302f261d9cff2445f99c7432bddb"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqp8R05fX5iazlLNqsgndVBB43A9WUGodhJQK1lPD8rnXwUmhqMbxYs2UJhV4-18YCT-TlON3QNDZtc_eIZHZxxamaPjig6NvOqG_WD_p3iCAkzIYVzaZQYcZa4hANYJzHKIxZvjjuSo07/s128/Homem.jpg",
@@ -458,7 +472,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqp8R05fX5iazlLNqsgndVBB43A9WUGodhJQK1lPD8rnXwUmhqMbxYs2UJhV4-18YCT-TlON3QNDZtc_eIZHZxxamaPjig6NvOqG_WD_p3iCAkzIYVzaZQYcZa4hANYJzHKIxZvjjuSo07/s128/Homem.jpg",
@@ -513,7 +527,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/c6e0c4b68ed00af85552ba1799afe799726310b2f034463c81356ad9796099ab.jpg",
+      "sha256": "c6e0c4b68ed00af85552ba1799afe799726310b2f034463c81356ad9796099ab"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy3HUGNfXKNHf-F5p2P4D4s9qGGgeZwIexF-i2httGa-zvYaDaYamfUVqogRwngpI8Ubpcf2JLLBbFi1h8scIZkhiTKV09obrGGtoj_yujh-zQwvSvJnO7dd59qwF3r7OAolUqt-smobZf/",
@@ -522,7 +538,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy3HUGNfXKNHf-F5p2P4D4s9qGGgeZwIexF-i2httGa-zvYaDaYamfUVqogRwngpI8Ubpcf2JLLBbFi1h8scIZkhiTKV09obrGGtoj_yujh-zQwvSvJnO7dd59qwF3r7OAolUqt-smobZf/",
@@ -577,7 +593,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/5227772a508bb9795c045d30db39c1786966e04c774d48b6b1c0e96d2d2c2759.jpg",
+      "sha256": "5227772a508bb9795c045d30db39c1786966e04c774d48b6b1c0e96d2d2c2759"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxoupUcytCj8d2Kq0JDmS1oPG9g62UNwRQVGwbb3LJhEOI8ujBLM-W0fJQ3ms9mXq2qaFGoOgqABC4I3k9SNwCoX8j2zxAcnxKxhy6YYhsztgc8dQ6O9GSLezoB7O5wAZILopFWzJYZZOV/s400/sou.jpg",
@@ -586,7 +604,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxoupUcytCj8d2Kq0JDmS1oPG9g62UNwRQVGwbb3LJhEOI8ujBLM-W0fJQ3ms9mXq2qaFGoOgqABC4I3k9SNwCoX8j2zxAcnxKxhy6YYhsztgc8dQ6O9GSLezoB7O5wAZILopFWzJYZZOV/s400/sou.jpg",
@@ -641,7 +659,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/5d1e6544f0e50c111ac619b95e0257b4a17569bd3d924a15d5effd4021df59b6.jpg",
+      "sha256": "5d1e6544f0e50c111ac619b95e0257b4a17569bd3d924a15d5effd4021df59b6"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUP1DpBo7q9bPdW4wLSno1ay2_mvK-7qI4xEpYFKIqwskBPih18flvHXKtn67G44eZE4348UMg6No5LH2WCwOW4AHzDh-7gv-6ilpxROPntx2P3YunS82uEBXDv6p1tIQt-OqyXP5cUbbl/s400/meshuggah_obzeno_29k.jpg",
@@ -650,7 +670,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUP1DpBo7q9bPdW4wLSno1ay2_mvK-7qI4xEpYFKIqwskBPih18flvHXKtn67G44eZE4348UMg6No5LH2WCwOW4AHzDh-7gv-6ilpxROPntx2P3YunS82uEBXDv6p1tIQt-OqyXP5cUbbl/s400/meshuggah_obzeno_29k.jpg",
@@ -705,7 +725,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/a26b759bb556b70c5976eb6403ec6a9624fb3a0f78600bb338759590174283f3.jpg",
+      "sha256": "a26b759bb556b70c5976eb6403ec6a9624fb3a0f78600bb338759590174283f3"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvfIp-T2XeFOSrTSvP-Oeoo7-ME3wewAeybxZV7xRTQwnLdS960GNJS-a2z5tkP1YssoTX_xTfUy3609HfCps_Y3fTBXl88wAcaH4xyxd_kSPfXUI1fiPgnjkVCHjehd1sMeeVHqjytvlB/s400/guide_cover.jpg",
@@ -714,7 +736,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvfIp-T2XeFOSrTSvP-Oeoo7-ME3wewAeybxZV7xRTQwnLdS960GNJS-a2z5tkP1YssoTX_xTfUy3609HfCps_Y3fTBXl88wAcaH4xyxd_kSPfXUI1fiPgnjkVCHjehd1sMeeVHqjytvlB/s400/guide_cover.jpg",
@@ -769,7 +791,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/6a88940553409d1e6853ce6652cbf9d6c7a6ebd7cbbdd896132b4a5c792b9d53.jpg",
+      "sha256": "6a88940553409d1e6853ce6652cbf9d6c7a6ebd7cbbdd896132b4a5c792b9d53"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjopfkvsdUZDzeoXr7SnICLmhpRMV8w3ZxWLT1Jp6Drm2A7F-xFawcCsssPNnhttRUBPtjNYRiykEbvZ_J-hMZB_PFMVXFyaCNgPrSxmfLPyAzEzQKGmQRHaFZrU-Hl5h2WyRO6t4vGE0OC/s400/map.jpg",
@@ -778,7 +802,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjopfkvsdUZDzeoXr7SnICLmhpRMV8w3ZxWLT1Jp6Drm2A7F-xFawcCsssPNnhttRUBPtjNYRiykEbvZ_J-hMZB_PFMVXFyaCNgPrSxmfLPyAzEzQKGmQRHaFZrU-Hl5h2WyRO6t4vGE0OC/s400/map.jpg",
@@ -833,7 +857,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/303a390245a6d439ed356bfdc8321878bcc2da700a730f33624c83b5eabc8622.jpg",
+      "sha256": "303a390245a6d439ed356bfdc8321878bcc2da700a730f33624c83b5eabc8622"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXjb-qUCBdex0niYFVCu1hVkJlXjMDBmrfKrsyh8lrfpTbCyMwelMH6SFFqjR4_hQ5QdjKJ038GRnO339nFlVGs9GzEPG2pfZB3JaBuBZMsRLEEVw3YVjQ0nUJAr8TUwvUQx7wB8HHFsoj/s400/jn_pinpointed.png",
@@ -842,7 +868,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXjb-qUCBdex0niYFVCu1hVkJlXjMDBmrfKrsyh8lrfpTbCyMwelMH6SFFqjR4_hQ5QdjKJ038GRnO339nFlVGs9GzEPG2pfZB3JaBuBZMsRLEEVw3YVjQ0nUJAr8TUwvUQx7wB8HHFsoj/s400/jn_pinpointed.png",
@@ -897,7 +923,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/dc87d562cbd3d22bd880f9c0f13a845f86789e522594a8edf9af1f6feee6e60f.png",
+      "sha256": "dc87d562cbd3d22bd880f9c0f13a845f86789e522594a8edf9af1f6feee6e60f"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA8P1JOOoHRYpV0r8eH3RotqvjXHluRHoxWcV4LeT7wXa4QwTL52kFTUrVV3uyF2KUXOI-7GsB7qSanIWy-2rMN6NGa0gwURjXlzEc1I8W6flLgkf5frre6TKkt4z9l0WA2bvTL5e7CB2c/s200/Janela.jpg",
@@ -906,7 +934,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA8P1JOOoHRYpV0r8eH3RotqvjXHluRHoxWcV4LeT7wXa4QwTL52kFTUrVV3uyF2KUXOI-7GsB7qSanIWy-2rMN6NGa0gwURjXlzEc1I8W6flLgkf5frre6TKkt4z9l0WA2bvTL5e7CB2c/s200/Janela.jpg",
@@ -974,7 +1002,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/f4638fd50157b6eb5d7f2c19f0a3910ce7799afec9b9bdb80075c45ad892990f.jpg",
+      "sha256": "f4638fd50157b6eb5d7f2c19f0a3910ce7799afec9b9bdb80075c45ad892990f"
     },
     {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbhbaCcIdaS0x4XGDYCrg4B29Jm_VRzBP_MRmYJ1QO9IXHH3xMc_0AsZ1nzwNPKNnYlzriIs73M_oDYCtaqq26Ao8nLQRX0lB0aE7EPTSksgzGAzCoiVFfKU12Z7Ocr0vROsXP8jFN7A0t/s200/arnold_antunes_live_in_the_studio.jpg",
@@ -983,7 +1013,7 @@
       "task": "recover_and_store_original",
       "publication": "verify photograph and public association; separately record rights for non-photographic third-party works",
       "recovery_run": 49872338567,
-      "recovery_status": "recovered_verified_private_archive_pending_local_import",
+      "recovery_status": "imported_candidate_verified_bytes",
       "recovery_attempts": [
         {
           "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbhbaCcIdaS0x4XGDYCrg4B29Jm_VRzBP_MRmYJ1QO9IXHH3xMc_0AsZ1nzwNPKNnYlzriIs73M_oDYCtaqq26Ao8nLQRX0lB0aE7EPTSksgzGAzCoiVFfKU12Z7Ocr0vROsXP8jFN7A0t/s200/arnold_antunes_live_in_the_studio.jpg",
@@ -1051,7 +1081,9 @@
           "status": "decoded"
         }
       ],
-      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026"
+      "rights": "Declaração expressa de titularidade e autorização de Miguel, 16/12/2026",
+      "local_path": "media/local/images/60d158d161471ba7808df37e506d62bbb47727f956be18681819106cf6ebca47.jpg",
+      "sha256": "60d158d161471ba7808df37e506d62bbb47727f956be18681819106cf6ebca47"
     },
     {
       "url": "https://1.bp.blogspot.com/_qjmQ8PlS9dI/R1fcCyB0KrI/AAAAAAAAAA0/OROWCPLjHLk/s400/no_hay_paso.jpg",
