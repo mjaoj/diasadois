@@ -1,4 +1,4 @@
-name: Lote 01 — modo de leitura pelo painel
+name: Lote 01-A — leitura pelo percurso completo
 on:
   push:
     branches: [curadoria/lote-01]
