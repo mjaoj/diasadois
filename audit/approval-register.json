@@ -39,7 +39,8 @@
     "16/12/2026 — run 49837382755 concluído com sucesso, 45/45 montagens em cinco dimensões, zero overflow/exceções, 10/10 hashes JPEG, navegação e modal Impressões, reprodução efetiva/pausa Silence. Janela: 15/15 âncoras/destinos conferidos; corrigidos dois falsos negativos da comparação anterior (erro na transcrição do URL de Martini, não no HTML/módulo). SHA-256 do conteúdo Atom das dez obras registrado. Nenhuma homologação plena ou publicação; Escrita continua pendente de certificação literal da transcrição.",
     "16/12/2026: reconciliadas Joana Isabel e Au Tour de Ma Chambre com o protocolo do ramo de trabalho (ratificação de 15/12). Seções do index literalmente coincidentes; Pages histórico 49536595183 concluído com sucesso. Registro apenas; nenhuma alteração de composição ou homologação. Equivalência com os HTMLs históricos não comprovada.",
     "16/12/2026 — Reconciliação documental das duas aprovações históricas exclusivas da main: seções Joana Isabel e Au Tour de Ma Chambre comparadas literalmente nos índices vigentes; evidências históricas preservadas, nenhum HTML alterado. Sem merge.",
-    "16/12/2026 — Ensaio complementar run 49839902262: Silence pausa persistente, tempo estável, retomada, desmontagem e encerramento da fonte aprovados. Doentes JPEG autêntico 400×266, SHA-256, modal, foco, modo só conteúdo e movimento reduzido aprovados. Janela 15 âncoras; 7/8 imagens externas distintas carregadas; Martini indisponível com aviso funcional; oito modais encerrados por Escape e foco restituído; áudio original efetivamente reproduzido e encerrado, foco restituído. Zero exceções JS. Job falhou pelo teste do modo global: botão #focus pertence ao diálogo #prefs fechado; teclado não o aciona enquanto fechado. Novo teste deve abrir #settings/#prefs antes de acionar, sem repetir testes aprovados. Sem publicação."
+    "16/12/2026 — Ensaio complementar run 49839902262: Silence pausa persistente, tempo estável, retomada, desmontagem e encerramento da fonte aprovados. Doentes JPEG autêntico 400×266, SHA-256, modal, foco, modo só conteúdo e movimento reduzido aprovados. Janela 15 âncoras; 7/8 imagens externas distintas carregadas; Martini indisponível com aviso funcional; oito modais encerrados por Escape e foco restituído; áudio original efetivamente reproduzido e encerrado, foco restituído. Zero exceções JS. Job falhou pelo teste do modo global: botão #focus pertence ao diálogo #prefs fechado; teclado não o aciona enquanto fechado. Novo teste deve abrir #settings/#prefs antes de acionar, sem repetir testes aprovados. Sem publicação.",
+    "16/12/2026 — Escrita: fac-símile privado fornecido por Miguel, 36.658 bytes, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7, comparado byte a byte com a imagem incorporada no HTML aprovado (base64 idêntico). Reexame visual ampliado de quatro segmentos; pontuação e rasuras impedem certificação literal definitiva da transcrição de leitura. Não reescrever, não publicar nem revogar aprovação estética. Ensaio do modo global corrigido para abrir painel de preferências antes de acionar o controle: run 49862646135, commit 27755e8b681b00596783ef32e892ec6e3560da66. Resultados anteriores mantidos; sem publicação."
   ],
   "entries": [
     {
@@ -2713,7 +2714,7 @@
           "audit_verdict": "Auditoria de 15/12: texto esmaecido 2,63:1, campo mais alto que viewport, perda de modo só conteúdo; não promover sem ajustes."
         }
       ],
-      "integration_status": "pending_port",
+      "integration_status": "blocked_transcription_certification",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/17t2LMTWnGPkZlTGMuJlaYhddJoDgcup8/view",
       "facsimile_archive": "https://drive.google.com/file/d/1ZSgGidyH75fC44ylRngT-PgCUio5GuJN/view",
@@ -2722,7 +2723,19 @@
         "source_check": "Atom: uma imagem Escrita.jpg, sem texto HTML autoral; transcrição de leitura permanece não certificada devido a rasuras e ambiguidades",
         "integrated_browser": "not_executed",
         "scope": "partial_source_audit_no_publication",
-        "xml_content_sha256": "deed6bab6b2ca401939842bd1ea83c1e3cb98b0cbf816ef1c4c8eea193871411"
+        "xml_content_sha256": "deed6bab6b2ca401939842bd1ea83c1e3cb98b0cbf816ef1c4c8eea193871411",
+        "facsimile_verified": {
+          "sha256": "1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7",
+          "bytes": 36658,
+          "dimensions": [
+            600,
+            1244
+          ],
+          "embedded_bytes_equal": true,
+          "inspection": "Quatro recortes ampliados para leitura com contraste realçado temporariamente. Original preservado. Camada textual ativa compatível com a transcrição de leitura, pontuação inicial e tratamento das rasuras ainda não certificados; não equivale à transcrição diplomática.",
+          "authorization": "Aprovação estética da revisão 5; não há confirmação explícita da transcrição literal localizada."
+        },
+        "next_action": "Confirmar a leitura e o tratamento editorial das rasuras e pontuação com Miguel/Angelus ou fonte textual autoral verificável; então portar o HTML aprovado sem alterar o fac-símile ou o texto."
       }
     },
     {
