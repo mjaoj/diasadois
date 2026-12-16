@@ -1,6 +1,6 @@
 # Continuidade — versão de publicação
 
-Consultar audit/PROMPT-MESTRE.md (v1.3) para decisões vigentes. 16/12/2026: lote 01-A homologado conforme escopo autorizado, run 49893070555. 16 imagens importadas, cinco lacunas 404 não impeditivas, Orca dispensado. Candidato dc493e0. Escrita retida. Lote 02 candidato separado com oito obras; Primeira Viagem e Sincronia retidas. A implantação deve ser verificada antes de afirmar publicação.
+Consultar a versão vigente de audit/PROMPT-MESTRE.md para decisões vigentes. 16/12/2026: lote 01-A homologado conforme escopo autorizado, run 49893070555. 16 imagens importadas, cinco lacunas 404 não impeditivas, Orca dispensado. Candidato dc493e0. Escrita retida. Lote 02 candidato separado com oito obras; Primeira Viagem e Sincronia retidas. A implantação deve ser verificada antes de afirmar publicação.
 
 16/12/2026: lote 02 homologado no escopo autorizado (49893279650), oito obras. Flowers For Me com fotografia recuperada. Lote 01-A implantação Pages 49893474522 success; verificação HTTP/navegador público separada. Lote 03: conciliação literal de seis obras Tripe com corpus, três outras com pendências. Não promover estudos do lote 03 sem homologação.
 
@@ -22,3 +22,9 @@ Sincronia verificada em produção no commit `f1dc4741964606af7e6b10c7cbeb4bcf24
 Foram homologadas e integradas nove portabilidades novas: Primeira Viagem, Tripe i-x–i-xv, Era O Sedutor, E Detestava e Dois. Artefatos aprovados confrontados pelo SHA-256; texto, metadados, estrutura e fotografias comparados ao Atom. Testes Chromium em desktop e 390×844, com mídia local, modos de leitura, abertura/fechamento de fotografia e navegação, sem dependência operacional do Blogger. A página histórica de Guia permanece como referência documental indisponível; não houve substituição. A implantação e o navegador público das nove entradas serão registrados após o Pages.
 
 As Academias de Ginástica C+A já abre na rota opt-in aprovada, sem promoção na rota padrão. Escrita permanece com o fac-símile original; a certificação da camada textual exige transcrição autoral para as rasuras e pontuação. Nenhuma nova decisão estética, mudança de infraestrutura ou permissão.
+
+## 16/12/2026 — implantação pública confirmada
+
+[Pages 49906468751](https://github.com/mjaoj/diasadois/actions/runs/49906468751), commit `6af08b43e87934e432cc5e2fe77a9c169d57ed91`, conclusão com sucesso. Em Chromium no site publicado, as nove novas rotas exibiram suas composições aprovadas, com a camada genérica oculta e fotografias locais. As seis fotografias de Era O Sedutor, E Detestava foram abertas individualmente. Primeira Viagem, seis Tripe i-x–i-xv, Era O Sedutor e Dois completaram a verificação pública. Acrescida da verificação de Sincronia, são dez novas composições publicadas nesta retomada, além das 17 preexistentes conferidas; 59 integram a rota comum ao todo. As Academias de Ginástica C+A foi conferida no [endereço opt-in autorizado](https://mjaoj.github.io/diasadois/?estudo=academias-ca#academias), sem alteração da rota padrão.
+
+Única retenção documental destas aprovações: Escrita. O fac-símile histórico permanece preservado. Para promover a composição com a camada textual precisa-se da transcrição autoral ou certificação explícita das passagens com rasura e pontuação. A aprovação estética não foi revogada. A atualização paralela do Prompt Mestre para v1.4 foi preservada; esta rodada não apresentou novos estudos.

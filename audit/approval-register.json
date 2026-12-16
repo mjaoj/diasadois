@@ -5797,16 +5797,26 @@
       "approved_html_sha256": "7a51e9bad38466e269d6ecfb1645d357a455048ce8d06f3f2c571a3f52544bc8",
       "integrated": true,
       "module": "assets/primeira-viagem-port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_integrated_browser",
       "batch": "lote-02",
-      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "c7ae2e660bfc92214965f1475c1d464ed92194efee282c85833aa9dc7230635b",
         "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
         "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      },
+      "public_verification": {
+        "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+        "pages_run": 49906468751,
+        "date": "2026-12-16",
+        "browser": "Chromium",
+        "route": "#p-8295708312011776020",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
       }
     },
     {
@@ -7169,16 +7179,26 @@
       "approved_html_sha256": "731df47fc82709e842e20ae8db9f52fbc7c466738fe61c5397b825527077bbf7",
       "integrated": true,
       "module": "assets/vieram-port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "ad78d50cfa95edf0f53bd0f75951faaabcb05fec0384ba9d0c6a9b94bb292b39",
         "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
         "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      },
+      "public_verification": {
+        "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+        "pages_run": 49906468751,
+        "date": "2026-12-16",
+        "browser": "Chromium",
+        "route": "#p-1819860714327341383",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
       }
     },
     {
@@ -7192,16 +7212,26 @@
       "approved_html_sha256": "03775070267ceb5a9cf6a18d36e19f79c076c62bf10add39e5e292d8c4a11106",
       "integrated": true,
       "module": "assets/tudo-muda-port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "384c9594aeda47582ccd590abbc5381d461bf2e554e27d6551d4cd5136c9de39",
         "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
         "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      },
+      "public_verification": {
+        "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+        "pages_run": 49906468751,
+        "date": "2026-12-16",
+        "browser": "Chromium",
+        "route": "#p-7128867155722858038",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
       }
     },
     {
@@ -7215,16 +7245,26 @@
       "approved_html_sha256": "d51a3dcb8353e69ade58a21eb1e1f8d3b50725f70ca9f1c7cc1837b8ef53a395",
       "integrated": true,
       "module": "assets/a-guerra-port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "1b0551bf91aa68cfd873b09d7fc686d9da78e3e96982278947ff536be5b7454b",
         "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
         "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      },
+      "public_verification": {
+        "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+        "pages_run": 49906468751,
+        "date": "2026-12-16",
+        "browser": "Chromium",
+        "route": "#p-8547289000665143467",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
       }
     },
     {
@@ -7238,16 +7278,26 @@
       "approved_html_sha256": "b63a6c1eeee60aeeb9b49f08e8f9aba4166651753ed06d9d0dc3efe96ba797b0",
       "integrated": true,
       "module": "assets/exercicios-port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "2d72f7a613a608924b674f070387f24024634308052ac75a2ba48857a88a3f84",
         "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
         "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      },
+      "public_verification": {
+        "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+        "pages_run": 49906468751,
+        "date": "2026-12-16",
+        "browser": "Chromium",
+        "route": "#p-4579250933649195539",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
       }
     },
     {
@@ -7261,16 +7311,26 @@
       "approved_html_sha256": "45ffa8ef85ab415ae5f4a1b4c86eb8084b4f1e016bc112ee9a49c193f12d0c8f",
       "integrated": true,
       "module": "assets/muda-tudo-port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "ea854f57c73aeffa26e48778835046c0e2860d82844c6e3e1c335c80c1fbe107",
         "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
         "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      },
+      "public_verification": {
+        "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+        "pages_run": 49906468751,
+        "date": "2026-12-16",
+        "browser": "Chromium",
+        "route": "#p-899124692656639173",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
       }
     },
     {
@@ -7314,16 +7374,26 @@
       "approved_html_sha256": "1380069c2fd46a2282b6e31d8d0ee21933836b4d6e95821750046dec481fe7c4",
       "integrated": true,
       "module": "assets/jukebox-port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "8f12642c6b5b907abb8a276ed6453978b256de4d1a5132f8de7cd38f982110b7",
         "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
         "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      },
+      "public_verification": {
+        "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+        "pages_run": 49906468751,
+        "date": "2026-12-16",
+        "browser": "Chromium",
+        "route": "#p-9076347427721607811",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
       }
     },
     {
@@ -7337,16 +7407,26 @@
       "approved_html_sha256": "4546979392812f44f819db8ff0052673861b68cd12625319b5367a3c3face96d",
       "integrated": true,
       "module": "assets/era-sedutor-port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "43d0438e5ae2bd1b36aed4af4f995c871f5e9583c83a2b609d96fde0ca4582e0",
         "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
         "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      },
+      "public_verification": {
+        "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+        "pages_run": 49906468751,
+        "date": "2026-12-16",
+        "browser": "Chromium",
+        "route": "#p-6863151754659286559",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
       }
     },
     {
@@ -7360,24 +7440,40 @@
       "approved_html_sha256": "84a59b8be5a663162aea9c818f3b91f33421199c901760d0a926cebcd5a8664a",
       "integrated": true,
       "module": "assets/dois-port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "21b5efaf6ebe5001a5e5a094b4f2051d76f84cacef45731da7e3e4744a740676",
         "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
         "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      },
+      "public_verification": {
+        "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+        "pages_run": 49906468751,
+        "date": "2026-12-16",
+        "browser": "Chromium",
+        "route": "#p-6005040321554632117",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
       }
     }
   ],
   "latest_checkpoint": {
-    "source_commit": "2c499d73411f40a9313b1cf2e29d7980983f516e",
-    "pages_run": 49903183235,
-    "published_batch_entries": 17,
-    "integrated_total": 49,
-    "working_approval_snapshot": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+    "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+    "pages_run": 49906468751,
+    "published_batch_entries": 27,
+    "integrated_total": 59,
+    "verified_opt_in": [
+      "academias"
+    ],
+    "remaining_hold": [
+      "p-1663457707945711118"
+    ],
+    "governance": "Retomada pelo v1.3; atualização paralela do Prompt Mestre v1.4 preservada com regras de apresentação de estudos."
   }
 }
