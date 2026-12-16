@@ -1,4 +1,4 @@
-name: Lote 01-A — zoom nativo e árvore de acessibilidade
+name: Lote 01-A — leitor de tela Orca
 on:
   push:
     branches: [curadoria/lote-01]
@@ -8,7 +8,7 @@ permissions:
 jobs:
   chromium:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -16,4 +16,9 @@ jobs:
           node-version: '22'
       - run: npm install --no-save playwright@1.51.1
       - run: npx playwright install --with-deps chromium
-      - run: xvfb-run -a node audit/lote-01-native-zoom-ax-test.mjs
+      - run: sudo apt-get update && sudo apt-get install -y orca speech-dispatcher speech-dispatcher-espeak-ng espeak-ng xdotool dbus-x11 at-spi2-core
+      - run: xvfb-run -a dbus-run-session -- node audit/lote-01-orca-test.mjs
+        env:
+          NO_AT_BRIDGE: '0'
+          GTK_MODULES: gail:atk-bridge
+          ACCESSIBILITY_ENABLED: '1'
