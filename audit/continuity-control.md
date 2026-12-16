@@ -21,3 +21,7 @@ Por autorização expressa de Miguel, homologar as nove obras com portabilidades
 ## Deriva — requisito reafirmado em 16/12/2026
 
 Miguel: a landing page NÃO DEVE SER FIXA; cada entrada na raiz deve abrir um post aleatório. A raiz sem hash permanece sem hash após a seleção inicial, para permitir novo sorteio ao recarregar/entrar novamente; uma seleção aleatória independente pode ocasionalmente repetir uma obra. Links com hash continuam determinísticos; Home autônoma em home.html, acessível pela marca. Não transformar nenhuma obra em entrada fixa. Motor idêntico na main e no candidato 7f979fd. Teste unitário com catálogo real: 170/170 possibilidades e 170/170 rotas diretas, marca Home confirmada; teste em navegador publicado ainda pendente. Regressão em audit/deriva-routing-test.mjs.
+
+### Esclarecimento — catálogo integral e expansível
+
+Miguel esclarece: todas as publicações do catálogo, inclusive as que forem acrescentadas posteriormente, devem participar automaticamente do sorteio da Deriva. O total de 170 descreve apenas o acervo atual; não é limite, lista fixa ou filtro por homologação gráfica. Seleção uniforme sobre o catálogo vigente, excluídos rascunhos e materiais não publicados. Teste de regressão usa o comprimento dinâmico do catálogo e verifica unicidade dos IDs. Ensaio unitário atual: {"total":170,"random":170,"direct":170}; expansão sintética em memória: {"total":172,"random":172,"direct":172}. Nenhuma obra fictícia foi gravada ou publicada.
