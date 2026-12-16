@@ -1,4 +1,4 @@
-name: Lote 01-A — revalidação dos atalhos e contraste
+name: Lote 01-A — zoom nativo e árvore de acessibilidade
 on:
   push:
     branches: [curadoria/lote-01]
@@ -14,6 +14,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --no-save playwright@1.51.1 @axe-core/playwright@4.10.2
-      - run: npx playwright install --with-deps chromium webkit
-      - run: node audit/lote-01-accessibility-test.mjs
+      - run: npm install --no-save playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: xvfb-run -a node audit/lote-01-native-zoom-ax-test.mjs
