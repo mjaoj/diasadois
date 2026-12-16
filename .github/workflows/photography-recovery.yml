@@ -1,0 +1,15 @@
+name: Migração fotográfica — recuperação
+on:
+  push:
+    branches: [curadoria/lote-01]
+    paths: ['.github/workflows/photography-recovery.yml']
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m venv /tmp/photo-audit && /tmp/photo-audit/bin/pip install Pillow==11.3.0
+      - run: /tmp/photo-audit/bin/python audit/probe-photography-migration.py
