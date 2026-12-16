@@ -30,7 +30,8 @@
     "16/12/2026 — retomada no Chat: skill e validador lidos; conferência equivalente em leitura dos 170 IDs, 0 duplicados, 0 divergências de integração entre registros, 32 integrados, 27 aprovados pendentes. ZIP Takeout SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe; feed.atom SHA-256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c, 217 entradas totais (não contagem de posts publicados). 25 HTMLs e membro de Últimas Impressões recuperados e SHA-256 conferidos contra os hashes individuais; arquivo ZIP das Impressões SHA-256 4dac025ec9b7fad0ec60840cae04b98dec4a97d1713f69ab746878fb3dad0ee5, membro Últimas igual ao aprovado. Não Sou Eu não encontrado em buscas Library/Drive. Comparação parcial direta dos textos HTML/XML, sem normalização de espaços; resultados por obra em reconciliation_2026_12_16. Não confundir concatenação de nós textuais com igualdade estrutural. Títulos Tripe frequentemente omitem espaço antes de small e/ou na quebra de linha; Sincronia omite espaço original após Contrast.; Dois substitui NBSP por espaço; Primeira Viagem mantém divergências previamente registradas. Escrita: fonte XML sem texto corrido; transcrição exige confronto com fac-símile. Guardas dos quatro módulos existentes conferidas contra posts-2/3 e referências JS/CSS no index de trabalho; execução integrada e navegador não testados: Chromium indisponível e DNS GitHub falhou no container. Jukebox e Academias C+A ainda em avaliação. Nenhuma nova composição, promoção, implantação ou homologação. Próxima ação: corrigir separadores autorais sem modificar estética, comparar comentários/mídias e estrutura; recuperar Não Sou Eu; portar módulos e testar lote completo.",
     "16/12/2026 — aprovação estética explícita de As Academias de Ginástica, Experimento C+A (Partitura e pulsação). Variante opt-in já existente identificada pelos blobs Git da main; snapshot HTML autônomo e SHA-256 ainda pendentes. Incluída como oitava aprovação no lote 03; sem promoção, sem homologação. Próxima revisão: Jukebox; reconstrução expressamente autorizada se HTML exato indisponível, com nova versão e preservação do histórico.",
     "16/12/2026 — após aprovação de Academias C+A, reconstruído Jukebox em variante Estudo 03, preservados os três candidatos anteriores. Arquivo privado confirmado por SHA-256; candidato único em avaliação, nenhuma publicação. A aprovação explícita de Não Sou Eu permanece válida, mas eventual reconstrução exigirá nova avaliação.",
-    "16/12/2026 — Jukebox Estudo 03 explicitamente aprovado; hash da cópia do Drive e do HTML apresentado conferido. Nona aprovação do lote 03; 29 aprovados pendentes no total. Próxima avaliação: Não Sou Eu, versão reconstruída se original indisponível, sem revogar aprovação anterior. Nenhuma promoção."
+    "16/12/2026 — Jukebox Estudo 03 explicitamente aprovado; hash da cópia do Drive e do HTML apresentado conferido. Nona aprovação do lote 03; 29 aprovados pendentes no total. Próxima avaliação: Não Sou Eu, versão reconstruída se original indisponível, sem revogar aprovação anterior. Nenhuma promoção.",
+    "16/12/2026 — Não Sou Eu: recuperado HTML exato do Estudo 01 aprovado na Biblioteca, SHA-256 confirmado. Estudo 02 preservado como reconstrução não adotada. Fonte Takeout verificada, autoria Saavedra, data de publicação 2009-10-27, zero comentários vinculados por in-reply-to. Diferenças estruturais anotadas. Lote 01 pendente de portabilidade. Lote 03 com nove aprovações. Sem publicação ou homologação."
   ],
   "entries": [
     {
@@ -2214,15 +2215,18 @@
         "source_length": 2713,
         "validation": "66/66 estados em amostras dirigidas, 11 dimensões, modo só texto e movimento reduzido em todas, capturas desktop inicial/final"
       },
-      "approved_artifact_sha256_verified": false,
+      "approved_artifact_sha256_verified": true,
       "integration_prepared": false,
-      "approved_artifact_library": "nao-sou-eu-estudo-01.html (biblioteca; bytes não recuperados nesta sessão)",
-      "archive_status": "exact_html_recovery_blocked",
-      "integration_status": "blocked_exact_html_unavailable",
+      "approved_artifact_library": "nao-sou-eu-estudo-01.html",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "pending_port",
       "reconciliation_2026_12_16": {
-        "archive_individual_sha256": "unavailable",
-        "source_check": "pending",
-        "integrated_browser": "not_executed"
+        "archive_individual_sha256": "matched",
+        "source_check": "XML body text identical including whitespace; 8 double breaks preserved in body string. Inline italic span becomes em; source right-aligned dateline becomes italic without right alignment. Preserve XML and approved artifact separately.",
+        "xml_content_sha256": "ea7018ecf87503e50eb1e49c550805faeacc5fb52ee8cc490272f0bc36e57d34",
+        "integrated_browser": "not_executed",
+        "last_error": "Chromium launcher missing /usr/lib/chromium/chromium",
+        "next_action": "Portar com fonte XML intacta; conferir disposição da data antes da promoção."
       }
     },
     {
