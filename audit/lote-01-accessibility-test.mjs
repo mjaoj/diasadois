@@ -46,9 +46,10 @@ for(const [engine,type] of [['chromium',chromium],['webkit',webkit]]){
    t.mountMs=Date.now()-navigationStart;
    const audit=await new AxeBuilder({page}).include('#'+root).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
    t.violations=audit.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}));
-   t.incomplete=audit.incomplete.map(v=>({id:v.id,nodes:v.nodes.length}));
+   t.incomplete=audit.incomplete.map(v=>({id:v.id,nodes:v.nodes.map(n=>({target:n.target,html:n.html,summary:n.failureSummary,checks:n.any.map(c=>({id:c.id,data:c.data,message:c.message}))}))}));
    const skip=page.locator('a.skip');await skip.focus();await page.keyboard.press('Enter');await page.waitForTimeout(100);
    t.skip=await page.evaluate(root=>{let el=document.activeElement;while(el?.shadowRoot?.activeElement)el=el.shadowRoot.activeElement;const r=document.getElementById(root);return {active:el?.id||el?.className||el?.tagName,within:!!el&&(r===el||r?.contains(el)||r?.shadowRoot?.contains(el)||el===document.getElementById('main'))}},root);
+   t.computed=await loc.evaluate(el=>{const r=el.shadowRoot||el;return Array.from(r.querySelectorAll('h1,h2,.meta,.comment-count,.track,.status,.ft-meta,.vb-meta,.an-meta,.dn-meta,.endnote,.position,button:not([disabled])')).filter(x=>x.getBoundingClientRect().width>0&&x.getBoundingClientRect().height>0).slice(0,30).map(x=>{let s=getComputedStyle(x);let backgrounds=[];for(let p=x;p&&backgrounds.length<12;p=p.parentElement||p.getRootNode().host){let z=getComputedStyle(p);if(z.backgroundColor!=='rgba(0, 0, 0, 0)'||z.backgroundImage!=='none')backgrounds.push({color:z.backgroundColor,image:z.backgroundImage});}return {tag:x.tagName,cls:x.className?.baseVal||x.className,label:(x.innerText||x.getAttribute('aria-label')||'').slice(0,100),color:s.color,fontSize:s.fontSize,fontWeight:s.fontWeight,backgrounds};});});
    await page.setViewportSize({width:720,height:900});await page.waitForTimeout(120);
    t.reflow720=await page.evaluate(()=>Math.max(0,document.documentElement.scrollWidth-innerWidth));
    await page.setViewportSize({width:320,height:568});await page.emulateMedia({reducedMotion:'reduce'});await page.waitForTimeout(150);
