@@ -23,7 +23,8 @@
     "Hashes históricos não transcritos quando não verificados; consultar audit/README.md.",
     "16/12/2026: reconciliadas Joana Isabel e Au Tour de Ma Chambre com o protocolo do ramo de trabalho (ratificação de 15/12). Seções do index literalmente coincidentes; Pages histórico 49536595183 concluído com sucesso. Registro apenas; nenhuma alteração de composição ou homologação. Equivalência com os HTMLs históricos não comprovada.",
     "16/12/2026 — promoção autorizada do lote 01-A: run 49893070555 success; 9/9 composições montadas, 16/16 hashes, 9/9 vínculos de Janela (Martini corrigido), 18/18 setas com contraste >3, Flowers imagem local no modo genérico, Deriva confirmada, zero chamadas aos servidores Blogger e erros JS durante ensaio. Orca dispensado por Miguel. Cinco HTTP 404 documentados não impeditivos. Escrita retida. Publicação será confirmada separadamente.",
-    "16/12/2026 — lote 02: 8/8 obras passaram modo de leitura, 24/24 zoom nativo, árvore de acessibilidade com títulos e controles. Flowers For Me: imagem local verificada, modal e foco; axe Chromium/WebKit sem violações; sete restantes: run 49872789331 e 49875146939. Orca dispensado. Primeira Viagem e Sincronia retidas. Publicação separada de aceite do candidato."
+    "16/12/2026 — lote 02: 8/8 obras passaram modo de leitura, 24/24 zoom nativo, árvore de acessibilidade com títulos e controles. Flowers For Me: imagem local verificada, modal e foco; axe Chromium/WebKit sem violações; sete restantes: run 49872789331 e 49875146939. Orca dispensado. Primeira Viagem e Sincronia retidas. Publicação separada de aceite do candidato.",
+    "16/12/2026 — Flor-de-Lis: aprovação estética explícita do Estudo 01, HTML exato 11202 bytes arquivado privadamente, SHA-256 local e Drive coincidentes. Lote 04 iniciado após fechamento dos lotes anteriores. Não promover antes da conciliação literal. Próximo estudo: Um Quatro Antes de Dirigir."
   ],
   "entries": [
     {
@@ -7338,15 +7339,18 @@
       "title": "Flor-de-Lis",
       "author": "Saavedra",
       "publication_date": "2009-11-23",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Simetria interrompida",
+      "approval_evidence": "Miguel, 16/12/2026: aprovação estética explícita do arquivo flor-de-lis-estudo-01.html e respectivo SHA-256; conferência documental exigida antes da publicação.",
+      "approved_html_sha256": "476fb791d947714389515e7e238b590e309845a760969d64132af015f3508314",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-04",
+      "approved_html_archive": "https://drive.google.com/file/d/1FasSq8SmogZHmLPA_qQv7sD2TgFAbXt5/view?usp=drivesdk",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "pending_literal_source_reconciliation"
     },
     {
       "id": "p-4920975394210964441",
