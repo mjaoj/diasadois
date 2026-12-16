@@ -31,7 +31,8 @@
     "16/12/2026 — Right in Two Estudo 02 aprovado; SHA-256 e arquivo privado conferidos; Estudo 01 preservado e rejeitado. Lote 04: 3/10. Próximo estudo: Registos de Voz.",
     "16/12/2026 — Registos de Voz Estudo 01 aprovado; arquivo privado e SHA-256 conferidos; lote 04: 4/10.",
     "16/12/2026 — Marta Hugon, Lux, 17.10.07, 5* Estudo 02 aprovado; arquivo privado e SHA-256 conferidos. Lote 04: 5/10.",
-    "16/12/2026 — Room At The Top Estudo 01 revisão mobile aprovado; arquivo privado e SHA-256 conferidos. Lote 04: 6/10."
+    "16/12/2026 — Room At The Top Estudo 01 revisão mobile aprovado; arquivo privado e SHA-256 conferidos. Lote 04: 6/10.",
+    "16/12/2026 — Brasileiras e Macedônias Estudo 01 aprovado; arquivo privado e SHA-256 conferidos. Lote 04: 7/10."
   ],
   "entries": [
     {
@@ -111,15 +112,18 @@
       "title": "Brasileiras e Macedônias",
       "author": "Saavedra",
       "publication_date": "2007-11-07",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Entre a voz e o rótulo",
+      "approval_evidence": "Miguel, 16/12/2026: aprovação explícita do Estudo 01 e SHA-256 correspondente.",
+      "approved_html_sha256": "63f4739d9f31b92e6e5400bda154f8eb328d997774586ed9de282eca361aac66",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-04",
+      "approved_html_archive": "https://drive.google.com/file/d/1w__OfE-MwtDj6JGqzO6yNs3LlieXHDTA/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "approved_awaiting_batch_publication"
     },
     {
       "id": "p-8954135389489649908",
