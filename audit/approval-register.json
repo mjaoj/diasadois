@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-16",
   "baseline": {
     "protocol_blob": "48253d7ce2d8d4b2f2687fe6616c7e4488b357ae",
     "index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
@@ -20,7 +20,8 @@
   "notes": [
     "Reconciliação inicial das aprovações documentadas; ausência de registro não prova ausência de estudo histórico.",
     "Implantação confirmada pelo Pages não constitui verificação individual no navegador ou homologação funcional.",
-    "Hashes históricos não transcritos quando não verificados; consultar audit/README.md."
+    "Hashes históricos não transcritos quando não verificados; consultar audit/README.md.",
+    "16/12/2026: reconciliadas Joana Isabel e Au Tour de Ma Chambre com o protocolo do ramo de trabalho (ratificação de 15/12). Seções do index literalmente coincidentes; Pages histórico 49536595183 concluído com sucesso. Registro apenas; nenhuma alteração de composição ou homologação. Equivalência com os HTMLs históricos não comprovada."
   ],
   "entries": [
     {
@@ -2158,15 +2159,25 @@
       "title": "Joana Isabel",
       "author": "Saavedra",
       "publication_date": "2009-10-31",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 11 — composição fotográfica vigente",
+      "approval_evidence": "Aprovação estrutural de 11/12/2026 ratificada em 15/12/2026, registrada no protocolo do ramo curadoria/lote-01; em 16/12 conferida identidade literal da seção no index de main e do ramo de trabalho.",
       "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "index.html#joana",
+      "deployment": "pages_confirmed_baseline",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": null,
+      "historical_approval": {
+        "date": "2026-12-11",
+        "scope": "Dissolução gradual e continuidade entre texto e fotografia",
+        "ratified_on": "2026-12-15",
+        "current_composition": "index.html#joana",
+        "main_index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
+        "working_index_blob": "5e4999a2688ba10bc43014dbca2ce73eb22ec1e2",
+        "section_matches_main": true,
+        "exact_historical_html_verified": false
+      }
     },
     {
       "id": "p-2743500895237122204",
@@ -2188,15 +2199,25 @@
       "title": "Au Tour de Ma Chambre",
       "author": "Angelus",
       "publication_date": "2009-11-02",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 11 — composição multifotográfica vigente",
+      "approval_evidence": "Aprovação estrutural de 11/12/2026 ratificada em 15/12/2026, registrada no protocolo do ramo curadoria/lote-01; em 16/12 conferida identidade literal da seção no index de main e do ramo de trabalho.",
       "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "index.html#chambre",
+      "deployment": "pages_confirmed_baseline",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": null,
+      "historical_approval": {
+        "date": "2026-12-11",
+        "scope": "Continuidade e sobreposições entre fotografias",
+        "ratified_on": "2026-12-15",
+        "current_composition": "index.html#chambre",
+        "main_index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
+        "working_index_blob": "5e4999a2688ba10bc43014dbca2ce73eb22ec1e2",
+        "section_matches_main": true,
+        "exact_historical_html_verified": false
+      }
     },
     {
       "id": "p-8329847561649905661",
