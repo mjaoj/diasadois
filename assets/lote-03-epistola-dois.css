@@ -1,0 +1,4 @@
+#generic.era-sedutor-port-active:not([hidden]){display:block}
+#generic.era-sedutor-port-active>.field,#generic.era-sedutor-port-active>.reading{display:none!important}
+#generic.dois-port-active:not([hidden]){display:block}
+#generic.dois-port-active>.field,#generic.dois-port-active>.reading{display:none!important}

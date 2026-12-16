@@ -14,3 +14,11 @@ Consultar audit/PROMPT-MESTRE.md (v1.3) para decisões vigentes. 16/12/2026: lot
 ### Sincronia (Tripe i-viii)
 
 A retenção documental foi resolvida por confronto do título, autoria, blocos e espaço original com o Atom. Foto 070 local (720×482), ampliação, dois campos de sete elementos, progressão, leitura e ida/volta na série verificados no navegador. Os bytes do módulo transferido conferem com os bytes testados. Candidato `a77d729ed3e12f97c266477a14a47ab9a3c40223`; o registro de implantação será fechado após o Pages e a abertura da rota pública.
+
+## 16/12/2026 — fechamento dos lotes autorizados
+
+Sincronia verificada em produção no commit `f1dc4741964606af7e6b10c7cbeb4bcf240d494f` (Pages 49905817893): composição individual, imagem 720×482, ampliação e camadas genéricas ocultas. O URL versionado do CSS evitou reaproveitamento da folha anterior em cache.
+
+Foram homologadas e integradas nove portabilidades novas: Primeira Viagem, Tripe i-x–i-xv, Era O Sedutor, E Detestava e Dois. Artefatos aprovados confrontados pelo SHA-256; texto, metadados, estrutura e fotografias comparados ao Atom. Testes Chromium em desktop e 390×844, com mídia local, modos de leitura, abertura/fechamento de fotografia e navegação, sem dependência operacional do Blogger. A página histórica de Guia permanece como referência documental indisponível; não houve substituição. A implantação e o navegador público das nove entradas serão registrados após o Pages.
+
+As Academias de Ginástica C+A já abre na rota opt-in aprovada, sem promoção na rota padrão. Escrita permanece com o fac-símile original; a certificação da camada textual exige transcrição autoral para as rasuras e pontuação. Nenhuma nova decisão estética, mudança de infraestrutura ou permissão.

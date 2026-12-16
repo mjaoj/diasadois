@@ -1,0 +1,12 @@
+#generic.vieram-port-active:not([hidden]){display:block}
+#generic.vieram-port-active>.field,#generic.vieram-port-active>.reading{display:none!important}
+#generic.tudo-muda-port-active:not([hidden]){display:block}
+#generic.tudo-muda-port-active>.field,#generic.tudo-muda-port-active>.reading{display:none!important}
+#generic.a-guerra-port-active:not([hidden]){display:block}
+#generic.a-guerra-port-active>.field,#generic.a-guerra-port-active>.reading{display:none!important}
+#generic.exercicios-port-active:not([hidden]){display:block}
+#generic.exercicios-port-active>.field,#generic.exercicios-port-active>.reading{display:none!important}
+#generic.muda-tudo-port-active:not([hidden]){display:block}
+#generic.muda-tudo-port-active>.field,#generic.muda-tudo-port-active>.reading{display:none!important}
+#generic.jukebox-port-active:not([hidden]){display:block}
+#generic.jukebox-port-active>.field,#generic.jukebox-port-active>.reading{display:none!important}

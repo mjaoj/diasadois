@@ -637,11 +637,18 @@
       "approved_html_sha256": null,
       "integrated": false,
       "module": null,
-      "deployment": "not_deployed_as_approved_version",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_public_opt_in_only",
+      "functional_homologation": "visually_verified_in_opt_in_scope",
       "batch": "lote-03",
-      "integration_status": "blocked_exact_snapshot_and_integrated_validation",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "integration_status": "approved_variant_already_served_opt_in_no_default_promotion",
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "public_verification": {
+        "date": "2026-12-16",
+        "browser": "Chromium",
+        "route": "?estudo=academias-ca#academias",
+        "composition_rendered": true,
+        "scope": "Somente variante C+A acionada explicitamente; rota comum mantida."
+      }
     },
     {
       "id": "p-8458747309726566818",
@@ -4468,11 +4475,12 @@
       "approved_html_sha256": "d549841b190dfd23b2894ede145756a3abb3495175b886c3ab0fc19e310952fd",
       "integrated": false,
       "module": null,
-      "deployment": "not_deployed_as_approved_version",
+      "deployment": "historical_facsimile_only",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
       "integration_status": "blocked_transcription_certification",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "remaining_gate": "Fac-símile original confirmado; camada textual aprovada não consta no Atom e requer fonte textual autoral para certificar rasuras e pontuação."
     },
     {
       "id": "p-990727968734429900",
@@ -5787,13 +5795,19 @@
       "approved_version": "Estudo 01 — paisagem abstrata",
       "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação de primeira-viagem-estudo-01.html.",
       "approved_html_sha256": "7a51e9bad38466e269d6ecfb1645d357a455048ce8d06f3f2c571a3f52544bc8",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_deployed_as_approved_version",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/primeira-viagem-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-02",
-      "integration_status": "blocked_documentary_correction",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "integration_prepared": true,
+      "port_evidence": {
+        "module_sha256": "c7ae2e660bfc92214965f1475c1d464ed92194efee282c85833aa9dc7230635b",
+        "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
+        "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      }
     },
     {
       "id": "p-6670903597393221003",
@@ -6934,10 +6948,10 @@
       "approved_html_sha256": "4e4508d36a39548cfb9eb44154b17229e78687d6083d6c1b2a87d8333f548a28",
       "integrated": true,
       "module": "assets/sincronia-port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_integrated_browser",
       "batch": "lote-02",
-      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
@@ -6945,6 +6959,15 @@
         "module_sha256": "c5bd573284e7d0daf8e93ff9779259c75c871d08be4f5b472cbfb51681639d62",
         "canonical_comparison": "Literal do título e dos dois blocos Atom, espaço original restituído; foto 070 local.",
         "browser": "Chrome/macOS 1180 e 390×844; dois campos de sete elementos, foto original 720×482, ampliação, leitura e navegação verificadas."
+      },
+      "public_verification": {
+        "source_commit": "f1dc4741964606af7e6b10c7cbeb4bcf240d494f",
+        "pages_run": 49905817893,
+        "date": "2026-12-16",
+        "browser": "Chrome",
+        "route": "#p-8834523172710499224",
+        "composition_rendered": true,
+        "legacy_hidden": true
       }
     },
     {
@@ -7144,13 +7167,19 @@
       "approved_version": "Estudo 02 — Tempos da percepção",
       "approval_evidence": "Miguel, 15/12/2026: «aprovado» após revisão solicitada dos tempos internos da narrativa.",
       "approved_html_sha256": "731df47fc82709e842e20ae8db9f52fbc7c466738fe61c5397b825527077bbf7",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_deployed_as_approved_version",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/vieram-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "pending_port",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "integration_prepared": true,
+      "port_evidence": {
+        "module_sha256": "ad78d50cfa95edf0f53bd0f75951faaabcb05fec0384ba9d0c6a9b94bb292b39",
+        "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
+        "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      }
     },
     {
       "id": "p-7128867155722858038",
@@ -7161,13 +7190,19 @@
       "approved_version": "Estudo 01 — Alternância, ruptura e retorno",
       "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
       "approved_html_sha256": "03775070267ceb5a9cf6a18d36e19f79c076c62bf10add39e5e292d8c4a11106",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_deployed_as_approved_version",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/tudo-muda-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "pending_port",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "integration_prepared": true,
+      "port_evidence": {
+        "module_sha256": "384c9594aeda47582ccd590abbc5381d461bf2e554e27d6551d4cd5136c9de39",
+        "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
+        "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      }
     },
     {
       "id": "p-8547289000665143467",
@@ -7178,13 +7213,19 @@
       "approved_version": "Estudo 01 — Aparição, ameaça, horizonte",
       "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
       "approved_html_sha256": "d51a3dcb8353e69ade58a21eb1e1f8d3b50725f70ca9f1c7cc1837b8ef53a395",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_deployed_as_approved_version",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/a-guerra-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "pending_port",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "integration_prepared": true,
+      "port_evidence": {
+        "module_sha256": "1b0551bf91aa68cfd873b09d7fc686d9da78e3e96982278947ff536be5b7454b",
+        "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
+        "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      }
     },
     {
       "id": "p-4579250933649195539",
@@ -7195,13 +7236,19 @@
       "approved_version": "Estudo 01 — Ritmo interrompido",
       "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
       "approved_html_sha256": "b63a6c1eeee60aeeb9b49f08e8f9aba4166651753ed06d9d0dc3efe96ba797b0",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_deployed_as_approved_version",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/exercicios-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "pending_port",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "integration_prepared": true,
+      "port_evidence": {
+        "module_sha256": "2d72f7a613a608924b674f070387f24024634308052ac75a2ba48857a88a3f84",
+        "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
+        "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      }
     },
     {
       "id": "p-899124692656639173",
@@ -7212,13 +7259,19 @@
       "approved_version": "Estudo 01 — Dentro, fora, escrever",
       "approval_evidence": "Miguel, 15/12/2026: «Aprovado. Registre Muda Tudo e avance imediatamente para Jukebox (Tripe i-xv), entregando a próxima prévia interativa.»",
       "approved_html_sha256": "45ffa8ef85ab415ae5f4a1b4c86eb8084b4f1e016bc112ee9a49c193f12d0c8f",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_deployed_as_approved_version",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/muda-tudo-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "pending_port",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "integration_prepared": true,
+      "port_evidence": {
+        "module_sha256": "ea854f57c73aeffa26e48778835046c0e2860d82844c6e3e1c335c80c1fbe107",
+        "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
+        "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      }
     },
     {
       "id": "p-839215230816808744",
@@ -7259,13 +7312,19 @@
       "approved_version": "Estudo 03 — Interrupção e silêncio (reconstrução)",
       "approval_evidence": "Miguel, 16/12/2026: «Aprovo Jukebox — Estudo 03, Interrupção e silêncio. Registre a aprovação e apresente o próximo HTML.»",
       "approved_html_sha256": "1380069c2fd46a2282b6e31d8d0ee21933836b4d6e95821750046dec481fe7c4",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_deployed_as_approved_version",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/jukebox-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "pending_port",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "integration_prepared": true,
+      "port_evidence": {
+        "module_sha256": "8f12642c6b5b907abb8a276ed6453978b256de4d1a5132f8de7cd38f982110b7",
+        "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
+        "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      }
     },
     {
       "id": "p-6863151754659286559",
@@ -7276,13 +7335,19 @@
       "approved_version": "Estudo 01 — Olhar e contraponto",
       "approval_evidence": "Miguel, 16/12/2026: «aprovado» após apresentação da prévia interativa.",
       "approved_html_sha256": "4546979392812f44f819db8ff0052673861b68cd12625319b5367a3c3face96d",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_deployed_as_approved_version",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/era-sedutor-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "blocked_pending_literal_xml_reconciliation",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "integration_prepared": true,
+      "port_evidence": {
+        "module_sha256": "43d0438e5ae2bd1b36aed4af4f995c871f5e9583c83a2b609d96fde0ca4582e0",
+        "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
+        "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      }
     },
     {
       "id": "p-6005040321554632117",
@@ -7293,13 +7358,19 @@
       "approved_version": "Estudo 02 — Dois campos",
       "approval_evidence": "Miguel, 16/12/2026: «Aprovo o Estudo 2», após apresentação do Estudo 03; seleção expressa da variante 02.",
       "approved_html_sha256": "84a59b8be5a663162aea9c818f3b91f33421199c901760d0a926cebcd5a8664a",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_deployed_as_approved_version",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/dois-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "blocked_pending_literal_xml_reconciliation",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "integration_prepared": true,
+      "port_evidence": {
+        "module_sha256": "21b5efaf6ebe5001a5e5a094b4f2051d76f84cacef45731da7e3e4744a740676",
+        "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
+        "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+      }
     }
   ],
   "latest_checkpoint": {

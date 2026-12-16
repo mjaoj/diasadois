@@ -16,3 +16,5 @@
 #generic.um-azul-port-active>.field,#generic.um-azul-port-active>.reading{display:none!important}
 #generic.sincronia-port-active:not([hidden]){display:block}
 #generic.sincronia-port-active>.field,#generic.sincronia-port-active>.reading{display:none!important}
+#generic.primeira-viagem-port-active:not([hidden]){display:block}
+#generic.primeira-viagem-port-active>.field,#generic.primeira-viagem-port-active>.reading{display:none!important}
