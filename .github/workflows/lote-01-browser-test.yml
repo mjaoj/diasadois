@@ -1,4 +1,4 @@
-name: Lote 01-A — Orca com captura de fala em PTY
+name: Lote 01-A — Orca, revalidação dos quatro títulos
 on:
   push:
     branches: [curadoria/lote-01]
