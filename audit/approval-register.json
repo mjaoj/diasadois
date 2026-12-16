@@ -34,7 +34,8 @@
     "16/12/2026 — Não Sou Eu: recuperado HTML exato do Estudo 01 aprovado na Biblioteca, SHA-256 confirmado. Estudo 02 preservado como reconstrução não adotada. Fonte Takeout verificada, autoria Saavedra, data de publicação 2009-10-27, zero comentários vinculados por in-reply-to. Diferenças estruturais anotadas. Lote 01 pendente de portabilidade. Lote 03 com nove aprovações. Sem publicação ou homologação.",
     "16/12/2026 — Quinto módulo preparado no lote 01, Não Sou Eu. Lote 02: dez títulos do corpus iguais ao XML; texto sem tags coincidente nas dez obras descontando somente o marcador editorial de imagem de Primeira Viagem. Preservar espaços nos módulos, inclusive Sincronia. Revisão privada de Primeira Viagem arquivada sem substituir o aprovado. Sem promoção.",
     "16/12/2026 — Silence Estudo 03 rev.1: prévia aprovada reaberta e SHA-256 recalculado; confronto literal de dois comentários/metadados e referência sonora com corpus passou. Dois módulos preparados e relidos no ramo de trabalho, sem ativação no índice. Chromium local funcional em teste mínimo; DNS/transferência GitHub raw falhou, XML original não localizado nesta sessão e áudio externo não ouvido. Cinco portabilidades anteriores preservadas. Dois lotes vencidos permanecem bloqueados; 32 integradas, 29 aprovadas pendentes. Nenhuma promoção, publicação, homologação ou novo estudo. Próximo passo: concluir conciliação XML e testes de Silence, depois prosseguir com os restantes do lote 01.",
-    "16/12/2026 — Miguel determinou suspensão operacional do skill de continuidade; não executado. ZIP Dias-a-Dois-Takeout.zip recuperado na Biblioteca (SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe); feed.atom coincidente com segunda exportação (SHA-256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c). Silence: conciliação fonte/HTML e sintaxe. [{\"title\":\"Primeiras Impressões\",\"hashMatch\":true,\"imageUrlsExact\":true,\"commentsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/primeiras-impressoes-port.js\",\"readback\":true},{\"title\":\"Últimas Impressões\",\"hashMatch\":true,\"imageUrlsExact\":true,\"commentsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/ultimas-impressoes-port.js\",\"readback\":true},{\"title\":\"Janela\",\"hashMatch\":true,\"paragraphsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/janela-port.js\",\"readback\":true}]. Sem ativação, promoção, homologação ou publicação. Escrita: transcrição do manuscrito exige conferência literal antes da portabilidade definitiva."
+    "16/12/2026 — Miguel determinou suspensão operacional do skill de continuidade; não executado. ZIP Dias-a-Dois-Takeout.zip recuperado na Biblioteca (SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe); feed.atom coincidente com segunda exportação (SHA-256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c). Silence: conciliação fonte/HTML e sintaxe. [{\"title\":\"Primeiras Impressões\",\"hashMatch\":true,\"imageUrlsExact\":true,\"commentsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/primeiras-impressoes-port.js\",\"readback\":true},{\"title\":\"Últimas Impressões\",\"hashMatch\":true,\"imageUrlsExact\":true,\"commentsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/ultimas-impressoes-port.js\",\"readback\":true},{\"title\":\"Janela\",\"hashMatch\":true,\"paragraphsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/janela-port.js\",\"readback\":true}]. Sem ativação, promoção, homologação ou publicação. Escrita: transcrição do manuscrito exige conferência literal antes da portabilidade definitiva.",
+    "16/12/2026 — Janela: 13/15 âncoras e destinos literais confirmados contra Atom (normalização explícita do endereço Archive.org). Disponibilidade externa não confirmada. GitHub Actions 49837108881 falhou na instalação do Playwright em Ubuntu 26.04, sem execução do navegador. Novo ensaio em Ubuntu 24.04 iniciado, run 49837382755, commit 185e913750712f764be76ef6a8e61c73fce3f51d. Main e índice do ramo não alterados. Escrita: fac-símile reexaminado; transcrição de leitura permanece não certificada literalmente devido a rasuras e ambiguidades manuscritas."
   ],
   "entries": [
     {
@@ -2665,7 +2666,12 @@
         "archive_individual_sha256": "matched_recomputed",
         "source_check": "11_paragraph_sha256_matched",
         "integrated_browser": "not_executed",
-        "scope": "source_check_and_isolated_port_no_publication"
+        "scope": "source_check_and_isolated_port_no_publication",
+        "link_check": {
+          "source_links": 15,
+          "approved_links": 15,
+          "exact_after_audio_url_normalization": 13
+        }
       },
       "port_staged": true,
       "integration_prepared": false,
