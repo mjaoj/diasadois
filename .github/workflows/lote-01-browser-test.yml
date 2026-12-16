@@ -16,9 +16,10 @@ jobs:
           node-version: '22'
       - run: npm install --no-save playwright@1.51.1
       - run: npx playwright install --with-deps chromium
-      - run: sudo apt-get update && sudo apt-get install -y orca speech-dispatcher speech-dispatcher-espeak-ng espeak-ng xdotool dbus-x11 at-spi2-core
+      - run: sudo apt-get update && sudo apt-get install -y orca speech-dispatcher speech-dispatcher-espeak-ng espeak-ng xdotool dbus-x11 at-spi2-core openbox pulseaudio pulseaudio-utils
       - run: xvfb-run -a dbus-run-session -- node audit/lote-01-orca-test.mjs
         env:
           NO_AT_BRIDGE: '0'
           GTK_MODULES: gail:atk-bridge
           ACCESSIBILITY_ENABLED: '1'
+          PYTHONUNBUFFERED: '1'
