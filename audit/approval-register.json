@@ -32,7 +32,8 @@
     "16/12/2026 — após aprovação de Academias C+A, reconstruído Jukebox em variante Estudo 03, preservados os três candidatos anteriores. Arquivo privado confirmado por SHA-256; candidato único em avaliação, nenhuma publicação. A aprovação explícita de Não Sou Eu permanece válida, mas eventual reconstrução exigirá nova avaliação.",
     "16/12/2026 — Jukebox Estudo 03 explicitamente aprovado; hash da cópia do Drive e do HTML apresentado conferido. Nona aprovação do lote 03; 29 aprovados pendentes no total. Próxima avaliação: Não Sou Eu, versão reconstruída se original indisponível, sem revogar aprovação anterior. Nenhuma promoção.",
     "16/12/2026 — Não Sou Eu: recuperado HTML exato do Estudo 01 aprovado na Biblioteca, SHA-256 confirmado. Estudo 02 preservado como reconstrução não adotada. Fonte Takeout verificada, autoria Saavedra, data de publicação 2009-10-27, zero comentários vinculados por in-reply-to. Diferenças estruturais anotadas. Lote 01 pendente de portabilidade. Lote 03 com nove aprovações. Sem publicação ou homologação.",
-    "16/12/2026 — Quinto módulo preparado no lote 01, Não Sou Eu. Lote 02: dez títulos do corpus iguais ao XML; texto sem tags coincidente nas dez obras descontando somente o marcador editorial de imagem de Primeira Viagem. Preservar espaços nos módulos, inclusive Sincronia. Revisão privada de Primeira Viagem arquivada sem substituir o aprovado. Sem promoção."
+    "16/12/2026 — Quinto módulo preparado no lote 01, Não Sou Eu. Lote 02: dez títulos do corpus iguais ao XML; texto sem tags coincidente nas dez obras descontando somente o marcador editorial de imagem de Primeira Viagem. Preservar espaços nos módulos, inclusive Sincronia. Revisão privada de Primeira Viagem arquivada sem substituir o aprovado. Sem promoção.",
+    "16/12/2026 — Silence Estudo 03 rev.1: prévia aprovada reaberta e SHA-256 recalculado; confronto literal de dois comentários/metadados e referência sonora com corpus passou. Dois módulos preparados e relidos no ramo de trabalho, sem ativação no índice. Chromium local funcional em teste mínimo; DNS/transferência GitHub raw falhou, XML original não localizado nesta sessão e áudio externo não ouvido. Cinco portabilidades anteriores preservadas. Dois lotes vencidos permanecem bloqueados; 32 integradas, 29 aprovadas pendentes. Nenhuma promoção, publicação, homologação ou novo estudo. Próximo passo: concluir conciliação XML e testes de Silence, depois prosseguir com os restantes do lote 01."
   ],
   "entries": [
     {
@@ -2275,7 +2276,7 @@
       "approval_evidence": "Miguel: aprovado com ajustes, 15/12/2026; audit/README.md",
       "approved_html_sha256": "9258a7eb29584fcb47c8b1cfd595fe79433e943d07f53e7f796ed4d51b2d6100",
       "integrated": false,
-      "module": null,
+      "module": "assets/silence-estudo03.js; assets/silence-estudo03.css",
       "deployment": "pending_batch",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
@@ -2313,16 +2314,24 @@
         }
       ],
       "approved_artifact_drive": "https://drive.google.com/file/d/1G49M-unZOs3phkJspb4GmcPtz67UeLq8/view?usp=drivesdk",
-      "approved_artifact_sha256_verified": false,
+      "approved_artifact_sha256_verified": true,
       "integration_prepared": false,
       "approved_html_archive": "https://drive.google.com/file/d/1G49M-unZOs3phkJspb4GmcPtz67UeLq8/view",
       "archive_status": "sha256_remote_verified",
       "reconciliation_2026_12_16": {
-        "archive_individual_sha256": "matched",
-        "source_check": "image_or_media_source_verification_pending",
+        "archive_individual_sha256": "matched_recomputed_utf8_and_provider",
+        "source_check": "corpus_comments_and_metadata_exact_audio_url_canonicalized_xml_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
-      }
+        "scope": "partial_source_audit_no_publication",
+        "last_error": "Pasta Acervo original retornou zero itens; busca Drive do Takeout sem resultado, busca Library sem ZIP. Blogger e MP3 indisponíveis na consulta pública. Chromium local iniciou com sucesso, mas DNS GitHub e transporte dos arquivos de ramo por URL raw falharam. Não se trata de prova de indisponibilidade da mídia.",
+        "next_action": "Recuperar ZIP/XML canônico por referência autorizada, comparar estruturalmente comentários e mídia de Silence, transferir módulos exatos para Chromium, testar reprodução/autoplay/pausa/saída/foco/navegação e só então ativar no índice do ramo."
+      },
+      "integration_status": "blocked_literal_xml_and_browser_port_staged",
+      "port_staged": true,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "25e2498efa5dad45208e910d7b77855feeb81acf",
+      "css_blob": "114fd8ca03a47be8d913822e416c85a1cab6ac34",
+      "port_validation": "HTML aprovado recuperado via Drive; SHA-256 recalculado sobre os 9156 bytes UTF-8, coincidente com registro e metadados. Dois comentários, autores/datas, título, metadados, marcador de mídia e URL sonora normalizada comparados literalmente com data/posts-3.js blob 4fa6b2670a7ed5d74d3a9d67a30e20746560a597. CSS, SVG, comandos de reprodução e lógica do HTML aprovado portados isoladamente; adaptações à navegação, modo de foco e encerramento do áudio ao sair. Leitura de volta dos dois módulos coincidiu com a escrita. Índice não alterado, nenhuma ativação. Sintaxe e testes do módulo em navegador não executados; não homologado."
     },
     {
       "id": "joana",
