@@ -1,0 +1,21 @@
+name: Preservação privada — imagens recuperadas
+on:
+  push:
+    branches: [curadoria/lote-01]
+    paths: ['.github/workflows/photography-private.yml']
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m venv /tmp/photography && /tmp/photography/bin/pip install Pillow==11.3.0
+      - run: /tmp/photography/bin/python audit/recover-photography-private.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovered-photos-encrypted
+          path: recovered-photos.cms
+          retention-days: 1
