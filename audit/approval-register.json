@@ -24,7 +24,8 @@
     "15/12/2026: aprovação histórica estrutural de Joana Isabel e Au Tour de Ma Chambre ratificada por Miguel; seções vigentes conferidas idênticas em main e lote 01. Sem nova publicação nem contagem no lote; não presumir aprovação histórica de outras obras sem evidência. Estudo 11 como base não homologa individualmente todas as obras.",
     "15/12/2026: regra transversal expressa de Miguel — comentários são paratexto editorial, não corpo autoral; localização consistente após a obra e antes da navegação final, com espaço para novos comentários públicos, inclusive quando não houver comentários históricos. Implementação global e mecanismo de publicação/moderação pendentes; não alterar Blogger histórico nem introduzir custos ou serviços sem autorização.",
     "15/12/2026: lote 01 atingiu dez aprovações. Nove arquivos aprovados preservados e verificados por SHA-256 (oito HTMLs individuais e ZIP das Impressões com membros locais conferidos). Quatro portabilidades no ramo (Festa, Venha, Anonas, Doentes), seis pendentes. Não Sou Eu: recuperação de bytes bloqueada pela biblioteca; manter aprovação e não reconstruir silenciosamente. Corrigida condição de título de Festa; Doentes testado em fixture isolada. Não promover lote incompleto nem declarar Pages/homologação. Continuidade: Flowers For Me em avaliação no lote 02; produção intacta.",
-    "15/12/2026: lote 02 atingiu dez aprovações com arquivo remoto verificado por SHA-256. Nenhuma das dez portabilidades concluída; Primeira Viagem bloqueada por divergência documental. Lote 01 ainda com quatro portabilidades preparadas, seis pendentes; Não Sou Eu sem HTML exato. Não promover lotes incompletos. Continuidade no lote 03 sem aguardar resolução das pendências."
+    "15/12/2026: lote 02 atingiu dez aprovações com arquivo remoto verificado por SHA-256. Nenhuma das dez portabilidades concluída; Primeira Viagem bloqueada por divergência documental. Lote 01 ainda com quatro portabilidades preparadas, seis pendentes; Não Sou Eu sem HTML exato. Não promover lotes incompletos. Continuidade no lote 03 sem aguardar resolução das pendências.",
+    "16/12/2026: continuidade após bloqueio localizado de recuperação do HTML de Jukebox; estudo independente Era O Sedutor, E Detestava criado e arquivado na pasta privada do projeto, sem aprovação. Conferência direta com fonte XML e homologação pendentes; main inalterado."
   ],
   "entries": [
     {
@@ -3078,14 +3079,15 @@
           "source": "data/posts-3.js; audit/inventory.json; media/photos-9.js (photo-082); Direção artística v0.1; Muda Tudo aprovado",
           "validation": "Revisão solicitada por Miguel em 16/12/2026: seguir cada inflexão da narrativa. 16 âncoras por expressão: semelhança, reconhecimento, cessação, estranhamento, transformação do visor, ausência, silêncio, pássaros, retorno ao silêncio, adiamento, H em hinverno, supressão do H, mudo/aspirado, contraste guerra, duas perguntas finais. Três parágrafos comparados exatamente ao Estudo 01 e ao corpus; espaços originais mantidos apesar de colagens na mensagem. URL e dimensões da imagem intactas. Chromium local 12 dimensões, JPEG sintético 337×155 e rede bloqueada: 176/176 estados amostrados em 11 formatos animados, 844×390 estático; sem overflow horizontal/exceções, campo sticky contido, modal Enter/Escape, retorno de foco, só conteúdo e movimento reduzido. Não verificados imagem autêntica no navegador, fonte web, inspeção visual integral, Safari, zoom, leitor de tela, integração ou publicação. Estudo 01 preservado localmente, nenhuma aprovação estética ainda."
         }
-      ]
+      ],
+      "recovery_blocker": "16/12/2026: HTML exato da revisão 1 não localizado no Drive, biblioteca ou árvore GitHub consultados. Preservar candidato/hash e estado de avaliação; continuar estudos independentes. Não reconstruir ou promover silenciosamente."
     },
     {
       "id": "p-6863151754659286559",
       "title": "Era O Sedutor, E Detestava",
       "author": "Saavedra",
       "publication_date": "2009-11-26",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -3093,7 +3095,17 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-03",
+      "candidate": {
+        "version": "Estudo 01 — Olhar e contraponto",
+        "preview": "era-o-sedutor-e-detestava-estudo-01.html",
+        "sha256": "4546979392812f44f819db8ff0052673861b68cd12625319b5367a3c3face96d",
+        "source": "data/posts-3.js, blob 4fa6b2670a7ed5d74d3a9d67a30e20746560a597; audit/inventory.json; media/photos-9.js, photo-083 a photo-088",
+        "source_length": 3536,
+        "source_fnv1a": "0e33b1b6",
+        "validation": "Seis fotografias autênticas examinadas pelo conector (cinco monocromáticas, uma colorida); corpo HTML reproduzido sem alteração no arquivo, comprimento/FNV coincidentes com corpus; comparação direta com XML original não executada, não certificado fiel. Campo persistente com dois planos móveis e seis estados vinculados à sequência fotográfica; imagens em ordem original via ativos públicos do site, sem filtros. Chromium com imagens sintéticas: seis dimensões (320x568,390x844,768x1024,1024x768,1440x900,844x390), sem overflow/exceções, chegada ao estado final, modal Enter/Escape, modo só conteúdo e movimento reduzido verificados. Imagens autênticas não carregadas no teste; campo não persistente em telas compactas. Sem homologação, sem integração nem publicação.",
+        "archive_status": "uploaded_private_not_hash_reverified"
+      }
     },
     {
       "id": "p-6005040321554632117",
