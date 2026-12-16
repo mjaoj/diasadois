@@ -3057,11 +3057,11 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-03",
       "candidate": {
-        "version": "Estudo 02 — Interrupção e silêncio",
-        "preview": "jukebox-estudo-02.html",
-        "sha256": "e14c914d4103f2524fbdc67f0797cb8aa8903d05f4b115d9cfca4f67de000bce",
+        "version": "Estudo 02 rev. 1 — Interrupção e silêncio",
+        "preview": "jukebox-estudo-02-rev1.html",
+        "sha256": "0f12645a281746fc8f98a9e16ae3c44231b9f90b530ea7bd40f6034a3fb5e88f",
         "source": "data/posts-3.js; audit/inventory.json; media/photos-9.js (photo-082); Direção artística v0.1; Muda Tudo aprovado",
-        "validation": "Revisão solicitada por Miguel em 16/12/2026: seguir cada inflexão da narrativa. 16 âncoras por expressão: semelhança, reconhecimento, cessação, estranhamento, transformação do visor, ausência, silêncio, pássaros, retorno ao silêncio, adiamento, H em hinverno, supressão do H, mudo/aspirado, contraste guerra, duas perguntas finais. Três parágrafos comparados exatamente ao Estudo 01 e ao corpus; espaços originais mantidos apesar de colagens na mensagem. URL e dimensões da imagem intactas. Chromium local 12 dimensões, JPEG sintético 337×155 e rede bloqueada: 176/176 estados amostrados em 11 formatos animados, 844×390 estático; sem overflow horizontal/exceções, campo sticky contido, modal Enter/Escape, retorno de foco, só conteúdo e movimento reduzido. Não verificados imagem autêntica no navegador, fonte web, inspeção visual integral, Safari, zoom, leitor de tela, integração ou publicação. Estudo 01 preservado localmente, nenhuma aprovação estética ainda."
+        "validation": "Revisão solicitada por Miguel em 16/12/2026: seguir cada inflexão da narrativa. 16 âncoras por expressão: semelhança, reconhecimento, cessação, estranhamento, transformação do visor, ausência, silêncio, pássaros, retorno ao silêncio, adiamento, H em hinverno, supressão do H, mudo/aspirado, contraste guerra, duas perguntas finais. Três parágrafos comparados exatamente ao Estudo 01 e ao corpus; espaços originais mantidos apesar de colagens na mensagem. URL e dimensões da imagem intactas. Chromium local 12 dimensões, JPEG sintético 337×155 e rede bloqueada: 176/176 estados amostrados em 11 formatos animados, 844×390 estático; sem overflow horizontal/exceções, campo sticky contido, modal Enter/Escape, retorno de foco, só conteúdo e movimento reduzido. Não verificados imagem autêntica no navegador, fonte web, inspeção visual integral, Safari, zoom, leitor de tela, integração ou publicação. Estudo 01 preservado localmente, nenhuma aprovação estética ainda. Retomada 16/12: comparação literal dos três parágrafos e 16 âncoras com data/posts-3.js, sem normalização. Detectado título DOM sem espaço antes do subtítulo; corrigido para Jukebox (Tripe i-xv) em variante isolada, com rótulo editorial de revisão. Texto dos parágrafos, âncoras e scripts permanecem idênticos ao Estudo 02. Conferência estática executada; bateria de navegador da rev. 1 e comparação direta com XML original ainda pendentes. Demonstrações devem usar exclusivamente âncoras literais ou rótulos interpretativos claramente separados."
       },
       "previous_candidates": [
         {
@@ -3070,6 +3070,13 @@
           "sha256": "e4510990fc76d35335ade154acfdb12b9f18e0a6084d9677f61e4515b127d7af",
           "source": "data/posts-3.js; audit/inventory.json; media/photos-9.js (photo-082); Direção artística v0.1; Muda Tudo aprovado",
           "validation": "Imagem autêntica umcruzeiro.jpg, 337×155, examinada via conector: nota de um cruzeiro com efígie de perfil. Sem recorte ou alteração, referenciada à fonte e ao ativo recuperado. Três parágrafos preservados com oito âncoras: nota/semelhança, cessação da música, visor transformado, pássaros, hinverno, H mudo/aspirado, contraste entre aparelho mudo e guerra, pergunta final. Campo gráfico independente, moldura da nota transforma-se em visor fechado; H temporário, sinais externos e abertura vazia. Sem áudio ou dados inventados. Chromium 12 dimensões, JPEG sintético de 337×155 e rede bloqueada: 88/88 estados em 11 formatos animados, 844×390 estático; sem overflow horizontal ou exceções JS, campo desktop contido, modal Enter/Escape e retorno de foco, só conteúdo e movimento reduzido; corrigida posição inicial em 2560×1440 e repetida bateria completa. Texto confrontado exatamente com os três parágrafos do corpus. Foto autêntica e fonte web não renderizadas no navegador de testes; inspeção visual integral, Safari, zoom, leitores de tela, integração e publicação pendentes."
+        },
+        {
+          "version": "Estudo 02 — Interrupção e silêncio",
+          "preview": "jukebox-estudo-02.html",
+          "sha256": "e14c914d4103f2524fbdc67f0797cb8aa8903d05f4b115d9cfca4f67de000bce",
+          "source": "data/posts-3.js; audit/inventory.json; media/photos-9.js (photo-082); Direção artística v0.1; Muda Tudo aprovado",
+          "validation": "Revisão solicitada por Miguel em 16/12/2026: seguir cada inflexão da narrativa. 16 âncoras por expressão: semelhança, reconhecimento, cessação, estranhamento, transformação do visor, ausência, silêncio, pássaros, retorno ao silêncio, adiamento, H em hinverno, supressão do H, mudo/aspirado, contraste guerra, duas perguntas finais. Três parágrafos comparados exatamente ao Estudo 01 e ao corpus; espaços originais mantidos apesar de colagens na mensagem. URL e dimensões da imagem intactas. Chromium local 12 dimensões, JPEG sintético 337×155 e rede bloqueada: 176/176 estados amostrados em 11 formatos animados, 844×390 estático; sem overflow horizontal/exceções, campo sticky contido, modal Enter/Escape, retorno de foco, só conteúdo e movimento reduzido. Não verificados imagem autêntica no navegador, fonte web, inspeção visual integral, Safari, zoom, leitor de tela, integração ou publicação. Estudo 01 preservado localmente, nenhuma aprovação estética ainda."
         }
       ]
     },
