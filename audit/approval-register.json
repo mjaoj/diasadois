@@ -6794,15 +6794,24 @@
       "title": "Sincronia (Tripe i-viii)",
       "author": "Angelus",
       "publication_date": "2009-11-16",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Convergência de ritmos",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
+      "approved_html_sha256": "4e4508d36a39548cfb9eb44154b17229e78687d6083d6c1b2a87d8333f548a28",
       "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "module": "assets/sincronia-port.js",
+      "deployment": "not_deployed",
+      "functional_homologation": "local_candidate_passed_production_unverified",
+      "batch": "lote-02",
+      "integration_status": "isolated_port_validated_not_promoted",
+      "retention_verification": {
+        "source_atom_sha256": "5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c",
+        "approved_html_sha256": "4e4508d36a39548cfb9eb44154b17229e78687d6083d6c1b2a87d8333f548a28",
+        "module_sha256": "c5bd573284e7d0daf8e93ff9779259c75c871d08be4f5b472cbfb51681639d62",
+        "base_tested": "2c499d73411f40a9313b1cf2e29d7980983f516e",
+        "correction": "Separador autoral no título e espaço literal no final do primeiro bloco; foto autêntica photo-070 servida localmente.",
+        "verification": "Chrome local: larguras 1180 e 390 sem overflow; foto 720×482 e ampliação; 7+7 módulos e progresso; modo só conteúdo, navegação i-ix e retorno; sem erros observados."
+      }
     },
     {
       "id": "p-2676870487441968633",
