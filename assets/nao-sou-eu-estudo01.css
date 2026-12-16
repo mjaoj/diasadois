@@ -1,0 +1,2 @@
+#generic.nao-sou-eu-active:not([hidden]){display:block}
+#generic.nao-sou-eu-active>.field,#generic.nao-sou-eu-active>.reading{display:none!important}
