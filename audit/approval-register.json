@@ -3116,7 +3116,7 @@
       "title": "Dois",
       "author": "Saavedra",
       "publication_date": "2023-10-24",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "in_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -3124,7 +3124,16 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-03",
+      "candidate": {
+        "version": "Estudo 01 — Em presença",
+        "preview": "dois-estudo-01.html",
+        "sha256": "068f289ba843874e99768fb5793d7c8b4c82efe8feea729827a5bcfc56de3fc8",
+        "source": "data/posts-3.js, blob 4fa6b2670a7ed5d74d3a9d67a30e20746560a597; audit/inventory.json; media/photos-10.js, blob ae977d1abdac709780c89767bba8debc199ba624, photo-089",
+        "archive": "https://drive.google.com/file/d/1ghQlhBEhKPnMj7byZnK1UydSINQS_G47/view",
+        "archive_status": "uploaded_private_not_hash_reverified",
+        "validation": "Fotografia autêntica examinada via conector, proporção 4:3, duas pessoas junto à praia. Composição deliberadamente estática: fotografia dominante, título e metadados persistentes à esquerda, dois traços discretos azul/verde; imagem sem filtro ou recorte. Único comentário histórico literal com URL preservada como link, sem player; paratexto após obra. Chromium com JPEG sintético 640×480 e rede interceptada: seis dimensões 320×568,390×844,768×1024,1024×768,1440×900,844×390; título e comentário literal, sem overflow ou exceções JS, modal Enter/Escape e retorno de foco, modo só conteúdo e movimento reduzido. Blogger original inacessível nesta sessão; verificação literal contra XML original, carregamento autêntico, inspeção visual integral, contraste/zoom/leitor de tela/Safari e homologação pendentes. Não certificado como versão fiel. Sem integração/publicação."
+      }
     }
   ]
 }
