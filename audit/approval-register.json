@@ -15,7 +15,8 @@
     "explicit_publication_authorization": "aprovação estética individual autoriza inclusão no lote; sem confirmação adicional",
     "working_branch": "curadoria/lote-01",
     "approval_artifact": "HTML exato + SHA-256 + registro de aprovação; preservar cópia durável sem material privado",
-    "states_independent": true
+    "states_independent": true,
+    "post_approval_flow": "registrar e preservar HTML exato; avançar diretamente ao estudo seguinte; publicar em conjunto no fechamento do lote, sem etapas adicionais"
   },
   "notes": [
     "Reconciliação inicial das aprovações documentadas; ausência de registro não prova ausência de estudo histórico.",
@@ -24,7 +25,8 @@
     "16/12/2026: reconciliadas Joana Isabel e Au Tour de Ma Chambre com o protocolo do ramo de trabalho (ratificação de 15/12). Seções do index literalmente coincidentes; Pages histórico 49536595183 concluído com sucesso. Registro apenas; nenhuma alteração de composição ou homologação. Equivalência com os HTMLs históricos não comprovada.",
     "16/12/2026 — promoção autorizada do lote 01-A: run 49893070555 success; 9/9 composições montadas, 16/16 hashes, 9/9 vínculos de Janela (Martini corrigido), 18/18 setas com contraste >3, Flowers imagem local no modo genérico, Deriva confirmada, zero chamadas aos servidores Blogger e erros JS durante ensaio. Orca dispensado por Miguel. Cinco HTTP 404 documentados não impeditivos. Escrita retida. Publicação será confirmada separadamente.",
     "16/12/2026 — lote 02: 8/8 obras passaram modo de leitura, 24/24 zoom nativo, árvore de acessibilidade com títulos e controles. Flowers For Me: imagem local verificada, modal e foco; axe Chromium/WebKit sem violações; sete restantes: run 49872789331 e 49875146939. Orca dispensado. Primeira Viagem e Sincronia retidas. Publicação separada de aceite do candidato.",
-    "16/12/2026 — Flor-de-Lis: aprovação estética explícita do Estudo 01, HTML exato 11202 bytes arquivado privadamente, SHA-256 local e Drive coincidentes. Lote 04 iniciado após fechamento dos lotes anteriores. Não promover antes da conciliação literal. Próximo estudo: Um Quatro Antes de Dirigir."
+    "16/12/2026 — Flor-de-Lis: aprovação estética explícita do Estudo 01, HTML exato 11202 bytes arquivado privadamente, SHA-256 local e Drive coincidentes. Lote 04 iniciado após fechamento dos lotes anteriores. Não promover antes da conciliação literal. Próximo estudo: Um Quatro Antes de Dirigir.",
+    "16/12/2026 — Miguel esclareceu que Flor-de-Lis e demais versões aprovadas devem aguardar exclusivamente o fechamento do lote, sem etapa intermediária adicional. Prompt Mestre v1.6 prevalece. Arquivo e aprovação anteriores preservados; não publicar isoladamente."
   ],
   "entries": [
     {
@@ -7350,7 +7352,7 @@
       "batch": "lote-04",
       "approved_html_archive": "https://drive.google.com/file/d/1FasSq8SmogZHmLPA_qQv7sD2TgFAbXt5/view?usp=drivesdk",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "pending_literal_source_reconciliation"
+      "integration_status": "approved_awaiting_batch_publication"
     },
     {
       "id": "p-4920975394210964441",
