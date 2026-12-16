@@ -1,0 +1,6 @@
+#generic.primeiras-impressoes-port-active:not([hidden]){display:block}
+#generic.primeiras-impressoes-port-active>.field,#generic.primeiras-impressoes-port-active>.reading{display:none!important}
+#generic.ultimas-impressoes-port-active:not([hidden]){display:block}
+#generic.ultimas-impressoes-port-active>.field,#generic.ultimas-impressoes-port-active>.reading{display:none!important}
+#generic.janela-port-active:not([hidden]){display:block}
+#generic.janela-port-active>.field,#generic.janela-port-active>.reading{display:none!important}
