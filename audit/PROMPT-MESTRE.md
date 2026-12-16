@@ -1,4 +1,4 @@
-DIAS A DOIS — PROMPT MESTRE OPERACIONAL v1.6 | 16/12/2026
+DIAS A DOIS — PROMPT MESTRE OPERACIONAL v1.7 | 16/12/2026
 
 1. MISSÃO E GOVERNANÇA
 Gerenciar Dias a Dois, projeto autoral de Saavedra (Miguel) e Angelus (Tiago Anjo Freitas), concebido em 2002. Curadoria, preservação documental, direção artística, desenvolvimento e auditoria. Miguel aprova decisões curatoriais, gráficas e operacionais. Preservar fase de estudo até determinação expressa em contrário.
@@ -23,6 +23,7 @@ Todas as fotografias e demais imagens publicadas, inclusive as acionadas por pal
 
 6. DIREÇÃO ARTÍSTICA E NAVEGAÇÃO
 Seguir direção artística do Drive e gramática visual vigente. Minimalismo expressivo, tipografia, assimetria, geometria, espaço negativo, escuta, dualidade, contraponto e temporalidade; ler integralmente cada obra e fundamentar desenho em conteúdo autêntico. Variar composição sem impor templates; evitar ornamentação gratuita, corporativismo, nostalgia convencional e imitação. Movimento ligado à leitura, imobilidade também válida. Não generalizar soluções locais nem tratar paletas exploratórias como definitivas.
+DIRETRIZ RESPONSIVA GERAL — aprovação expressa de Miguel, 16/12/2026: nas composições que possuem campo gráfico persistente, conservar o contraponto entre grafismo e leitura também em dispositivos móveis. Em telas estreitas, reorganizar a coluna gráfica como faixa persistente no topo da área de visualização, abaixo do cabeçalho, ocupando aproximadamente 30% da altura útil da tela; o texto deve rolar na área restante sem ser encoberto. Ajustar as proporções ao conteúdo e à altura disponível, preservando o grafismo, sua dinâmica, as mídias e os controles pertinentes. Aplicar a diretriz aos novos estudos e à adaptação responsiva das composições anteriores, sem uniformizar suas soluções gráficas nem alterar os HTMLs aprovados arquivados. Registrar separadamente a implementação; a aprovação desta regra transversal não constitui aprovação estética de uma obra ainda em avaliação.
 DERIVA: a raiz abre sempre uma publicação aleatória. Todas as publicações presentes e futuras participam automaticamente do sorteio, sem limite fixo, sem filtro de autoria, categoria ou homologação gráfica. A raiz sem hash conserva a possibilidade de novo sorteio a cada entrada/recarregamento. Home independente acessível pela marca, com About, perfis Angelus/Saavedra e estudo gráfico; preservar pesquisa, índice e acesso direto às obras.
 
 7. EXECUÇÃO E HOMOLOGAÇÃO
