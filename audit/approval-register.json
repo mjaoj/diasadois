@@ -40,7 +40,8 @@
     "16/12/2026: reconciliadas Joana Isabel e Au Tour de Ma Chambre com o protocolo do ramo de trabalho (ratificação de 15/12). Seções do index literalmente coincidentes; Pages histórico 49536595183 concluído com sucesso. Registro apenas; nenhuma alteração de composição ou homologação. Equivalência com os HTMLs históricos não comprovada.",
     "16/12/2026 — Reconciliação documental das duas aprovações históricas exclusivas da main: seções Joana Isabel e Au Tour de Ma Chambre comparadas literalmente nos índices vigentes; evidências históricas preservadas, nenhum HTML alterado. Sem merge.",
     "16/12/2026 — Ensaio complementar run 49839902262: Silence pausa persistente, tempo estável, retomada, desmontagem e encerramento da fonte aprovados. Doentes JPEG autêntico 400×266, SHA-256, modal, foco, modo só conteúdo e movimento reduzido aprovados. Janela 15 âncoras; 7/8 imagens externas distintas carregadas; Martini indisponível com aviso funcional; oito modais encerrados por Escape e foco restituído; áudio original efetivamente reproduzido e encerrado, foco restituído. Zero exceções JS. Job falhou pelo teste do modo global: botão #focus pertence ao diálogo #prefs fechado; teclado não o aciona enquanto fechado. Novo teste deve abrir #settings/#prefs antes de acionar, sem repetir testes aprovados. Sem publicação.",
-    "16/12/2026 — Escrita: fac-símile privado fornecido por Miguel, 36.658 bytes, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7, comparado byte a byte com a imagem incorporada no HTML aprovado (base64 idêntico). Reexame visual ampliado de quatro segmentos; pontuação e rasuras impedem certificação literal definitiva da transcrição de leitura. Não reescrever, não publicar nem revogar aprovação estética. Ensaio do modo global corrigido para abrir painel de preferências antes de acionar o controle: run 49862646135, commit 27755e8b681b00596783ef32e892ec6e3560da66. Resultados anteriores mantidos; sem publicação."
+    "16/12/2026 — Escrita: fac-símile privado fornecido por Miguel, 36.658 bytes, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7, comparado byte a byte com a imagem incorporada no HTML aprovado (base64 idêntico). Reexame visual ampliado de quatro segmentos; pontuação e rasuras impedem certificação literal definitiva da transcrição de leitura. Não reescrever, não publicar nem revogar aprovação estética. Ensaio do modo global corrigido para abrir painel de preferências antes de acionar o controle: run 49862646135, commit 27755e8b681b00596783ef32e892ec6e3560da66. Resultados anteriores mantidos; sem publicação.",
+    "16/12/2026 — Miguel autoriza homologar as nove composições do lote 01 independentemente de Escrita. Escopo 01-A: nove módulos existentes; Escrita retida como 01-B, aprovação estética mantida, sem publicação da transcrição. Não alterar lotes 02/03. Run 49862646135 falhou porque #settings também está dentro de um diálogo fechado (#archive); nenhum defeito da composição comprovado por esse resultado."
   ],
   "entries": [
     {
@@ -1882,7 +1883,8 @@
         "scope": "partial_source_audit_no_publication",
         "xml_content_sha256": "061422c722d5479646cce65fed86e6204c151c2e520a07c6c3807bfbbec335b9",
         "last_error": null
-      }
+      },
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-4252390715712230970",
@@ -2030,7 +2032,8 @@
         "scope": "partial_source_audit_no_publication",
         "xml_content_sha256": "49afc0d0f6a26fe5b6eefde12d9541f3bc2ea0050c7febe8e330e476823253f2",
         "last_error": null
-      }
+      },
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-156143166709419981",
@@ -2107,7 +2110,8 @@
         "scope": "partial_source_audit_no_publication",
         "xml_content_sha256": "9a7f9115ded926ae824298ad835aa417a260c63d06a36c4939b70f2692e04715",
         "last_error": null
-      }
+      },
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-1591240737388023824",
@@ -2275,7 +2279,8 @@
         "index_commit": "6a82a2793c84a2777220c57e6e5a8b4075e936f6",
         "js_sha256": "7109551b09b69bfeae64e02d488eda6df3aa31122dd488e3a0126fdb092a93bb",
         "test": "Node DOM simulado: remontagem, corpo reconstruído, fase final, movimento reduzido, foco, troca e recusa de alteração. Sem renderização."
-      }
+      },
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-2946436963052576179",
@@ -2392,7 +2397,8 @@
       "integration_branch": "curadoria/lote-01",
       "module_blob": "25e2498efa5dad45208e910d7b77855feeb81acf",
       "css_blob": "114fd8ca03a47be8d913822e416c85a1cab6ac34",
-      "port_validation": "HTML aprovado recuperado via Drive; SHA-256 recalculado sobre os 9156 bytes UTF-8, coincidente com registro e metadados. Dois comentários, autores/datas, título, metadados, marcador de mídia e URL sonora normalizada comparados literalmente com data/posts-3.js blob 4fa6b2670a7ed5d74d3a9d67a30e20746560a597. CSS, SVG, comandos de reprodução e lógica do HTML aprovado portados isoladamente; adaptações à navegação, modo de foco e encerramento do áudio ao sair. Leitura de volta dos dois módulos coincidiu com a escrita. Índice não alterado, nenhuma ativação. Sintaxe e testes do módulo em navegador não executados; não homologado. Conciliação Atom recuperado: concluída para comentários/metadados e referência sonora. Sintaxe JS compilada: passed."
+      "port_validation": "HTML aprovado recuperado via Drive; SHA-256 recalculado sobre os 9156 bytes UTF-8, coincidente com registro e metadados. Dois comentários, autores/datas, título, metadados, marcador de mídia e URL sonora normalizada comparados literalmente com data/posts-3.js blob 4fa6b2670a7ed5d74d3a9d67a30e20746560a597. CSS, SVG, comandos de reprodução e lógica do HTML aprovado portados isoladamente; adaptações à navegação, modo de foco e encerramento do áudio ao sair. Leitura de volta dos dois módulos coincidiu com a escrita. Índice não alterado, nenhuma ativação. Sintaxe e testes do módulo em navegador não executados; não homologado. Conciliação Atom recuperado: concluída para comentários/metadados e referência sonora. Sintaxe JS compilada: passed.",
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "joana",
@@ -2530,7 +2536,8 @@
       "integration_branch": "curadoria/lote-01",
       "module_blob": "f660d257d5c8d0268defca521bffbed39e1cc94d",
       "approved_artifact_sha256_verified": true,
-      "port_validation": "HTML aprovado SHA-256 recalculado e coincidente; cinco URLs de origem confirmadas por SHA-256 e sequência; comentário confrontado com Atom. Port isolado com Shadow DOM, navegação/rodapé compartilhados e limpeza de listeners. Sintaxe compilada e leitura de volta coincidente. Não ativado; CSS externo de ocultação, testes integrados e mídias ainda pendentes."
+      "port_validation": "HTML aprovado SHA-256 recalculado e coincidente; cinco URLs de origem confirmadas por SHA-256 e sequência; comentário confrontado com Atom. Port isolado com Shadow DOM, navegação/rodapé compartilhados e limpeza de listeners. Sintaxe compilada e leitura de volta coincidente. Não ativado; CSS externo de ocultação, testes integrados e mídias ainda pendentes.",
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "chambre",
@@ -2627,7 +2634,8 @@
       "module_blob": "cc741c6eda2a6d01d59c64ac84ab816b09998e83",
       "approved_artifact_sha256_verified": true,
       "port_validation": "HTML aprovado SHA-256 recalculado e coincidente; cinco URLs de origem confirmadas por SHA-256 e sequência; comentário confrontado com Atom. Port isolado com Shadow DOM, navegação/rodapé compartilhados e limpeza de listeners. Sintaxe compilada e leitura de volta coincidente. Não ativado; CSS externo de ocultação, testes integrados e mídias ainda pendentes.",
-      "approved_artifact_drive": "https://drive.google.com/file/d/1QCWKS6bY8nRF-4OZW7bH0PfT5myB5l8d/view"
+      "approved_artifact_drive": "https://drive.google.com/file/d/1QCWKS6bY8nRF-4OZW7bH0PfT5myB5l8d/view",
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-6819072598240742381",
@@ -2736,7 +2744,8 @@
           "authorization": "Aprovação estética da revisão 5; não há confirmação explícita da transcrição literal localizada."
         },
         "next_action": "Confirmar a leitura e o tratamento editorial das rasuras e pontuação com Miguel/Angelus ou fonte textual autoral verificável; então portar o HTML aprovado sem alterar o fac-símile ou o texto."
-      }
+      },
+      "homologation_group": "01-B-documentary-hold"
     },
     {
       "id": "p-990727968734429900",
@@ -2904,7 +2913,8 @@
       "integration_branch": "curadoria/lote-01",
       "module_blob": "44fa303d1664480869176fb7b5f5d4e5ad7ce229",
       "approved_artifact_sha256_verified": true,
-      "port_validation": "HTML aprovado SHA-256 recalculado e coincidente; 11 blocos textuais com SHA-256 coincidente com Atom. Port isolado com Shadow DOM, navegação/rodapé compartilhados e limpeza de listeners. Sintaxe compilada e leitura de volta coincidente. Não ativado; CSS externo de ocultação, testes integrados e mídias ainda pendentes."
+      "port_validation": "HTML aprovado SHA-256 recalculado e coincidente; 11 blocos textuais com SHA-256 coincidente com Atom. Port isolado com Shadow DOM, navegação/rodapé compartilhados e limpeza de listeners. Sintaxe compilada e leitura de volta coincidente. Não ativado; CSS externo de ocultação, testes integrados e mídias ainda pendentes.",
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-1276500696245752926",
@@ -3001,7 +3011,8 @@
         "media_check": "JPEG autêntico carregado, 400×266, SHA-256 igual ao registro; ampliação, Escape, foco, supressão do escurecimento no modo só conteúdo e movimento reduzido aprovados.",
         "next_action": "Verificar modo global e acessibilidade."
       },
-      "integration_prepared": true
+      "integration_prepared": true,
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-8829597443547141797",
