@@ -21,7 +21,8 @@
     "Reconciliação inicial das aprovações documentadas; ausência de registro não prova ausência de estudo histórico.",
     "Implantação confirmada pelo Pages não constitui verificação individual no navegador ou homologação funcional.",
     "Hashes históricos não transcritos quando não verificados; consultar audit/README.md.",
-    "16/12/2026: reconciliadas Joana Isabel e Au Tour de Ma Chambre com o protocolo do ramo de trabalho (ratificação de 15/12). Seções do index literalmente coincidentes; Pages histórico 49536595183 concluído com sucesso. Registro apenas; nenhuma alteração de composição ou homologação. Equivalência com os HTMLs históricos não comprovada."
+    "16/12/2026: reconciliadas Joana Isabel e Au Tour de Ma Chambre com o protocolo do ramo de trabalho (ratificação de 15/12). Seções do index literalmente coincidentes; Pages histórico 49536595183 concluído com sucesso. Registro apenas; nenhuma alteração de composição ou homologação. Equivalência com os HTMLs históricos não comprovada.",
+    "16/12/2026 — promoção autorizada do lote 01-A: run 49893070555 success; 9/9 composições montadas, 16/16 hashes, 9/9 vínculos de Janela (Martini corrigido), 18/18 setas com contraste >3, Flowers imagem local no modo genérico, Deriva confirmada, zero chamadas aos servidores Blogger e erros JS durante ensaio. Orca dispensado por Miguel. Cinco HTTP 404 documentados não impeditivos. Escrita retida. Publicação será confirmada separadamente."
   ],
   "entries": [
     {
@@ -1814,15 +1815,277 @@
       "title": "A Alegria de Poder Aproveitar Uma Festa",
       "author": "Saavedra",
       "publication_date": "2009-10-08",
-      "study_state": "in_study",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Da ordem ao vazio",
+      "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
+      "approved_html_sha256": "da61d598bd059ce85aefa2f5444d72b75ba3d27d64208334321bf46273e3a585",
+      "integrated": true,
+      "module": "assets/festa-estudo01.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — Da ordem ao vazio",
+        "preview": "a-alegria-de-poder-aproveitar-uma-festa-estudo-01.html",
+        "sha256": "da61d598bd059ce85aefa2f5444d72b75ba3d27d64208334321bf46273e3a585",
+        "source_fnv1a": "36e08ac4",
+        "source_length": 4295,
+        "validation": "88/88 verificações em Chromium local; sete estados atingidos na varredura desktop; não homologado"
+      },
+      "approved_artifact_drive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view",
+      "integration_prepared": true,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "19c34bbdecb856fa95fac4bea60acc70fa9735ef",
+      "css_blob": "99e31037fbbab88b7cd149a3e55deffd49cc001f",
+      "approved_html_archive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "integrated_release_verified_candidate",
+      "port_validation": "Guard title fixed in 5d44a8b6f3bb883a1442acfdcbea597808169d3d; source ID/title/length/FNV/blocks verified. Full motor test pending.",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_and_br_equal",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "partial_source_audit_no_publication",
+        "xml_content_sha256": "061422c722d5479646cce65fed86e6204c151c2e520a07c6c3807bfbbec335b9",
+        "last_error": null,
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-5713692733865415110",
+            "root": "dad-festa",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        },
+        "accessibility_automated": {
+          "run_id": 49863822854,
+          "job_id": 153655502263,
+          "head_sha": "cd83e02513e6fdf63c53e597404dbd52d97cfecb",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "ft-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "ft-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe rules evaluated, not full WCAG conformance or screen reader/native zoom"
+        },
+        "accessibility_retest": {
+          "run_id": 49865603783,
+          "job_id": 153661815682,
+          "head_sha": "2a4f622c6605c9de652fa21796c3543758613e29",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        ".ft-reading > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        ".ft-reading > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "ft-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        ".ft-reading > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        ".ft-reading > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "ft-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2913,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2955,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 5126,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "A Alegria de Poder Aproveitar Uma Festa"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Dois semicírculos e quatro fragmentos passam de uma ordem inicial a uma dispersão, aproximam-se em pares e deixam um intervalo vazio no desfecho."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "só texto",
+              "Publicação anterior",
+              "Próxima publicação"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass",
+        "candidate_acceptance": {
+          "run": 49893070555,
+          "job": 153758964171,
+          "head": "dc493e0b9eaa8dc2b2675f90159d2e5cb46c6565",
+          "id": "p-5713692733865415110",
+          "root": "dad-festa",
+          "mounted": true,
+          "title": "A Alegria de Poder Aproveitar Uma Festa",
+          "overflow": 0,
+          "arrows": [
+            {
+              "name": "Publicação anterior",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            },
+            {
+              "name": "Próxima publicação",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            }
+          ],
+          "local_image_requests": 0,
+          "errors": [],
+          "orca": "waived_not_passed",
+          "scope": "Prior integrated tests, actual native zoom and AX; final exact candidate mounts, local media and contrast passed"
+        }
+      },
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-4252390715712230970",
@@ -1919,15 +2182,288 @@
       "title": "Venha Me Buscar",
       "author": "Saavedra",
       "publication_date": "2009-10-15",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "study_state": "approved",
+      "approved_version": "Estudo 02 — O intervalo permanece",
+      "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
+      "approved_html_sha256": "185b609294e98dbb44a3c7a347b1c7efe90a9230259dfad0cdd6da596308d9e2",
+      "integrated": true,
+      "module": "assets/venha-estudo02.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 02 — O intervalo permanece",
+        "preview": "venha-me-buscar-estudo-02.html",
+        "sha256": "185b609294e98dbb44a3c7a347b1c7efe90a9230259dfad0cdd6da596308d9e2",
+        "source_fnv1a": "ab949323",
+        "source_length": 2802,
+        "validation": "7/7 estados completos em 11 viewports (77/77), modo texto e movimento reduzido em todos; sem overflow ou exceção; inspeção da captura final desktop"
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — A distância e o apelo",
+          "preview": "venha-me-buscar-estudo-01.html",
+          "sha256": "d2730b6d666a0e105865852dbce5772812408511d9948a1ef8bdbcf1a6881a84",
+          "source_fnv1a": "ab949323",
+          "source_length": 2802,
+          "validation": "88/88 verificações Chromium local, 11 viewports, sem exceções na bateria final",
+          "audit_verdict": "revisão recomendada: estado 5 não alcançado em 1440×900 e 390×844; desfecho sugere resolução"
+        }
+      ],
+      "approved_artifact_drive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view",
+      "approved_artifact_sha256_verified": true,
+      "integration_prepared": true,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "de13de3e77217b15382dd5c51ed6fade649f08ef",
+      "css_blob": "ad1fdba8183ff25c73079f5cccce6646cc259595",
+      "approved_html_archive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "integrated_release_verified_candidate",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_and_br_equal",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "partial_source_audit_no_publication",
+        "xml_content_sha256": "49afc0d0f6a26fe5b6eefde12d9541f3bc2ea0050c7febe8e330e476823253f2",
+        "last_error": null,
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-8192549122197207186",
+            "root": "dad-venha",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        },
+        "accessibility_automated": {
+          "run_id": 49863822854,
+          "job_id": 153655502263,
+          "head_sha": "cd83e02513e6fdf63c53e597404dbd52d97cfecb",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "vb-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "vb-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe rules evaluated, not full WCAG conformance or screen reader/native zoom"
+        },
+        "accessibility_retest": {
+          "run_id": 49865603783,
+          "job_id": 153661815682,
+          "head_sha": "2a4f622c6605c9de652fa21796c3543758613e29",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        ".vb-reading > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        ".vb-reading > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "vb-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        ".vb-reading > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        ".vb-reading > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "vb-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2569,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2482,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3720,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Venha Me Buscar"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Planos oblíquos atravessam o campo; a sobreposição dá lugar a um intervalo. No fim, um traço azul atravessa parte do vazio, mas não toca o plano distante."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "só texto",
+              "Publicação anterior",
+              "Próxima publicação"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass",
+        "candidate_acceptance": {
+          "run": 49893070555,
+          "job": 153758964171,
+          "head": "dc493e0b9eaa8dc2b2675f90159d2e5cb46c6565",
+          "id": "p-8192549122197207186",
+          "root": "dad-venha",
+          "mounted": true,
+          "title": "Venha Me Buscar",
+          "overflow": 0,
+          "arrows": [
+            {
+              "name": "Publicação anterior",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            },
+            {
+              "name": "Próxima publicação",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            }
+          ],
+          "local_image_requests": 0,
+          "errors": [],
+          "orca": "waived_not_passed",
+          "scope": "Prior integrated tests, actual native zoom and AX; final exact candidate mounts, local media and contrast passed"
+        }
+      },
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-156143166709419981",
@@ -1964,15 +2500,277 @@
       "title": "Um Forte Sabor de Anonas Frescas",
       "author": "Saavedra",
       "publication_date": "2009-10-18",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Da ordem às reticências",
+      "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
+      "approved_html_sha256": "80bc7b4175656dd41d6c929f36878c1962ee321deaa34eb4b27d81d659b50b26",
+      "integrated": true,
+      "module": "assets/anonas-estudo01.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — Da ordem às reticências",
+        "preview": "um-forte-sabor-de-anonas-frescas-estudo-01.html",
+        "sha256": "80bc7b4175656dd41d6c929f36878c1962ee321deaa34eb4b27d81d659b50b26",
+        "source_fnv1a": "86950990",
+        "source_length": 5451,
+        "validation": "66/66 estados completos em 11 dimensões; texto DOM normalizado igual, movimento reduzido e modo só texto em todas; capturas desktop e mobile inspecionadas"
+      },
+      "approved_artifact_drive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view?usp=drivesdk",
+      "approved_artifact_sha256_verified": true,
+      "integration_prepared": true,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "63de3980b90d5adba67e640cc2c34d1ecc9fb6b1",
+      "css_blob": "a5fad9ea039a97a7002b05bfe5b8a34ab946e0a3",
+      "approved_html_archive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "integrated_release_verified_candidate",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_and_br_equal",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "partial_source_audit_no_publication",
+        "xml_content_sha256": "9a7f9115ded926ae824298ad835aa417a260c63d06a36c4939b70f2692e04715",
+        "last_error": null,
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-3885308368987332380",
+            "root": "dad-anonas",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        },
+        "accessibility_automated": {
+          "run_id": 49863822854,
+          "job_id": 153655502263,
+          "head_sha": "cd83e02513e6fdf63c53e597404dbd52d97cfecb",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "an-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "an-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe rules evaluated, not full WCAG conformance or screen reader/native zoom"
+        },
+        "accessibility_retest": {
+          "run_id": 49865603783,
+          "job_id": 153661815682,
+          "head_sha": "2a4f622c6605c9de652fa21796c3543758613e29",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        ".an-reading > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        ".an-reading > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "an-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        ".an-reading > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        ".an-reading > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "an-reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 4015,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3959,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 6668,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Um Forte Sabor de Anonas Frescas"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Uma matriz de traços ordenados sofre desalinhamentos, recompõe-se provisoriamente e se fragmenta em três pontos; transformação da estrutura discursiva, não representação clínica."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "só texto",
+              "Publicação anterior",
+              "Próxima publicação"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass",
+        "candidate_acceptance": {
+          "run": 49893070555,
+          "job": 153758964171,
+          "head": "dc493e0b9eaa8dc2b2675f90159d2e5cb46c6565",
+          "id": "p-3885308368987332380",
+          "root": "dad-anonas",
+          "mounted": true,
+          "title": "Um Forte Sabor de Anonas Frescas",
+          "overflow": 0,
+          "arrows": [
+            {
+              "name": "Publicação anterior",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            },
+            {
+              "name": "Próxima publicação",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            }
+          ],
+          "local_image_requests": 0,
+          "errors": [],
+          "orca": "waived_not_passed",
+          "scope": "Prior integrated tests, actual native zoom and AX; final exact candidate mounts, local media and contrast passed"
+        }
+      },
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-1591240737388023824",
@@ -2099,15 +2897,278 @@
       "title": "Não Sou Eu",
       "author": "Saavedra",
       "publication_date": "2009-10-27",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — A não coincidência",
+      "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
+      "approved_html_sha256": "4d4d1605ba5f1f96325137c0e155ea33d86cb1ffa2e36b67e8ee542c6c773474",
+      "integrated": true,
+      "module": "assets/nao-sou-eu-estudo01.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — A não coincidência",
+        "preview": "nao-sou-eu-estudo-01.html",
+        "sha256": "4d4d1605ba5f1f96325137c0e155ea33d86cb1ffa2e36b67e8ee542c6c773474",
+        "source_fnv1a": "26793739",
+        "source_length": 2713,
+        "validation": "66/66 estados em amostras dirigidas, 11 dimensões, modo só texto e movimento reduzido em todas, capturas desktop inicial/final"
+      },
+      "approved_artifact_sha256_verified": true,
+      "integration_prepared": true,
+      "approved_artifact_library": "nao-sou-eu-estudo-01.html",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "integrated_release_verified_candidate",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "XML body text identical including whitespace; 8 double breaks preserved in body string. Inline italic span becomes em; source right-aligned dateline becomes italic without right alignment. Preserve XML and approved artifact separately.",
+        "xml_content_sha256": "ea7018ecf87503e50eb1e49c550805faeacc5fb52ee8cc490272f0bc36e57d34",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "last_error": null,
+        "next_action": "Testar em navegador com o índice de trabalho e conferir disposição da data.",
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-1952829215101036996",
+            "root": "dad-nao-sou-eu",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        },
+        "accessibility_automated": {
+          "run_id": 49863822854,
+          "job_id": 153655502263,
+          "head_sha": "cd83e02513e6fdf63c53e597404dbd52d97cfecb",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe rules evaluated, not full WCAG conformance or screen reader/native zoom"
+        },
+        "accessibility_retest": {
+          "run_id": 49865603783,
+          "job_id": 153661815682,
+          "head_sha": "2a4f622c6605c9de652fa21796c3543758613e29",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        "#dad-nao-sou-eu > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-nao-sou-eu > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        "#dad-nao-sou-eu > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-nao-sou-eu > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2620,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1989,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2811,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Não Sou Eu"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Duas superfícies de faixas verticais quase coincidentes perdem a correspondência; um intervalo de papel permanece no desfecho."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Publicação anterior",
+              "Próxima publicação"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass",
+        "candidate_acceptance": {
+          "run": 49893070555,
+          "job": 153758964171,
+          "head": "dc493e0b9eaa8dc2b2675f90159d2e5cb46c6565",
+          "id": "p-1952829215101036996",
+          "root": "dad-nao-sou-eu",
+          "mounted": true,
+          "title": "Não Sou Eu",
+          "overflow": 0,
+          "arrows": [
+            {
+              "name": "Publicação anterior",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            },
+            {
+              "name": "Próxima publicação",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            }
+          ],
+          "local_image_requests": 0,
+          "errors": [],
+          "orca": "waived_not_passed",
+          "scope": "Prior integrated tests, actual native zoom and AX; final exact candidate mounts, local media and contrast passed"
+        }
+      },
+      "port_check": {
+        "index_commit": "6a82a2793c84a2777220c57e6e5a8b4075e936f6",
+        "js_sha256": "7109551b09b69bfeae64e02d488eda6df3aa31122dd488e3a0126fdb092a93bb",
+        "test": "Node DOM simulado: remontagem, corpo reconstruído, fase final, movimento reduzido, foco, troca e recusa de alteração. Sem renderização."
+      },
+      "homologation_group": "01-A-nine-approved-ports",
+      "module_blob": "3cffd782d6fd550befaddf261a506f375a7b5c55"
     },
     {
       "id": "p-2946436963052576179",
@@ -2144,15 +3205,432 @@
       "title": "Silence",
       "author": "Angelus",
       "publication_date": "2009-10-30",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "study_state": "approved",
+      "approved_version": "Estudo 03 — Som como conteúdo, revisão 1",
+      "approval_evidence": "Miguel: aprovado com ajustes, 15/12/2026; audit/README.md",
+      "approved_html_sha256": "9258a7eb29584fcb47c8b1cfd595fe79433e943d07f53e7f796ed4d51b2d6100",
+      "integrated": true,
+      "module": "assets/silence-estudo03.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 03 — Som como conteúdo, revisão 1",
+        "preview": "silence-estudo-03-rev1.html",
+        "sha256": "9258a7eb29584fcb47c8b1cfd595fe79433e943d07f53e7f796ed4d51b2d6100",
+        "validation": "Revisão: link visível removido; autoplay nativo + play() na inicialização, preload auto. Chromium com mídia simulada: reprodução permitida e NotAllowedError, início imediato, pausa persistente na rolagem e retomada aprovados. Navegação externa bloqueada e DNS archive.org indisponível no ambiente; áudio original não ouvido.",
+        "source": "data/posts-3.js e audit/inventory.json"
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — O intervalo da escuta",
+          "preview": "silence-estudo-01.html",
+          "sha256": "1cb912f514899e9c403e05798a126739e0d64bb5c83a3a8cef71436c7b9b49f0",
+          "validation": "11/11 dimensões Chromium, controle de conteúdo por Enter, tempo simulado e movimento reduzido, dois comentários presentes, sem overflow e exceções JS; reprodução externa não testada",
+          "source": "data/posts-3.js e audit/inventory.json",
+          "audit_verdict": "Reformulação solicitada por Miguel: áudio no campo fixo, acionamento por rolagem e grafismo som/silêncio."
+        },
+        {
+          "version": "Estudo 02 — Som / silêncio",
+          "preview": "silence-estudo-02.html",
+          "sha256": "e0fd615ad92259a4774039e20444a6af175e251619be4c55c38653d50e83a461",
+          "validation": "11 dimensões Chromium com mídia simulada: rolagem, pausa persistente, retomada por Enter, movimento reduzido, comentários e overflow; fallback de bloqueio de autoplay testado. Fonte externa não acessível no ambiente.",
+          "source": "data/posts-3.js e audit/inventory.json",
+          "audit_verdict": "Miguel solicitou restituir o som ao campo de conteúdo rolável, dois comandos Som/Silêncio e reprodução na abertura."
+        },
+        {
+          "version": "Estudo 03 — Som como conteúdo",
+          "preview": "silence-estudo-03.html",
+          "sha256": "35bed25cd25c63cc93588f4fef2d4ae8ca5ed9749cde96b63f8a669ceb0a84b4",
+          "validation": "11/11 dimensões em Chromium com HTML injetado e mídia simulada: tentativa de reprodução imediata, pausa, persistência durante rolagem, retomada por Enter, movimento reduzido, modo só conteúdo, dois comentários, sem overflow ou exceções; fallback NotAllowedError aprovado. Navegação file/https bloqueada pelo ambiente; áudio externo não ouvido.",
+          "source": "data/posts-3.js e audit/inventory.json",
+          "audit_verdict": "Aprovado com remoção do link visível e reforço do autoplay."
+        }
+      ],
+      "approved_artifact_drive": "https://drive.google.com/file/d/1G49M-unZOs3phkJspb4GmcPtz67UeLq8/view?usp=drivesdk",
+      "approved_artifact_sha256_verified": true,
+      "integration_prepared": true,
+      "approved_html_archive": "https://drive.google.com/file/d/1G49M-unZOs3phkJspb4GmcPtz67UeLq8/view",
+      "archive_status": "sha256_remote_verified",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched_recomputed_utf8_and_provider",
+        "source_check": "Atom recovered; post HTML has only listen.png with original onclick audio URL, two LIVE comments and title/author/date/category matched literally; source feed sha256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "partial_source_audit_no_publication",
+        "last_error": null,
+        "next_action": "Verificar modo global de leitura, fallback de autoplay bloqueado e acessibilidade.",
+        "xml_content_sha256": "f67d67691f43bfcc2b921ecf155a9c0b3a3ae4298404050db7cb017d403f7eb0",
+        "media_check": "Chromium: source original Archive.org; autoplay true, readyState 4, currentTime 0.421036 s, depois 1.456514 s; pausa true, sem erro. Não corresponde a audição integral.",
+        "interaction_browser": {
+          "run_id": 49839902262,
+          "job_id": 153570422169,
+          "results": {
+            "pausePersistent": true,
+            "timeStable": true,
+            "resumed": true,
+            "unmounted": true,
+            "stoppedOnExit": true
+          }
+        },
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-5928207239501075227",
+            "root": "dad-silence-estudo03",
+            "focusMode": true,
+            "presentation": "individual",
+            "reading": false,
+            "individualVisible": true,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        },
+        "accessibility_automated": {
+          "run_id": 49863822854,
+          "job_id": 153655502263,
+          "head_sha": "cd83e02513e6fdf63c53e597404dbd52d97cfecb",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 3
+                },
+                {
+                  "id": "no-autoplay-audio",
+                  "nodes": 1
+                }
+              ],
+              "skip": {
+                "active": "right",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 3
+                },
+                {
+                  "id": "no-autoplay-audio",
+                  "nodes": 1
+                }
+              ],
+              "skip": {
+                "active": "right",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe rules evaluated, not full WCAG conformance or screen reader/native zoom"
+        },
+        "accessibility_retest": {
+          "run_id": 49865603783,
+          "job_id": 153661815682,
+          "head_sha": "2a4f622c6605c9de652fa21796c3543758613e29",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        [
+                          "#dad-silence-estudo03",
+                          "h1"
+                        ]
+                      ],
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+                    },
+                    {
+                      "target": [
+                        "#dad-silence-estudo03 > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-silence-estudo03 > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                },
+                {
+                  "id": "no-autoplay-audio",
+                  "nodes": [
+                    {
+                      "target": [
+                        [
+                          "#dad-silence-estudo03",
+                          "#audio"
+                        ]
+                      ],
+                      "summary": "Fix all of the following:\n  <video> or <audio> outputs audio for more than allowed duration and does not have a controls mechanism"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "right",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        [
+                          "#dad-silence-estudo03",
+                          "h1"
+                        ]
+                      ],
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+                    },
+                    {
+                      "target": [
+                        "#dad-silence-estudo03 > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-silence-estudo03 > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                },
+                {
+                  "id": "no-autoplay-audio",
+                  "nodes": [
+                    {
+                      "target": [
+                        [
+                          "#dad-silence-estudo03",
+                          "#audio"
+                        ]
+                      ],
+                      "summary": "Fix all of the following:\n  <video> or <audio> outputs audio for more than allowed duration and does not have a controls mechanism"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "right",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1364,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1054,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1116,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Silence",
+              "COMENTÁRIOS · 2",
+              "Joana Serrado 30.10.2009",
+              "Angelus 30.10.2009"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Só conteúdo",
+              "Publicação anterior",
+              "Próxima publicação",
+              "Som — reproduzir ou retomar gravação",
+              "Silêncio — pausar gravação"
+            ]
+          },
+          "titleHitTest": {
+            "bounds": {
+              "x": 72,
+              "y": 170.359375,
+              "width": 555.140625,
+              "height": 116.625
+            },
+            "color": "rgb(41, 42, 48)",
+            "hits": [
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              }
+            ]
+          },
+          "audioInitial": {
+            "paused": false,
+            "readyState": 4,
+            "error": null
+          },
+          "audioAfterUser": {
+            "paused": false,
+            "readyState": 4,
+            "currentTime": 2.138842
+          },
+          "pauseAfterKeyboard": true,
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass",
+        "candidate_acceptance": {
+          "run": 49893070555,
+          "job": 153758964171,
+          "head": "dc493e0b9eaa8dc2b2675f90159d2e5cb46c6565",
+          "id": "p-5928207239501075227",
+          "root": "dad-silence-estudo03",
+          "mounted": true,
+          "title": "Silence",
+          "overflow": 0,
+          "arrows": [
+            {
+              "name": "Publicação anterior",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            },
+            {
+              "name": "Próxima publicação",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            }
+          ],
+          "local_image_requests": 0,
+          "errors": [],
+          "orca": "waived_not_passed",
+          "scope": "Prior integrated tests, actual native zoom and AX; final exact candidate mounts, local media and contrast passed"
+        }
+      },
+      "integration_status": "integrated_release_verified_candidate",
+      "port_staged": true,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "25e2498efa5dad45208e910d7b77855feeb81acf",
+      "css_blob": "114fd8ca03a47be8d913822e416c85a1cab6ac34",
+      "port_validation": "HTML aprovado recuperado via Drive; SHA-256 recalculado sobre os 9156 bytes UTF-8, coincidente com registro e metadados. Dois comentários, autores/datas, título, metadados, marcador de mídia e URL sonora normalizada comparados literalmente com data/posts-3.js blob 4fa6b2670a7ed5d74d3a9d67a30e20746560a597. CSS, SVG, comandos de reprodução e lógica do HTML aprovado portados isoladamente; adaptações à navegação, modo de foco e encerramento do áudio ao sair. Leitura de volta dos dois módulos coincidiu com a escrita. Índice não alterado, nenhuma ativação. Sintaxe e testes do módulo em navegador não executados; não homologado. Conciliação Atom recuperado: concluída para comentários/metadados e referência sonora. Sintaxe JS compilada: passed.",
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "joana",
@@ -2184,15 +3662,365 @@
       "title": "Primeiras Impressões",
       "author": "Angelus",
       "publication_date": "2009-11-01",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Rearranjo em dípticos",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado», em resposta ao HTML final Estudo 01 — Rearranjo em dípticos.",
+      "approved_html_sha256": "744d91fef63704ebedc45ffeba7ea58a86191e2dab3919ede2485b5ee188712d",
+      "integrated": true,
+      "module": "assets/primeiras-impressoes-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — Rearranjo em dípticos",
+        "preview": "primeiras-impressoes-estudo-01-dipticos.html",
+        "sha256": "744d91fef63704ebedc45ffeba7ea58a86191e2dab3919ede2485b5ee188712d",
+        "source": "HTML exato enviado por Miguel primeiras-impressoes-estudo-01(1).html, SHA-256 65c87472efdc83eebb4b2bcc1574ccdc94da3ead3e620340797cee96db68d074",
+        "validation": "Coluna fixa e SVG idênticos ao HTML enviado; duas duplas assimétricas no desktop, desdobramento alternado em mobile, quinta fotografia ampliada; cinco URLs e comentário idênticos; área de comentários conforme regra já estabelecida. Chromium com imagens sintéticas: 11/11 dimensões, 55/55 estados de rolagem, sem overflow ou exceções, modo só conteúdo. Ajuste na linha de disparo após detectar salto do estado inicial em 801px; repetição aprovada. DNS impede renderização local das imagens autênticas."
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — A luz que muda",
+          "preview": "primeiras-impressoes-estudo-01.html",
+          "sha256": "65c87472efdc83eebb4b2bcc1574ccdc94da3ead3e620340797cee96db68d074",
+          "validation": "55/55 estados dirigidos, 11 dimensões Chromium; modo só conteúdo, movimento reduzido, ampliação por Enter e fechamento Escape; sem overflow ou erros JS. Imagens simuladas no navegador por bloqueio DNS; cinco rendições locais autênticas examinadas visualmente pelo conector GitHub, sem revalidar hashes dos bytes. Comentário histórico e ordem 1–5 preservados. Sem homologação integral.",
+          "source": "data/posts-3.js, audit/inventory.json, data/media-local.js; cinco imagens locais vinculadas por URL e SHA-256 registrado; histórico consultado sem aprovação anterior localizada.",
+          "audit_verdict": "Revisão necessária: Miguel questionou correspondência ao protótipo fotográfico aprovado. Confronto com Au Tour de Ma Chambre (index.html#chambre): campo geométrico independente diverge do protagonismo das fotografias, continuidade e sobreposição aprovadas. Não recomendar promoção; preservar estudo para comparação. Não tratar pergunta como rejeição expressa."
+        },
+        {
+          "version": "Estudo 02 — Continuidade fotográfica",
+          "preview": "primeiras-impressoes-estudo-02.html",
+          "sha256": "82c9fa38d6390e4ef442974dd731158424c61bd39ea7889e768fbd69e782726b",
+          "source": "data/posts-3.js; data/media-local.js; protótipo aprovado index.html#chambre e assets/site.css",
+          "validation": "11/11 viewports Chromium com JPEGs sintéticos nas proporções originais: 4/4 sobreposições consecutivas em cada, sequência sem máscara, visualizador, navegação, Escape, movimento reduzido, sem overflow ou exceções. Igualdade de URLs/ordem e comentário com Estudo 01. Cinco fotografias autênticas examinadas anteriormente via GitHub; DNS impede seu carregamento local.",
+          "status": "aguarda aprovação individual",
+          "audit_verdict": "Coerência fotográfica favorável; área de comentário demasiado próxima do corpo autoral; revisão editorial requerida por Miguel."
+        },
+        {
+          "version": "Estudo 02 — Continuidade fotográfica, revisão 1",
+          "preview": "primeiras-impressoes-estudo-02-rev1.html",
+          "sha256": "6af53ef700eb629d4e259fca43bca76d47c6babd35964bce53f3ce1e1777a3c0",
+          "source": "data/posts-3.js; data/media-local.js; protótipo aprovado index.html#chambre e assets/site.css",
+          "validation": "HTML exato do Estudo 02 reaberto e hash confirmado. 11/11 viewports Chromium com JPEGs sintéticos nas proporções originais: 44/44 sobreposições consecutivas, seção comentários após galeria e antes do rodapé em todas, sem overflow/exceções; sequência sem máscara, visualizador por Enter/Escape e retorno de foco, movimento reduzido; cinco URLs na ordem e texto integral do comentário idênticos ao Estudo 02. Área para novos comentários com controles explicitamente desabilitados; envio público não implementado. Fotos autênticas anteriormente examinadas individualmente; renderização autêntica em navegador e contraste sobre fotos pendentes.",
+          "status": "aguarda aprovação individual",
+          "audit_verdict": "Miguel manifestou reserva estética em relação aos espaços vazios em cinza; revisão solicitada."
+        },
+        {
+          "version": "Estudo 02 — Continuidade fotográfica, revisão 2",
+          "preview": "primeiras-impressoes-estudo-02-rev2.html",
+          "sha256": "f9ed19dc732760904b115119dac240c91825139dbdbd50eb5c05158b2910930b",
+          "source": "data/posts-3.js; data/media-local.js; protótipo aprovado index.html#chambre e assets/site.css",
+          "validation": "HTML revisão 1 reaberto, SHA-256 confirmado. Revisão 2: fundo papel #f5f3ed, atmosfera fotográfica discreta sem escurecimento, ampliações e aproximações, máscaras mais estreitas, área de comentários inalterada. Chromium com JPEGs sintéticos nas proporções originais, 11/11 dimensões, 44/44 sobreposições consecutivas, ordem galeria/comentários, sequência, abertura Enter e fechamento Escape, movimento reduzido, sem overflow/exceções. DNS não permite carregar fotografias autênticas; avaliação visual com mídia real pendente.",
+          "status": "aguarda aprovação individual",
+          "audit_verdict": "Miguel retomou explicitamente a estrutura original do Estudo 01 e solicitou apenas rearranjo fotográfico; primeira tentativa de rearranjo não satisfez a solicitação."
+        }
+      ],
+      "integration_status": "integrated_release_verified_candidate",
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/10JD3smCcy5EAbTg6YSfzdjM5T-_lJF5J/view",
+      "authorized_editorial_addendum": {
+        "date": "2026-12-15",
+        "scope": "Ligação recíproca solicitada por Miguel; preservar composição aprovada e hash original.",
+        "target_id": "p-8329847561649905661",
+        "preview": "primeiras-impressoes-contraponto.html",
+        "sha256": "6da957b49a25ebbf27b7462c81df43d1d362497d4c16176c2cf31bc61d2ec466",
+        "integration": "pending",
+        "target_route": "#p-8329847561649905661",
+        "aesthetic_relation": "Composição aprovada intacta; apenas caminho relativo atualizado. Estado final torna-se abertura de Últimas.",
+        "approved_on": "2026-12-15",
+        "archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view?usp=drivesdk",
+        "archive_status": "zip_remote_hash_and_local_member_hash_verified"
+      },
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched_recomputed",
+        "source_check": "five_original_image_urls_sha256_order_matched_comments_checked",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "source_check_and_isolated_port_no_publication",
+        "xml_content_sha256": "49e8ac77a702ad2d1e80fb3687fa9bbda7151b6939525631db302069b147daf3",
+        "last_error": null,
+        "media_check": "5 imagens locais autênticas, dimensões e SHA-256 coincidentes; navegação recíproca, Enter/Escape e retorno de foco aprovados em 1440×900.",
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-2743500895237122204",
+            "root": "dad-primeiras-impressoes-port",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        },
+        "accessibility_automated": {
+          "run_id": 49863822854,
+          "job_id": 153655502263,
+          "head_sha": "cd83e02513e6fdf63c53e597404dbd52d97cfecb",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "aria-prohibited-attr",
+                  "nodes": 1
+                },
+                {
+                  "id": "color-contrast",
+                  "nodes": 3
+                }
+              ],
+              "skip": {
+                "active": "BODY",
+                "within": false
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "aria-prohibited-attr",
+                  "nodes": 1
+                },
+                {
+                  "id": "color-contrast",
+                  "nodes": 3
+                }
+              ],
+              "skip": {
+                "active": "BODY",
+                "within": false
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe rules evaluated, not full WCAG conformance or screen reader/native zoom"
+        },
+        "accessibility_retest": {
+          "run_id": 49865603783,
+          "job_id": 153661815682,
+          "head_sha": "2a4f622c6605c9de652fa21796c3543758613e29",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        [
+                          "#dad-primeiras-impressoes-port",
+                          "span[aria-hidden=\"true\"]"
+                        ]
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-primeiras-impressoes-port > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-primeiras-impressoes-port > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "gallery",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        [
+                          "#dad-primeiras-impressoes-port",
+                          "span[aria-hidden=\"true\"]"
+                        ]
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-primeiras-impressoes-port > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-primeiras-impressoes-port > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "gallery",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3131,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 5040,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3679,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Primeiras Impressões",
+              "Comentários 01",
+              "Deixar um comentário"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Garrafa e copo sobre uma superfície refletora, junto à janela, em preto e branco.",
+              "Flor e vaso junto à janela, em preto e branco.",
+              "Flores rosadas diante de um edifício, vistas pela janela.",
+              "Flor e vaso amarelo junto à janela iluminada.",
+              "Detalhe da flor e do vaso, com luz intensa e toalha rendada."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Publicação anterior",
+              "Próxima publicação",
+              "só conteúdo",
+              "Ampliar fotografia 1: Garrafa e copo sobre uma superfície refletora, junto à janela, em preto e branco.",
+              "Ampliar fotografia 2: Flor e vaso junto à janela, em preto e branco.",
+              "Ampliar fotografia 3: Flores rosadas diante de um edifício, vistas pela janela.",
+              "Ampliar fotografia 4: Flor e vaso amarelo junto à janela iluminada.",
+              "Ampliar fotografia 5: Detalhe da flor e do vaso, com luz intensa e toalha rendada.",
+              "Publicar comentário"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass",
+        "candidate_acceptance": {
+          "run": 49893070555,
+          "job": 153758964171,
+          "head": "dc493e0b9eaa8dc2b2675f90159d2e5cb46c6565",
+          "id": "p-2743500895237122204",
+          "root": "dad-primeiras-impressoes-port",
+          "mounted": true,
+          "title": "Primeiras Impressões",
+          "overflow": 0,
+          "arrows": [
+            {
+              "name": "Publicação anterior",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            },
+            {
+              "name": "Próxima publicação",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            }
+          ],
+          "local_image_requests": 0,
+          "errors": [],
+          "orca": "waived_not_passed",
+          "scope": "Prior integrated tests, actual native zoom and AX; final exact candidate mounts, local media and contrast passed"
+        }
+      },
+      "port_staged": true,
+      "integration_prepared": true,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "ad410f1262e50cf648f567a9aec59f41afe651ae",
+      "approved_artifact_sha256_verified": true,
+      "port_validation": "HTML aprovado SHA-256 recalculado e coincidente; cinco URLs de origem confirmadas por SHA-256 e sequência; comentário confrontado com Atom. Port isolado com Shadow DOM, navegação/rodapé compartilhados e limpeza de listeners. Sintaxe compilada e leitura de volta coincidente. Não ativado; CSS externo de ocultação, testes integrados e mídias ainda pendentes.",
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "chambre",
@@ -2224,15 +4052,336 @@
       "title": "Últimas Impressões",
       "author": "Angelus",
       "publication_date": "2009-11-03",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "study_state": "approved",
+      "approved_version": "Estudo 02 — Contraponto entre impressões",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação do contraponto visual e vínculo recíproco.",
+      "approved_html_sha256": "bc25aed8947dad56e44dbdb63acd54ac492e2ba08624aa4dd9a2b45348879df5",
+      "integrated": true,
+      "module": "assets/ultimas-impressoes-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 02 — Contraponto entre impressões",
+        "preview": "ultimas-impressoes-contraponto.html",
+        "sha256": "bc25aed8947dad56e44dbdb63acd54ac492e2ba08624aa4dd9a2b45348879df5",
+        "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; estrutura em duas zonas aprovada de Primeiras Impressões",
+        "validation": "22/22 combinações página/dimensão Chromium, 110/110 estados alcançados por rolagem, sem overflow inicial ou erros JS; modo só conteúdo e movimento reduzido, destinos relativos e comentários. Fotografias sintéticas no navegador; URLs e comentários idênticos às prévias anteriores. Abertura de Últimas reproduz coordenadas efetivas e cores finais de Primeiras; três planos transformam-se em faixas horizontais e retornam à geometria inicial de Primeiras. Carregamento autêntico, transições em tempo real, navegação efetiva e homologação integral pendentes.",
+        "related_work": "p-2743500895237122204",
+        "related_route": "#p-2743500895237122204"
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — Linhas de luz",
+          "preview": "ultimas-impressoes-estudo-01.html",
+          "sha256": "311883144e4f9cd4b7bf5e2641e93c53773984716646f1f46ac32d111810a8ce",
+          "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; estrutura em duas zonas aprovada de Primeiras Impressões",
+          "validation": "Cinco JPEGs autênticos examinados no GitHub, ordem e proporções preservadas; sem comentários históricos. Área editorial comum com espaço reservado, envio indisponível. Chromium com JPEGs sintéticos: 11/11 viewports, 55/55 estados alcançados por rolagem, sem overflow/exceções; modo só conteúdo, Enter/Escape e movimento reduzido. Renderização autêntica no navegador, contraste integral, zoom e leitor de tela pendentes."
+        },
+        {
+          "version": "Estudo 01 — Linhas de luz, revisão com vínculo",
+          "preview": "ultimas-impressoes-vinculo.html",
+          "sha256": "0ee3aa18683fe9a5add86625e8fe9d12fd56e2ddf25bde2fbfd01fed88a3bb24",
+          "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; estrutura em duas zonas aprovada de Primeiras Impressões",
+          "validation": "Cinco JPEGs autênticos examinados no GitHub, ordem e proporções preservadas; sem comentários históricos. Área editorial comum com espaço reservado, envio indisponível. Chromium com JPEGs sintéticos: 11/11 viewports, 55/55 estados alcançados por rolagem, sem overflow/exceções; modo só conteúdo, Enter/Escape e movimento reduzido. Renderização autêntica no navegador, contraste integral, zoom e leitor de tela pendentes. Adição exclusiva de nav e CSS; 22/22 verificações de layout e destinos relativos das duas prévias, área de toque >=44px, comentários mantidos. Navegação efetiva bloqueada pelo ambiente (ERR_BLOCKED_BY_ADMINISTRATOR). Integração com rotas reais pendente.",
+          "related_work": "p-2743500895237122204",
+          "related_route": "#p-2743500895237122204"
+        }
+      ],
+      "integration_status": "integrated_release_verified_candidate",
+      "archive_status": "zip_remote_hash_and_local_member_hash_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched_recomputed",
+        "source_check": "five_original_image_urls_sha256_order_matched_comments_checked",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "source_check_and_isolated_port_no_publication",
+        "xml_content_sha256": "a765b373d8f5fd01d793bbeffd6e485aba4b892761746451da0a66d9ebe66055",
+        "last_error": null,
+        "media_check": "5 imagens locais autênticas, dimensões e SHA-256 coincidentes; navegação recíproca, Enter/Escape e retorno de foco aprovados em 1440×900.",
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-8329847561649905661",
+            "root": "dad-ultimas-impressoes-port",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        },
+        "accessibility_automated": {
+          "run_id": 49863822854,
+          "job_id": 153655502263,
+          "head_sha": "cd83e02513e6fdf63c53e597404dbd52d97cfecb",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "aria-prohibited-attr",
+                  "nodes": 1
+                },
+                {
+                  "id": "color-contrast",
+                  "nodes": 3
+                }
+              ],
+              "skip": {
+                "active": "BODY",
+                "within": false
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "aria-prohibited-attr",
+                  "nodes": 1
+                },
+                {
+                  "id": "color-contrast",
+                  "nodes": 3
+                }
+              ],
+              "skip": {
+                "active": "BODY",
+                "within": false
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe rules evaluated, not full WCAG conformance or screen reader/native zoom"
+        },
+        "accessibility_retest": {
+          "run_id": 49865603783,
+          "job_id": 153661815682,
+          "head_sha": "2a4f622c6605c9de652fa21796c3543758613e29",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        [
+                          "#dad-ultimas-impressoes-port",
+                          "span[aria-hidden=\"true\"]"
+                        ]
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-ultimas-impressoes-port > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-ultimas-impressoes-port > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "gallery",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        [
+                          "#dad-ultimas-impressoes-port",
+                          "span[aria-hidden=\"true\"]"
+                        ]
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-ultimas-impressoes-port > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-ultimas-impressoes-port > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "gallery",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3713,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 4148,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2716,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Últimas Impressões",
+              "Comentários 00",
+              "Deixar um comentário"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Objetos domésticos, cestos e luz projetada sobre a parede.",
+              "Cordas horizontais e sombras sobre uma parede iluminada.",
+              "Cordas diante de áreas de luz e sombra.",
+              "Tecidos numa lavandaria com luz incidindo na parede.",
+              "Flores e folhagens diante de uma janela."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Publicação anterior",
+              "Próxima publicação",
+              "só conteúdo",
+              "Ampliar fotografia 1: Objetos domésticos, cestos e luz projetada sobre a parede.",
+              "Ampliar fotografia 2: Cordas horizontais e sombras sobre uma parede iluminada.",
+              "Ampliar fotografia 3: Cordas diante de áreas de luz e sombra.",
+              "Ampliar fotografia 4: Tecidos numa lavandaria com luz incidindo na parede.",
+              "Ampliar fotografia 5: Flores e folhagens diante de uma janela.",
+              "Publicar comentário"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass",
+        "candidate_acceptance": {
+          "run": 49893070555,
+          "job": 153758964171,
+          "head": "dc493e0b9eaa8dc2b2675f90159d2e5cb46c6565",
+          "id": "p-8329847561649905661",
+          "root": "dad-ultimas-impressoes-port",
+          "mounted": true,
+          "title": "Últimas Impressões",
+          "overflow": 0,
+          "arrows": [
+            {
+              "name": "Publicação anterior",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            },
+            {
+              "name": "Próxima publicação",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            }
+          ],
+          "local_image_requests": 0,
+          "errors": [],
+          "orca": "waived_not_passed",
+          "scope": "Prior integrated tests, actual native zoom and AX; final exact candidate mounts, local media and contrast passed"
+        }
+      },
+      "port_staged": true,
+      "integration_prepared": true,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "903306195129259e20cb3369925ab5590e4e33d4",
+      "approved_artifact_sha256_verified": true,
+      "port_validation": "HTML aprovado SHA-256 recalculado e coincidente; cinco URLs de origem confirmadas por SHA-256 e sequência; comentário confrontado com Atom. Port isolado com Shadow DOM, navegação/rodapé compartilhados e limpeza de listeners. Sintaxe compilada e leitura de volta coincidente. Não ativado; CSS externo de ocultação, testes integrados e mídias ainda pendentes.",
+      "approved_artifact_drive": "https://drive.google.com/file/d/1QCWKS6bY8nRF-4OZW7bH0PfT5myB5l8d/view",
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-6819072598240742381",
@@ -2269,30 +4418,805 @@
       "title": "Janela",
       "author": "Angelus",
       "publication_date": "2009-11-06",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Abertura e enquadramento",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação de Janela — Abertura e enquadramento.",
+      "approved_html_sha256": "70fdf2aebb9c0ad6b6cfa36822ae01f45a5793fa44b8b00febbf0dcf53ceb9d7",
+      "integrated": true,
+      "module": "assets/janela-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 01 — Abertura e enquadramento",
+        "preview": "janela-estudo-01.html",
+        "sha256": "70fdf2aebb9c0ad6b6cfa36822ae01f45a5793fa44b8b00febbf0dcf53ceb9d7",
+        "source": "data/posts-3.js; audit/inventory.json; audit/media-local-archive.json; Direção artística v0.1",
+        "validation": "Texto 4797 caracteres, FNV-1a c4a0ceb8, 11 parágrafos, 11 vínculos interativos restituídos (9 imagens, 2 ocorrências de áudio). Oito imagens distintas mantidas externas por direitos/procedência pendentes; gravação externa original. Chromium 11/11 dimensões: sem overflow/exceções, modal e retorno de foco, áudio simulado e fechamento, só conteúdo e movimento reduzido. 98/99 estados amostrados: 8/9 em 2560×1440; demais 9/9. Captura desktop inspecionada. Rede bloqueada, não verificados carregamento autêntico, fonte web, áudio efetivo, transições contínuas ou Safari/leitor de tela. Comentários zero e espaço reservado."
+      },
+      "integration_status": "integrated_release_verified_candidate",
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/17krKyCF79yWSQdTrxdWrFh-qPSoYLzKu/view",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched_recomputed",
+        "source_check": "11 paragraph hashes and 15 anchor labels/destinations matched; original audio URL normalized",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "source_check_and_isolated_port_no_publication",
+        "link_check": {
+          "source_links": 15,
+          "approved_links": 15,
+          "exact_after_audio_url_normalization": 15,
+          "correction": "Dois falsos negativos anteriores causados por transcrição manual do URL de Martini na comparação; Atom, HTML aprovado e módulo contêm o mesmo endereço."
+        },
+        "xml_content_sha256": "bcc3b5eafde9b0af61816e57122e6e1e3bb0be29ecd2811b6b62696b0ead6864",
+        "last_error": null,
+        "next_action": "Preservar URL histórica da imagem Martini indisponível e fallback aprovado; verificar modo global e acessibilidade.",
+        "interaction_browser": {
+          "run_id": 49839902262,
+          "job_id": 153570422169,
+          "results": {
+            "anchors": 15,
+            "media": [
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwVqUtSX4JKyriqNpaLRsKYoqToZ3b6tS9GFwoqgtbxI6lkqj-HNjgKjPM7dJP5AZm_Og9BS-c_NvtrfvlLY_HnZELQM92YrX7hLi6pvl9jPUO4uh3HGhj8vUD6bUCmATQo8SdZ0djCE4/",
+                "label": "Ela",
+                "image": {
+                  "width": 422,
+                  "height": 296,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBNoF7VOQbrB31iCVgTKCA7zvG-YGzXGtTrKF0CG7NdUJ6EpOH16PB62ekwsAoEndjtyPaJSv1KNuoUvGsVnuEXEkxJD7KhFgJ5CrvpDKukyAMqKDYOerGjndK49HpVD1UyKNByAy5AEbV/",
+                "label": "ela",
+                "image": {
+                  "width": 382,
+                  "height": 338,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmkAvHuA2gP924HhEAwsroveTIge0eIroCbnQ8JLtD0az1O3vyjF12sA-El62FwRJPFpU_HhKnHwDMMIk0YUWd11HFpMtJDNpTgakLmCaYo69gp2riCw54xZRzRXpAPwesTlNcMy4zTrEQ/",
+                "label": "eu",
+                "image": {
+                  "width": 424,
+                  "height": 287,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMwwdqihGSW4bzsxMdVUeSG9jryadmfVbekd3-l-E8EbBxrePx8jEStUEozX48nck691IQrMKStcxYljCCYms2cKzF-jwbWVgCWZWlEvOGyOlL35XRLF88l_jRcwRDSrYjOhuYhwPPbkf-/s128/Janela.jpg",
+                "label": "janela",
+                "image": {
+                  "width": 128,
+                  "height": 89,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvvwcrNQAIQiADQH0AjLec8Us0pBrE7Kef_cJ7BwLS2GfuNxdOkblhsR3QW1k0EqEVoeisYJk8MxrdRZBeQtLq4y8_B8gLTlRVeCpm9ncU6N8tqXFjPfghtJ-r7e4IuT9DfuXGEjWCcPrg/s128/Cartaz.jpg",
+                "label": "este",
+                "image": {
+                  "width": 128,
+                  "height": 94,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioUH6zjrUXcjiMe4hF376qJZF540TwD4iRupBMqkrmz09hqb9C0I6ygToHN5H3QHGH8TyMLCphqOWL2utgEOBl_kkd8cDYj3dIaEMkpZUo7ALKgJJeMIclGgHAzO-7eg-e436jvlret6nr/s128/Bustos.jpg",
+                "label": "bustos",
+                "image": {
+                  "width": 88,
+                  "height": 128,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
+                "label": "um simples martini",
+                "image": {
+                  "width": 0,
+                  "height": 0,
+                  "complete": true
+                },
+                "status": "Imagem indisponível nesta ligação.",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqp8R05fX5iazlLNqsgndVBB43A9WUGodhJQK1lPD8rnXwUmhqMbxYs2UJhV4-18YCT-TlON3QNDZtc_eIZHZxxamaPjig6NvOqG_WD_p3iCAkzIYVzaZQYcZa4hANYJzHKIxZvjjuSo07/s128/Homem.jpg",
+                "label": "o homem",
+                "image": {
+                  "width": 86,
+                  "height": 128,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              }
+            ],
+            "audio": {
+              "source": "https://archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
+              "paused": false,
+              "readyState": 4,
+              "currentTime": 0.496367,
+              "error": null
+            },
+            "audioClosed": true,
+            "audioPaused": true,
+            "audioFocus": true
+          }
+        },
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-990727968734429900",
+            "root": "dad-janela-port",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        },
+        "accessibility_automated": {
+          "run_id": 49863822854,
+          "job_id": 153655502263,
+          "head_sha": "cd83e02513e6fdf63c53e597404dbd52d97cfecb",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "BODY",
+                "within": false
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "BODY",
+                "within": false
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe rules evaluated, not full WCAG conformance or screen reader/native zoom"
+        },
+        "accessibility_retest": {
+          "run_id": 49865603783,
+          "job_id": 153661815682,
+          "head_sha": "2a4f622c6605c9de652fa21796c3543758613e29",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        "#dad-janela-port > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-janela-port > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        "#dad-janela-port > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dad-janela-port > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "reading",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3373,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 4005,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 6432,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Comentários 00",
+              "Deixar um comentário",
+              "Janela"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Publicação anterior",
+              "Próxima publicação",
+              "só conteúdo",
+              "Publicar comentário"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass",
+        "candidate_acceptance": {
+          "run": 49893070555,
+          "job": 153758964171,
+          "head": "dc493e0b9eaa8dc2b2675f90159d2e5cb46c6565",
+          "id": "p-990727968734429900",
+          "root": "dad-janela-port",
+          "mounted": true,
+          "title": "Janela",
+          "overflow": 0,
+          "arrows": [
+            {
+              "name": "Publicação anterior",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            },
+            {
+              "name": "Próxima publicação",
+              "fg": "rgb(41, 42, 48)",
+              "bg": "rgb(245, 243, 237)",
+              "ratio": 12.89079988764697
+            }
+          ],
+          "popups": [
+            {
+              "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwVqUtSX4JKyriqNpaLRsKYoqToZ3b6tS9GFwoqgtbxI6lkqj-HNjgKjPM7dJP5AZm_Og9BS-c_NvtrfvlLY_HnZELQM92YrX7hLi6pvl9jPUO4uh3HGhj8vUD6bUCmATQo8SdZ0djCE4/",
+              "src": "media/local/images/d2a3d3804623ca69e89860634b1b8aa451086a5a327ef60b5a099a749ddd8390.jpg",
+              "dimensions": [
+                422,
+                296
+              ]
+            },
+            {
+              "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBNoF7VOQbrB31iCVgTKCA7zvG-YGzXGtTrKF0CG7NdUJ6EpOH16PB62ekwsAoEndjtyPaJSv1KNuoUvGsVnuEXEkxJD7KhFgJ5CrvpDKukyAMqKDYOerGjndK49HpVD1UyKNByAy5AEbV/",
+              "src": "media/local/images/5d6ea2c0b9d0458f9a13af3331e11ae1ac63c4b6ff2bff2b0e10407ba84dfbdd.jpg",
+              "dimensions": [
+                382,
+                338
+              ]
+            },
+            {
+              "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmkAvHuA2gP924HhEAwsroveTIge0eIroCbnQ8JLtD0az1O3vyjF12sA-El62FwRJPFpU_HhKnHwDMMIk0YUWd11HFpMtJDNpTgakLmCaYo69gp2riCw54xZRzRXpAPwesTlNcMy4zTrEQ/",
+              "src": "media/local/images/9a560b6cedd8dfd6de85e647098ad82dcf9f4c3042d3716902ee5a4b360b657e.jpg",
+              "dimensions": [
+                424,
+                287
+              ]
+            },
+            {
+              "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMwwdqihGSW4bzsxMdVUeSG9jryadmfVbekd3-l-E8EbBxrePx8jEStUEozX48nck691IQrMKStcxYljCCYms2cKzF-jwbWVgCWZWlEvOGyOlL35XRLF88l_jRcwRDSrYjOhuYhwPPbkf-/s128/Janela.jpg",
+              "src": "media/local/images/7994dbc20ce0b74446c396d9a09362c311f24bb7b6555cabcba43739565d6474.jpg",
+              "dimensions": [
+                415,
+                288
+              ]
+            },
+            {
+              "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvvwcrNQAIQiADQH0AjLec8Us0pBrE7Kef_cJ7BwLS2GfuNxdOkblhsR3QW1k0EqEVoeisYJk8MxrdRZBeQtLq4y8_B8gLTlRVeCpm9ncU6N8tqXFjPfghtJ-r7e4IuT9DfuXGEjWCcPrg/s128/Cartaz.jpg",
+              "src": "media/local/images/ac4efcf3d448b116ae28043699721b2c92573d4014f6e3a6a566bed746229ce9.jpg",
+              "dimensions": [
+                498,
+                366
+              ]
+            },
+            {
+              "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioUH6zjrUXcjiMe4hF376qJZF540TwD4iRupBMqkrmz09hqb9C0I6ygToHN5H3QHGH8TyMLCphqOWL2utgEOBl_kkd8cDYj3dIaEMkpZUo7ALKgJJeMIclGgHAzO-7eg-e436jvlret6nr/s128/Bustos.jpg",
+              "src": "media/local/images/95cf230c8272de394458abc068ddd439184002edf03dd02addb484e8de625cdf.jpg",
+              "dimensions": [
+                297,
+                433
+              ]
+            },
+            {
+              "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1rLT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
+              "src": "media/local/images/085c10ac8c9ed64a672ec9a11c7533a06412302f261d9cff2445f99c7432bddb.jpg",
+              "dimensions": [
+                437,
+                297
+              ]
+            },
+            {
+              "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqp8R05fX5iazlLNqsgndVBB43A9WUGodhJQK1lPD8rnXwUmhqMbxYs2UJhV4-18YCT-TlON3QNDZtc_eIZHZxxamaPjig6NvOqG_WD_p3iCAkzIYVzaZQYcZa4hANYJzHKIxZvjjuSo07/s128/Homem.jpg",
+              "src": "media/local/images/c6e0c4b68ed00af85552ba1799afe799726310b2f034463c81356ad9796099ab.jpg",
+              "dimensions": [
+                297,
+                442
+              ]
+            },
+            {
+              "original": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1rLT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
+              "src": "media/local/images/085c10ac8c9ed64a672ec9a11c7533a06412302f261d9cff2445f99c7432bddb.jpg",
+              "dimensions": [
+                437,
+                297
+              ]
+            }
+          ],
+          "local_image_requests": 0,
+          "errors": [],
+          "orca": "waived_not_passed",
+          "scope": "Prior integrated tests, actual native zoom and AX; final exact candidate mounts, local media and contrast passed"
+        }
+      },
+      "port_staged": true,
+      "integration_prepared": true,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "43b9002a5cc251ced06951a8409a3df5c295d007",
+      "approved_artifact_sha256_verified": true,
+      "port_validation": "HTML aprovado SHA-256 recalculado e coincidente; 11 blocos textuais com SHA-256 coincidente com Atom. Port isolado com Shadow DOM, navegação/rodapé compartilhados e limpeza de listeners. Sintaxe compilada e leitura de volta coincidente. Não ativado; CSS externo de ocultação, testes integrados e mídias ainda pendentes.",
+      "homologation_group": "01-A-nine-approved-ports"
     },
     {
       "id": "p-1276500696245752926",
       "title": "Doentes",
       "author": "Angelus",
       "publication_date": "2009-11-07",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "study_state": "approved",
+      "approved_version": "Estudo 06 — Apagamento",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» em resposta ao Estudo 06 — Apagamento.",
+      "approved_html_sha256": "182ccaf70136d5878916bf919a94058258cf84246b1d28fdec10486a6d0fe929",
+      "integrated": true,
+      "module": "assets/doentes-estudo06.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "batch": "lote-01",
+      "candidate": {
+        "version": "Estudo 06 — Apagamento",
+        "preview": "doentes-estudo-06.html",
+        "sha256": "182ccaf70136d5878916bf919a94058258cf84246b1d28fdec10486a6d0fe929",
+        "source": "Doentes.jpg e comentário em data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1; gramática visual audit/README.md",
+        "validation": "Mantida escala máxima 400 CSS px e composição da revisão 05. Dissolução da imagem e dos planos no último 30% do percurso da obra; comentários preservados, seguidos de coda preta de uma janela. Sobreposição preta progressiva ao final da página, sem captura de ponteiro; rolagem inversa ou Escape recupera interface, foco visível e modal suprimem sobreposição. Modo só conteúdo e movimento reduzido desativam dissolução/coda. Chromium 12/12 dimensões com JPEG sintético 400×266: largura <=400, ausência de overflow/erros JS, opacidade intermediária, captura RGB integralmente (0,0,0) no fim, recuperação Escape e rolagem, modos alternativos testados. Corrigido arredondamento de scroll inferior a 2px. Imagem autêntica não renderizada nesta bateria; Safari, zoom, leitor de tela, integração e homologação pendentes."
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — Entre colchetes",
+          "preview": "doentes-estudo-01.html",
+          "sha256": "0b8b6b725834de750b768f2144cfb98f5b20952f253a96db8c6f13e1fb7fddc5",
+          "source": "data/posts-3.js; audit/inventory.json; data/media-local.js; audit/media-local-archive.json; direção artística v0.1",
+          "validation": "JPEG autêntico 400×266 examinado via conector, associado ao hash 88bc88243de4723e94f5bc42d1033bad54f0f9e8711de34ba0ba8668ff9e25fa do manifesto, bytes não re-hasheados localmente. Inventário ainda assinala referência externa, manifesto posterior local; divergência registrada. Colchetes gráficos azul/amarelo separados do fac-símile; comentário De certeza? mantido com autoria vazia nos metadados. Chromium 11/11 dimensões com JPEG sintético de mesmas proporções: sem overflow/exceções, modal Enter/Escape e retorno de foco, modo só conteúdo, progressão de rolagem e movimento reduzido. DNS bloqueado, carregamento autêntico na prévia e avaliação visual integral pendentes; sem homologação Safari/leitor de tela."
+        },
+        {
+          "version": "Estudo 02 — tela preta",
+          "preview": "doentes-estudo-02.html",
+          "sha256": "6693af1fbbbc27605bf715040e031ea60bbbc2dc74c80502c7689f7a2ee6bdcf"
+        },
+        {
+          "version": "Estudo 03 — ecos e marcas",
+          "preview": "doentes-estudo-03.html",
+          "sha256": "0bf632019d2a7f1a9dea6379e020c262a7dc787f0d0c8157cc1a82d2a8fea019",
+          "audit_verdict": "Não recomendado: camadas ocultam grafismos, largura limitada (65,4% em 1440×900), só conteúdo não oculta marcas, redundância de sinais e linha de medição sem base documental."
+        },
+        {
+          "version": "Estudo 04 — Entre dois planos",
+          "preview": "doentes-estudo-04.html",
+          "sha256": "ff1d54d42be86be09b0290030a13ffaab22827a83c5094a08e54d91ef8b1a9fd",
+          "source": "Doentes.jpg e comentário em data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1; gramática visual audit/README.md",
+          "validation": "Chromium 12/12 dimensões com JPEG sintético 400×266, sem overflow horizontal ou exceções JS; 11 configurações com rolagem atingiram 5/5 estados (55/55), paisagem 844×390 estática; modal Enter/Escape e retorno de foco, só conteúdo e movimento reduzido, fallback de imagem e âncora de comentários testados. Capturas sintéticas 1440×900 e 390×844 examinadas. Largura da imagem 94% do viewport em 11 dimensões, com recorte apenas pretendido das margens pretas verticais; conteúdo integral no modal. Contraste textual 18,37:1; metadados secundários >=10,62:1, planos 5,72:1 e 11,36:1 sobre #050505. URL original e comentário preservados. JPEG autêntico examinado separadamente via GitHub, não renderizado no navegador por DNS, hash de bytes local não revalidado. Verificação do enquadramento autêntico, direitos, zoom nativo, leitores de tela, Safari, integração e homologação pendentes.",
+          "audit_verdict": "Miguel identificou perda de qualidade perceptiva com expansão da imagem."
+        },
+        {
+          "version": "Estudo 05 — escala documental",
+          "preview": "doentes-estudo-05.html",
+          "sha256": "5a0547eec24a0c3753038488b3221c092f23fb3012ffd40ba5fc1addac86feaa",
+          "source": "Doentes.jpg e comentário em data/posts-3.js; audit/inventory.json; data/media-local.js; Direção artística v0.1; gramática visual audit/README.md",
+          "validation": "Imagem integral limitada a 400 CSS px, sem recorte, 288–400px em 12 dimensões Chromium; mesma URL e comentário, planos ampliados no espaço negativo, modo só conteúdo e movimento reduzido ocultam planos. 12/12 testes com JPEG sintético 400×266: proporção, imagem contida na área, ausência de overflow e exceções, modal Enter/Escape e retorno de foco. Captura desktop de controle examinada. DNS continua bloqueado; não verificada nitidez perceptiva com JPEG autêntico no navegador, densidade física de pixels, fonte de maior resolução ou homologação integral."
+        }
+      ],
+      "integration_status": "integrated_release_verified_candidate",
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/1h8HifBlqOwjQkQxMJR_OGb8kT-JkFSZ4/view",
+      "port_validation": "CSS/JS derived from exact approved HTML; namespaces and shared navigation adapted; 12/12 Chromium fixture viewports, synthetic JPEG, exact black screenshots, Escape, modal, focus and unmount. Full engine and deployment pending.",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "Atom: imagem Doentes.jpg sem corpo textual; URL s400 coincide com registro da cópia local; hash físico e modal integrados confirmados no run 49839902262.",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "partial_source_audit_no_publication",
+        "xml_content_sha256": "c9450c18cb1f65abaa47b428c9a00a4348e4131f6764d7bbf13ec3706dd68143",
+        "last_error": null,
+        "interaction_browser": {
+          "run_id": 49839902262,
+          "job_id": 153570422169,
+          "results": {
+            "source": "media/local/images/88bc88243de4723e94f5bc42d1033bad54f0f9e8711de34ba0ba8668ff9e25fa.jpg",
+            "sha": "88bc88243de4723e94f5bc42d1033bad54f0f9e8711de34ba0ba8668ff9e25fa",
+            "match": true,
+            "dimensions": [
+              400,
+              266
+            ],
+            "modalClosed": true,
+            "focusReturned": true,
+            "plain": "true",
+            "plainBlackout": "0.0000",
+            "reducedBlackout": "0.0000"
+          }
+        },
+        "media_check": "JPEG autêntico carregado, 400×266, SHA-256 igual ao registro; ampliação, Escape, foco, supressão do escurecimento no modo só conteúdo e movimento reduzido aprovados.",
+        "next_action": "Verificar modo global e acessibilidade.",
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-1276500696245752926",
+            "root": "dad-doentes",
+            "focusMode": true,
+            "presentation": "individual",
+            "reading": false,
+            "individualVisible": true,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        },
+        "accessibility_automated": {
+          "run_id": 49863822854,
+          "job_id": 153655502263,
+          "head_sha": "cd83e02513e6fdf63c53e597404dbd52d97cfecb",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "dn-active",
+                "within": false
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": 2
+                }
+              ],
+              "skip": {
+                "active": "dn-active",
+                "within": false
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe rules evaluated, not full WCAG conformance or screen reader/native zoom"
+        },
+        "accessibility_retest": {
+          "run_id": 49865603783,
+          "job_id": 153661815682,
+          "head_sha": "2a4f622c6605c9de652fa21796c3543758613e29",
+          "checks": [
+            {
+              "engine": "chromium",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        "#dn-end-editorial > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dn-end-editorial > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "dn-stage",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            },
+            {
+              "engine": "webkit",
+              "violations": [],
+              "incomplete": [
+                {
+                  "id": "color-contrast",
+                  "nodes": [
+                    {
+                      "target": [
+                        "#dn-end-editorial > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    },
+                    {
+                      "target": [
+                        "#dn-end-editorial > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                      ],
+                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+                    }
+                  ]
+                }
+              ],
+              "skip": {
+                "active": "dn-stage",
+                "within": true
+              },
+              "reflow720": 0,
+              "reflow320": 0,
+              "rootOverflow": 0,
+              "errors": []
+            }
+          ],
+          "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2678,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1593,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1324,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Comentários 01",
+              "Deixar um comentário",
+              "Doentes"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Transcrição fonética em branco, entre colchetes, sobre fundo preto."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Publicação anterior",
+              "Próxima publicação",
+              "só conteúdo",
+              "Publicar comentário",
+              "Ampliar a imagem de transcrição fonética"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass",
+        "candidate_acceptance": {
+          "run": 49893070555,
+          "job": 153758964171,
+          "head": "dc493e0b9eaa8dc2b2675f90159d2e5cb46c6565",
+          "id": "p-1276500696245752926",
+          "root": "dad-doentes",
+          "mounted": true,
+          "title": "Doentes",
+          "overflow": 0,
+          "arrows": [
+            {
+              "name": "Publicação anterior",
+              "fg": "rgb(245, 243, 237)",
+              "bg": "rgb(5, 5, 5)",
+              "ratio": 18.368095968117533
+            },
+            {
+              "name": "Próxima publicação",
+              "fg": "rgb(245, 243, 237)",
+              "bg": "rgb(5, 5, 5)",
+              "ratio": 18.368095968117533
+            }
+          ],
+          "local_image_requests": 0,
+          "errors": [],
+          "orca": "waived_not_passed",
+          "scope": "Prior integrated tests, actual native zoom and AX; final exact candidate mounts, local media and contrast passed"
+        }
+      },
+      "integration_prepared": true,
+      "homologation_group": "01-A-nine-approved-ports",
+      "module_blob": "a5de24f615bb0eb284506393ffa59515653eb093"
     },
     {
       "id": "p-8829597443547141797",
