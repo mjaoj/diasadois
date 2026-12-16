@@ -44,7 +44,8 @@
     "16/12/2026 — Miguel autoriza homologar as nove composições do lote 01 independentemente de Escrita. Escopo 01-A: nove módulos existentes; Escrita retida como 01-B, aprovação estética mantida, sem publicação da transcrição. Não alterar lotes 02/03. Run 49862646135 falhou porque #settings também está dentro de um diálogo fechado (#archive); nenhum defeito da composição comprovado por esse resultado.",
     "16/12/2026 — lote 01-A autorizado por Miguel; Escrita não bloqueia homologação das nove obras. Modo global de leitura 9/9 aprovado via índice > Aa > só texto/composição e fechamento do acervo, run 49863592340, sem exceções. Conciliação dos nove SHA-256 de conteúdo Atom reexecutada localmente, hashes iguais ao registro. Auditoria complementar WCAG automatizada e WebKit, reflow e link de salto iniciada em 49863822854 (commit cd83e02513e6fdf63c53e597404dbd52d97cfecb); não equivale a Safari real, zoom nativo ou leitor de tela. Sem publicação.",
     "16/12/2026 — run 49863822854: 18/18 combinações Chromium/WebKit, 0 violações automáticas axe, 0 exceções e 0 overflow em reflow 720/320 px; contraste inconclusivo em alguns nós, autoplay de Silence requer avaliação manual; salto de foco falhou nas mesmas quatro obras em ambos os motores (Primeiras Impressões, Últimas Impressões, Janela, Doentes). Corrigidos handlers de salto com tabindex=-1, foco e scroll; removido aria-label redundante de span de contagem de comentários das duas Impressões, preservando os números/texto visíveis. Commits 6635c99, c4957bf, 53b49a0, 6c1811a. Sintaxe e leitura de volta confirmadas. Nenhuma aprovação estética revogada, nenhuma publicação.",
-    "16/12/2026 — revalidação 49865603783 concluída: 18/18 combinações Chromium/WebKit sem issues, zero violações automáticas/exceções/overflow; 18/18 saltos de foco funcionais, aria-prohibited-attr deixou de ser inconclusivo. Contraste nominal dos títulos: 12,89:1 (8), 18,37:1 (Doentes); axe não classifica setas não alfabéticas; Silence: sobreposição parcial do título e autoplay exigem avaliação dirigida. Não declarar homologação completa. Main intacta; Escrita separada."
+    "16/12/2026 — revalidação 49865603783 concluída: 18/18 combinações Chromium/WebKit sem issues, zero violações automáticas/exceções/overflow; 18/18 saltos de foco funcionais, aria-prohibited-attr deixou de ser inconclusivo. Contraste nominal dos títulos: 12,89:1 (8), 18,37:1 (Doentes); axe não classifica setas não alfabéticas; Silence: sobreposição parcial do título e autoplay exigem avaliação dirigida. Não declarar homologação completa. Main intacta; Escrita separada.",
+    "16/12/2026 — run 49867039239: 27/27 medições de zoom nativo a 100/200/400% satisfazem critérios após reavaliação dos resultados originais (tolerância absoluta 1e-9); job original falhou exclusivamente por 3.9999999999999996 !== 4. Correção f5744165eadc6c54d377542be6660e1da0e97285; não foi repetido o ensaio. Árvores AX: nove títulos e 18 controles de navegação identificados; Silence 9/9 pontos amostrados atingem H1 sem sobreposição, pausa por teclado confirmada. Ordem da árvore AX de Janela e Doentes exige inspeção pelo leitor de tela. Não equivale a homologação de leitor de tela. Produção intacta."
   ],
   "entries": [
     {
@@ -1870,7 +1871,7 @@
       "css_blob": "99e31037fbbab88b7cd149a3e55deffd49cc001f",
       "approved_html_archive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_tested_two_engines_keyboard_verified",
+      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
       "port_validation": "Guard title fixed in 5d44a8b6f3bb883a1442acfdcbea597808169d3d; source ID/title/length/FNV/blocks verified. Full motor test pending.",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
@@ -2015,6 +2016,76 @@
             }
           ],
           "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2913,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2955,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 5126,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "A Alegria de Poder Aproveitar Uma Festa"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Dois semicírculos e quatro fragmentos passam de uma ordem inicial a uma dispersão, aproximam-se em pares e deixam um intervalo vazio no desfecho."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "só texto",
+              "Publicação anterior",
+              "Próxima publicação"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
         }
       },
       "homologation_group": "01-A-nine-approved-ports"
@@ -2150,7 +2221,7 @@
       "css_blob": "ad1fdba8183ff25c73079f5cccce6646cc259595",
       "approved_html_archive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_tested_two_engines_keyboard_verified",
+      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
@@ -2294,6 +2365,76 @@
             }
           ],
           "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2569,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2482,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3720,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Venha Me Buscar"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Planos oblíquos atravessam o campo; a sobreposição dá lugar a um intervalo. No fim, um traço azul atravessa parte do vazio, mas não toca o plano distante."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "só texto",
+              "Publicação anterior",
+              "Próxima publicação"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
         }
       },
       "homologation_group": "01-A-nine-approved-ports"
@@ -2358,7 +2499,7 @@
       "css_blob": "a5fad9ea039a97a7002b05bfe5b8a34ab946e0a3",
       "approved_html_archive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_tested_two_engines_keyboard_verified",
+      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
@@ -2502,6 +2643,76 @@
             }
           ],
           "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 4015,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3959,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 6668,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Um Forte Sabor de Anonas Frescas"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Uma matriz de traços ordenados sofre desalinhamentos, recompõe-se provisoriamente e se fragmenta em três pontos; transformação da estrutura discursiva, não representação clínica."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "só texto",
+              "Publicação anterior",
+              "Próxima publicação"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
         }
       },
       "homologation_group": "01-A-nine-approved-ports"
@@ -2652,7 +2863,7 @@
       "integration_prepared": true,
       "approved_artifact_library": "nao-sou-eu-estudo-01.html",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_tested_two_engines_keyboard_verified",
+      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "XML body text identical including whitespace; 8 double breaks preserved in body string. Inline italic span becomes em; source right-aligned dateline becomes italic without right alignment. Preserve XML and approved artifact separately.",
@@ -2796,6 +3007,75 @@
             }
           ],
           "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2620,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1989,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2811,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Não Sou Eu"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Duas superfícies de faixas verticais quase coincidentes perdem a correspondência; um intervalo de papel permanece no desfecho."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Publicação anterior",
+              "Próxima publicação"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
         }
       },
       "port_check": {
@@ -3097,9 +3377,140 @@
             }
           ],
           "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1364,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1054,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1116,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Silence",
+              "COMENTÁRIOS · 2",
+              "Joana Serrado 30.10.2009",
+              "Angelus 30.10.2009"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Só conteúdo",
+              "Publicação anterior",
+              "Próxima publicação",
+              "Som — reproduzir ou retomar gravação",
+              "Silêncio — pausar gravação"
+            ]
+          },
+          "titleHitTest": {
+            "bounds": {
+              "x": 72,
+              "y": 170.359375,
+              "width": 555.140625,
+              "height": 116.625
+            },
+            "color": "rgb(41, 42, 48)",
+            "hits": [
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              },
+              {
+                "tag": "H1",
+                "own": true
+              }
+            ]
+          },
+          "audioInitial": {
+            "paused": false,
+            "readyState": 4,
+            "error": null
+          },
+          "audioAfterUser": {
+            "paused": false,
+            "readyState": 4,
+            "currentTime": 2.138842
+          },
+          "pauseAfterKeyboard": true,
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
         }
       },
-      "integration_status": "port_tested_two_engines_keyboard_verified",
+      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
       "port_staged": true,
       "integration_branch": "curadoria/lote-01",
       "module_blob": "25e2498efa5dad45208e910d7b77855feeb81acf",
@@ -3206,7 +3617,7 @@
           "audit_verdict": "Miguel retomou explicitamente a estrutura original do Estudo 01 e solicitou apenas rearranjo fotográfico; primeira tentativa de rearranjo não satisfez a solicitação."
         }
       ],
-      "integration_status": "port_tested_two_engines_keyboard_verified",
+      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/10JD3smCcy5EAbTg6YSfzdjM5T-_lJF5J/view",
       "authorized_editorial_addendum": {
@@ -3392,6 +3803,88 @@
             }
           ],
           "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3131,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 5040,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3679,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Primeiras Impressões",
+              "Comentários 01",
+              "Deixar um comentário"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Garrafa e copo sobre uma superfície refletora, junto à janela, em preto e branco.",
+              "Flor e vaso junto à janela, em preto e branco.",
+              "Flores rosadas diante de um edifício, vistas pela janela.",
+              "Flor e vaso amarelo junto à janela iluminada.",
+              "Detalhe da flor e do vaso, com luz intensa e toalha rendada."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Publicação anterior",
+              "Próxima publicação",
+              "só conteúdo",
+              "Ampliar fotografia 1: Garrafa e copo sobre uma superfície refletora, junto à janela, em preto e branco.",
+              "Ampliar fotografia 2: Flor e vaso junto à janela, em preto e branco.",
+              "Ampliar fotografia 3: Flores rosadas diante de um edifício, vistas pela janela.",
+              "Ampliar fotografia 4: Flor e vaso amarelo junto à janela iluminada.",
+              "Ampliar fotografia 5: Detalhe da flor e do vaso, com luz intensa e toalha rendada.",
+              "Publicar comentário"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
         }
       },
       "port_staged": true,
@@ -3472,7 +3965,7 @@
           "related_route": "#p-2743500895237122204"
         }
       ],
-      "integration_status": "port_tested_two_engines_keyboard_verified",
+      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
       "archive_status": "zip_remote_hash_and_local_member_hash_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view",
       "reconciliation_2026_12_16": {
@@ -3645,6 +4138,88 @@
             }
           ],
           "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3713,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 4148,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2716,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Últimas Impressões",
+              "Comentários 00",
+              "Deixar um comentário"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Objetos domésticos, cestos e luz projetada sobre a parede.",
+              "Cordas horizontais e sombras sobre uma parede iluminada.",
+              "Cordas diante de áreas de luz e sombra.",
+              "Tecidos numa lavandaria com luz incidindo na parede.",
+              "Flores e folhagens diante de uma janela."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Publicação anterior",
+              "Próxima publicação",
+              "só conteúdo",
+              "Ampliar fotografia 1: Objetos domésticos, cestos e luz projetada sobre a parede.",
+              "Ampliar fotografia 2: Cordas horizontais e sombras sobre uma parede iluminada.",
+              "Ampliar fotografia 3: Cordas diante de áreas de luz e sombra.",
+              "Ampliar fotografia 4: Tecidos numa lavandaria com luz incidindo na parede.",
+              "Ampliar fotografia 5: Flores e folhagens diante de uma janela.",
+              "Publicar comentário"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
         }
       },
       "port_staged": true,
@@ -3787,7 +4362,7 @@
         "source": "data/posts-3.js; audit/inventory.json; audit/media-local-archive.json; Direção artística v0.1",
         "validation": "Texto 4797 caracteres, FNV-1a c4a0ceb8, 11 parágrafos, 11 vínculos interativos restituídos (9 imagens, 2 ocorrências de áudio). Oito imagens distintas mantidas externas por direitos/procedência pendentes; gravação externa original. Chromium 11/11 dimensões: sem overflow/exceções, modal e retorno de foco, áudio simulado e fechamento, só conteúdo e movimento reduzido. 98/99 estados amostrados: 8/9 em 2560×1440; demais 9/9. Captura desktop inspecionada. Rede bloqueada, não verificados carregamento autêntico, fonte web, áudio efetivo, transições contínuas ou Safari/leitor de tela. Comentários zero e espaço reservado."
       },
-      "integration_status": "port_tested_two_engines_keyboard_verified",
+      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/17krKyCF79yWSQdTrxdWrFh-qPSoYLzKu/view",
       "reconciliation_2026_12_16": {
@@ -4055,6 +4630,77 @@
             }
           ],
           "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 3373,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 4005,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 6432,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Comentários 00",
+              "Deixar um comentário",
+              "Janela"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Publicação anterior",
+              "Próxima publicação",
+              "só conteúdo",
+              "Publicar comentário"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
         }
       },
       "port_staged": true,
@@ -4121,7 +4767,7 @@
           "validation": "Imagem integral limitada a 400 CSS px, sem recorte, 288–400px em 12 dimensões Chromium; mesma URL e comentário, planos ampliados no espaço negativo, modo só conteúdo e movimento reduzido ocultam planos. 12/12 testes com JPEG sintético 400×266: proporção, imagem contida na área, ausência de overflow e exceções, modal Enter/Escape e retorno de foco. Captura desktop de controle examinada. DNS continua bloqueado; não verificada nitidez perceptiva com JPEG autêntico no navegador, densidade física de pixels, fonte de maior resolução ou homologação integral."
         }
       ],
-      "integration_status": "port_tested_two_engines_keyboard_verified",
+      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1h8HifBlqOwjQkQxMJR_OGb8kT-JkFSZ4/view",
       "port_validation": "CSS/JS derived from exact approved HTML; namespaces and shared navigation adapted; 12/12 Chromium fixture viewports, synthetic JPEG, exact black screenshots, Escape, modal, focus and unmount. Full engine and deployment pending.",
@@ -4288,6 +4934,80 @@
             }
           ],
           "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
+        },
+        "native_zoom_ax": {
+          "run_id": 49867039239,
+          "job_id": 153666908055,
+          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
+          "original_job_conclusion": "failure",
+          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
+          "pass": true,
+          "zoom": [
+            {
+              "factor": 1,
+              "actual": 1,
+              "viewport": 1440,
+              "height": 761,
+              "dpr": 1,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 2678,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 2,
+              "actual": 2,
+              "viewport": 720,
+              "height": 380,
+              "dpr": 2,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1593,
+              "skip": true,
+              "nextVisible": true
+            },
+            {
+              "factor": 4,
+              "actual": 3.9999999999999996,
+              "viewport": 360,
+              "height": 190,
+              "dpr": 4,
+              "overflow": 0,
+              "rootOverflow": 0,
+              "titleVisible": true,
+              "scrollHeight": 1324,
+              "skip": true,
+              "nextVisible": true
+            }
+          ],
+          "accessibility": {
+            "heading": [
+              "Comentários 01",
+              "Deixar um comentário",
+              "Doentes"
+            ],
+            "title": true,
+            "previous": true,
+            "next": true,
+            "images": [
+              "Transcrição fonética em branco, entre colchetes, sobre fundo preto."
+            ],
+            "buttonNames": [
+              "dias",
+              "dois",
+              "índice",
+              "deriva",
+              "Publicação anterior",
+              "Próxima publicação",
+              "só conteúdo",
+              "Publicar comentário",
+              "Ampliar a imagem de transcrição fonética"
+            ]
+          },
+          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
         }
       },
       "integration_prepared": true,
