@@ -10,3 +10,7 @@ Consultar audit/PROMPT-MESTRE.md (v1.3) para decisões vigentes. 16/12/2026: lot
 - No [site publicado](https://mjaoj.github.io/diasadois/), Chrome em macOS: 17/17 rotas diretas renderizaram composição individual, título e conteúdo. Lote 01-A: 9/9. Lote 02: 8/8. Capturas das 17 primeiras telas.
 - Janela («Ela») e Flowers For Me («tão belo arranjo»): abriram e fecharam fotografias locais. Sete Tripe com imagens locais; Luminosidade encaminhou a Os Bonequinhos. Silence reproduziu e pausou pelo controle da obra.
 - 49 composições integradas ao todo. Esta rodada não recertifica as 32 históricas. As aprovações não integradas foram preservadas no registro e não equivalem à publicação. As retenções e o lote 03 seguem separados até o confronto literal e a homologação de cada versão.
+
+### Sincronia (Tripe i-viii)
+
+A retenção documental foi resolvida por confronto do título, autoria, blocos e espaço original com o Atom. Foto 070 local (720×482), ampliação, dois campos de sete elementos, progressão, leitura e ida/volta na série verificados no navegador. Os bytes do módulo transferido conferem com os bytes testados. Candidato `a77d729ed3e12f97c266477a14a47ab9a3c40223`; o registro de implantação será fechado após o Pages e a abertura da rota pública.

@@ -6932,13 +6932,20 @@
       "approved_version": "Estudo 01 — Convergência de ritmos",
       "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
       "approved_html_sha256": "4e4508d36a39548cfb9eb44154b17229e78687d6083d6c1b2a87d8333f548a28",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_deployed_as_approved_version",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/sincronia-port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-02",
-      "integration_status": "pending_port",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94"
+      "integration_status": "integrated_pending_pages_and_live_confirmation",
+      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "a77d729ed3e12f97c266477a14a47ab9a3c40223",
+        "module_sha256": "c5bd573284e7d0daf8e93ff9779259c75c871d08be4f5b472cbfb51681639d62",
+        "canonical_comparison": "Literal do título e dos dois blocos Atom, espaço original restituído; foto 070 local.",
+        "browser": "Chrome/macOS 1180 e 390×844; dois campos de sete elementos, foto original 720×482, ampliação, leitura e navegação verificadas."
+      }
     },
     {
       "id": "p-2676870487441968633",

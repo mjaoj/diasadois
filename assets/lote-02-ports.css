@@ -14,3 +14,5 @@
 #generic.cor-de-rosa-port-active>.field,#generic.cor-de-rosa-port-active>.reading{display:none!important}
 #generic.um-azul-port-active:not([hidden]){display:block}
 #generic.um-azul-port-active>.field,#generic.um-azul-port-active>.reading{display:none!important}
+#generic.sincronia-port-active:not([hidden]){display:block}
+#generic.sincronia-port-active>.field,#generic.sincronia-port-active>.reading{display:none!important}
