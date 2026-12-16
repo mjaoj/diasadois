@@ -39,7 +39,7 @@ try{
    await page.goto(url+'#'+id,{waitUntil:'domcontentloaded'});
    const loc=page.locator('#'+root);await loc.waitFor({state:'visible',timeout:7000});
    const settings=page.locator('#settings'),prefs=page.locator('#prefs'),focus=page.locator('#focus');
-   async function toggle(){await settings.focus();await page.keyboard.press('Enter');await prefs.waitFor({state:'visible',timeout:4000});await focus.focus();await page.keyboard.press('Enter');await prefs.waitFor({state:'hidden',timeout:4000});}
+   async function toggle(){const archive=page.locator('#archive');const opener=page.locator('header button[data-panel="índice"]');await opener.press('Enter');await archive.waitFor({state:'visible',timeout:4000});await settings.press('Enter');await prefs.waitFor({state:'visible',timeout:4000});await focus.press('Enter');await prefs.waitFor({state:'hidden',timeout:4000});if(await archive.isVisible()){await page.locator('#archive button[data-close="archive"]').press('Enter');await archive.waitFor({state:'hidden',timeout:4000});}}
    await toggle();result.focusMode=await page.evaluate(()=>document.body.classList.contains('focus'));
    result.presentation=await loc.isVisible()?'individual':'generic';
    result.reading=await page.locator('#generic').evaluate(el=>{const r=el.querySelector(':scope > .reading');return !!r&&getComputedStyle(r).display!=='none'&&r.getBoundingClientRect().height>0});
