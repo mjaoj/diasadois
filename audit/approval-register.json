@@ -3126,14 +3126,26 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-03",
       "candidate": {
-        "version": "Estudo 01 — Em presença",
-        "preview": "dois-estudo-01.html",
-        "sha256": "068f289ba843874e99768fb5793d7c8b4c82efe8feea729827a5bcfc56de3fc8",
+        "version": "Estudo 02 — Dois campos",
+        "preview": "dois-estudo-02.html",
+        "sha256": "84a59b8be5a663162aea9c818f3b91f33421199c901760d0a926cebcd5a8664a",
         "source": "data/posts-3.js, blob 4fa6b2670a7ed5d74d3a9d67a30e20746560a597; audit/inventory.json; media/photos-10.js, blob ae977d1abdac709780c89767bba8debc199ba624, photo-089",
-        "archive": "https://drive.google.com/file/d/1ghQlhBEhKPnMj7byZnK1UydSINQS_G47/view",
+        "archive": "https://drive.google.com/file/d/1AnhwXjJoCN7BPYYHq-O_edV7F5ZhEpd0/view",
         "archive_status": "uploaded_private_not_hash_reverified",
-        "validation": "Fotografia autêntica examinada via conector, proporção 4:3, duas pessoas junto à praia. Composição deliberadamente estática: fotografia dominante, título e metadados persistentes à esquerda, dois traços discretos azul/verde; imagem sem filtro ou recorte. Único comentário histórico literal com URL preservada como link, sem player; paratexto após obra. Chromium com JPEG sintético 640×480 e rede interceptada: seis dimensões 320×568,390×844,768×1024,1024×768,1440×900,844×390; título e comentário literal, sem overflow ou exceções JS, modal Enter/Escape e retorno de foco, modo só conteúdo e movimento reduzido. Blogger original inacessível nesta sessão; verificação literal contra XML original, carregamento autêntico, inspeção visual integral, contraste/zoom/leitor de tela/Safari e homologação pendentes. Não certificado como versão fiel. Sem integração/publicação."
-      }
+        "validation": "HTML Estudo 01 recuperado e SHA-256 verificado. Inversão espacial: foto dominante à esquerda, título/metadados e dois enquadramentos cinéticos (azul/amarelo) à direita; movimento por progresso da rolagem apenas no desktop, estado inicial em movimento reduzido e compactos. Foto intacta, URL do comentário literal e metadados preservados; espaço NBSP introduzido na prévia anterior restituído ao espaço literal do corpus. Chromium set_content com JPEG sintético 640×480 e rota interceptada: 6/6 viewports 320×568,390×844,768×1024,1024×768,1440×900,844×390, sem overflow ou exceções, progresso final 1 nos dois desktops e 0 nos compactos, modal Enter/Escape/retorno de foco, modo só conteúdo e movimento reduzido. Capturas desktop e celular examinadas, apenas com imagem sintética. DNS impediu incorporação da fotografia autêntica; mantido carregamento do ativo público photo-089 com fallback original. Comparação direta com XML original, carregamento autêntico no navegador, zoom, Safari, leitor de tela e integração pendentes. Não constitui homologação nem certificação de fidelidade."
+      },
+      "previous_candidates": [
+        {
+          "version": "Estudo 01 — Em presença",
+          "preview": "dois-estudo-01.html",
+          "sha256": "068f289ba843874e99768fb5793d7c8b4c82efe8feea729827a5bcfc56de3fc8",
+          "source": "data/posts-3.js, blob 4fa6b2670a7ed5d74d3a9d67a30e20746560a597; audit/inventory.json; media/photos-10.js, blob ae977d1abdac709780c89767bba8debc199ba624, photo-089",
+          "archive": "https://drive.google.com/file/d/1ghQlhBEhKPnMj7byZnK1UydSINQS_G47/view",
+          "archive_status": "uploaded_private_not_hash_reverified",
+          "validation": "Fotografia autêntica examinada via conector, proporção 4:3, duas pessoas junto à praia. Composição deliberadamente estática: fotografia dominante, título e metadados persistentes à esquerda, dois traços discretos azul/verde; imagem sem filtro ou recorte. Único comentário histórico literal com URL preservada como link, sem player; paratexto após obra. Chromium com JPEG sintético 640×480 e rede interceptada: seis dimensões 320×568,390×844,768×1024,1024×768,1440×900,844×390; título e comentário literal, sem overflow ou exceções JS, modal Enter/Escape e retorno de foco, modo só conteúdo e movimento reduzido. Blogger original inacessível nesta sessão; verificação literal contra XML original, carregamento autêntico, inspeção visual integral, contraste/zoom/leitor de tela/Safari e homologação pendentes. Não certificado como versão fiel. Sem integração/publicação.",
+          "audit_verdict": "16/12/2026: Miguel pediu revisão, sem indicar alteração específica; não aprovada."
+        }
+      ]
     }
   ]
 }
