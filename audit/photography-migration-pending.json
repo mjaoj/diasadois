@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-16",
+  "policy": "All photographs associated with published Dias a Dois posts must be stored locally and served from the new site. Original URLs remain provenance metadata, not required runtime dependencies. No deletion or deactivation until reconciliation, verified imports and independent approval. Preserve rights and avoid exposing private/unmatched Takeout content. Non-photographic third-party objects require separate rights assessment, not silently discarded.",
+  "scope": "Initial known outstanding URL records only, not definitive count of unique photos; reconcile inventory and alias variants.",
+  "pending": [
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwVqUtSX4JKyriqNpaLRsKYoqToZ3b6tS9GFwoqgtbxI6lkqj-HNjgKjPM7dJP5AZm_Og9BS-c_NvtrfvlLY_HnZELQM92YrX7hLi6pvl9jPUO4uh3HGhj8vUD6bUCmATQo8SdZ0djCE4/",
+      "previous_status": "external-only",
+      "previous_reason": "interactive image: provenance or third-party rights not established",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBNoF7VOQbrB31iCVgTKCA7zvG-YGzXGtTrKF0CG7NdUJ6EpOH16PB62ekwsAoEndjtyPaJSv1KNuoUvGsVnuEXEkxJD7KhFgJ5CrvpDKukyAMqKDYOerGjndK49HpVD1UyKNByAy5AEbV/",
+      "previous_status": "external-only",
+      "previous_reason": "interactive image: provenance or third-party rights not established",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmkAvHuA2gP924HhEAwsroveTIge0eIroCbnQ8JLtD0az1O3vyjF12sA-El62FwRJPFpU_HhKnHwDMMIk0YUWd11HFpMtJDNpTgakLmCaYo69gp2riCw54xZRzRXpAPwesTlNcMy4zTrEQ/",
+      "previous_status": "external-only",
+      "previous_reason": "interactive image: provenance or third-party rights not established",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMwwdqihGSW4bzsxMdVUeSG9jryadmfVbekd3-l-E8EbBxrePx8jEStUEozX48nck691IQrMKStcxYljCCYms2cKzF-jwbWVgCWZWlEvOGyOlL35XRLF88l_jRcwRDSrYjOhuYhwPPbkf-/s128/Janela.jpg",
+      "previous_status": "external-only",
+      "previous_reason": "interactive image: provenance or third-party rights not established",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvvwcrNQAIQiADQH0AjLec8Us0pBrE7Kef_cJ7BwLS2GfuNxdOkblhsR3QW1k0EqEVoeisYJk8MxrdRZBeQtLq4y8_B8gLTlRVeCpm9ncU6N8tqXFjPfghtJ-r7e4IuT9DfuXGEjWCcPrg/s128/Cartaz.jpg",
+      "previous_status": "external-only",
+      "previous_reason": "interactive image: provenance or third-party rights not established",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioUH6zjrUXcjiMe4hF376qJZF540TwD4iRupBMqkrmz09hqb9C0I6ygToHN5H3QHGH8TyMLCphqOWL2utgEOBl_kkd8cDYj3dIaEMkpZUo7ALKgJJeMIclGgHAzO-7eg-e436jvlret6nr/s128/Bustos.jpg",
+      "previous_status": "external-only",
+      "previous_reason": "interactive image: provenance or third-party rights not established",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1rLT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
+      "previous_status": "external-only",
+      "previous_reason": "interactive image: provenance or third-party rights not established",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqp8R05fX5iazlLNqsgndVBB43A9WUGodhJQK1lPD8rnXwUmhqMbxYs2UJhV4-18YCT-TlON3QNDZtc_eIZHZxxamaPjig6NvOqG_WD_p3iCAkzIYVzaZQYcZa4hANYJzHKIxZvjjuSo07/s128/Homem.jpg",
+      "previous_status": "external-only",
+      "previous_reason": "interactive image: provenance or third-party rights not established",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy3HUGNfXKNHf-F5p2P4D4s9qGGgeZwIexF-i2httGa-zvYaDaYamfUVqogRwngpI8Ubpcf2JLLBbFi1h8scIZkhiTKV09obrGGtoj_yujh-zQwvSvJnO7dd59qwF3r7OAolUqt-smobZf/",
+      "previous_status": "external-only",
+      "previous_reason": "interactive image: provenance or third-party rights not established",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxoupUcytCj8d2Kq0JDmS1oPG9g62UNwRQVGwbb3LJhEOI8ujBLM-W0fJQ3ms9mXq2qaFGoOgqABC4I3k9SNwCoX8j2zxAcnxKxhy6YYhsztgc8dQ6O9GSLezoB7O5wAZILopFWzJYZZOV/s400/sou.jpg",
+      "previous_status": "external-only",
+      "previous_reason": "possible third-party artwork or map; preserve source",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiUP1DpBo7q9bPdW4wLSno1ay2_mvK-7qI4xEpYFKIqwskBPih18flvHXKtn67G44eZE4348UMg6No5LH2WCwOW4AHzDh-7gv-6ilpxROPntx2P3YunS82uEBXDv6p1tIQt-OqyXP5cUbbl/s400/meshuggah_obzeno_29k.jpg",
+      "previous_status": "external-only",
+      "previous_reason": "possible third-party artwork or map; preserve source",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvfIp-T2XeFOSrTSvP-Oeoo7-ME3wewAeybxZV7xRTQwnLdS960GNJS-a2z5tkP1YssoTX_xTfUy3609HfCps_Y3fTBXl88wAcaH4xyxd_kSPfXUI1fiPgnjkVCHjehd1sMeeVHqjytvlB/s400/guide_cover.jpg",
+      "previous_status": "external-only",
+      "previous_reason": "possible third-party artwork or map; preserve source",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjopfkvsdUZDzeoXr7SnICLmhpRMV8w3ZxWLT1Jp6Drm2A7F-xFawcCsssPNnhttRUBPtjNYRiykEbvZ_J-hMZB_PFMVXFyaCNgPrSxmfLPyAzEzQKGmQRHaFZrU-Hl5h2WyRO6t4vGE0OC/s400/map.jpg",
+      "previous_status": "external-only",
+      "previous_reason": "possible third-party artwork or map; preserve source",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXjb-qUCBdex0niYFVCu1hVkJlXjMDBmrfKrsyh8lrfpTbCyMwelMH6SFFqjR4_hQ5QdjKJ038GRnO339nFlVGs9GzEPG2pfZB3JaBuBZMsRLEEVw3YVjQ0nUJAr8TUwvUQx7wB8HHFsoj/s400/jn_pinpointed.png",
+      "previous_status": "external-only",
+      "previous_reason": "possible third-party artwork or map; preserve source",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA8P1JOOoHRYpV0r8eH3RotqvjXHluRHoxWcV4LeT7wXa4QwTL52kFTUrVV3uyF2KUXOI-7GsB7qSanIWy-2rMN6NGa0gwURjXlzEc1I8W6flLgkf5frre6TKkt4z9l0WA2bvTL5e7CB2c/s200/Janela.jpg",
+      "previous_status": "external-only",
+      "previous_reason": "possible third-party artwork or map; preserve source",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbhbaCcIdaS0x4XGDYCrg4B29Jm_VRzBP_MRmYJ1QO9IXHH3xMc_0AsZ1nzwNPKNnYlzriIs73M_oDYCtaqq26Ao8nLQRX0lB0aE7EPTSksgzGAzCoiVFfKU12Z7Ocr0vROsXP8jFN7A0t/s200/arnold_antunes_live_in_the_studio.jpg",
+      "previous_status": "external-only",
+      "previous_reason": "possible third-party artwork or map; preserve source",
+      "task": "recover_and_store_original",
+      "publication": "verify photograph and public association; separately record rights for non-photographic third-party works"
+    },
+    {
+      "url": "https://1.bp.blogspot.com/_qjmQ8PlS9dI/R1fcCyB0KrI/AAAAAAAAAA0/OROWCPLjHLk/s400/no_hay_paso.jpg",
+      "previous_status": "http-error",
+      "previous_http": 404,
+      "task": "recover_from_original_or_verified_archive",
+      "publication": "blocked until original recovered"
+    },
+    {
+      "url": "https://2.bp.blogspot.com/_qjmQ8PlS9dI/R1fesCB0KsI/AAAAAAAAAA8/PWzRfgwu_Q8/s400/happy_over_the_pipe.jpg",
+      "previous_status": "http-error",
+      "previous_http": 404,
+      "task": "recover_from_original_or_verified_archive",
+      "publication": "blocked until original recovered"
+    },
+    {
+      "url": "https://3.bp.blogspot.com/_qjmQ8PlS9dI/R1fesSB0KtI/AAAAAAAAABE/lhXdZTpQouI/s400/view.jpg",
+      "previous_status": "http-error",
+      "previous_http": 404,
+      "task": "recover_from_original_or_verified_archive",
+      "publication": "blocked until original recovered"
+    },
+    {
+      "url": "https://4.bp.blogspot.com/_qjmQ8PlS9dI/R1fesiB0KuI/AAAAAAAAABM/TEtOjGfyqko/s400/river.jpg",
+      "previous_status": "http-error",
+      "previous_http": 404,
+      "task": "recover_from_original_or_verified_archive",
+      "publication": "blocked until original recovered"
+    },
+    {
+      "url": "https://lh6.ggpht.com/_cfzyofDmpqY/SvfXc9K3KCI/AAAAAAAABm8/QR6eWaNhXrw/s720/2003-04-17%2011.33.5317.JPG",
+      "previous_status": "http-error",
+      "previous_http": 404,
+      "task": "recover_from_original_or_verified_archive",
+      "publication": "blocked until original recovered"
+    }
+  ]
+}
