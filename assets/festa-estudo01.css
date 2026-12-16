@@ -1,0 +1,30 @@
+#generic.festa-active:not([hidden]){display:block}
+#generic.festa-active>.field,#generic.festa-active>.reading{display:none!important}
+#generic #dad-festa{--ft-paper:#f5f3ed;--ft-ink:#292a30;background:var(--ft-paper);color:var(--ft-ink);font:14px/1.5 Arial,sans-serif}
+#generic #dad-festa *{box-sizing:border-box}
+#generic #dad-festa .ft-layout{max-width:1540px;margin:auto;padding:clamp(24px,4vw,64px) 4vw 85px;display:grid;grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr);gap:clamp(34px,7vw,110px);align-items:start}
+#generic #dad-festa .ft-field{position:sticky;top:calc(var(--head,65px) + 20px);min-width:0;height:calc(100svh - var(--head,65px) - 145px);display:flex;flex-direction:column;align-items:stretch;padding-top:clamp(8px,3vh,28px)}
+#generic #dad-festa .ft-title{font:700 clamp(38px,5.6vw,93px)/.94 Arial,sans-serif;letter-spacing:-.08em;margin:0 0 18px;overflow-wrap:anywhere;flex:none}
+#generic #dad-festa .ft-title span{display:block}
+#generic #dad-festa .ft-title span:last-child{font:italic 400 1.02em/.99 Georgia,serif;letter-spacing:-.07em;margin-left:7%}
+#generic #dad-festa .ft-meta{font-size:12px;letter-spacing:.025em;flex:none;margin-bottom:12px}
+#generic #dad-festa .ft-art{display:block;width:100%;flex:1 1 0;min-height:0;overflow:hidden;isolation:isolate}
+#generic #dad-festa .ft-plane{mix-blend-mode:multiply}
+#generic #dad-festa .ft-mode{align-self:flex-start;flex:none;min-height:44px;padding:0 5px;text-decoration:underline;text-underline-offset:4px}
+#generic #dad-festa .ft-reading{min-width:0;max-width:42rem;font:var(--size,clamp(18px,1.5vw,24px))/1.68 var(--body,Georgia,serif);overflow-wrap:anywhere;padding-top:clamp(10px,4vh,40px);scroll-margin-top:calc(var(--head,65px) + 20px)}
+#generic #dad-festa .ft-original p{margin:0 0 1.48em}
+#generic #dad-festa .ft-written{font-style:italic;font-size:.9em;margin-top:1.7em}
+#generic #dad-festa :is(a,button,[tabindex]):focus-visible{outline:3px solid #305b8c;outline-offset:3px}
+@media(max-width:800px){#generic #dad-festa .ft-layout{display:block;padding:0 4vw 60px}#generic #dad-festa .ft-field{position:sticky;top:var(--head,65px);height:clamp(210px,37svh,330px);background:var(--ft-paper);z-index:5;padding:14px 4vw 10px;margin:0 -4vw;border-bottom:1px solid #292a3020}#generic #dad-festa .ft-title{font-size:clamp(28px,7.5vw,48px);margin:0 0 8px;letter-spacing:-.06em}#generic #dad-festa .ft-title span{display:inline}#generic #dad-festa .ft-title span:last-child{margin:0;font-size:1em}#generic #dad-festa .ft-meta{font-size:10px;margin-bottom:4px}#generic #dad-festa .ft-reading{padding-top:26px;width:100%;scroll-margin-top:calc(var(--head,65px) + 37svh + 20px)}}
+@media(max-height:590px),(min-width:801px) and (max-height:680px){#generic #dad-festa .ft-field{position:static;height:auto}#generic #dad-festa .ft-art{flex:none;height:clamp(130px,40vh,300px)}#generic #dad-festa .ft-reading{scroll-margin-top:calc(var(--head,65px) + 12px)}}
+@media(max-width:300px){#generic #dad-festa .ft-mode{font-size:11px}}
+@media(prefers-reduced-motion:reduce){#generic #dad-festa *{scroll-behavior:auto!important}}
+
+@media(min-width:801px){#generic #dad-festa .ft-layout{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);grid-template-areas:"read field"}#generic #dad-festa .ft-field{grid-area:field}#generic #dad-festa .ft-reading{grid-area:read}}
+#generic #dad-festa .ft-title{font-size:clamp(30px,4.25vw,70px);line-height:.97;letter-spacing:-.06em}
+#generic #dad-festa .ft-title span:nth-child(2){font-weight:400;letter-spacing:-.055em}
+#generic #dad-festa .ft-title span:last-child{margin-left:10%;font-size:1.15em}
+#generic #dad-festa .ft-art{margin-top:4px}
+@media(min-width:801px) and (min-height:681px){#generic #dad-festa .ft-field{height:calc(100svh - var(--head,65px) - 165px)}}
+@media(max-width:800px){#generic #dad-festa .ft-title{font-size:clamp(23px,5.6vw,43px)}#generic #dad-festa .ft-title span:last-child{font-size:1.04em;margin:0}}
+@media(max-width:800px) and (min-height:591px){#generic #dad-festa .ft-field{height:clamp(200px,36svh,320px)}#generic #dad-festa .ft-reading{scroll-margin-top:calc(var(--head,65px) + 36svh + 20px)}}
