@@ -22,7 +22,7 @@
 
 @media(min-width:801px){#generic #dad-festa .ft-layout{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);grid-template-areas:"read field"}#generic #dad-festa .ft-field{grid-area:field}#generic #dad-festa .ft-reading{grid-area:read}}
 #generic #dad-festa .ft-title{font-size:clamp(30px,4.25vw,70px);line-height:.97;letter-spacing:-.06em}
-#generic #dad-festa .ft-title span:nth-child(2){font-weight:400;letter-spacing:-.055em}
+#generic #dad-festa .ft-title span:nth-child(3){font-weight:400;letter-spacing:-.055em}
 #generic #dad-festa .ft-title span:last-child{margin-left:10%;font-size:1.15em}
 #generic #dad-festa .ft-art{margin-top:4px}
 @media(min-width:801px) and (min-height:681px){#generic #dad-festa .ft-field{height:calc(100svh - var(--head,65px) - 165px)}}

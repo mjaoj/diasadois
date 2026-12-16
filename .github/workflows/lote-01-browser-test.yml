@@ -1,4 +1,4 @@
-name: Lote 01-A — Orca, títulos com texto acessível contínuo
+name: Lote 01-A — Orca, preservação do desenho tipográfico
 on:
   push:
     branches: [curadoria/lote-01]

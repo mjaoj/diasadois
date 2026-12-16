@@ -22,7 +22,7 @@
 
 @media(min-width:801px){#generic #dad-anonas .an-layout{grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);grid-template-areas:"read field"}#generic #dad-anonas .an-field{grid-area:field}#generic #dad-anonas .an-reading{grid-area:read}}
 #generic #dad-anonas .an-title{font-size:clamp(32px,4.45vw,74px);line-height:.94;letter-spacing:-.055em}
-#generic #dad-anonas .an-title span:nth-child(2){font-size:.92em;margin-left:0;font-weight:400}
+#generic #dad-anonas .an-title span:nth-child(3){font-size:.92em;margin-left:0;font-weight:400}
 #generic #dad-anonas .an-title span:last-child{font-size:1.23em;margin-left:12%}
 #generic #dad-anonas .an-field{height:calc(100svh - var(--head,65px) - 165px)}
 #generic #dad-anonas .an-art{margin-top:18px}
@@ -30,5 +30,5 @@
 #generic #dad-anonas .lingua{display:block;margin:.4em 0}
 #generic #dad-anonas .lingua:first-of-type{margin-top:1.2em}
 #generic #dad-anonas .lingua:last-of-type{margin-bottom:1.2em}
-@media(max-width:800px){#generic #dad-anonas .an-title{font-size:clamp(24px,6vw,45px)}#generic #dad-anonas .an-title span:nth-child(2),#generic #dad-anonas .an-title span:last-child{font-size:1em;margin:0}#generic #dad-anonas .an-field{height:clamp(205px,36svh,320px)}#generic #dad-anonas .an-art{margin-top:4px}#generic #dad-anonas .an-reading{padding-bottom:calc(50svh + 36px)}}
+@media(max-width:800px){#generic #dad-anonas .an-title{font-size:clamp(24px,6vw,45px)}#generic #dad-anonas .an-title span:nth-child(3),#generic #dad-anonas .an-title span:last-child{font-size:1em;margin:0}#generic #dad-anonas .an-field{height:clamp(205px,36svh,320px)}#generic #dad-anonas .an-art{margin-top:4px}#generic #dad-anonas .an-reading{padding-bottom:calc(50svh + 36px)}}
 @media(max-height:590px),(min-width:801px) and (max-height:680px){#generic #dad-anonas .an-field{height:auto}}
