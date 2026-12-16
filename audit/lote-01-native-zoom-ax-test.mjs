@@ -64,7 +64,7 @@ try{
     const sound=loc.locator('#sound'),pause=loc.locator('#silence'),audio=loc.locator('audio');t.audioInitial=await audio.evaluate(a=>({paused:a.paused,readyState:a.readyState,error:a.error?.code||null}));await sound.press('Enter');await page.waitForTimeout(1200);t.audioAfterUser=await audio.evaluate(a=>({paused:a.paused,readyState:a.readyState,currentTime:a.currentTime}));await pause.press('Enter');t.pauseAfterKeyboard=await audio.evaluate(a=>a.paused);
    }
   }catch(e){t.error=String(e).slice(0,1200)}
-  page.off('pageerror',errors);report.tests.push(t);if(t.error||t.errors.length||!t.accessibility?.title||!t.accessibility?.previous||!t.accessibility?.next||t.zoom.length!==3||t.zoom.some(z=>z.actual!==z.factor||z.overflow>1||z.rootOverflow>1||!z.skip||!z.titleVisible||!z.nextVisible)||t.pauseAfterKeyboard===false)report.issues.push({id,error:t.error,zoom:t.zoom,accessibility:t.accessibility,errors:t.errors});console.log(JSON.stringify(t));await zoom(1).catch(()=>{});
+  page.off('pageerror',errors);report.tests.push(t);if(t.error||t.errors.length||!t.accessibility?.title||!t.accessibility?.previous||!t.accessibility?.next||t.zoom.length!==3||t.zoom.some(z=>Math.abs(z.actual-z.factor)>1e-9||z.overflow>1||z.rootOverflow>1||!z.skip||!z.titleVisible||!z.nextVisible)||t.pauseAfterKeyboard===false)report.issues.push({id,error:t.error,zoom:t.zoom,accessibility:t.accessibility,errors:t.errors});console.log(JSON.stringify(t));await zoom(1).catch(()=>{});
  }
 }finally{await context?.close();server.close();await rm(temp,{recursive:true,force:true});}
 console.log('REPORT '+JSON.stringify(report));if(report.issues.length||report.tests.length!==9)process.exitCode=1;
