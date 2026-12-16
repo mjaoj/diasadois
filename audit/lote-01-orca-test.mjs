@@ -1,0 +1,85 @@
+// Lote 01: ensaio integrado sem ativação/publicação. Mídia autêntica, sem substitutos.
+import {chromium} from 'playwright';
+import {createServer} from 'node:http';
+import {readFile,mkdtemp,writeFile,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {resolve,extname,sep} from 'node:path';
+import {createHash} from 'node:crypto';
+const base=resolve('.');
+const entries=[
+['p-5713692733865415110','dad-festa'],
+['p-8192549122197207186','dad-venha'],
+['p-3885308368987332380','dad-anonas'],
+['p-1952829215101036996','dad-nao-sou-eu'],
+['p-5928207239501075227','dad-silence-estudo03'],
+['p-2743500895237122204','dad-primeiras-impressoes-port'],
+['p-8329847561649905661','dad-ultimas-impressoes-port'],
+['p-990727968734429900','dad-janela-port'],
+['p-1276500696245752926','dad-doentes']
+];
+const staged=['silence-estudo03','primeiras-impressoes-port','ultimas-impressoes-port','janela-port'];
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp','.mp3':'audio/mpeg','.svg':'image/svg+xml','.json':'application/json'};
+const server=createServer(async(req,res)=>{try{
+ let p=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(p==='/')p='/index.html';
+ const file=resolve(base,'.'+p);if(!file.startsWith(base+sep)){res.writeHead(403);res.end();return}
+ let b=await readFile(file);
+ if(p==='/index.html'){let html=b.toString().replace('</head>','<link rel="stylesheet" href="assets/silence-estudo03.css"><link rel="stylesheet" href="assets/lote-01-ports.css"></head>').replace('</body>',staged.map(n=>'<script src="assets/'+n+'.js"></script>').join('')+'</body>');b=Buffer.from(html)}
+ res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream','Content-Length':b.length});res.end(b)
+ }catch{res.writeHead(404);res.end()}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const url='http://127.0.0.1:'+server.address().port+'/';
+
+
+
+
+
+import {spawn,execFileSync} from 'node:child_process';
+import {stat} from 'node:fs/promises';
+const dir=await mkdtemp(resolve(tmpdir(),'dad-orca-')), debug=resolve(dir,'orca.log');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const report={reader:'Orca',scope:'Actual Orca process, keyboard interaction and speech debug evidence, not VoiceOver',tests:[],issues:[]};
+let context,orca,worker;
+try{
+ execFileSync('gsettings',['set','org.gnome.desktop.interface','toolkit-accessibility','true']);
+ execFileSync('speech-dispatcher',['--spawn']);
+ context=await chromium.launchPersistentContext(resolve(dir,'profile'),{headless:false,viewport:null,args:['--force-renderer-accessibility','--window-size=1440,900','--autoplay-policy=user-gesture-required']});
+ const page=context.pages()[0]||await context.newPage();
+ await page.goto(url+'#'+entries[0][0]);await page.locator('#'+entries[0][1]).waitFor({state:'visible'});
+ orca=spawn('orca',['--replace','--debug-file',debug],{stdio:['ignore','pipe','pipe'],env:{...process.env,NO_AT_BRIDGE:'0'}});
+ let stderr='';orca.stderr.on('data',b=>{stderr+=String(b)});orca.stdout.on('data',b=>{stderr+=String(b)});
+ for(let i=0;i<30;i++){try{if((await stat(debug)).size>0)break}catch{}await sleep(500)}
+ if(orca.exitCode!==null)throw Error('Orca exited '+orca.exitCode+': '+stderr.slice(-1500));
+ const names=['A Alegria de Poder Aproveitar Uma Festa','Venha Me Buscar','Um Forte Sabor de Anonas Frescas','Não Sou Eu','Silence','Primeiras Impressões','Últimas Impressões','Janela','Doentes'];
+ const read=async()=>{try{return await readFile(debug,'utf8')}catch{return ''}};
+ const key=k=>execFileSync('xdotool',['key','--clearmodifiers',k]);
+ const norm=s=>s.normalize('NFC').toLocaleLowerCase('pt').replace(/\s+/g,' ');
+ const speech=s=>s.split('\n').filter(l=>/SPEECH OUTPUT|SPEECH:|speaking |speak utterance|SPEECH GENERATOR/i.test(l));
+ for(let i=0;i<entries.length;i++){
+  const [id,root]=entries[i], t={id,root};try{
+   await page.goto(url+'#'+id);await page.locator('#'+root).waitFor({state:'visible',timeout:10000});await page.bringToFront();await sleep(1500);
+   const windows=execFileSync('xdotool',['search','--onlyvisible','--class','chromium'],{encoding:'utf8'}).trim().split('\n');
+   execFileSync('xdotool',['windowfocus','--sync',windows.at(-1)]);
+   const loc=page.locator('#'+root), heading=loc.locator('h1').first();
+   const start=(await read()).length;
+   // Focus the actual heading, not a synthetic text or synthesized utterance.
+   // The transient tabindex is test instrumentation, not a source modification.
+   await heading.evaluate(h=>{h.setAttribute('tabindex','-1');h.focus()});await sleep(2000);
+   const titleLines=speech((await read()).slice(start));t.headingSpeech=titleLines.slice(-18);
+   t.titleHeard=norm(titleLines.join(' ')).includes(norm(names[i]));
+   const controls=[];
+   for(const dir of ['-1','1']){
+    const b=loc.locator('button[data-step="'+dir+'"]');const offset=(await read()).length;await b.focus();await sleep(1200);
+    const lines=speech((await read()).slice(offset));const expected=dir==='-1'?'Publicação anterior':'Próxima publicação';
+    controls.push({expected,announced:norm(lines.join(' ')).includes(norm(expected)),speech:lines.slice(-12)});
+   }
+   t.controls=controls;
+   t.passed=t.titleHeard&&controls.every(x=>x.announced);
+  }catch(e){t.error=String(e).slice(0,1000);t.passed=false}
+  report.tests.push(t);if(!t.passed)report.issues.push(id);console.log(JSON.stringify(t));
+ }
+ report.orcaAlive=orca.exitCode===null;report.diagnostic=stderr.slice(-1000);
+ if(report.issues.length)report.logTail=(await read()).slice(-4000);
+}catch(e){report.error=String(e);try{report.logTail=(await readFile(debug,'utf8')).slice(-4000)}catch{}}
+finally{orca?.kill();await context?.close();server.close();await rm(dir,{recursive:true,force:true})}
+console.log('REPORT '+JSON.stringify(report));
+if(report.error||report.issues.length||report.tests.length!==9||!report.orcaAlive)process.exitCode=1;
