@@ -12,7 +12,7 @@ window.DADPhotoFlow=(()=>{
    const asset=r.asset&&window.DAD_ASSETS?.[r.asset]?.data;
    const remote=String(r.source||'').replace(/^http:/i,'https:');
    const local=window.DAD_LOCAL?.images?.[remote]?.path||window.DAD_LOCAL?.images?.[r.source]?.path;
-   return {name:r.name,src:asset||local||remote,available:Boolean(asset||local||r.availability?.status!=='http-error'),record:r};
+   return {name:r.name,src:asset||local||'',available:Boolean(asset||local),record:r};
   });
  }
  function markerNode(i){const s=document.createElement('span');s.className='photo-flow-anchor';s.dataset.photoIndex=String(i);s.setAttribute('aria-hidden','true');return s}
