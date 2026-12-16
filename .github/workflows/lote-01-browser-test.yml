@@ -1,4 +1,4 @@
-name: Lote 01-A — leitor de tela Orca
+name: Lote 01-A — Orca com confirmação individual de fala
 on:
   push:
     branches: [curadoria/lote-01]
@@ -8,7 +8,7 @@ permissions:
 jobs:
   chromium:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
