@@ -41,7 +41,8 @@
     "16/12/2026 — Reconciliação documental das duas aprovações históricas exclusivas da main: seções Joana Isabel e Au Tour de Ma Chambre comparadas literalmente nos índices vigentes; evidências históricas preservadas, nenhum HTML alterado. Sem merge.",
     "16/12/2026 — Ensaio complementar run 49839902262: Silence pausa persistente, tempo estável, retomada, desmontagem e encerramento da fonte aprovados. Doentes JPEG autêntico 400×266, SHA-256, modal, foco, modo só conteúdo e movimento reduzido aprovados. Janela 15 âncoras; 7/8 imagens externas distintas carregadas; Martini indisponível com aviso funcional; oito modais encerrados por Escape e foco restituído; áudio original efetivamente reproduzido e encerrado, foco restituído. Zero exceções JS. Job falhou pelo teste do modo global: botão #focus pertence ao diálogo #prefs fechado; teclado não o aciona enquanto fechado. Novo teste deve abrir #settings/#prefs antes de acionar, sem repetir testes aprovados. Sem publicação.",
     "16/12/2026 — Escrita: fac-símile privado fornecido por Miguel, 36.658 bytes, 600×1244, SHA-256 1f05f1c8e0563ad3e94572ecd1041f7b5b19dc92217deca4c7e73eead1d1c7f7, comparado byte a byte com a imagem incorporada no HTML aprovado (base64 idêntico). Reexame visual ampliado de quatro segmentos; pontuação e rasuras impedem certificação literal definitiva da transcrição de leitura. Não reescrever, não publicar nem revogar aprovação estética. Ensaio do modo global corrigido para abrir painel de preferências antes de acionar o controle: run 49862646135, commit 27755e8b681b00596783ef32e892ec6e3560da66. Resultados anteriores mantidos; sem publicação.",
-    "16/12/2026 — Miguel autoriza homologar as nove composições do lote 01 independentemente de Escrita. Escopo 01-A: nove módulos existentes; Escrita retida como 01-B, aprovação estética mantida, sem publicação da transcrição. Não alterar lotes 02/03. Run 49862646135 falhou porque #settings também está dentro de um diálogo fechado (#archive); nenhum defeito da composição comprovado por esse resultado."
+    "16/12/2026 — Miguel autoriza homologar as nove composições do lote 01 independentemente de Escrita. Escopo 01-A: nove módulos existentes; Escrita retida como 01-B, aprovação estética mantida, sem publicação da transcrição. Não alterar lotes 02/03. Run 49862646135 falhou porque #settings também está dentro de um diálogo fechado (#archive); nenhum defeito da composição comprovado por esse resultado.",
+    "16/12/2026 — lote 01-A autorizado por Miguel; Escrita não bloqueia homologação das nove obras. Modo global de leitura 9/9 aprovado via índice > Aa > só texto/composição e fechamento do acervo, run 49863592340, sem exceções. Conciliação dos nove SHA-256 de conteúdo Atom reexecutada localmente, hashes iguais ao registro. Auditoria complementar WCAG automatizada e WebKit, reflow e link de salto iniciada em 49863822854 (commit cd83e02513e6fdf63c53e597404dbd52d97cfecb); não equivale a Safari real, zoom nativo ou leitor de tela. Sem publicação."
   ],
   "entries": [
     {
@@ -1867,7 +1868,7 @@
       "css_blob": "99e31037fbbab88b7cd149a3e55deffd49cc001f",
       "approved_html_archive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_tested_integrated_partial",
+      "integration_status": "port_tested_integrated_reading_verified",
       "port_validation": "Guard title fixed in 5d44a8b6f3bb883a1442acfdcbea597808169d3d; source ID/title/length/FNV/blocks verified. Full motor test pending.",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
@@ -1882,7 +1883,23 @@
         },
         "scope": "partial_source_audit_no_publication",
         "xml_content_sha256": "061422c722d5479646cce65fed86e6204c151c2e520a07c6c3807bfbbec335b9",
-        "last_error": null
+        "last_error": null,
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-5713692733865415110",
+            "root": "dad-festa",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        }
       },
       "homologation_group": "01-A-nine-approved-ports"
     },
@@ -2017,7 +2034,7 @@
       "css_blob": "ad1fdba8183ff25c73079f5cccce6646cc259595",
       "approved_html_archive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_tested_integrated_partial",
+      "integration_status": "port_tested_integrated_reading_verified",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
@@ -2031,7 +2048,23 @@
         },
         "scope": "partial_source_audit_no_publication",
         "xml_content_sha256": "49afc0d0f6a26fe5b6eefde12d9541f3bc2ea0050c7febe8e330e476823253f2",
-        "last_error": null
+        "last_error": null,
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-8192549122197207186",
+            "root": "dad-venha",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        }
       },
       "homologation_group": "01-A-nine-approved-ports"
     },
@@ -2095,7 +2128,7 @@
       "css_blob": "a5fad9ea039a97a7002b05bfe5b8a34ab946e0a3",
       "approved_html_archive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_tested_integrated_partial",
+      "integration_status": "port_tested_integrated_reading_verified",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
@@ -2109,7 +2142,23 @@
         },
         "scope": "partial_source_audit_no_publication",
         "xml_content_sha256": "9a7f9115ded926ae824298ad835aa417a260c63d06a36c4939b70f2692e04715",
-        "last_error": null
+        "last_error": null,
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-3885308368987332380",
+            "root": "dad-anonas",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        }
       },
       "homologation_group": "01-A-nine-approved-ports"
     },
@@ -2259,7 +2308,7 @@
       "integration_prepared": true,
       "approved_artifact_library": "nao-sou-eu-estudo-01.html",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_tested_integrated_partial",
+      "integration_status": "port_tested_integrated_reading_verified",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "XML body text identical including whitespace; 8 double breaks preserved in body string. Inline italic span becomes em; source right-aligned dateline becomes italic without right alignment. Preserve XML and approved artifact separately.",
@@ -2273,7 +2322,23 @@
           "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
         },
         "last_error": null,
-        "next_action": "Testar em navegador com o índice de trabalho e conferir disposição da data."
+        "next_action": "Testar em navegador com o índice de trabalho e conferir disposição da data.",
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-1952829215101036996",
+            "root": "dad-nao-sou-eu",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        }
       },
       "port_check": {
         "index_commit": "6a82a2793c84a2777220c57e6e5a8b4075e936f6",
@@ -2390,9 +2455,25 @@
             "unmounted": true,
             "stoppedOnExit": true
           }
+        },
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-5928207239501075227",
+            "root": "dad-silence-estudo03",
+            "focusMode": true,
+            "presentation": "individual",
+            "reading": false,
+            "individualVisible": true,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
         }
       },
-      "integration_status": "port_tested_integrated_partial",
+      "integration_status": "port_tested_integrated_reading_verified",
       "port_staged": true,
       "integration_branch": "curadoria/lote-01",
       "module_blob": "25e2498efa5dad45208e910d7b77855feeb81acf",
@@ -2499,7 +2580,7 @@
           "audit_verdict": "Miguel retomou explicitamente a estrutura original do Estudo 01 e solicitou apenas rearranjo fotográfico; primeira tentativa de rearranjo não satisfez a solicitação."
         }
       ],
-      "integration_status": "port_tested_integrated_partial",
+      "integration_status": "port_tested_integrated_reading_verified",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/10JD3smCcy5EAbTg6YSfzdjM5T-_lJF5J/view",
       "authorized_editorial_addendum": {
@@ -2529,7 +2610,23 @@
         "scope": "source_check_and_isolated_port_no_publication",
         "xml_content_sha256": "49e8ac77a702ad2d1e80fb3687fa9bbda7151b6939525631db302069b147daf3",
         "last_error": null,
-        "media_check": "5 imagens locais autênticas, dimensões e SHA-256 coincidentes; navegação recíproca, Enter/Escape e retorno de foco aprovados em 1440×900."
+        "media_check": "5 imagens locais autênticas, dimensões e SHA-256 coincidentes; navegação recíproca, Enter/Escape e retorno de foco aprovados em 1440×900.",
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-2743500895237122204",
+            "root": "dad-primeiras-impressoes-port",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        }
       },
       "port_staged": true,
       "integration_prepared": true,
@@ -2609,7 +2706,7 @@
           "related_route": "#p-2743500895237122204"
         }
       ],
-      "integration_status": "port_tested_integrated_partial",
+      "integration_status": "port_tested_integrated_reading_verified",
       "archive_status": "zip_remote_hash_and_local_member_hash_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view",
       "reconciliation_2026_12_16": {
@@ -2626,7 +2723,23 @@
         "scope": "source_check_and_isolated_port_no_publication",
         "xml_content_sha256": "a765b373d8f5fd01d793bbeffd6e485aba4b892761746451da0a66d9ebe66055",
         "last_error": null,
-        "media_check": "5 imagens locais autênticas, dimensões e SHA-256 coincidentes; navegação recíproca, Enter/Escape e retorno de foco aprovados em 1440×900."
+        "media_check": "5 imagens locais autênticas, dimensões e SHA-256 coincidentes; navegação recíproca, Enter/Escape e retorno de foco aprovados em 1440×900.",
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-8329847561649905661",
+            "root": "dad-ultimas-impressoes-port",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        }
       },
       "port_staged": true,
       "integration_prepared": true,
@@ -2768,7 +2881,7 @@
         "source": "data/posts-3.js; audit/inventory.json; audit/media-local-archive.json; Direção artística v0.1",
         "validation": "Texto 4797 caracteres, FNV-1a c4a0ceb8, 11 parágrafos, 11 vínculos interativos restituídos (9 imagens, 2 ocorrências de áudio). Oito imagens distintas mantidas externas por direitos/procedência pendentes; gravação externa original. Chromium 11/11 dimensões: sem overflow/exceções, modal e retorno de foco, áudio simulado e fechamento, só conteúdo e movimento reduzido. 98/99 estados amostrados: 8/9 em 2560×1440; demais 9/9. Captura desktop inspecionada. Rede bloqueada, não verificados carregamento autêntico, fonte web, áudio efetivo, transições contínuas ou Safari/leitor de tela. Comentários zero e espaço reservado."
       },
-      "integration_status": "port_tested_integrated_partial",
+      "integration_status": "port_tested_integrated_reading_verified",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/17krKyCF79yWSQdTrxdWrFh-qPSoYLzKu/view",
       "reconciliation_2026_12_16": {
@@ -2906,6 +3019,22 @@
             "audioPaused": true,
             "audioFocus": true
           }
+        },
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-990727968734429900",
+            "root": "dad-janela-port",
+            "focusMode": true,
+            "presentation": "generic",
+            "reading": true,
+            "individualVisible": false,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
         }
       },
       "port_staged": true,
@@ -2972,13 +3101,13 @@
           "validation": "Imagem integral limitada a 400 CSS px, sem recorte, 288–400px em 12 dimensões Chromium; mesma URL e comentário, planos ampliados no espaço negativo, modo só conteúdo e movimento reduzido ocultam planos. 12/12 testes com JPEG sintético 400×266: proporção, imagem contida na área, ausência de overflow e exceções, modal Enter/Escape e retorno de foco. Captura desktop de controle examinada. DNS continua bloqueado; não verificada nitidez perceptiva com JPEG autêntico no navegador, densidade física de pixels, fonte de maior resolução ou homologação integral."
         }
       ],
-      "integration_status": "port_tested_integrated_partial",
+      "integration_status": "port_tested_integrated_reading_verified",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1h8HifBlqOwjQkQxMJR_OGb8kT-JkFSZ4/view",
       "port_validation": "CSS/JS derived from exact approved HTML; namespaces and shared navigation adapted; 12/12 Chromium fixture viewports, synthetic JPEG, exact black screenshots, Escape, modal, focus and unmount. Full engine and deployment pending.",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
-        "source_check": "Atom: imagem Doentes.jpg sem corpo textual; URL s400 coincide com registro da cópia local 88bc88243de4723e94f5bc42d1033bad54f0f9e8711de34ba0ba8668ff9e25fa.jpg; hash físico e modal integrados pendentes.",
+        "source_check": "Atom: imagem Doentes.jpg sem corpo textual; URL s400 coincide com registro da cópia local; hash físico e modal integrados confirmados no run 49839902262.",
         "integrated_browser": {
           "run_id": 49837382755,
           "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
@@ -3009,7 +3138,23 @@
           }
         },
         "media_check": "JPEG autêntico carregado, 400×266, SHA-256 igual ao registro; ampliação, Escape, foco, supressão do escurecimento no modo só conteúdo e movimento reduzido aprovados.",
-        "next_action": "Verificar modo global e acessibilidade."
+        "next_action": "Verificar modo global e acessibilidade.",
+        "global_reading_test": {
+          "run_id": 49863592340,
+          "job_id": 153654670844,
+          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
+          "results": {
+            "id": "p-1276500696245752926",
+            "root": "dad-doentes",
+            "focusMode": true,
+            "presentation": "individual",
+            "reading": false,
+            "individualVisible": true,
+            "bodyReadable": true,
+            "focusOff": true,
+            "restored": true
+          }
+        }
       },
       "integration_prepared": true,
       "homologation_group": "01-A-nine-approved-ports"
