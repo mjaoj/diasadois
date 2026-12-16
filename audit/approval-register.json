@@ -33,7 +33,8 @@
     "16/12/2026 — Marta Hugon, Lux, 17.10.07, 5* Estudo 02 aprovado; arquivo privado e SHA-256 conferidos. Lote 04: 5/10.",
     "16/12/2026 — Room At The Top Estudo 01 revisão mobile aprovado; arquivo privado e SHA-256 conferidos. Lote 04: 6/10.",
     "16/12/2026 — Brasileiras e Macedônias Estudo 01 aprovado; arquivo privado e SHA-256 conferidos. Lote 04: 7/10.",
-    "16/12/2026 — O Cinema Gay e a Janaína Estudo 01 revisão 1 aprovado; arquivo privado e SHA-256 conferidos. Lote 04: 8/10."
+    "16/12/2026 — O Cinema Gay e a Janaína Estudo 01 revisão 1 aprovado; arquivo privado e SHA-256 conferidos. Lote 04: 8/10.",
+    "16/12/2026 — Aniversário Estudo 01 aprovado; arquivo privado e SHA-256 conferidos. Lote 04: 9/10."
   ],
   "entries": [
     {
@@ -149,15 +150,18 @@
       "title": "Aniversário",
       "author": "Saavedra",
       "publication_date": "2007-11-11",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — A memória dos outros",
+      "approval_evidence": "Miguel, 16/12/2026: aprovação explícita do Estudo 01 e SHA-256 correspondente.",
+      "approved_html_sha256": "74c44e3ad828e5a25d758427d4de7ec781402cf52505bde2b89ac92ff8396f75",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-04",
+      "approved_html_archive": "https://drive.google.com/file/d/1-KqJvLPOY7SzVUi7_T2F3XWOgsirKwxD/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "approved_awaiting_batch_publication"
     },
     {
       "id": "p-6251190246813657406",
