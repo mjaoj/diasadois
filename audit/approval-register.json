@@ -38,7 +38,8 @@
     "16/12/2026 — Janela: 13/15 âncoras e destinos literais confirmados contra Atom (normalização explícita do endereço Archive.org). Disponibilidade externa não confirmada. GitHub Actions 49837108881 falhou na instalação do Playwright em Ubuntu 26.04, sem execução do navegador. Novo ensaio em Ubuntu 24.04 iniciado, run 49837382755, commit 185e913750712f764be76ef6a8e61c73fce3f51d. Main e índice do ramo não alterados. Escrita: fac-símile reexaminado; transcrição de leitura permanece não certificada literalmente devido a rasuras e ambiguidades manuscritas.",
     "16/12/2026 — run 49837382755 concluído com sucesso, 45/45 montagens em cinco dimensões, zero overflow/exceções, 10/10 hashes JPEG, navegação e modal Impressões, reprodução efetiva/pausa Silence. Janela: 15/15 âncoras/destinos conferidos; corrigidos dois falsos negativos da comparação anterior (erro na transcrição do URL de Martini, não no HTML/módulo). SHA-256 do conteúdo Atom das dez obras registrado. Nenhuma homologação plena ou publicação; Escrita continua pendente de certificação literal da transcrição.",
     "16/12/2026: reconciliadas Joana Isabel e Au Tour de Ma Chambre com o protocolo do ramo de trabalho (ratificação de 15/12). Seções do index literalmente coincidentes; Pages histórico 49536595183 concluído com sucesso. Registro apenas; nenhuma alteração de composição ou homologação. Equivalência com os HTMLs históricos não comprovada.",
-    "16/12/2026 — Reconciliação documental das duas aprovações históricas exclusivas da main: seções Joana Isabel e Au Tour de Ma Chambre comparadas literalmente nos índices vigentes; evidências históricas preservadas, nenhum HTML alterado. Sem merge."
+    "16/12/2026 — Reconciliação documental das duas aprovações históricas exclusivas da main: seções Joana Isabel e Au Tour de Ma Chambre comparadas literalmente nos índices vigentes; evidências históricas preservadas, nenhum HTML alterado. Sem merge.",
+    "16/12/2026 — Ensaio complementar run 49839902262: Silence pausa persistente, tempo estável, retomada, desmontagem e encerramento da fonte aprovados. Doentes JPEG autêntico 400×266, SHA-256, modal, foco, modo só conteúdo e movimento reduzido aprovados. Janela 15 âncoras; 7/8 imagens externas distintas carregadas; Martini indisponível com aviso funcional; oito modais encerrados por Escape e foco restituído; áudio original efetivamente reproduzido e encerrado, foco restituído. Zero exceções JS. Job falhou pelo teste do modo global: botão #focus pertence ao diálogo #prefs fechado; teclado não o aciona enquanto fechado. Novo teste deve abrir #settings/#prefs antes de acionar, sem repetir testes aprovados. Sem publicação."
   ],
   "entries": [
     {
@@ -2370,9 +2371,20 @@
         },
         "scope": "partial_source_audit_no_publication",
         "last_error": null,
-        "next_action": "Testar bloqueio de autoplay, retomada após pausa, foco e encerramento de áudio.",
+        "next_action": "Verificar modo global de leitura, fallback de autoplay bloqueado e acessibilidade.",
         "xml_content_sha256": "f67d67691f43bfcc2b921ecf155a9c0b3a3ae4298404050db7cb017d403f7eb0",
-        "media_check": "Chromium: source original Archive.org; autoplay true, readyState 4, currentTime 0.421036 s, depois 1.456514 s; pausa true, sem erro. Não corresponde a audição integral."
+        "media_check": "Chromium: source original Archive.org; autoplay true, readyState 4, currentTime 0.421036 s, depois 1.456514 s; pausa true, sem erro. Não corresponde a audição integral.",
+        "interaction_browser": {
+          "run_id": 49839902262,
+          "job_id": 153570422169,
+          "results": {
+            "pausePersistent": true,
+            "timeStable": true,
+            "resumed": true,
+            "unmounted": true,
+            "stoppedOnExit": true
+          }
+        }
       },
       "integration_status": "port_tested_integrated_partial",
       "port_staged": true,
@@ -2757,7 +2769,122 @@
         },
         "xml_content_sha256": "bcc3b5eafde9b0af61816e57122e6e1e3bb0be29ecd2811b6b62696b0ead6864",
         "last_error": null,
-        "next_action": "Verificar interações, mídia externa, foco, zoom e leitores de tela."
+        "next_action": "Preservar URL histórica da imagem Martini indisponível e fallback aprovado; verificar modo global e acessibilidade.",
+        "interaction_browser": {
+          "run_id": 49839902262,
+          "job_id": 153570422169,
+          "results": {
+            "anchors": 15,
+            "media": [
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwVqUtSX4JKyriqNpaLRsKYoqToZ3b6tS9GFwoqgtbxI6lkqj-HNjgKjPM7dJP5AZm_Og9BS-c_NvtrfvlLY_HnZELQM92YrX7hLi6pvl9jPUO4uh3HGhj8vUD6bUCmATQo8SdZ0djCE4/",
+                "label": "Ela",
+                "image": {
+                  "width": 422,
+                  "height": 296,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBNoF7VOQbrB31iCVgTKCA7zvG-YGzXGtTrKF0CG7NdUJ6EpOH16PB62ekwsAoEndjtyPaJSv1KNuoUvGsVnuEXEkxJD7KhFgJ5CrvpDKukyAMqKDYOerGjndK49HpVD1UyKNByAy5AEbV/",
+                "label": "ela",
+                "image": {
+                  "width": 382,
+                  "height": 338,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmkAvHuA2gP924HhEAwsroveTIge0eIroCbnQ8JLtD0az1O3vyjF12sA-El62FwRJPFpU_HhKnHwDMMIk0YUWd11HFpMtJDNpTgakLmCaYo69gp2riCw54xZRzRXpAPwesTlNcMy4zTrEQ/",
+                "label": "eu",
+                "image": {
+                  "width": 424,
+                  "height": 287,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMwwdqihGSW4bzsxMdVUeSG9jryadmfVbekd3-l-E8EbBxrePx8jEStUEozX48nck691IQrMKStcxYljCCYms2cKzF-jwbWVgCWZWlEvOGyOlL35XRLF88l_jRcwRDSrYjOhuYhwPPbkf-/s128/Janela.jpg",
+                "label": "janela",
+                "image": {
+                  "width": 128,
+                  "height": 89,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvvwcrNQAIQiADQH0AjLec8Us0pBrE7Kef_cJ7BwLS2GfuNxdOkblhsR3QW1k0EqEVoeisYJk8MxrdRZBeQtLq4y8_B8gLTlRVeCpm9ncU6N8tqXFjPfghtJ-r7e4IuT9DfuXGEjWCcPrg/s128/Cartaz.jpg",
+                "label": "este",
+                "image": {
+                  "width": 128,
+                  "height": 94,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioUH6zjrUXcjiMe4hF376qJZF540TwD4iRupBMqkrmz09hqb9C0I6ygToHN5H3QHGH8TyMLCphqOWL2utgEOBl_kkd8cDYj3dIaEMkpZUo7ALKgJJeMIclGgHAzO-7eg-e436jvlret6nr/s128/Bustos.jpg",
+                "label": "bustos",
+                "image": {
+                  "width": 88,
+                  "height": 128,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31Yas8n-I66dCWHa3SdChV8101dvTj0i-nkUxpGGzK3YVkhSig2N2okO4mnypy2NCgoWoMXUcK5Y3Hs3E6IzsWb_ZU2ZOcNruF0ksILBT1QbQ0MwCgp2BLM3Yi99T7iFulb0ktyj2/s128/Martini.jpg",
+                "label": "um simples martini",
+                "image": {
+                  "width": 0,
+                  "height": 0,
+                  "complete": true
+                },
+                "status": "Imagem indisponível nesta ligação.",
+                "closed": true,
+                "focus": true
+              },
+              {
+                "href": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqp8R05fX5iazlLNqsgndVBB43A9WUGodhJQK1lPD8rnXwUmhqMbxYs2UJhV4-18YCT-TlON3QNDZtc_eIZHZxxamaPjig6NvOqG_WD_p3iCAkzIYVzaZQYcZa4hANYJzHKIxZvjjuSo07/s128/Homem.jpg",
+                "label": "o homem",
+                "image": {
+                  "width": 86,
+                  "height": 128,
+                  "complete": true
+                },
+                "status": "",
+                "closed": true,
+                "focus": true
+              }
+            ],
+            "audio": {
+              "source": "https://archive.org/download/MetricModulation/Exercise_in_metric_modulation.mp3",
+              "paused": false,
+              "readyState": 4,
+              "currentTime": 0.496367,
+              "error": null
+            },
+            "audioClosed": true,
+            "audioPaused": true,
+            "audioFocus": true
+          }
+        }
       },
       "port_staged": true,
       "integration_prepared": true,
@@ -2839,7 +2966,27 @@
         },
         "scope": "partial_source_audit_no_publication",
         "xml_content_sha256": "c9450c18cb1f65abaa47b428c9a00a4348e4131f6764d7bbf13ec3706dd68143",
-        "last_error": null
+        "last_error": null,
+        "interaction_browser": {
+          "run_id": 49839902262,
+          "job_id": 153570422169,
+          "results": {
+            "source": "media/local/images/88bc88243de4723e94f5bc42d1033bad54f0f9e8711de34ba0ba8668ff9e25fa.jpg",
+            "sha": "88bc88243de4723e94f5bc42d1033bad54f0f9e8711de34ba0ba8668ff9e25fa",
+            "match": true,
+            "dimensions": [
+              400,
+              266
+            ],
+            "modalClosed": true,
+            "focusReturned": true,
+            "plain": "true",
+            "plainBlackout": "0.0000",
+            "reducedBlackout": "0.0000"
+          }
+        },
+        "media_check": "JPEG autêntico carregado, 400×266, SHA-256 igual ao registro; ampliação, Escape, foco, supressão do escurecimento no modo só conteúdo e movimento reduzido aprovados.",
+        "next_action": "Verificar modo global e acessibilidade."
       },
       "integration_prepared": true
     },
