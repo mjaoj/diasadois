@@ -52,7 +52,8 @@
     "16/12/2026 — Miguel esclarece que a Deriva deve abranger todas as publicações atuais e futuras, sem teto de 170, sem filtro por composição homologada. Teste corrigido para tamanho dinâmico; roteador existente validado em memória com catálogo atual e expansão sintética de duas entradas: {\"current\":{\"total\":170,\"random\":170,\"direct\":170},\"expanded\":{\"total\":172,\"random\":172,\"direct\":172}}. Sem alterar motor ou produção.",
     "16/12/2026 — Miguel determina importação integral de todas as fotografias, incluindo Flowers For Me e Janela. Não manter dependência do Blogger, cuja desativação futura requer aceite separado. 16 registros external-only e cinco HTTP 404 históricos inventariados (audit/photography-migration-pending.json); números de URLs não equivalem a fotos distintas. Preservar direitos, materiais privados e proveniência. Tentativa direta de recuperação de Flowers For Me não retornou bytes nesta sessão. Sem alteração da produção.",
     "16/12/2026 — lote 02: 8 módulos isolados com hashes HTML, texto literal, título, autoria, data e comentário confrontados com corpus e registro de mídias. Originais locais exigidos, sem carregamento remoto de fotos nos módulos. Flowers For Me retida até recuperação da fotografia. Falhas: []. Não ativados; sem teste de navegador, homologação ou publicação. Primeira Viagem e Sincronia continuam retidas.",
-    "16/12/2026 — lote 02: run 49872789331 completed/success, 7/7 montagens, 35/35 viewports sem overflow, 7/7 imagens decodificadas e iguais ao ativo local DAD_ASSETS, modais e foco corretos, zero chamadas a hosts Blogger bloqueados. Escopo restrito; não é homologação integral. Miguel autorizou prosseguir apesar de cinco URLs HTTP 404; lacunas documentadas. Flowers For Me recuperável no diagnóstico 49872338567, bytes ainda não incorporados. Primeira Viagem e Sincronia retidas."
+    "16/12/2026 — lote 02: run 49872789331 completed/success, 7/7 montagens, 35/35 viewports sem overflow, 7/7 imagens decodificadas e iguais ao ativo local DAD_ASSETS, modais e foco corretos, zero chamadas a hosts Blogger bloqueados. Escopo restrito; não é homologação integral. Miguel autorizou prosseguir apesar de cinco URLs HTTP 404; lacunas documentadas. Flowers For Me recuperável no diagnóstico 49872338567, bytes ainda não incorporados. Primeira Viagem e Sincronia retidas.",
+    "16/12/2026 — pré-conciliação do lote 03 em paralelo: 8/8 arquivos com SHA-256 Drive coincidente com o registro de aprovação; As Academias de Ginástica sem snapshot aprovado exato. Não iniciar promoção do lote 03 até concluir homologações; nenhuma nova aprovação presumida."
   ],
   "entries": [
     {
@@ -5800,7 +5801,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "partial_source_audit_no_publication",
+        "archive_drive_metadata_sha256": "matched",
+        "lote03_preflight": "archive identity only; source reconciliation and port pending"
       }
     },
     {
@@ -5831,7 +5834,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "partial_source_audit_no_publication",
+        "archive_drive_metadata_sha256": "matched",
+        "lote03_preflight": "archive identity only; source reconciliation and port pending"
       }
     },
     {
@@ -5863,7 +5868,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "partial_source_audit_no_publication",
+        "archive_drive_metadata_sha256": "matched",
+        "lote03_preflight": "archive identity only; source reconciliation and port pending"
       }
     },
     {
@@ -5894,7 +5901,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "partial_source_audit_no_publication",
+        "archive_drive_metadata_sha256": "matched",
+        "lote03_preflight": "archive identity only; source reconciliation and port pending"
       }
     },
     {
@@ -5925,7 +5934,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_equal_title_separator_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "partial_source_audit_no_publication",
+        "archive_drive_metadata_sha256": "matched",
+        "lote03_preflight": "archive identity only; source reconciliation and port pending"
       }
     },
     {
@@ -6008,7 +6019,11 @@
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1TK9MTBgODeoW9VW-GJ1y-earhUxcUQXV/view",
       "integration_status": "pending_port",
-      "approved_artifact_sha256_verified": true
+      "approved_artifact_sha256_verified": true,
+      "reconciliation_2026_12_16": {
+        "archive_drive_metadata_sha256": "matched",
+        "lote03_preflight": "archive identity only; source reconciliation and port pending"
+      }
     },
     {
       "id": "p-6863151754659286559",
@@ -6042,7 +6057,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal_media_pending",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "partial_source_audit_no_publication",
+        "archive_drive_metadata_sha256": "matched",
+        "lote03_preflight": "archive identity only; source reconciliation and port pending"
       }
     },
     {
@@ -6098,7 +6115,9 @@
         "archive_individual_sha256": "matched",
         "source_check": "blocked_nbsp_changed_to_space",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "partial_source_audit_no_publication",
+        "archive_drive_metadata_sha256": "matched",
+        "lote03_preflight": "archive identity only; source reconciliation and port pending"
       }
     }
   ]
