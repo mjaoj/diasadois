@@ -51,7 +51,8 @@
     "16/12/2026 — Miguel reafirma a Deriva obrigatória: cada entrada na raiz sem hash deve sortear uma publicação das 170, sem landing fixa; Home independente pela marca; links diretos preservados. Engine main e candidato idêntico (blob 0fa26002a0142f95dec0bcd38bf1c1d3f7e2ac8e). Teste unitário do roteador real com sorteios controlados: {\"catalogue\":170,\"unique\":170,\"randomRoutes\":170,\"directRoutes\":170,\"rootRemainsWithoutHash\":true,\"differentDraws\":true,\"brandHome\":true}. Não equivale a navegador publicado. Regressão em audit/deriva-routing-test.mjs. Lote 02: 10/10 HTML aprovados recuperados, 10/10 SHA-256 dos metadados Drive coincidentes com registros, sem recertificar bytes nem estrutura integral nesta etapa. Primeira Viagem e Sincronia mantêm divergências documentais identificadas; oito outras obras ainda exigem conferência estrutural/portabilidade. Orca 49868812504: foco e Speech Dispatcher ativos, anúncios efetivos parciais, porém nenhuma obra passou todas as três verificações de anúncio; há evidência de atrasos entre foco e registro. Sem homologação ou publicação.",
     "16/12/2026 — Miguel esclarece que a Deriva deve abranger todas as publicações atuais e futuras, sem teto de 170, sem filtro por composição homologada. Teste corrigido para tamanho dinâmico; roteador existente validado em memória com catálogo atual e expansão sintética de duas entradas: {\"current\":{\"total\":170,\"random\":170,\"direct\":170},\"expanded\":{\"total\":172,\"random\":172,\"direct\":172}}. Sem alterar motor ou produção.",
     "16/12/2026 — Miguel determina importação integral de todas as fotografias, incluindo Flowers For Me e Janela. Não manter dependência do Blogger, cuja desativação futura requer aceite separado. 16 registros external-only e cinco HTTP 404 históricos inventariados (audit/photography-migration-pending.json); números de URLs não equivalem a fotos distintas. Preservar direitos, materiais privados e proveniência. Tentativa direta de recuperação de Flowers For Me não retornou bytes nesta sessão. Sem alteração da produção.",
-    "16/12/2026 — Miguel declara manter o copyright de todo o acervo e determina não reabrir a questão de direitos durante a migração. Registrar a declaração como autorização do titular; não condicionar importação dos materiais publicados a nova análise individual. 16/16 imagens recuperadas e conferidas por hash (run 49875071534), pacote preservado na pasta privada do Drive (SHA-256 0d46cc67a009d8ff5491a9b3e2a18c218c318c2e010deb731929537f4e29aafe). 5 HTTP 404 não impeditivos. Nenhum rascunho ou material privado será publicado."
+    "16/12/2026 — Miguel declara manter o copyright de todo o acervo e determina não reabrir a questão de direitos durante a migração. Registrar a declaração como autorização do titular; não condicionar importação dos materiais publicados a nova análise individual. 16/16 imagens recuperadas e conferidas por hash (run 49875071534), pacote preservado na pasta privada do Drive (SHA-256 0d46cc67a009d8ff5491a9b3e2a18c218c318c2e010deb731929537f4e29aafe). 5 HTTP 404 não impeditivos. Nenhum rascunho ou material privado será publicado.",
+    "16/12/2026 — Miguel dispensa expressamente o Orca como condição de publicação. Ensaio 49874885573: 8/9 títulos reconhecidos, 18/18 controles; reensaio 49875765539 detectou junção das palavras de quatro títulos fragmentados. Não declarar homologação pelo Orca; não promover alterações experimentais de título. Prosseguir com os módulos aprovados e testes restantes."
   ],
   "entries": [
     {
@@ -1877,7 +1878,7 @@
       "css_blob": "99e31037fbbab88b7cd149a3e55deffd49cc001f",
       "approved_html_archive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
+      "integration_status": "port_verified_zoom_ax_orca_waived_by_owner",
       "port_validation": "Guard title fixed in 5d44a8b6f3bb883a1442acfdcbea597808169d3d; source ID/title/length/FNV/blocks verified. Full motor test pending.",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
@@ -2092,7 +2093,8 @@
             ]
           },
           "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
-        }
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass"
       },
       "homologation_group": "01-A-nine-approved-ports"
     },
@@ -2227,7 +2229,7 @@
       "css_blob": "ad1fdba8183ff25c73079f5cccce6646cc259595",
       "approved_html_archive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
+      "integration_status": "port_verified_zoom_ax_orca_waived_by_owner",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
@@ -2441,7 +2443,8 @@
             ]
           },
           "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
-        }
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass"
       },
       "homologation_group": "01-A-nine-approved-ports"
     },
@@ -2505,7 +2508,7 @@
       "css_blob": "a5fad9ea039a97a7002b05bfe5b8a34ab946e0a3",
       "approved_html_archive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
+      "integration_status": "port_verified_zoom_ax_orca_waived_by_owner",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
@@ -2719,7 +2722,8 @@
             ]
           },
           "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
-        }
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass"
       },
       "homologation_group": "01-A-nine-approved-ports"
     },
@@ -2869,7 +2873,7 @@
       "integration_prepared": true,
       "approved_artifact_library": "nao-sou-eu-estudo-01.html",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
+      "integration_status": "port_verified_zoom_ax_orca_waived_by_owner",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "XML body text identical including whitespace; 8 double breaks preserved in body string. Inline italic span becomes em; source right-aligned dateline becomes italic without right alignment. Preserve XML and approved artifact separately.",
@@ -3082,7 +3086,8 @@
             ]
           },
           "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
-        }
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass"
       },
       "port_check": {
         "index_commit": "6a82a2793c84a2777220c57e6e5a8b4075e936f6",
@@ -3514,9 +3519,10 @@
           },
           "pauseAfterKeyboard": true,
           "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
-        }
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass"
       },
-      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
+      "integration_status": "port_verified_zoom_ax_orca_waived_by_owner",
       "port_staged": true,
       "integration_branch": "curadoria/lote-01",
       "module_blob": "25e2498efa5dad45208e910d7b77855feeb81acf",
@@ -3623,7 +3629,7 @@
           "audit_verdict": "Miguel retomou explicitamente a estrutura original do Estudo 01 e solicitou apenas rearranjo fotográfico; primeira tentativa de rearranjo não satisfez a solicitação."
         }
       ],
-      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
+      "integration_status": "port_verified_zoom_ax_orca_waived_by_owner",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/10JD3smCcy5EAbTg6YSfzdjM5T-_lJF5J/view",
       "authorized_editorial_addendum": {
@@ -3891,7 +3897,8 @@
             ]
           },
           "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
-        }
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass"
       },
       "port_staged": true,
       "integration_prepared": true,
@@ -3971,7 +3978,7 @@
           "related_route": "#p-2743500895237122204"
         }
       ],
-      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
+      "integration_status": "port_verified_zoom_ax_orca_waived_by_owner",
       "archive_status": "zip_remote_hash_and_local_member_hash_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view",
       "reconciliation_2026_12_16": {
@@ -4226,7 +4233,8 @@
             ]
           },
           "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
-        }
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass"
       },
       "port_staged": true,
       "integration_prepared": true,
@@ -4368,7 +4376,7 @@
         "source": "data/posts-3.js; audit/inventory.json; audit/media-local-archive.json; Direção artística v0.1",
         "validation": "Texto 4797 caracteres, FNV-1a c4a0ceb8, 11 parágrafos, 11 vínculos interativos restituídos (9 imagens, 2 ocorrências de áudio). Oito imagens distintas mantidas externas por direitos/procedência pendentes; gravação externa original. Chromium 11/11 dimensões: sem overflow/exceções, modal e retorno de foco, áudio simulado e fechamento, só conteúdo e movimento reduzido. 98/99 estados amostrados: 8/9 em 2560×1440; demais 9/9. Captura desktop inspecionada. Rede bloqueada, não verificados carregamento autêntico, fonte web, áudio efetivo, transições contínuas ou Safari/leitor de tela. Comentários zero e espaço reservado."
       },
-      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
+      "integration_status": "port_verified_zoom_ax_orca_waived_by_owner",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/17krKyCF79yWSQdTrxdWrFh-qPSoYLzKu/view",
       "reconciliation_2026_12_16": {
@@ -4707,7 +4715,8 @@
             ]
           },
           "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
-        }
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass"
       },
       "port_staged": true,
       "integration_prepared": true,
@@ -4773,7 +4782,7 @@
           "validation": "Imagem integral limitada a 400 CSS px, sem recorte, 288–400px em 12 dimensões Chromium; mesma URL e comentário, planos ampliados no espaço negativo, modo só conteúdo e movimento reduzido ocultam planos. 12/12 testes com JPEG sintético 400×266: proporção, imagem contida na área, ausência de overflow e exceções, modal Enter/Escape e retorno de foco. Captura desktop de controle examinada. DNS continua bloqueado; não verificada nitidez perceptiva com JPEG autêntico no navegador, densidade física de pixels, fonte de maior resolução ou homologação integral."
         }
       ],
-      "integration_status": "port_verified_zoom_ax_screen_reader_pending",
+      "integration_status": "port_verified_zoom_ax_orca_waived_by_owner",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1h8HifBlqOwjQkQxMJR_OGb8kT-JkFSZ4/view",
       "port_validation": "CSS/JS derived from exact approved HTML; namespaces and shared navigation adapted; 12/12 Chromium fixture viewports, synthetic JPEG, exact black screenshots, Escape, modal, focus and unmount. Full engine and deployment pending.",
@@ -5014,7 +5023,8 @@
             ]
           },
           "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
-        }
+        },
+        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass"
       },
       "integration_prepared": true,
       "homologation_group": "01-A-nine-approved-ports"
