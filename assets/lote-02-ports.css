@@ -1,0 +1,16 @@
+#generic.flowers-for-me-port-active:not([hidden]){display:block}
+#generic.flowers-for-me-port-active>.field,#generic.flowers-for-me-port-active>.reading{display:none!important}
+#generic.lugar-como-imaginado-port-active:not([hidden]){display:block}
+#generic.lugar-como-imaginado-port-active>.field,#generic.lugar-como-imaginado-port-active>.reading{display:none!important}
+#generic.os-bongos-port-active:not([hidden]){display:block}
+#generic.os-bongos-port-active>.field,#generic.os-bongos-port-active>.reading{display:none!important}
+#generic.luminosidade-port-active:not([hidden]){display:block}
+#generic.luminosidade-port-active>.field,#generic.luminosidade-port-active>.reading{display:none!important}
+#generic.os-bonequinhos-port-active:not([hidden]){display:block}
+#generic.os-bonequinhos-port-active>.field,#generic.os-bonequinhos-port-active>.reading{display:none!important}
+#generic.sera-tres-horas-port-active:not([hidden]){display:block}
+#generic.sera-tres-horas-port-active>.field,#generic.sera-tres-horas-port-active>.reading{display:none!important}
+#generic.cor-de-rosa-port-active:not([hidden]){display:block}
+#generic.cor-de-rosa-port-active>.field,#generic.cor-de-rosa-port-active>.reading{display:none!important}
+#generic.um-azul-port-active:not([hidden]){display:block}
+#generic.um-azul-port-active>.field,#generic.um-azul-port-active>.reading{display:none!important}
