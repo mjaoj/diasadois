@@ -33,7 +33,8 @@
     "16/12/2026 — Jukebox Estudo 03 explicitamente aprovado; hash da cópia do Drive e do HTML apresentado conferido. Nona aprovação do lote 03; 29 aprovados pendentes no total. Próxima avaliação: Não Sou Eu, versão reconstruída se original indisponível, sem revogar aprovação anterior. Nenhuma promoção.",
     "16/12/2026 — Não Sou Eu: recuperado HTML exato do Estudo 01 aprovado na Biblioteca, SHA-256 confirmado. Estudo 02 preservado como reconstrução não adotada. Fonte Takeout verificada, autoria Saavedra, data de publicação 2009-10-27, zero comentários vinculados por in-reply-to. Diferenças estruturais anotadas. Lote 01 pendente de portabilidade. Lote 03 com nove aprovações. Sem publicação ou homologação.",
     "16/12/2026 — Quinto módulo preparado no lote 01, Não Sou Eu. Lote 02: dez títulos do corpus iguais ao XML; texto sem tags coincidente nas dez obras descontando somente o marcador editorial de imagem de Primeira Viagem. Preservar espaços nos módulos, inclusive Sincronia. Revisão privada de Primeira Viagem arquivada sem substituir o aprovado. Sem promoção.",
-    "16/12/2026 — Silence Estudo 03 rev.1: prévia aprovada reaberta e SHA-256 recalculado; confronto literal de dois comentários/metadados e referência sonora com corpus passou. Dois módulos preparados e relidos no ramo de trabalho, sem ativação no índice. Chromium local funcional em teste mínimo; DNS/transferência GitHub raw falhou, XML original não localizado nesta sessão e áudio externo não ouvido. Cinco portabilidades anteriores preservadas. Dois lotes vencidos permanecem bloqueados; 32 integradas, 29 aprovadas pendentes. Nenhuma promoção, publicação, homologação ou novo estudo. Próximo passo: concluir conciliação XML e testes de Silence, depois prosseguir com os restantes do lote 01."
+    "16/12/2026 — Silence Estudo 03 rev.1: prévia aprovada reaberta e SHA-256 recalculado; confronto literal de dois comentários/metadados e referência sonora com corpus passou. Dois módulos preparados e relidos no ramo de trabalho, sem ativação no índice. Chromium local funcional em teste mínimo; DNS/transferência GitHub raw falhou, XML original não localizado nesta sessão e áudio externo não ouvido. Cinco portabilidades anteriores preservadas. Dois lotes vencidos permanecem bloqueados; 32 integradas, 29 aprovadas pendentes. Nenhuma promoção, publicação, homologação ou novo estudo. Próximo passo: concluir conciliação XML e testes de Silence, depois prosseguir com os restantes do lote 01.",
+    "16/12/2026 — Miguel determinou suspensão operacional do skill de continuidade; não executado. ZIP Dias-a-Dois-Takeout.zip recuperado na Biblioteca (SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe); feed.atom coincidente com segunda exportação (SHA-256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c). Silence: conciliação fonte/HTML e sintaxe. [{\"title\":\"Primeiras Impressões\",\"hashMatch\":true,\"imageUrlsExact\":true,\"commentsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/primeiras-impressoes-port.js\",\"readback\":true},{\"title\":\"Últimas Impressões\",\"hashMatch\":true,\"imageUrlsExact\":true,\"commentsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/ultimas-impressoes-port.js\",\"readback\":true},{\"title\":\"Janela\",\"hashMatch\":true,\"paragraphsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/janela-port.js\",\"readback\":true}]. Sem ativação, promoção, homologação ou publicação. Escrita: transcrição do manuscrito exige conferência literal antes da portabilidade definitiva."
   ],
   "entries": [
     {
@@ -2320,18 +2321,18 @@
       "archive_status": "sha256_remote_verified",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched_recomputed_utf8_and_provider",
-        "source_check": "corpus_comments_and_metadata_exact_audio_url_canonicalized_xml_pending",
+        "source_check": "Atom recovered; post HTML has only listen.png with original onclick audio URL, two LIVE comments and title/author/date/category matched literally; source feed sha256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c",
         "integrated_browser": "not_executed",
         "scope": "partial_source_audit_no_publication",
-        "last_error": "Pasta Acervo original retornou zero itens; busca Drive do Takeout sem resultado, busca Library sem ZIP. Blogger e MP3 indisponíveis na consulta pública. Chromium local iniciou com sucesso, mas DNS GitHub e transporte dos arquivos de ramo por URL raw falharam. Não se trata de prova de indisponibilidade da mídia.",
-        "next_action": "Recuperar ZIP/XML canônico por referência autorizada, comparar estruturalmente comentários e mídia de Silence, transferir módulos exatos para Chromium, testar reprodução/autoplay/pausa/saída/foco/navegação e só então ativar no índice do ramo."
+        "last_error": "DNS GitHub indisponível no ambiente local; reprodução efetiva e testes integrados pendentes.",
+        "next_action": "Testar módulo exato em navegador integrado, autoplay permitido/bloqueado, pausa, saída, foco, mídia efetiva; preservar índice até testes."
       },
-      "integration_status": "blocked_literal_xml_and_browser_port_staged",
+      "integration_status": "port_staged_xml_checked_browser_pending",
       "port_staged": true,
       "integration_branch": "curadoria/lote-01",
       "module_blob": "25e2498efa5dad45208e910d7b77855feeb81acf",
       "css_blob": "114fd8ca03a47be8d913822e416c85a1cab6ac34",
-      "port_validation": "HTML aprovado recuperado via Drive; SHA-256 recalculado sobre os 9156 bytes UTF-8, coincidente com registro e metadados. Dois comentários, autores/datas, título, metadados, marcador de mídia e URL sonora normalizada comparados literalmente com data/posts-3.js blob 4fa6b2670a7ed5d74d3a9d67a30e20746560a597. CSS, SVG, comandos de reprodução e lógica do HTML aprovado portados isoladamente; adaptações à navegação, modo de foco e encerramento do áudio ao sair. Leitura de volta dos dois módulos coincidiu com a escrita. Índice não alterado, nenhuma ativação. Sintaxe e testes do módulo em navegador não executados; não homologado."
+      "port_validation": "HTML aprovado recuperado via Drive; SHA-256 recalculado sobre os 9156 bytes UTF-8, coincidente com registro e metadados. Dois comentários, autores/datas, título, metadados, marcador de mídia e URL sonora normalizada comparados literalmente com data/posts-3.js blob 4fa6b2670a7ed5d74d3a9d67a30e20746560a597. CSS, SVG, comandos de reprodução e lógica do HTML aprovado portados isoladamente; adaptações à navegação, modo de foco e encerramento do áudio ao sair. Leitura de volta dos dois módulos coincidiu com a escrita. Índice não alterado, nenhuma ativação. Sintaxe e testes do módulo em navegador não executados; não homologado. Conciliação Atom recuperado: concluída para comentários/metadados e referência sonora. Sintaxe JS compilada: passed."
     },
     {
       "id": "joana",
@@ -2380,7 +2381,7 @@
       "approval_evidence": "Miguel, 15/12/2026: «aprovado», em resposta ao HTML final Estudo 01 — Rearranjo em dípticos.",
       "approved_html_sha256": "744d91fef63704ebedc45ffeba7ea58a86191e2dab3919ede2485b5ee188712d",
       "integrated": false,
-      "module": null,
+      "module": "assets/primeiras-impressoes-port.js",
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
@@ -2428,7 +2429,7 @@
           "audit_verdict": "Miguel retomou explicitamente a estrutura original do Estudo 01 e solicitou apenas rearranjo fotográfico; primeira tentativa de rearranjo não satisfez a solicitação."
         }
       ],
-      "integration_status": "pending_port",
+      "integration_status": "port_staged_source_checked_browser_pending",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/10JD3smCcy5EAbTg6YSfzdjM5T-_lJF5J/view",
       "authorized_editorial_addendum": {
@@ -2445,11 +2446,17 @@
         "archive_status": "zip_remote_hash_and_local_member_hash_verified"
       },
       "reconciliation_2026_12_16": {
-        "archive_individual_sha256": "matched",
-        "source_check": "image_source_title_separator_pending",
+        "archive_individual_sha256": "matched_recomputed",
+        "source_check": "five_original_image_urls_sha256_order_matched_comments_checked",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
-      }
+        "scope": "source_check_and_isolated_port_no_publication"
+      },
+      "port_staged": true,
+      "integration_prepared": false,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "f660d257d5c8d0268defca521bffbed39e1cc94d",
+      "approved_artifact_sha256_verified": true,
+      "port_validation": "HTML aprovado SHA-256 recalculado e coincidente; cinco URLs de origem confirmadas por SHA-256 e sequência; comentário confrontado com Atom. Port isolado com Shadow DOM, navegação/rodapé compartilhados e limpeza de listeners. Sintaxe compilada e leitura de volta coincidente. Não ativado; CSS externo de ocultação, testes integrados e mídias ainda pendentes."
     },
     {
       "id": "chambre",
@@ -2486,7 +2493,7 @@
       "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação do contraponto visual e vínculo recíproco.",
       "approved_html_sha256": "bc25aed8947dad56e44dbdb63acd54ac492e2ba08624aa4dd9a2b45348879df5",
       "integrated": false,
-      "module": null,
+      "module": "assets/ultimas-impressoes-port.js",
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
@@ -2517,15 +2524,22 @@
           "related_route": "#p-2743500895237122204"
         }
       ],
-      "integration_status": "pending_port",
+      "integration_status": "port_staged_source_checked_browser_pending",
       "archive_status": "zip_remote_hash_and_local_member_hash_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view",
       "reconciliation_2026_12_16": {
-        "archive_individual_sha256": "matched",
-        "source_check": "pending",
+        "archive_individual_sha256": "matched_recomputed",
+        "source_check": "five_original_image_urls_sha256_order_matched_comments_checked",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
-      }
+        "scope": "source_check_and_isolated_port_no_publication"
+      },
+      "port_staged": true,
+      "integration_prepared": false,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "cc741c6eda2a6d01d59c64ac84ab816b09998e83",
+      "approved_artifact_sha256_verified": true,
+      "port_validation": "HTML aprovado SHA-256 recalculado e coincidente; cinco URLs de origem confirmadas por SHA-256 e sequência; comentário confrontado com Atom. Port isolado com Shadow DOM, navegação/rodapé compartilhados e limpeza de listeners. Sintaxe compilada e leitura de volta coincidente. Não ativado; CSS externo de ocultação, testes integrados e mídias ainda pendentes.",
+      "approved_artifact_drive": "https://drive.google.com/file/d/1QCWKS6bY8nRF-4OZW7bH0PfT5myB5l8d/view"
     },
     {
       "id": "p-6819072598240742381",
@@ -2633,7 +2647,7 @@
       "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação de Janela — Abertura e enquadramento.",
       "approved_html_sha256": "70fdf2aebb9c0ad6b6cfa36822ae01f45a5793fa44b8b00febbf0dcf53ceb9d7",
       "integrated": false,
-      "module": null,
+      "module": "assets/janela-port.js",
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
       "batch": "lote-01",
@@ -2644,15 +2658,21 @@
         "source": "data/posts-3.js; audit/inventory.json; audit/media-local-archive.json; Direção artística v0.1",
         "validation": "Texto 4797 caracteres, FNV-1a c4a0ceb8, 11 parágrafos, 11 vínculos interativos restituídos (9 imagens, 2 ocorrências de áudio). Oito imagens distintas mantidas externas por direitos/procedência pendentes; gravação externa original. Chromium 11/11 dimensões: sem overflow/exceções, modal e retorno de foco, áudio simulado e fechamento, só conteúdo e movimento reduzido. 98/99 estados amostrados: 8/9 em 2560×1440; demais 9/9. Captura desktop inspecionada. Rede bloqueada, não verificados carregamento autêntico, fonte web, áudio efetivo, transições contínuas ou Safari/leitor de tela. Comentários zero e espaço reservado."
       },
-      "integration_status": "pending_port",
+      "integration_status": "port_staged_source_checked_browser_pending",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/17krKyCF79yWSQdTrxdWrFh-qPSoYLzKu/view",
       "reconciliation_2026_12_16": {
-        "archive_individual_sha256": "matched",
-        "source_check": "body_text_equal_structure_pending",
+        "archive_individual_sha256": "matched_recomputed",
+        "source_check": "11_paragraph_sha256_matched",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
-      }
+        "scope": "source_check_and_isolated_port_no_publication"
+      },
+      "port_staged": true,
+      "integration_prepared": false,
+      "integration_branch": "curadoria/lote-01",
+      "module_blob": "44fa303d1664480869176fb7b5f5d4e5ad7ce229",
+      "approved_artifact_sha256_verified": true,
+      "port_validation": "HTML aprovado SHA-256 recalculado e coincidente; 11 blocos textuais com SHA-256 coincidente com Atom. Port isolado com Shadow DOM, navegação/rodapé compartilhados e limpeza de listeners. Sintaxe compilada e leitura de volta coincidente. Não ativado; CSS externo de ocultação, testes integrados e mídias ainda pendentes."
     },
     {
       "id": "p-1276500696245752926",
