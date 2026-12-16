@@ -27,7 +27,8 @@
     "15/12/2026: lote 02 atingiu dez aprovações com arquivo remoto verificado por SHA-256. Nenhuma das dez portabilidades concluída; Primeira Viagem bloqueada por divergência documental. Lote 01 ainda com quatro portabilidades preparadas, seis pendentes; Não Sou Eu sem HTML exato. Não promover lotes incompletos. Continuidade no lote 03 sem aguardar resolução das pendências.",
     "16/12/2026: continuidade após bloqueio localizado de recuperação do HTML de Jukebox; estudo independente Era O Sedutor, E Detestava criado e arquivado na pasta privada do projeto, sem aprovação. Conferência direta com fonte XML e homologação pendentes; main inalterado.",
     "16/12/2026 — Controle de finalização v0.1: consultar audit/continuity-control.md e audit/skills/dias-a-dois-continuidade/SKILL.md antes de retomar; executar audit/check-finalization.mjs com os registros de main e do ramo de trabalho. Checkpoint de correção operacional 88add36bb129452fb72af5b31405a913cd30d878. Não iniciar novo estudo enquanto a condição expressa de Miguel estiver pendente. Nenhuma aprovação, versão, estado de integração ou política de publicação alterados; instalação nativa do skill não confirmada.",
-    "16/12/2026 — retomada no Chat: skill e validador lidos; conferência equivalente em leitura dos 170 IDs, 0 duplicados, 0 divergências de integração entre registros, 32 integrados, 27 aprovados pendentes. ZIP Takeout SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe; feed.atom SHA-256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c, 217 entradas totais (não contagem de posts publicados). 25 HTMLs e membro de Últimas Impressões recuperados e SHA-256 conferidos contra os hashes individuais; arquivo ZIP das Impressões SHA-256 4dac025ec9b7fad0ec60840cae04b98dec4a97d1713f69ab746878fb3dad0ee5, membro Últimas igual ao aprovado. Não Sou Eu não encontrado em buscas Library/Drive. Comparação parcial direta dos textos HTML/XML, sem normalização de espaços; resultados por obra em reconciliation_2026_12_16. Não confundir concatenação de nós textuais com igualdade estrutural. Títulos Tripe frequentemente omitem espaço antes de small e/ou na quebra de linha; Sincronia omite espaço original após Contrast.; Dois substitui NBSP por espaço; Primeira Viagem mantém divergências previamente registradas. Escrita: fonte XML sem texto corrido; transcrição exige confronto com fac-símile. Guardas dos quatro módulos existentes conferidas contra posts-2/3 e referências JS/CSS no index de trabalho; execução integrada e navegador não testados: Chromium indisponível e DNS GitHub falhou no container. Jukebox e Academias C+A ainda em avaliação. Nenhuma nova composição, promoção, implantação ou homologação. Próxima ação: corrigir separadores autorais sem modificar estética, comparar comentários/mídias e estrutura; recuperar Não Sou Eu; portar módulos e testar lote completo."
+    "16/12/2026 — retomada no Chat: skill e validador lidos; conferência equivalente em leitura dos 170 IDs, 0 duplicados, 0 divergências de integração entre registros, 32 integrados, 27 aprovados pendentes. ZIP Takeout SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe; feed.atom SHA-256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c, 217 entradas totais (não contagem de posts publicados). 25 HTMLs e membro de Últimas Impressões recuperados e SHA-256 conferidos contra os hashes individuais; arquivo ZIP das Impressões SHA-256 4dac025ec9b7fad0ec60840cae04b98dec4a97d1713f69ab746878fb3dad0ee5, membro Últimas igual ao aprovado. Não Sou Eu não encontrado em buscas Library/Drive. Comparação parcial direta dos textos HTML/XML, sem normalização de espaços; resultados por obra em reconciliation_2026_12_16. Não confundir concatenação de nós textuais com igualdade estrutural. Títulos Tripe frequentemente omitem espaço antes de small e/ou na quebra de linha; Sincronia omite espaço original após Contrast.; Dois substitui NBSP por espaço; Primeira Viagem mantém divergências previamente registradas. Escrita: fonte XML sem texto corrido; transcrição exige confronto com fac-símile. Guardas dos quatro módulos existentes conferidas contra posts-2/3 e referências JS/CSS no index de trabalho; execução integrada e navegador não testados: Chromium indisponível e DNS GitHub falhou no container. Jukebox e Academias C+A ainda em avaliação. Nenhuma nova composição, promoção, implantação ou homologação. Próxima ação: corrigir separadores autorais sem modificar estética, comparar comentários/mídias e estrutura; recuperar Não Sou Eu; portar módulos e testar lote completo.",
+    "16/12/2026 — aprovação estética explícita de As Academias de Ginástica, Experimento C+A (Partitura e pulsação). Variante opt-in já existente identificada pelos blobs Git da main; snapshot HTML autônomo e SHA-256 ainda pendentes. Incluída como oitava aprovação no lote 03; sem promoção, sem homologação. Próxima revisão: Jukebox; reconstrução expressamente autorizada se HTML exato indisponível, com nova versão e preservação do histórico."
   ],
   "entries": [
     {
@@ -635,15 +636,24 @@
       "title": "As Academias de Ginástica",
       "author": "Saavedra",
       "publication_date": "2008-04-27",
-      "study_state": "in_review",
-      "approved_version": null,
-      "approval_evidence": null,
+      "study_state": "approved",
+      "approved_version": "Experimento C+A — Partitura e pulsação",
+      "approval_evidence": "Miguel, 16/12/2026: «Aprovo As Academias de Ginástica — Experimento C+A. Registre a aprovação e apresente o próximo HTML.»",
       "approved_html_sha256": null,
       "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "module": "assets/academias-ca.js; assets/academias-ca.css",
+      "deployment": "experimental_opt_in_only",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-03",
+      "archive_status": "versioned_live_variant_components_identified_snapshot_pending",
+      "integration_status": "blocked_exact_snapshot_and_integrated_validation",
+      "approved_variant": {
+        "url": "https://mjaoj.github.io/diasadois/?estudo=academias-ca#academias",
+        "index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
+        "js_blob": "66c91d9c184f9a29ff0bced0e7279d8d9d109657",
+        "css_blob": "480ef4dafa61402fc676beb25b8fa8e8473234e1",
+        "scope": "exact opt-in variant, no generic approval"
+      }
     },
     {
       "id": "p-8458747309726566818",
