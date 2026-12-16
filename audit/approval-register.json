@@ -28,7 +28,8 @@
     "16/12/2026 — Flor-de-Lis: aprovação estética explícita do Estudo 01, HTML exato 11202 bytes arquivado privadamente, SHA-256 local e Drive coincidentes. Lote 04 iniciado após fechamento dos lotes anteriores. Não promover antes da conciliação literal. Próximo estudo: Um Quatro Antes de Dirigir.",
     "16/12/2026 — Miguel esclareceu que Flor-de-Lis e demais versões aprovadas devem aguardar exclusivamente o fechamento do lote, sem etapa intermediária adicional. Prompt Mestre v1.6 prevalece. Arquivo e aprovação anteriores preservados; não publicar isoladamente.",
     "16/12/2026 — Um Quatro Antes de Dirigir Estudo 01 aprovado explicitamente; arquivo privado de 150859 bytes e SHA-256 conferido no Drive. Lote 04: 2/10. Aguardar publicação conjunta, sem etapas adicionais.",
-    "16/12/2026 — Right in Two Estudo 02 aprovado; SHA-256 e arquivo privado conferidos; Estudo 01 preservado e rejeitado. Lote 04: 3/10. Próximo estudo: Registos de Voz."
+    "16/12/2026 — Right in Two Estudo 02 aprovado; SHA-256 e arquivo privado conferidos; Estudo 01 preservado e rejeitado. Lote 04: 3/10. Próximo estudo: Registos de Voz.",
+    "16/12/2026 — Registos de Voz Estudo 01 aprovado; arquivo privado e SHA-256 conferidos; lote 04: 4/10."
   ],
   "entries": [
     {
@@ -54,15 +55,18 @@
       "title": "Registos de Voz",
       "author": "Angelus",
       "publication_date": "2007-11-03",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — O campo da escuta",
+      "approval_evidence": "Miguel, 16/12/2026: aprovação explícita do Estudo 01 e SHA-256 correspondente.",
+      "approved_html_sha256": "108f12fe78d4d015b0bc3f42970aaba56b2e68cb79f2d96fe52f6b292017ea98",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-04",
+      "approved_html_archive": "https://drive.google.com/file/d/1WiARmuDKsHd7o9eiAVS8RPd9K_GgmZtr/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "approved_awaiting_batch_publication"
     },
     {
       "id": "p-8863332152657239514",
