@@ -35,7 +35,8 @@
     "16/12/2026 — Quinto módulo preparado no lote 01, Não Sou Eu. Lote 02: dez títulos do corpus iguais ao XML; texto sem tags coincidente nas dez obras descontando somente o marcador editorial de imagem de Primeira Viagem. Preservar espaços nos módulos, inclusive Sincronia. Revisão privada de Primeira Viagem arquivada sem substituir o aprovado. Sem promoção.",
     "16/12/2026 — Silence Estudo 03 rev.1: prévia aprovada reaberta e SHA-256 recalculado; confronto literal de dois comentários/metadados e referência sonora com corpus passou. Dois módulos preparados e relidos no ramo de trabalho, sem ativação no índice. Chromium local funcional em teste mínimo; DNS/transferência GitHub raw falhou, XML original não localizado nesta sessão e áudio externo não ouvido. Cinco portabilidades anteriores preservadas. Dois lotes vencidos permanecem bloqueados; 32 integradas, 29 aprovadas pendentes. Nenhuma promoção, publicação, homologação ou novo estudo. Próximo passo: concluir conciliação XML e testes de Silence, depois prosseguir com os restantes do lote 01.",
     "16/12/2026 — Miguel determinou suspensão operacional do skill de continuidade; não executado. ZIP Dias-a-Dois-Takeout.zip recuperado na Biblioteca (SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe); feed.atom coincidente com segunda exportação (SHA-256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c). Silence: conciliação fonte/HTML e sintaxe. [{\"title\":\"Primeiras Impressões\",\"hashMatch\":true,\"imageUrlsExact\":true,\"commentsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/primeiras-impressoes-port.js\",\"readback\":true},{\"title\":\"Últimas Impressões\",\"hashMatch\":true,\"imageUrlsExact\":true,\"commentsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/ultimas-impressoes-port.js\",\"readback\":true},{\"title\":\"Janela\",\"hashMatch\":true,\"paragraphsExact\":true,\"syntax\":\"passed\",\"module\":\"assets/janela-port.js\",\"readback\":true}]. Sem ativação, promoção, homologação ou publicação. Escrita: transcrição do manuscrito exige conferência literal antes da portabilidade definitiva.",
-    "16/12/2026 — Janela: 13/15 âncoras e destinos literais confirmados contra Atom (normalização explícita do endereço Archive.org). Disponibilidade externa não confirmada. GitHub Actions 49837108881 falhou na instalação do Playwright em Ubuntu 26.04, sem execução do navegador. Novo ensaio em Ubuntu 24.04 iniciado, run 49837382755, commit 185e913750712f764be76ef6a8e61c73fce3f51d. Main e índice do ramo não alterados. Escrita: fac-símile reexaminado; transcrição de leitura permanece não certificada literalmente devido a rasuras e ambiguidades manuscritas."
+    "16/12/2026 — Janela: 13/15 âncoras e destinos literais confirmados contra Atom (normalização explícita do endereço Archive.org). Disponibilidade externa não confirmada. GitHub Actions 49837108881 falhou na instalação do Playwright em Ubuntu 26.04, sem execução do navegador. Novo ensaio em Ubuntu 24.04 iniciado, run 49837382755, commit 185e913750712f764be76ef6a8e61c73fce3f51d. Main e índice do ramo não alterados. Escrita: fac-símile reexaminado; transcrição de leitura permanece não certificada literalmente devido a rasuras e ambiguidades manuscritas.",
+    "16/12/2026 — run 49837382755 concluído com sucesso, 45/45 montagens em cinco dimensões, zero overflow/exceções, 10/10 hashes JPEG, navegação e modal Impressões, reprodução efetiva/pausa Silence. Janela: 15/15 âncoras/destinos conferidos; corrigidos dois falsos negativos da comparação anterior (erro na transcrição do URL de Martini, não no HTML/módulo). SHA-256 do conteúdo Atom das dez obras registrado. Nenhuma homologação plena ou publicação; Escrita continua pendente de certificação literal da transcrição."
   ],
   "entries": [
     {
@@ -1861,13 +1862,22 @@
       "css_blob": "99e31037fbbab88b7cd149a3e55deffd49cc001f",
       "approved_html_archive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_prepared_guard_corrected",
+      "integration_status": "port_tested_integrated_partial",
       "port_validation": "Guard title fixed in 5d44a8b6f3bb883a1442acfdcbea597808169d3d; source ID/title/length/FNV/blocks verified. Full motor test pending.",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
-        "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "partial_source_audit_no_publication",
+        "xml_content_sha256": "061422c722d5479646cce65fed86e6204c151c2e520a07c6c3807bfbbec335b9",
+        "last_error": null
       }
     },
     {
@@ -2001,12 +2011,21 @@
       "css_blob": "ad1fdba8183ff25c73079f5cccce6646cc259595",
       "approved_html_archive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_prepared_guard_verified",
+      "integration_status": "port_tested_integrated_partial",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
-        "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "partial_source_audit_no_publication",
+        "xml_content_sha256": "49afc0d0f6a26fe5b6eefde12d9541f3bc2ea0050c7febe8e330e476823253f2",
+        "last_error": null
       }
     },
     {
@@ -2069,12 +2088,21 @@
       "css_blob": "a5fad9ea039a97a7002b05bfe5b8a34ab946e0a3",
       "approved_html_archive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_prepared_guard_verified",
+      "integration_status": "port_tested_integrated_partial",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
-        "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "partial_source_audit_no_publication",
+        "xml_content_sha256": "9a7f9115ded926ae824298ad835aa417a260c63d06a36c4939b70f2692e04715",
+        "last_error": null
       }
     },
     {
@@ -2223,13 +2251,20 @@
       "integration_prepared": true,
       "approved_artifact_library": "nao-sou-eu-estudo-01.html",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_prepared_isolated_fixture_tested",
+      "integration_status": "port_tested_integrated_partial",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "XML body text identical including whitespace; 8 double breaks preserved in body string. Inline italic span becomes em; source right-aligned dateline becomes italic without right alignment. Preserve XML and approved artifact separately.",
         "xml_content_sha256": "ea7018ecf87503e50eb1e49c550805faeacc5fb52ee8cc490272f0bc36e57d34",
-        "integrated_browser": "not_executed",
-        "last_error": "Chromium launcher missing /usr/lib/chromium/chromium",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "last_error": null,
         "next_action": "Testar em navegador com o índice de trabalho e conferir disposição da data."
       },
       "port_check": {
@@ -2317,18 +2352,27 @@
       ],
       "approved_artifact_drive": "https://drive.google.com/file/d/1G49M-unZOs3phkJspb4GmcPtz67UeLq8/view?usp=drivesdk",
       "approved_artifact_sha256_verified": true,
-      "integration_prepared": false,
+      "integration_prepared": true,
       "approved_html_archive": "https://drive.google.com/file/d/1G49M-unZOs3phkJspb4GmcPtz67UeLq8/view",
       "archive_status": "sha256_remote_verified",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched_recomputed_utf8_and_provider",
         "source_check": "Atom recovered; post HTML has only listen.png with original onclick audio URL, two LIVE comments and title/author/date/category matched literally; source feed sha256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c",
-        "integrated_browser": "not_executed",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
         "scope": "partial_source_audit_no_publication",
-        "last_error": "DNS GitHub indisponível no ambiente local; reprodução efetiva e testes integrados pendentes.",
-        "next_action": "Testar módulo exato em navegador integrado, autoplay permitido/bloqueado, pausa, saída, foco, mídia efetiva; preservar índice até testes."
+        "last_error": null,
+        "next_action": "Testar bloqueio de autoplay, retomada após pausa, foco e encerramento de áudio.",
+        "xml_content_sha256": "f67d67691f43bfcc2b921ecf155a9c0b3a3ae4298404050db7cb017d403f7eb0",
+        "media_check": "Chromium: source original Archive.org; autoplay true, readyState 4, currentTime 0.421036 s, depois 1.456514 s; pausa true, sem erro. Não corresponde a audição integral."
       },
-      "integration_status": "port_staged_xml_checked_browser_pending",
+      "integration_status": "port_tested_integrated_partial",
       "port_staged": true,
       "integration_branch": "curadoria/lote-01",
       "module_blob": "25e2498efa5dad45208e910d7b77855feeb81acf",
@@ -2430,7 +2474,7 @@
           "audit_verdict": "Miguel retomou explicitamente a estrutura original do Estudo 01 e solicitou apenas rearranjo fotográfico; primeira tentativa de rearranjo não satisfez a solicitação."
         }
       ],
-      "integration_status": "port_staged_source_checked_browser_pending",
+      "integration_status": "port_tested_integrated_partial",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/10JD3smCcy5EAbTg6YSfzdjM5T-_lJF5J/view",
       "authorized_editorial_addendum": {
@@ -2449,11 +2493,21 @@
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched_recomputed",
         "source_check": "five_original_image_urls_sha256_order_matched_comments_checked",
-        "integrated_browser": "not_executed",
-        "scope": "source_check_and_isolated_port_no_publication"
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "source_check_and_isolated_port_no_publication",
+        "xml_content_sha256": "49e8ac77a702ad2d1e80fb3687fa9bbda7151b6939525631db302069b147daf3",
+        "last_error": null,
+        "media_check": "5 imagens locais autênticas, dimensões e SHA-256 coincidentes; navegação recíproca, Enter/Escape e retorno de foco aprovados em 1440×900."
       },
       "port_staged": true,
-      "integration_prepared": false,
+      "integration_prepared": true,
       "integration_branch": "curadoria/lote-01",
       "module_blob": "f660d257d5c8d0268defca521bffbed39e1cc94d",
       "approved_artifact_sha256_verified": true,
@@ -2525,17 +2579,27 @@
           "related_route": "#p-2743500895237122204"
         }
       ],
-      "integration_status": "port_staged_source_checked_browser_pending",
+      "integration_status": "port_tested_integrated_partial",
       "archive_status": "zip_remote_hash_and_local_member_hash_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched_recomputed",
         "source_check": "five_original_image_urls_sha256_order_matched_comments_checked",
-        "integrated_browser": "not_executed",
-        "scope": "source_check_and_isolated_port_no_publication"
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "source_check_and_isolated_port_no_publication",
+        "xml_content_sha256": "a765b373d8f5fd01d793bbeffd6e485aba4b892761746451da0a66d9ebe66055",
+        "last_error": null,
+        "media_check": "5 imagens locais autênticas, dimensões e SHA-256 coincidentes; navegação recíproca, Enter/Escape e retorno de foco aprovados em 1440×900."
       },
       "port_staged": true,
-      "integration_prepared": false,
+      "integration_prepared": true,
       "integration_branch": "curadoria/lote-01",
       "module_blob": "cc741c6eda2a6d01d59c64ac84ab816b09998e83",
       "approved_artifact_sha256_verified": true,
@@ -2633,9 +2697,10 @@
       "facsimile_archive": "https://drive.google.com/file/d/1ZSgGidyH75fC44ylRngT-PgCUio5GuJN/view",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
-        "source_check": "image_source_transcription_unverified",
+        "source_check": "Atom: uma imagem Escrita.jpg, sem texto HTML autoral; transcrição de leitura permanece não certificada devido a rasuras e ambiguidades",
         "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
+        "scope": "partial_source_audit_no_publication",
+        "xml_content_sha256": "deed6bab6b2ca401939842bd1ea83c1e3cb98b0cbf816ef1c4c8eea193871411"
       }
     },
     {
@@ -2659,22 +2724,33 @@
         "source": "data/posts-3.js; audit/inventory.json; audit/media-local-archive.json; Direção artística v0.1",
         "validation": "Texto 4797 caracteres, FNV-1a c4a0ceb8, 11 parágrafos, 11 vínculos interativos restituídos (9 imagens, 2 ocorrências de áudio). Oito imagens distintas mantidas externas por direitos/procedência pendentes; gravação externa original. Chromium 11/11 dimensões: sem overflow/exceções, modal e retorno de foco, áudio simulado e fechamento, só conteúdo e movimento reduzido. 98/99 estados amostrados: 8/9 em 2560×1440; demais 9/9. Captura desktop inspecionada. Rede bloqueada, não verificados carregamento autêntico, fonte web, áudio efetivo, transições contínuas ou Safari/leitor de tela. Comentários zero e espaço reservado."
       },
-      "integration_status": "port_staged_source_checked_browser_pending",
+      "integration_status": "port_tested_integrated_partial",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/17krKyCF79yWSQdTrxdWrFh-qPSoYLzKu/view",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched_recomputed",
-        "source_check": "11_paragraph_sha256_matched",
-        "integrated_browser": "not_executed",
+        "source_check": "11 paragraph hashes and 15 anchor labels/destinations matched; original audio URL normalized",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
         "scope": "source_check_and_isolated_port_no_publication",
         "link_check": {
           "source_links": 15,
           "approved_links": 15,
-          "exact_after_audio_url_normalization": 13
-        }
+          "exact_after_audio_url_normalization": 15,
+          "correction": "Dois falsos negativos anteriores causados por transcrição manual do URL de Martini na comparação; Atom, HTML aprovado e módulo contêm o mesmo endereço."
+        },
+        "xml_content_sha256": "bcc3b5eafde9b0af61816e57122e6e1e3bb0be29ecd2811b6b62696b0ead6864",
+        "last_error": null,
+        "next_action": "Verificar interações, mídia externa, foco, zoom e leitores de tela."
       },
       "port_staged": true,
-      "integration_prepared": false,
+      "integration_prepared": true,
       "integration_branch": "curadoria/lote-01",
       "module_blob": "44fa303d1664480869176fb7b5f5d4e5ad7ce229",
       "approved_artifact_sha256_verified": true,
@@ -2736,16 +2812,26 @@
           "validation": "Imagem integral limitada a 400 CSS px, sem recorte, 288–400px em 12 dimensões Chromium; mesma URL e comentário, planos ampliados no espaço negativo, modo só conteúdo e movimento reduzido ocultam planos. 12/12 testes com JPEG sintético 400×266: proporção, imagem contida na área, ausência de overflow e exceções, modal Enter/Escape e retorno de foco. Captura desktop de controle examinada. DNS continua bloqueado; não verificada nitidez perceptiva com JPEG autêntico no navegador, densidade física de pixels, fonte de maior resolução ou homologação integral."
         }
       ],
-      "integration_status": "port_prepared_isolated_fixture_tested",
+      "integration_status": "port_tested_integrated_partial",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1h8HifBlqOwjQkQxMJR_OGb8kT-JkFSZ4/view",
       "port_validation": "CSS/JS derived from exact approved HTML; namespaces and shared navigation adapted; 12/12 Chromium fixture viewports, synthetic JPEG, exact black screenshots, Escape, modal, focus and unmount. Full engine and deployment pending.",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
-        "source_check": "image_only_source_media_pending",
-        "integrated_browser": "not_executed",
-        "scope": "partial_source_audit_no_publication"
-      }
+        "source_check": "Atom: imagem Doentes.jpg sem corpo textual; URL s400 coincide com registro da cópia local 88bc88243de4723e94f5bc42d1033bad54f0f9e8711de34ba0ba8668ff9e25fa.jpg; hash físico e modal integrados pendentes.",
+        "integrated_browser": {
+          "run_id": 49837382755,
+          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
+          "job_id": 153561379626,
+          "viewport_checks_passed": 5,
+          "viewport_checks_total": 5,
+          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
+        },
+        "scope": "partial_source_audit_no_publication",
+        "xml_content_sha256": "c9450c18cb1f65abaa47b428c9a00a4348e4131f6764d7bbf13ec3706dd68143",
+        "last_error": null
+      },
+      "integration_prepared": true
     },
     {
       "id": "p-8829597443547141797",
