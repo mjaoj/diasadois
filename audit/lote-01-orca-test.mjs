@@ -51,17 +51,17 @@ try{
  context=await chromium.launchPersistentContext(resolve(dir,'profile'),{headless:false,viewport:null,args:['--force-renderer-accessibility','--window-size=1440,900','--autoplay-policy=user-gesture-required']});
  const page=context.pages()[0]||await context.newPage();
  await page.goto(url+'#'+entries[0][0]);await page.locator('#'+entries[0][1]).waitFor({state:'visible'});
- orca=spawn('orca',['--replace','--debug-file',debug],{stdio:['ignore','pipe','pipe'],env:{...process.env,NO_AT_BRIDGE:'0',PYTHONUNBUFFERED:'1'}});
- let stderr='';orca.stderr.on('data',b=>{stderr+=String(b)});orca.stdout.on('data',b=>{stderr+=String(b)});
- for(let i=0;i<30;i++){try{if((await stat(debug)).size>0)break}catch{}await sleep(500)}
+ orca=spawn('script',['-qefc','orca --replace --debug-file=/dev/tty','/dev/null'],{stdio:['ignore','pipe','pipe'],env:{...process.env,NO_AT_BRIDGE:'0',PYTHONUNBUFFERED:'1'}});
+ let stderr='',speechLog='';orca.stderr.on('data',b=>{stderr+=String(b)});orca.stdout.setEncoding('utf8');orca.stdout.on('data',b=>{speechLog+=b});
+ for(let i=0;i<40;i++){if(speechLog.includes('SPEECH'))break;await sleep(500)}
  if(orca.exitCode!==null)throw Error('Orca exited '+orca.exitCode+': '+stderr.slice(-1500));
  const names=['A Alegria de Poder Aproveitar Uma Festa','Venha Me Buscar','Um Forte Sabor de Anonas Frescas','Não Sou Eu','Silence','Primeiras Impressões','Últimas Impressões','Janela','Doentes'];
- const read=async()=>{try{return await readFile(debug,'utf8')}catch{return ''}};
+ const read=async()=>speechLog;
  const key=k=>execFileSync('xdotool',['key','--clearmodifiers',k]);
  const norm=s=>s.normalize('NFC').toLocaleLowerCase('pt').replace(/\s+/g,' ');
  // Match actual spoken text, not speech-generation metadata. Account for log buffering.
- const utterances=s=>Array.from(s.matchAll(/SPEECH OUTPUT:\s*'([\s\S]*?)'\s*\{'established'/g),m=>m[1]);
- async function awaitSpeech(offset,expected,timeout=12000){
+ const utterances=s=>Array.from(s.replace(/\r/g,'').matchAll(/SPEECH OUTPUT:\s*'([\s\S]*?)'\s*\{'established'/g),m=>m[1]);
+ async function awaitSpeech(offset,expected,timeout=8000){
   const deadline=Date.now()+timeout;let spoken=[];
   do{spoken=utterances((await read()).slice(offset));if(spoken.some(x=>norm(x).includes(norm(expected))))return{announced:true,spoken:spoken.slice(-12)};await sleep(250)}while(Date.now()<deadline);
   return{announced:false,spoken:spoken.slice(-12)};
@@ -70,7 +70,7 @@ try{
   const [id,root]=entries[i],t={id,root};try{
    await page.goto(url+'?orcaaudit='+i+'#'+id);await page.locator('#'+root).waitFor({state:'visible',timeout:10000});await page.bringToFront();await sleep(1800);
    const windows=execFileSync('xdotool',['search','--onlyvisible','--class','chromium'],{encoding:'utf8'}).trim().split('\n');
-   const top=windows.find(w=>execFileSync('xdotool',['getwindowname',w],{encoding:'utf8'}).includes('dias a dois'))||windows.at(-1);execFileSync('xdotool',['windowactivate','--sync',top]);await sleep(500);t.documentFocused=await page.evaluate(()=>document.hasFocus());
+   const top=windows.find(w=>execFileSync('xdotool',['getwindowname',w],{encoding:'utf8'}).includes('dias a dois'))||windows.at(-1);execFileSync('xdotool',['windowactivate','--sync',top]);await sleep(1200);t.documentFocused=await page.evaluate(()=>document.hasFocus());
    const loc=page.locator('#'+root),heading=loc.locator('h1').first();
    const start=(await read()).length;
    await heading.evaluate(h=>{h.setAttribute('tabindex','-1');h.focus()});
