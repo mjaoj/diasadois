@@ -1,0 +1,22 @@
+name: Candidato 02 — aceite complementar sem Orca
+on:
+  push:
+    branches: [publicacao/lote-02]
+    paths: ['.github/workflows/candidate-02.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.51.1 @axe-core/playwright@4.10.2
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node audit/candidate-02-flowers.mjs
+      - run: node audit/candidate-02-axe.mjs
+      - run: node audit/candidate-02-focus.mjs
+      - run: xvfb-run -a node audit/candidate-02-zoom.mjs
