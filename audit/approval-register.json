@@ -26,7 +26,8 @@
     "15/12/2026: lote 01 atingiu dez aprovações. Nove arquivos aprovados preservados e verificados por SHA-256 (oito HTMLs individuais e ZIP das Impressões com membros locais conferidos). Quatro portabilidades no ramo (Festa, Venha, Anonas, Doentes), seis pendentes. Não Sou Eu: recuperação de bytes bloqueada pela biblioteca; manter aprovação e não reconstruir silenciosamente. Corrigida condição de título de Festa; Doentes testado em fixture isolada. Não promover lote incompleto nem declarar Pages/homologação. Continuidade: Flowers For Me em avaliação no lote 02; produção intacta.",
     "15/12/2026: lote 02 atingiu dez aprovações com arquivo remoto verificado por SHA-256. Nenhuma das dez portabilidades concluída; Primeira Viagem bloqueada por divergência documental. Lote 01 ainda com quatro portabilidades preparadas, seis pendentes; Não Sou Eu sem HTML exato. Não promover lotes incompletos. Continuidade no lote 03 sem aguardar resolução das pendências.",
     "16/12/2026: continuidade após bloqueio localizado de recuperação do HTML de Jukebox; estudo independente Era O Sedutor, E Detestava criado e arquivado na pasta privada do projeto, sem aprovação. Conferência direta com fonte XML e homologação pendentes; main inalterado.",
-    "16/12/2026 — Controle de finalização v0.1: consultar audit/continuity-control.md e audit/skills/dias-a-dois-continuidade/SKILL.md antes de retomar; executar audit/check-finalization.mjs com os registros de main e do ramo de trabalho. Checkpoint de correção operacional 88add36bb129452fb72af5b31405a913cd30d878. Não iniciar novo estudo enquanto a condição expressa de Miguel estiver pendente. Nenhuma aprovação, versão, estado de integração ou política de publicação alterados; instalação nativa do skill não confirmada."
+    "16/12/2026 — Controle de finalização v0.1: consultar audit/continuity-control.md e audit/skills/dias-a-dois-continuidade/SKILL.md antes de retomar; executar audit/check-finalization.mjs com os registros de main e do ramo de trabalho. Checkpoint de correção operacional 88add36bb129452fb72af5b31405a913cd30d878. Não iniciar novo estudo enquanto a condição expressa de Miguel estiver pendente. Nenhuma aprovação, versão, estado de integração ou política de publicação alterados; instalação nativa do skill não confirmada.",
+    "16/12/2026 — retomada no Chat: skill e validador lidos; conferência equivalente em leitura dos 170 IDs, 0 duplicados, 0 divergências de integração entre registros, 32 integrados, 27 aprovados pendentes. ZIP Takeout SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe; feed.atom SHA-256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c, 217 entradas totais (não contagem de posts publicados). 25 HTMLs e membro de Últimas Impressões recuperados e SHA-256 conferidos contra os hashes individuais; arquivo ZIP das Impressões SHA-256 4dac025ec9b7fad0ec60840cae04b98dec4a97d1713f69ab746878fb3dad0ee5, membro Últimas igual ao aprovado. Não Sou Eu não encontrado em buscas Library/Drive. Comparação parcial direta dos textos HTML/XML, sem normalização de espaços; resultados por obra em reconciliation_2026_12_16. Não confundir concatenação de nós textuais com igualdade estrutural. Títulos Tripe frequentemente omitem espaço antes de small e/ou na quebra de linha; Sincronia omite espaço original após Contrast.; Dois substitui NBSP por espaço; Primeira Viagem mantém divergências previamente registradas. Escrita: fonte XML sem texto corrido; transcrição exige confronto com fac-símile. Guardas dos quatro módulos existentes conferidas contra posts-2/3 e referências JS/CSS no index de trabalho; execução integrada e navegador não testados: Chromium indisponível e DNS GitHub falhou no container. Jukebox e Academias C+A ainda em avaliação. Nenhuma nova composição, promoção, implantação ou homologação. Próxima ação: corrigir separadores autorais sem modificar estética, comparar comentários/mídias e estrutura; recuperar Não Sou Eu; portar módulos e testar lote completo."
   ],
   "entries": [
     {
@@ -1844,7 +1845,13 @@
       "approved_html_archive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view",
       "archive_status": "sha256_remote_verified",
       "integration_status": "port_prepared_guard_corrected",
-      "port_validation": "Guard title fixed in 5d44a8b6f3bb883a1442acfdcbea597808169d3d; source ID/title/length/FNV/blocks verified. Full motor test pending."
+      "port_validation": "Guard title fixed in 5d44a8b6f3bb883a1442acfdcbea597808169d3d; source ID/title/length/FNV/blocks verified. Full motor test pending.",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_and_br_equal",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-4252390715712230970",
@@ -1977,7 +1984,13 @@
       "css_blob": "ad1fdba8183ff25c73079f5cccce6646cc259595",
       "approved_html_archive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_prepared_guard_verified"
+      "integration_status": "port_prepared_guard_verified",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_and_br_equal",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-156143166709419981",
@@ -2039,7 +2052,13 @@
       "css_blob": "a5fad9ea039a97a7002b05bfe5b8a34ab946e0a3",
       "approved_html_archive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "port_prepared_guard_verified"
+      "integration_status": "port_prepared_guard_verified",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_and_br_equal",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-1591240737388023824",
@@ -2187,7 +2206,12 @@
       "integration_prepared": false,
       "approved_artifact_library": "nao-sou-eu-estudo-01.html (biblioteca; bytes não recuperados nesta sessão)",
       "archive_status": "exact_html_recovery_blocked",
-      "integration_status": "blocked_exact_html_unavailable"
+      "integration_status": "blocked_exact_html_unavailable",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "unavailable",
+        "source_check": "pending",
+        "integrated_browser": "not_executed"
+      }
     },
     {
       "id": "p-2946436963052576179",
@@ -2270,7 +2294,13 @@
       "approved_artifact_sha256_verified": false,
       "integration_prepared": false,
       "approved_html_archive": "https://drive.google.com/file/d/1G49M-unZOs3phkJspb4GmcPtz67UeLq8/view",
-      "archive_status": "sha256_remote_verified"
+      "archive_status": "sha256_remote_verified",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "image_or_media_source_verification_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "joana",
@@ -2382,6 +2412,12 @@
         "approved_on": "2026-12-15",
         "archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view?usp=drivesdk",
         "archive_status": "zip_remote_hash_and_local_member_hash_verified"
+      },
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "image_source_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
       }
     },
     {
@@ -2452,7 +2488,13 @@
       ],
       "integration_status": "pending_port",
       "archive_status": "zip_remote_hash_and_local_member_hash_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view"
+      "approved_html_archive": "https://drive.google.com/file/d/1JFV5NDyTQuCHnMaWgKP13VqOcuwF1i67/view",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-6819072598240742381",
@@ -2542,7 +2584,13 @@
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/17t2LMTWnGPkZlTGMuJlaYhddJoDgcup8/view",
-      "facsimile_archive": "https://drive.google.com/file/d/1ZSgGidyH75fC44ylRngT-PgCUio5GuJN/view"
+      "facsimile_archive": "https://drive.google.com/file/d/1ZSgGidyH75fC44ylRngT-PgCUio5GuJN/view",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "image_source_transcription_unverified",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-990727968734429900",
@@ -2567,7 +2615,13 @@
       },
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/17krKyCF79yWSQdTrxdWrFh-qPSoYLzKu/view"
+      "approved_html_archive": "https://drive.google.com/file/d/17krKyCF79yWSQdTrxdWrFh-qPSoYLzKu/view",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_structure_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-1276500696245752926",
@@ -2628,7 +2682,13 @@
       "integration_status": "port_prepared_isolated_fixture_tested",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "https://drive.google.com/file/d/1h8HifBlqOwjQkQxMJR_OGb8kT-JkFSZ4/view",
-      "port_validation": "CSS/JS derived from exact approved HTML; namespaces and shared navigation adapted; 12/12 Chromium fixture viewports, synthetic JPEG, exact black screenshots, Escape, modal, focus and unmount. Full engine and deployment pending."
+      "port_validation": "CSS/JS derived from exact approved HTML; namespaces and shared navigation adapted; 12/12 Chromium fixture viewports, synthetic JPEG, exact black screenshots, Escape, modal, focus and unmount. Full engine and deployment pending.",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "image_only_source_media_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-8829597443547141797",
@@ -2653,7 +2713,13 @@
       },
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1jjQBpSskbpvgDMm_xWjQzPUMUtnOAI9h/view"
+      "approved_html_archive": "https://drive.google.com/file/d/1jjQBpSskbpvgDMm_xWjQzPUMUtnOAI9h/view",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_structure_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-8295708312011776020",
@@ -2677,7 +2743,13 @@
         "validation": "Aprovação estética; prévia diverge do corpus em autoria (Angelus em vez de Saavedra), título abreviado, grafias alteradas, imagens/vínculo ausentes e data adicional; modo só conteúdo oculta seu próprio botão. Corrigir sem alterar composição aprovada, preservar versão exata."
       },
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1b1-T6AXV_5oYeCdoUc8X2gmy3nkI8xLU/view"
+      "approved_html_archive": "https://drive.google.com/file/d/1b1-T6AXV_5oYeCdoUc8X2gmy3nkI8xLU/view",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "blocked_documentary_correction_confirmed",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-6670903597393221003",
@@ -2702,7 +2774,13 @@
       },
       "integration_status": "pending_port",
       "approved_html_archive": "https://drive.google.com/file/d/1LviADHmasFUalqeT-StNJwFaUCFyysiQ/view?usp=drivesdk",
-      "archive_status": "sha256_remote_verified"
+      "archive_status": "sha256_remote_verified",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-8493380267995414069",
@@ -2727,7 +2805,13 @@
       },
       "integration_status": "pending_port",
       "approved_html_archive": "https://drive.google.com/file/d/1CtvjI8TzrJZhbMumPBHcAFJezyR_uE8i/view?usp=drivesdk",
-      "archive_status": "sha256_remote_verified"
+      "archive_status": "sha256_remote_verified",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-723692448273492729",
@@ -2752,7 +2836,13 @@
       },
       "integration_status": "pending_port",
       "approved_html_archive": "https://drive.google.com/file/d/1_okqKZCYTKrM6vnGYWU9H8aqQ68igRDV/view?usp=drivesdk",
-      "archive_status": "sha256_remote_verified"
+      "archive_status": "sha256_remote_verified",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-4380000098845683355",
@@ -2777,7 +2867,13 @@
       },
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1z0ienu9PjVDAV_mWlPLIHj2-vJeU5Xf9/view"
+      "approved_html_archive": "https://drive.google.com/file/d/1z0ienu9PjVDAV_mWlPLIHj2-vJeU5Xf9/view",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-4679678341478645279",
@@ -2802,7 +2898,13 @@
       },
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1pugSyItdCGksxUAvUUshA5XUbl7303yL/view?usp=drivesdk"
+      "approved_html_archive": "https://drive.google.com/file/d/1pugSyItdCGksxUAvUUshA5XUbl7303yL/view?usp=drivesdk",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-6957404488293942450",
@@ -2827,7 +2929,13 @@
       },
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1F5Zz4GQpq7x86We8TMkbHmAwTMs8WM5y/view?usp=drivesdk"
+      "approved_html_archive": "https://drive.google.com/file/d/1F5Zz4GQpq7x86We8TMkbHmAwTMs8WM5y/view?usp=drivesdk",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-8834523172710499224",
@@ -2852,7 +2960,13 @@
       },
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1Cu0HLMhknkmESjeq0KdbXZKAxT6EzhbF/view?usp=drivesdk"
+      "approved_html_archive": "https://drive.google.com/file/d/1Cu0HLMhknkmESjeq0KdbXZKAxT6EzhbF/view?usp=drivesdk",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "blocked_source_space_and_title_separator",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-2676870487441968633",
@@ -2877,7 +2991,13 @@
       },
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1NE8puRMUG_RBAZbjkMCJfl1Fki6adM7A/view?usp=drivesdk"
+      "approved_html_archive": "https://drive.google.com/file/d/1NE8puRMUG_RBAZbjkMCJfl1Fki6adM7A/view?usp=drivesdk",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-1819860714327341383",
@@ -2911,7 +3031,13 @@
       ],
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1nSvt0JsDnAhOPllQDOD5rcK9cMelVmEK/view?usp=drivesdk"
+      "approved_html_archive": "https://drive.google.com/file/d/1nSvt0JsDnAhOPllQDOD5rcK9cMelVmEK/view?usp=drivesdk",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-7128867155722858038",
@@ -2936,7 +3062,13 @@
       },
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1_eWaVXwmkP8_UDG_UyBaNwggFQcWGSTp/view?usp=drivesdk"
+      "approved_html_archive": "https://drive.google.com/file/d/1_eWaVXwmkP8_UDG_UyBaNwggFQcWGSTp/view?usp=drivesdk",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-8547289000665143467",
@@ -2962,7 +3094,13 @@
       "direction_approval": "Miguel aprovou a direção Aparição, ameaça, horizonte; prévia agora apresentada para aprovação estética individual.",
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1quU0wRMhPBj_PJCVp4Xcrq1qqzX8S7GS/view?usp=drivesdk"
+      "approved_html_archive": "https://drive.google.com/file/d/1quU0wRMhPBj_PJCVp4Xcrq1qqzX8S7GS/view?usp=drivesdk",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-4579250933649195539",
@@ -2987,7 +3125,13 @@
       },
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1rq7RZ6qyVzC9NgMjgpCJq-e3yF2F_kTB/view?usp=drivesdk"
+      "approved_html_archive": "https://drive.google.com/file/d/1rq7RZ6qyVzC9NgMjgpCJq-e3yF2F_kTB/view?usp=drivesdk",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-899124692656639173",
@@ -3012,7 +3156,13 @@
       },
       "integration_status": "pending_port",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/11RNceQg-o3YbK8rMTmhgSmvZqyWMZLMt/view?usp=drivesdk"
+      "approved_html_archive": "https://drive.google.com/file/d/11RNceQg-o3YbK8rMTmhgSmvZqyWMZLMt/view?usp=drivesdk",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_equal_title_separator_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-839215230816808744",
@@ -3110,7 +3260,13 @@
       "approved_html_archive": "https://drive.google.com/file/d/1rUFFE6Qhd4MlxblG7dWtNv1cIAEtaywk/view",
       "archive_status": "sha256_remote_verified",
       "approved_artifact_sha256_verified": true,
-      "integration_status": "blocked_pending_literal_xml_reconciliation"
+      "integration_status": "blocked_pending_literal_xml_reconciliation",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "body_text_and_br_equal_media_pending",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     },
     {
       "id": "p-6005040321554632117",
@@ -3160,7 +3316,13 @@
       "approved_html_archive": "https://drive.google.com/file/d/1AnhwXjJoCN7BPYYHq-O_edV7F5ZhEpd0/view",
       "approved_artifact_sha256_verified": true,
       "archive_status": "sha256_remote_verified",
-      "integration_status": "blocked_pending_literal_xml_reconciliation"
+      "integration_status": "blocked_pending_literal_xml_reconciliation",
+      "reconciliation_2026_12_16": {
+        "archive_individual_sha256": "matched",
+        "source_check": "blocked_nbsp_changed_to_space",
+        "integrated_browser": "not_executed",
+        "scope": "partial_source_audit_no_publication"
+      }
     }
   ]
 }
