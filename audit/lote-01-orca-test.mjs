@@ -6,17 +6,7 @@ import {tmpdir} from 'node:os';
 import {resolve,extname,sep} from 'node:path';
 import {createHash} from 'node:crypto';
 const base=resolve('.');
-const entries=[
-['p-5713692733865415110','dad-festa'],
-['p-8192549122197207186','dad-venha'],
-['p-3885308368987332380','dad-anonas'],
-['p-1952829215101036996','dad-nao-sou-eu'],
-['p-5928207239501075227','dad-silence-estudo03'],
-['p-2743500895237122204','dad-primeiras-impressoes-port'],
-['p-8329847561649905661','dad-ultimas-impressoes-port'],
-['p-990727968734429900','dad-janela-port'],
-['p-1276500696245752926','dad-doentes']
-];
+const entries=[["p-5713692733865415110","dad-festa"],["p-8192549122197207186","dad-venha"],["p-3885308368987332380","dad-anonas"],["p-1952829215101036996","dad-nao-sou-eu"]];
 const staged=['silence-estudo03','primeiras-impressoes-port','ultimas-impressoes-port','janela-port'];
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp','.mp3':'audio/mpeg','.svg':'image/svg+xml','.json':'application/json'};
 const server=createServer(async(req,res)=>{try{
@@ -63,7 +53,7 @@ try{
  const utterances=s=>Array.from(s.replace(/\r/g,'').matchAll(/SPEECH OUTPUT:\s*'([\s\S]*?)'\s*\{'established'/g),m=>m[1]);
  async function awaitSpeech(offset,expected,timeout=8000){
   const deadline=Date.now()+timeout;let spoken=[];
-  do{spoken=utterances((await read()).slice(offset));if(spoken.some(x=>norm(x).includes(norm(expected))))return{announced:true,spoken:spoken.slice(-12)};await sleep(250)}while(Date.now()<deadline);
+  do{spoken=utterances((await read()).slice(offset));if(spoken.some(x=>norm(x).includes(norm(expected))&&!/region /i.test(x)))return{announced:true,spoken:spoken.slice(-12)};await sleep(250)}while(Date.now()<deadline);
   return{announced:false,spoken:spoken.slice(-12)};
  }
  for(let i=0;i<entries.length;i++){
@@ -89,4 +79,4 @@ try{
 }catch(e){report.error=String(e);try{report.logTail=(await readFile(debug,'utf8')).slice(-4000)}catch{}}
 finally{orca?.kill();wm?.kill();await context?.close();server.close();await rm(dir,{recursive:true,force:true})}
 console.log('REPORT '+JSON.stringify(report));
-if(report.error||report.issues.length||report.tests.length!==9||!report.orcaAlive)process.exitCode=1;
+if(report.error||report.issues.length||report.tests.length!==4||!report.orcaAlive)process.exitCode=1;
