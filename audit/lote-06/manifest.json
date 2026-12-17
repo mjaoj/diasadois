@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-17",
+  "batch": "lote-06",
+  "base_commit": "ccbc26867adf7c7dab079dfd778ee2942a8e1804",
+  "governance": "Prompt Mestre v1.8",
+  "state": "candidate_prepared",
+  "entries": [
+    {
+      "id": "p-7386315050996339698",
+      "title": "Porque deveis vós amar o Frederico Thordendal?",
+      "version": "Estudo 01 — Pulso e desvio",
+      "sha256": "7849d09dcf7a682b07375acea8adf12c7e5946b5de48bb0837d084e3d746b663",
+      "bytes": 2554754,
+      "parts": [
+        {
+          "path": "audit/lote-06/approved/p-7386315050996339698.html.part1",
+          "git_blob": "dfa29d9d9eabc7abf74ea992e9bd6e89576f4b4c"
+        },
+        {
+          "path": "audit/lote-06/approved/p-7386315050996339698.html.part2",
+          "git_blob": "ab785a8a53bc4187c5da05c8bfd81498d4efd8b7"
+        }
+      ]
+    },
+    {
+      "id": "p-1957178500253215312",
+      "title": "Before the Devil Knows You're Dead",
+      "version": "Estudo 01 — Enquadramentos",
+      "sha256": "0ef885b0f03a25d9ab93b3531fb5c96fdf2bce543b2e6a3a60e62722e227e21e",
+      "bytes": 9626,
+      "parts": [
+        {
+          "path": "audit/lote-06/approved/p-1957178500253215312.html",
+          "git_blob": "55a5454b6471644953a142248b7e087c0d2d6c97"
+        }
+      ]
+    },
+    {
+      "id": "p-5837030586832222434",
+      "title": "Ele Há Tantas",
+      "version": "Estudo 01 — A exceção",
+      "sha256": "21e502c96fe14df7b037d306d58fba509a42ca8ff1f5a4b567e69dfdc2492f6e",
+      "bytes": 583316,
+      "parts": [
+        {
+          "path": "audit/lote-06/approved/p-5837030586832222434.html",
+          "git_blob": "7623c2e60d0723b85b49ac67cbda1fe4fe5c14be"
+        }
+      ]
+    },
+    {
+      "id": "p-8958872205963291533",
+      "title": "There Are So Many",
+      "version": "Estudo 01 — A exceção em espelho",
+      "sha256": "6915b63c3c89822cebd2f784caa2fea57382c4f025b8dce1a855c85a0d5f510d",
+      "bytes": 601634,
+      "parts": [
+        {
+          "path": "audit/lote-06/approved/p-8958872205963291533.html",
+          "git_blob": "ab5286df759ba7a253f88fd1bf427b2bdb91a734"
+        }
+      ]
+    },
+    {
+      "id": "p-1026430077101873362",
+      "title": "Maria Dawn and the Literature Scene in Madeira",
+      "version": "Estudo 02 — A distância crítica",
+      "sha256": "391f9e9d77b467c6c56641ab43a5e9e453754c3ff8d0a07e7ff01cd13e4ad5c3",
+      "bytes": 1574206,
+      "parts": [
+        {
+          "path": "audit/lote-06/approved/p-1026430077101873362.html",
+          "git_blob": "9e4f78e7b64cca04b08bf95ebfd1bb08fad49a6a"
+        }
+      ]
+    },
+    {
+      "id": "p-6594238775137908467",
+      "title": "Ele Há Tantas - Pt2",
+      "version": "Estudo 01 — A última fala",
+      "sha256": "c4c5be3bae5b661f1536e78bb3f6d8cb69f9c6dbe7e899649c5a4ebddb270668",
+      "bytes": 6729127,
+      "parts": [
+        {
+          "path": "audit/lote-06/approved/p-6594238775137908467.html.part1",
+          "git_blob": "d31e8b3b07fb5c032c48836b798dcdfd89c16e10"
+        },
+        {
+          "path": "audit/lote-06/approved/p-6594238775137908467.html.part2",
+          "git_blob": "06a491c2f65788a122da93f64c1b3794ab6884ad"
+        },
+        {
+          "path": "audit/lote-06/approved/p-6594238775137908467.html.part3",
+          "git_blob": "b8471b634f6382d4c157bb60bf96fef55df6d72d"
+        },
+        {
+          "path": "audit/lote-06/approved/p-6594238775137908467.html.part4",
+          "git_blob": "37f977d07ef1216b7164a1d170ac2570d849f273"
+        }
+      ]
+    },
+    {
+      "id": "p-7023450566639187425",
+      "title": "There Are So Many - Pt2",
+      "version": "Estudo 01 — Sem retorno",
+      "sha256": "08fb22ebe5d8152dec0608a0797bbd424477e5f52f26a4af2a315da445616766",
+      "bytes": 6727059,
+      "parts": [
+        {
+          "path": "audit/lote-06/approved/p-7023450566639187425.html.part1",
+          "git_blob": "ba95e4cbe3e9474154c212b6b5090f8ec2cbe848"
+        },
+        {
+          "path": "audit/lote-06/approved/p-7023450566639187425.html.part2",
+          "git_blob": "622fbc9772b223fb7c210e6e9c5d529bbdc63d60"
+        },
+        {
+          "path": "audit/lote-06/approved/p-7023450566639187425.html.part3",
+          "git_blob": "96d23ad78b7ee63f2a2389b162af76e64e961cbd"
+        },
+        {
+          "path": "audit/lote-06/approved/p-7023450566639187425.html.part4",
+          "git_blob": "d28b6bd78fc4b177191efb5b118740a878cf205c"
+        }
+      ]
+    },
+    {
+      "id": "p-5537424894513188976",
+      "title": "Uma opinião fonológica sobre o Novo Acordo",
+      "version": "Estudo 01 — Diferença escrita",
+      "sha256": "de8161750844fd0315233eabdc1a0322a2dc57af8c97781aa8ef95b4dab03bb7",
+      "bytes": 3289980,
+      "parts": [
+        {
+          "path": "audit/lote-06/approved/p-5537424894513188976.html.part1",
+          "git_blob": "fc2b304cc5927e656dd7a86d73b01e9a4555ab3e"
+        },
+        {
+          "path": "audit/lote-06/approved/p-5537424894513188976.html.part2",
+          "git_blob": "acdb39b089bed5f7997dc3f40b5fd4946b7dbe3b"
+        }
+      ]
+    },
+    {
+      "id": "p-915344731115499141",
+      "title": "There Are So Many - Pt3",
+      "version": "Estudo 01 — O que resta",
+      "sha256": "c374f810fd5694ea6699232e2ce8120d51350a339a01bb0d776907c16f6aae8d",
+      "bytes": 279781,
+      "parts": [
+        {
+          "path": "audit/lote-06/approved/p-915344731115499141.html",
+          "git_blob": "5946f197642a79d7a8fbccab31605a03081724de"
+        }
+      ]
+    },
+    {
+      "id": "p-8374504579995487321",
+      "title": "Ele Há Tantas - Pt3",
+      "version": "Estudo 01 — O que resta em espelho",
+      "sha256": "fe490c3ecf5ee932c78d13a2c6e05c1185264cdffb58e2dc67f2dcf7aaef16e4",
+      "bytes": 188875,
+      "parts": [
+        {
+          "path": "audit/lote-06/approved/p-8374504579995487321.html",
+          "git_blob": "d7a6943846b5ccd335d9c71ade4567077df2efd6"
+        }
+      ]
+    }
+  ],
+  "modules": {
+    "js": "assets/lote-06-port.js",
+    "css": "assets/lote-06-port.css",
+    "js_blob": "742c429137adbf9e46e0a3a7b137ce1d1a8b4e17",
+    "css_blob": "11afcf7dc638ef5afb355c460b9f6306a2333a7a"
+  },
+  "tests": {
+    "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+    "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou."
+  },
+  "known_gap": "Meshuggah, obZeno, 5*: imagem histórica não recuperada; fora do lote. Retenção Escrita preservada."
+}
