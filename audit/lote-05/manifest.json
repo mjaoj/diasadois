@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-17",
+  "batch": "lote-05",
+  "base_commit": "b0243aa64938296f3d1f11e6e4175f72c6dac432",
+  "governance": "Prompt Mestre v1.8",
+  "state": "candidate_prepared",
+  "entries": [
+    {
+      "id": "p-6417309694499277632",
+      "title": "The Prosody of EP Expressive Speech in SPPs to Direct Complaints - Pt1",
+      "version": "Estudo 01 — A escuta e o traço",
+      "sha256": "142d35816da23435a51d52ed4f56e228bbcf88792327eea6f046c45ef1f9dd04",
+      "path": "audit/lote-05/approved/p-6417309694499277632.html",
+      "git_blob": "56cc971ce642667f895cf3829024b6cd418fb68f"
+    },
+    {
+      "id": "p-4678198761672823710",
+      "title": "The Prosody of EP Expressive Speech in SPPs to Direct Complaints - Pt2",
+      "version": "Estudo 01 — Entre a fala e a música",
+      "sha256": "e811a2bd78ed69e2479b2dc3537eac100b7d5d2ffa6f30f0d5183b71ba5034e7",
+      "path": "audit/lote-05/approved/p-4678198761672823710.html",
+      "git_blob": "00e75fa381f9628179db3a9dd874c60ecce9e958"
+    },
+    {
+      "id": "p-1174621368282982230",
+      "title": "Protect Me",
+      "version": "Estudo 04 — O espaço que se abre",
+      "sha256": "08d89474c6813e5fccb980e8ccfd8e427bd48cef2931b0f9a1f5395fafc141b7",
+      "path": "audit/lote-05/approved/p-1174621368282982230.html",
+      "git_blob": "a771bc5749f1912a545c04e7764aacf62890d69a"
+    },
+    {
+      "id": "p-1798082612882213234",
+      "title": "Fuga da Prisão - Prison Break, Série 3, 3*",
+      "version": "Estudo 05",
+      "sha256": "765e69d33a036fbacbd5000f62e0a75132b7ed859b73cebe26f2a81db06ffd2e",
+      "path": "audit/lote-05/approved/p-1798082612882213234.html",
+      "git_blob": "48d0914ac718b0022d22dfa15d9b6f27e95a6d13"
+    },
+    {
+      "id": "p-93384519950435280",
+      "title": "Silo Back!",
+      "version": "Estudo 01 — Periodicidades em contraponto",
+      "sha256": "13d4ff76f0a0cc3059816a62720a2a294ce49e18bcdbb298227bedb5953a8bfb",
+      "path": "audit/lote-05/approved/p-93384519950435280.html",
+      "git_blob": "30a57098a8576a11729a41e465d3f03b51ad63cd"
+    },
+    {
+      "id": "p-5253543606380180816",
+      "title": "Urquhart",
+      "version": "Estudo 02 — O que se revela",
+      "sha256": "5fddc90ec0eb49752bf43f78d85980844ee629ca927b66db7cae6c9c479725b7",
+      "path": "audit/lote-05/approved/p-5253543606380180816.html",
+      "git_blob": "4acb338f7893a277459083b2479efcb073766411"
+    },
+    {
+      "id": "p-2912986941400061549",
+      "title": "Arnaldo Antunes",
+      "version": "Estudo 01 — Zero ou um",
+      "sha256": "1dd10bb86d62667fda0c5662669c46e4d1a6fe330f147d01e7d24e8f8ce35c69",
+      "path": "audit/lote-05/approved/p-2912986941400061549.html",
+      "git_blob": "100387beff7d6f440e4dce48dcd551f1ef855c33"
+    },
+    {
+      "id": "p-5359564701190078618",
+      "title": "The Couch",
+      "version": "Estudo 04 — A marca que se forma",
+      "sha256": "40ce2fe6733a4d7a3aa988394f2bbe2ffdfb91e50bc16e7118e2d79efa9480f0",
+      "path": "audit/lote-05/approved/p-5359564701190078618.html",
+      "git_blob": "cb09429f56ca748910bccee954b72686baf9d6d6"
+    },
+    {
+      "id": "p-2135954948135863952",
+      "title": "The Prosody of EP Expressive Speech - Volume Dynamics in Direct Complaints",
+      "version": "Estudo 01 — A intensidade que se acumula",
+      "sha256": "4182510a5bb36cee09b6a3b458a408780dda5f2f6725d2e85bbd400dd058c8e4",
+      "path": "audit/lote-05/approved/p-2135954948135863952.html",
+      "git_blob": "8a4be5a9614ea05c4a1082093d7570830c893395"
+    },
+    {
+      "id": "p-7652482982894877925",
+      "title": "Mauro Ramos' Extended Drum Solo, Templários, 13.02.08, 5*",
+      "version": "Estudo 01 — Nove momentos",
+      "sha256": "a6e3051bb5760e6a3af165f5141f202f786255d9dd57cc029841a566bfad1eb5",
+      "parts": [
+        {
+          "path": "audit/lote-05/approved/p-7652482982894877925.html.part1",
+          "git_blob": "ba140cacc82a1afc6affff0fcd9b4f87156009bf"
+        },
+        {
+          "path": "audit/lote-05/approved/p-7652482982894877925.html.part2",
+          "git_blob": "5982072dd171612aeb2231daeb4a4f49e358e271"
+        },
+        {
+          "path": "audit/lote-05/approved/p-7652482982894877925.html.part3",
+          "git_blob": "0efb5dd00f0bcb6cac3126938634cf3193e7a67c"
+        }
+      ],
+      "source_git_blob": "5c67dd661faa5640b8b8f7a09d3dc54de6c405c3",
+      "reassembly": "Concatenate raw bytes, ordered parts 1–3; length 6479741; verify SHA-256."
+    }
+  ],
+  "tests": {
+    "browser": "Chromium; snapshot integral cadef53 com módulo novo, CSS principal e corpus idênticos aos atuais; set_content e fetch local interceptado; 20/20 montagens 1440×900 e 390×844; áudio busca/play/pause, modo só conteúdo, gráficos Pt1/Pt2, índice Mauro vii; sem erros ou overflow.",
+    "limitation": "Não corresponde a execução integral da main vigente: site.js e módulos posteriores não estão no snapshot. Navegação direta HTTP e file bloqueada no ambiente."
+  },
+  "known_gap": "Urquhart: slideshow Photobucket histórico não recuperado."
+}
