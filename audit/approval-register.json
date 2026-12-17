@@ -40,7 +40,8 @@
     "17/12/2026 — The Prosody of EP Expressive Speech in SPPs to Direct Complaints - Pt2 Estudo 01 aprovado; arquivo privado e SHA-256 conferidos. Lote 05: 2/10.",
     "17/12/2026 — Protect Me Estudo 04 aprovado; versões 01–03 preservadas sem adoção; arquivo privado e SHA-256 conferidos. Lote 05: 3/10.",
     "17/12/2026 — Fuga da Prisão - Prison Break, Série 3, 3* Estudo 05 aprovado; versões 01–04 preservadas sem adoção; arquivo privado e SHA-256 conferidos. Lote 05: 4/10.",
-    "17/12/2026 — Silo Back! Estudo 01 aprovado; arquivo privado e SHA-256 conferidos. Lote 05: 5/10."
+    "17/12/2026 — Silo Back! Estudo 01 aprovado; arquivo privado e SHA-256 conferidos. Lote 05: 5/10.",
+    "17/12/2026 — Urquhart Estudo 02 aprovado; Estudo 01 preservado sem adoção; arquivo privado e SHA-256 conferidos. Lote 05: 6/10. Lacuna da apresentação fotográfica histórica permanece documentada."
   ],
   "entries": [
     {
@@ -480,15 +481,18 @@
       "title": "Urquhart",
       "author": "Saavedra",
       "publication_date": "2007-12-08",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 02 — O que se revela",
+      "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 02 e SHA-256 5fddc90ec0eb49752bf43f78d85980844ee629ca927b66db7cae6c9c479725b7.",
+      "approved_html_sha256": "5fddc90ec0eb49752bf43f78d85980844ee629ca927b66db7cae6c9c479725b7",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-05",
+      "approved_html_archive": "https://drive.google.com/file/d/1-NNmsKPwAbzJMUMeVK6_QrJlq_SilxQH/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "approved_awaiting_batch_publication"
     },
     {
       "id": "p-2912986941400061549",
