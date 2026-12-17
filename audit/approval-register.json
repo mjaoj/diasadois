@@ -43,7 +43,8 @@
     "17/12/2026 — Silo Back! Estudo 01 aprovado; arquivo privado e SHA-256 conferidos. Lote 05: 5/10.",
     "17/12/2026 — Urquhart Estudo 02 aprovado; Estudo 01 preservado sem adoção; arquivo privado e SHA-256 conferidos. Lote 05: 6/10. Lacuna da apresentação fotográfica histórica permanece documentada.",
     "17/12/2026 — Arnaldo Antunes Estudo 01 aprovado, exclusivamente cópia literal com SHA-256 confirmado. Lote 05: 7/10.",
-    "17/12/2026 — The Couch Estudo 04 aprovado, arquivo privado e SHA-256 conferidos. Lote 05: 8/10."
+    "17/12/2026 — The Couch Estudo 04 aprovado, arquivo privado e SHA-256 conferidos. Lote 05: 8/10.",
+    "17/12/2026 — Volume Dynamics in Direct Complaints Estudo 01 aprovado. Lote 05: 9/10."
   ],
   "entries": [
     {
@@ -537,15 +538,18 @@
       "title": "The Prosody of EP Expressive Speech - Volume Dynamics in Direct Complaints",
       "author": "Angelus",
       "publication_date": "2008-02-02",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — A intensidade que se acumula",
+      "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 4182510a5bb36cee09b6a3b458a408780dda5f2f6725d2e85bbd400dd058c8e4.",
+      "approved_html_sha256": "4182510a5bb36cee09b6a3b458a408780dda5f2f6725d2e85bbd400dd058c8e4",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-05",
+      "approved_html_archive": "https://drive.google.com/file/d/1a1dOP78SQ0YKwFN2isBMoGyYNtMq5uSo/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "approved_awaiting_batch_publication"
     },
     {
       "id": "p-1631626455689249598",
