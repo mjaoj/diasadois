@@ -843,19 +843,25 @@
       "approved_version": "Experimento C+A — Partitura e pulsação",
       "approval_evidence": "Miguel, 16/12/2026: «Aprovo As Academias de Ginástica — Experimento C+A. Registre a aprovação e apresente o próximo HTML.»",
       "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "verified_public_opt_in_only",
-      "functional_homologation": "visually_verified_in_opt_in_scope",
+      "integrated": true,
+      "module": "assets/academias-ca.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "approved_variant_already_served_opt_in_no_default_promotion",
+      "integration_status": "integrated_pending_public_verification",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
-      "public_verification": {
+      "previous_route": "?estudo=academias-anterior#academias",
+      "previous_public_verification": {
         "date": "2026-12-16",
         "browser": "Chromium",
         "route": "?estudo=academias-ca#academias",
         "composition_rendered": true,
         "scope": "Somente variante C+A acionada explicitamente; rota comum mantida."
+      },
+      "port_evidence": {
+        "approved_js_blob": "66c91d9c184f9a29ff0bced0e7279d8d9d109657",
+        "approved_css_blob": "480ef4dafa61402fc676beb25b8fa8e8473234e1",
+        "verified": "Chrome local, 1440×900 / 390×844 / 320×568; sete movimentos, rolagem até 7, campo mobile 30%, sem overflow; variante anterior preservada."
       }
     },
     {

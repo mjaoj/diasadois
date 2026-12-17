@@ -1,6 +1,7 @@
-/* As Academias de Ginástica — Partitura e pulsação, opt-in experiment. */
+/* As Academias de Ginástica — Partitura e pulsação, composição publicada. */
 (()=>{
- if(new URLSearchParams(location.search).get('estudo')!=='academias-ca')return;
+ const study=new URLSearchParams(location.search).get('estudo');
+ if(study&&study!=='academias-ca')return;
  const page=document.getElementById('academias'),article=page?.querySelector('article'),field=page?.querySelector('.field');
  if(!page||!article||!field)return;
  // Move the original nodes, preserving link handlers, emphasis and every word.

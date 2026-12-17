@@ -9,11 +9,15 @@
 #academias.gym-study-ca .original-prose p:last-child{margin-bottom:0}
 body.focus #academias.gym-study-ca .field{display:none}
 @media(max-width:800px){
- #academias.gym-study-ca .field{position:sticky;top:var(--head);height:clamp(195px,40svh,340px);min-height:0;max-height:45svh;padding:12px var(--gutter) 10px;background:linear-gradient(var(--paper) 0%,var(--paper) 93%,transparent);z-index:5}
+ #academias.gym-study-ca .field{position:sticky;top:var(--head);box-sizing:border-box;height:clamp(110px,calc((100svh - var(--head)) * .30),280px);min-height:0;max-height:none;padding:12px var(--gutter) 10px;background:linear-gradient(var(--paper) 0%,var(--paper) 93%,transparent);z-index:5}
  #academias.gym-study-ca .field .title{font-size:clamp(27px,7.5vw,46px);line-height:1.02;margin-bottom:8px}
  #academias.gym-study-ca .field .meta{font-size:10px;line-height:1.25}
  #academias.gym-study-ca .field .meta .author{font-size:12px;margin-bottom:3px}
  #academias.gym-study-ca .gym-score{margin:5px 0 0;width:100%}
  #academias.gym-study-ca .reading{padding-top:26px}
+}
+@media(max-width:800px) and (max-height:650px){
+ #academias.gym-study-ca .field{padding-top:7px;padding-bottom:6px}
+ #academias.gym-study-ca .field .title{font-size:clamp(22px,6.7vw,36px);margin-bottom:4px}
 }
 @media(prefers-reduced-motion:reduce){#academias.gym-study-ca .gym-unit{transition:none!important}}

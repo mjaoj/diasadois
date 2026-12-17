@@ -115,3 +115,7 @@ Miguel autorizou iniciar o lote 05; 0/10 aprovações. Lote 04 permanece indepen
 - Site público: 10/10 composições, com 20 capturas examinadas no Chrome (390×844 e 1440×900). Modos só conteúdo e retorno em 10/10; ampliação nas duas obras fotográficas; oito áudios reproduziram e pausaram ao sair em ambas as dimensões, sem duplicação. Campos gráficos persistentes medidos entre 234 e 238 px em tela de 390×844, cerca de 30% da altura útil, abaixo do cabeçalho. Índice, pesquisa, navegação e Deriva funcionaram.
 - 69 composições integradas: as 59 anteriores foram preservadas, sem alterações em seus módulos ou entradas do registro. Academias C+A segue opt-in; Escrita mantém o fac-símile e a retenção autoral. Nenhum impedimento no lote 04. Blogger, infraestrutura e permissões inalterados.
 - Lote 05: nenhuma obra ou prévia criada nesta operação. A retomada deve partir do checkpoint próprio registrado separadamente, sem presumir aprovação estética.
+
+## 17/12/2026 — As Academias de Ginástica C+A na rota padrão
+
+Miguel autorizou a publicação de C+A («Partitura e pulsação»). Mantidos o texto, os nós de links, os sete movimentos e a variante anterior em `?estudo=academias-anterior#academias`; o atalho histórico `?estudo=academias-ca#academias` continua válido. Aplicada somente a adaptação responsiva já aprovada, com campo de 30% da altura útil nas telas estreitas. Chrome no candidato: rota padrão e variantes exercitadas, desktop e dois tamanhos móveis, sete movimentos preservados. Aceite público pendente de Pages e navegador.
