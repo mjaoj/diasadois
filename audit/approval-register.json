@@ -41,7 +41,8 @@
     "17/12/2026 — Protect Me Estudo 04 aprovado; versões 01–03 preservadas sem adoção; arquivo privado e SHA-256 conferidos. Lote 05: 3/10.",
     "17/12/2026 — Fuga da Prisão - Prison Break, Série 3, 3* Estudo 05 aprovado; versões 01–04 preservadas sem adoção; arquivo privado e SHA-256 conferidos. Lote 05: 4/10.",
     "17/12/2026 — Silo Back! Estudo 01 aprovado; arquivo privado e SHA-256 conferidos. Lote 05: 5/10.",
-    "17/12/2026 — Urquhart Estudo 02 aprovado; Estudo 01 preservado sem adoção; arquivo privado e SHA-256 conferidos. Lote 05: 6/10. Lacuna da apresentação fotográfica histórica permanece documentada."
+    "17/12/2026 — Urquhart Estudo 02 aprovado; Estudo 01 preservado sem adoção; arquivo privado e SHA-256 conferidos. Lote 05: 6/10. Lacuna da apresentação fotográfica histórica permanece documentada.",
+    "17/12/2026 — Arnaldo Antunes Estudo 01 aprovado, exclusivamente cópia literal com SHA-256 confirmado. Lote 05: 7/10."
   ],
   "entries": [
     {
@@ -499,15 +500,18 @@
       "title": "Arnaldo Antunes",
       "author": "Saavedra",
       "publication_date": "2008-01-27",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Zero ou um",
+      "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 1dd10bb86d62667fda0c5662669c46e4d1a6fe330f147d01e7d24e8f8ce35c69.",
+      "approved_html_sha256": "1dd10bb86d62667fda0c5662669c46e4d1a6fe330f147d01e7d24e8f8ce35c69",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-05",
+      "approved_html_archive": "https://drive.google.com/file/d/1jnmmMAiti2hXFh1_tQiB-eNHvzBtooSn/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "approved_awaiting_batch_publication"
     },
     {
       "id": "p-5359564701190078618",
