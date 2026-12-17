@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-16",
+  "batch": "lote-04",
+  "base_commit": "d09418e13b0cb16d507b75526a234b3ad65496c5",
+  "governance": "Prompt Mestre v1.7",
+  "state": "approved_sources_staged_not_integrated_or_deployed",
+  "entries": [
+    {
+      "id": "p-5176382227849641691",
+      "title": "Right in Two",
+      "version": "Estudo 02 — A palavra entre as duas",
+      "sha256": "6076b2e95df76a3637750b0564029b2dc209e066430dd0cc8926c8592d65af82",
+      "git_blob": "dfb7b90542a7873cbe947e2b45421c3e341f1148",
+      "path": "audit/lote-04/approved/p-5176382227849641691.html"
+    },
+    {
+      "id": "p-4948685963255079012",
+      "title": "Registos de Voz",
+      "version": "Estudo 01 — O campo da escuta",
+      "sha256": "108f12fe78d4d015b0bc3f42970aaba56b2e68cb79f2d96fe52f6b292017ea98",
+      "git_blob": "ec9a4b708b8633c1750004f2f67c273f1965f57f",
+      "path": "audit/lote-04/approved/p-4948685963255079012.html"
+    },
+    {
+      "id": "p-8863332152657239514",
+      "title": "Marta Hugon, Lux, 17.10.07, 5*",
+      "version": "Estudo 02 — Rotação do palco",
+      "sha256": "4c28bd0dbeb684554c626cb0d0b62158931951b20c1b035b792a9539ad559a46",
+      "git_blob": "d7b9200b2bf40d70335ef3fbb69ba5f58e769d52",
+      "path": "audit/lote-04/approved/p-8863332152657239514.html"
+    },
+    {
+      "id": "p-206374035799111734",
+      "title": "Room At The Top",
+      "version": "Estudo 01 — O olhar sem destino, revisão mobile",
+      "sha256": "885800a6cda80311ad18c0180ee769c301df4c820012001d1a2d34c8687d2790",
+      "git_blob": "183f656e98d1223f59c2277771a1e307c8a92af2",
+      "path": "audit/lote-04/approved/p-206374035799111734.html"
+    },
+    {
+      "id": "p-4701821413153932311",
+      "title": "Brasileiras e Macedônias",
+      "version": "Estudo 01 — Entre a voz e o rótulo",
+      "sha256": "63f4739d9f31b92e6e5400bda154f8eb328d997774586ed9de282eca361aac66",
+      "git_blob": "fccc03fda71815133ffc504ed52cffabc551eaa7",
+      "path": "audit/lote-04/approved/p-4701821413153932311.html"
+    },
+    {
+      "id": "p-8954135389489649908",
+      "title": "O Cinema Gay e a Janaína",
+      "version": "Estudo 01, revisão 1 — O enquadramento",
+      "sha256": "f19f05b91e54ac6495fdab3fdbafeac16bd5938be3fce163b70147c3e918d3ca",
+      "git_blob": "5b009d224a085d98b564df7bbfb847d865dfba69",
+      "path": "audit/lote-04/approved/p-8954135389489649908.html"
+    },
+    {
+      "id": "p-8977468515106068579",
+      "title": "Aniversário",
+      "version": "Estudo 01 — A memória dos outros",
+      "sha256": "74c44e3ad828e5a25d758427d4de7ec781402cf52505bde2b89ac92ff8396f75",
+      "git_blob": "b43baad11f159336a57f1d7a5a7f04b522fb0822",
+      "path": "audit/lote-04/approved/p-8977468515106068579.html"
+    },
+    {
+      "id": "p-6251190246813657406",
+      "title": "Ninguém Merece!",
+      "version": "Estudo 01 — A linha interrompida",
+      "sha256": "b9e5d1ce15fe2a94cd560f15450aee4d1e46082559ec03a19cefbe52f6ca9018",
+      "git_blob": "edd1ccdc85a2167a63445e87d954b5d0995ad465",
+      "path": "audit/lote-04/approved/p-6251190246813657406.html"
+    },
+    {
+      "id": "p-839215230816808744",
+      "title": "Flor-de-Lis",
+      "version": "Estudo 01 — Simetria interrompida",
+      "sha256": "476fb791d947714389515e7e238b590e309845a760969d64132af015f3508314",
+      "git_blob": "80f106c363b0e78a533d809a3b29b8f70945e37e",
+      "path": "audit/lote-04/approved/p-839215230816808744.html"
+    },
+    {
+      "id": "p-4920975394210964441",
+      "title": "Um Quatro Antes de Dirigir",
+      "version": "Estudo 01 — A medida instável",
+      "sha256": "50c1269bc09082da79bed6ef91c94f7924d54c25a966c94ff5b4091f83d09a6c",
+      "git_blob": "08cae2e88061874eb6f69d81e7c815af70a224b8",
+      "path": "audit/lote-04/approved/p-4920975394210964441.html"
+    }
+  ],
+  "next_action": "Portar as dez composições aprovadas à arquitetura de navegação vigente, preservar conteúdo, mídias, comportamento e grafismos; publicar conjuntamente e confirmar implantação efetiva. Não reavaliar aprovações. Não mesclar as cópias de preparação se não forem necessárias à implementação."
+}
