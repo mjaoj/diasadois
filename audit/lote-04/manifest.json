@@ -3,7 +3,7 @@
   "batch": "lote-04",
   "base_commit": "d09418e13b0cb16d507b75526a234b3ad65496c5",
   "governance": "Prompt Mestre v1.7",
-  "state": "integrated_pending_pages_and_live_confirmation",
+  "state": "integrated_deployed_and_publicly_verified",
   "entries": [
     {
       "id": "p-5176382227849641691",
@@ -86,6 +86,10 @@
       "path": "audit/lote-04/approved/p-4920975394210964441.html"
     }
   ],
-  "next_action": "Confirmar a implantação GitHub Pages e verificar individualmente as dez composições no site público.",
-  "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a"
+  "next_action": "Retomar o lote 05 pelo registro próprio, sem reiniciar estudos nem tratar prévia como aprovada.",
+  "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a",
+  "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
+  "deployed_commit": "05198f8f4e04507624d43427ab37695baa19f776",
+  "pages_run": 49979341458,
+  "integrated_total": 69
 }
