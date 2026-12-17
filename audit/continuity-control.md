@@ -478,3 +478,8 @@ O registro de aprovações em main (blob 3704ef12f63c66f72c8970f1563b02aa2f5c3cd
 ## 17/12/2026 — Lote 07: décima aprovação e encerramento
 
 Miguel: «Aprovo O Medo — Estudo 01, SHA-256 b575ef874aa6567d1d0b7866080798a32fe04c6e076163bc33a92a1d42a91d29. Registre a aprovação e publique o lote 07.» Aprovação registrada no commit 25c08a5d9497e9eea7029c4eeba6a91a565b2c2f e relida: dez IDs únicos. HTML exato preservado no ZIP privado já documentado. Lote 07 fechado e publicação conjunta explicitamente autorizada; integrar as dez versões sem reabrir avaliações ou alterar fontes. Arnold Antunes permanece em retenção fotográfica isolada. Implantação ainda não executada.
+
+
+## 17/12/2026 — Lote 07: integração conjunta preparada
+
+Recuperadas as dez fontes aprovadas do Drive; 10/10 SHA-256 idênticos aos registrados. O transporte por URL de download normalizou de HTTP para HTTPS três documentos; para Victor Hugo Pt1 recuperou-se a resposta bruta inline, e para Dimitri e Navegaire a reversão das normalizações identificadas restituiu exatamente os SHA-256 aprovados. Nenhuma escolha textual, gráfica ou sonora foi alterada. Preservados 29 blobs de fonte, enumerados no manifesto audit/lote-07/manifest.json. Portabilidade seguindo o adaptador dos lotes anteriores: montagem sob demanda em Shadow DOM, CSS isolado, funções originais com escopo e cancelamento de eventos/frames/áudio, modo só conteúdo, cabeçalho/navegação nativos e rodapé preservado; variável de altura do cabeçalho nativo aplicada às composições. node --check do módulo concluído. 90 integrações anteriores preservadas; dez novas no código, total 100. Implantação e verificação pública ainda pendentes; não equivale a homologação funcional.

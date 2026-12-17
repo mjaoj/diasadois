@@ -1,0 +1,121 @@
+[
+  {
+    "id": "p-6448416930776145164",
+    "sha256": "b8647dce2e0fe65e1f0be31f2755563c0ad4b324a8176e9a4d7d95a2912943b6",
+    "title": "Lies Z Truth",
+    "version": "Estudo 05 — A materialidade da voz",
+    "bytes": 593448,
+    "parts": [
+      "audit/lote-07/approved/p-6448416930776145164.html"
+    ]
+  },
+  {
+    "id": "p-2741275478963137599",
+    "sha256": "6a2c58e0d56a600b8a20b3717c36c61be1f4ddd00d4ab566c09a29867b140382",
+    "title": "In memoriam Victor Hugo Pt1 - a brief interpretation of the song 'Foi-se Embora' by Tiago Maia as played in the André Fernandes' Quartet",
+    "version": "Estudo 05 — Entre o nome e a memória",
+    "bytes": 269493,
+    "parts": [
+      "audit/lote-07/approved/p-2741275478963137599.html"
+    ]
+  },
+  {
+    "id": "p-7681281464011456536",
+    "sha256": "d9651f7e0c13edf17d58beda57bcadcf5b475fee272be070d6fdfa3775db7f23",
+    "title": "In memoriam Victor Hugo Pt2 - A Ponte",
+    "version": "Estudo 05 — Continuidade",
+    "bytes": 6186597,
+    "parts": [
+      "audit/lote-07/approved/p-7681281464011456536.html.part1",
+      "audit/lote-07/approved/p-7681281464011456536.html.part2",
+      "audit/lote-07/approved/p-7681281464011456536.html.part3",
+      "audit/lote-07/approved/p-7681281464011456536.html.part4",
+      "audit/lote-07/approved/p-7681281464011456536.html.part5",
+      "audit/lote-07/approved/p-7681281464011456536.html.part6",
+      "audit/lote-07/approved/p-7681281464011456536.html.part7",
+      "audit/lote-07/approved/p-7681281464011456536.html.part8",
+      "audit/lote-07/approved/p-7681281464011456536.html.part9"
+    ]
+  },
+  {
+    "id": "p-8458747309726566818",
+    "sha256": "22b2e64ce3ce037cf42d061d0d79c4053a08ddfacd09e4f25bace7366782a253",
+    "title": "Dimitri e o Cão Raivoso",
+    "version": "Estudo 02 — Contra a repetição",
+    "bytes": 2608930,
+    "parts": [
+      "audit/lote-07/approved/p-8458747309726566818.html.part1",
+      "audit/lote-07/approved/p-8458747309726566818.html.part2",
+      "audit/lote-07/approved/p-8458747309726566818.html.part3",
+      "audit/lote-07/approved/p-8458747309726566818.html.part4"
+    ]
+  },
+  {
+    "id": "p-3657037202863761900",
+    "sha256": "4f80cdf1aadd1c5f04f48478027c7a2d5fd7a9e61e03c6aff06250f408ecb660",
+    "title": "Navegaire",
+    "version": "Estudo 02 — O prazer de falar",
+    "bytes": 3259700,
+    "parts": [
+      "audit/lote-07/approved/p-3657037202863761900.html.part1",
+      "audit/lote-07/approved/p-3657037202863761900.html.part2",
+      "audit/lote-07/approved/p-3657037202863761900.html.part3",
+      "audit/lote-07/approved/p-3657037202863761900.html.part4",
+      "audit/lote-07/approved/p-3657037202863761900.html.part5"
+    ]
+  },
+  {
+    "id": "p-4048199546631747279",
+    "sha256": "01f94ca686e78b3155bb08d9d5bbbd7c8c49c61fde1a4d1125c43fc463aa5fdf",
+    "title": "In memoriam Victor Hugo Pt3 - Somos",
+    "version": "Estudo 03 — Os amigos do silêncio",
+    "bytes": 653824,
+    "parts": [
+      "audit/lote-07/approved/p-4048199546631747279.html"
+    ]
+  },
+  {
+    "id": "p-6348614780508552393",
+    "sha256": "030cad4cf669c546904a0d6e0619d21049b365a611f4786933c9350830e3dd25",
+    "title": "AMME",
+    "version": "Estudo 02 — Os caminhos são tortos",
+    "bytes": 6838,
+    "parts": [
+      "audit/lote-07/approved/p-6348614780508552393.html"
+    ]
+  },
+  {
+    "id": "p-264841064782355187",
+    "sha256": "3bf53fef419b6e023bbf693e39c19b5c155484b5c3278c7db3d805f2df79110a",
+    "title": "Afternoon Tea",
+    "version": "Estudo 02 — O ritual desfeito",
+    "bytes": 11146,
+    "parts": [
+      "audit/lote-07/approved/p-264841064782355187.html"
+    ]
+  },
+  {
+    "id": "p-1878197306729166741",
+    "sha256": "5c1289835c45ed143cfbc81a4f6ce1d152ef590e2a35f89c650a7f65fc302786",
+    "title": "D-pression",
+    "version": "Estudo 06 — Recorrência",
+    "bytes": 1649468,
+    "parts": [
+      "audit/lote-07/approved/p-1878197306729166741.html.part1",
+      "audit/lote-07/approved/p-1878197306729166741.html.part2",
+      "audit/lote-07/approved/p-1878197306729166741.html.part3"
+    ]
+  },
+  {
+    "id": "p-6790962272696797424",
+    "sha256": "b575ef874aa6567d1d0b7866080798a32fe04c6e076163bc33a92a1d42a91d29",
+    "title": "O Medo",
+    "version": "Estudo 01",
+    "bytes": 2053039,
+    "parts": [
+      "audit/lote-07/approved/p-6790962272696797424.html.part1",
+      "audit/lote-07/approved/p-6790962272696797424.html.part2",
+      "audit/lote-07/approved/p-6790962272696797424.html.part3"
+    ]
+  }
+]
