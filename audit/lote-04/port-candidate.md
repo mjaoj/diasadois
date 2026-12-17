@@ -1,0 +1,3 @@
+# Lote 04 — candidato de portabilidade
+
+10 fontes aprovadas: blobs confrontados com o manifesto; sem reescrita do HTML original. Candidato isolado: adaptador Shadow DOM com roteamento nativo, estilos localizados, scripts por obra e descarte de eventos/mídia ao navegar. Ajustes responsivos técnicos nos cinco estudos anteriores à diretriz mobile. Cópias aprovadas preservadas. Não é aprovação estética adicional, integração em main ou publicação. Execução em navegador integrado ainda não comprovada; não declarar implantação. O checkpoint main é a1ace17eb415926f88bad19764bc21cd3b2bb242, alteração exclusivamente documental posterior à base do ramo. A retenção de Escrita é independente.
