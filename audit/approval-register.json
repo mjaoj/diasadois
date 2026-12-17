@@ -1204,18 +1204,29 @@
       "approved_html_sha256": "b8647dce2e0fe65e1f0be31f2755563c0ad4b324a8176e9a4d7d95a2912943b6",
       "integrated": true,
       "module": "assets/lote-07-port.js",
-      "deployment": "pending_pages",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_isolated_study",
       "batch": "lote-07",
       "approved_html_archive": "https://drive.google.com/file/d/1IvzZ1AmhMP6MIfpgpjaA6Rt2Ocm92iPT/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_pending_deployment",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "14f39317ad60efe899c40f522f702f39732fd38e",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
         "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; implantação e renderização efetiva pendentes."
+        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
+      },
+      "public_verification": {
+        "date": "2026-12-17",
+        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+        "pages_run": 50185868718,
+        "route": "#p-6448416930776145164",
+        "browser": "Chrome (extension)",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "source_sha256_match": true,
+        "audio_ready_state": 4
       }
     },
     {
@@ -1229,18 +1240,29 @@
       "approved_html_sha256": "6a2c58e0d56a600b8a20b3717c36c61be1f4ddd00d4ab566c09a29867b140382",
       "integrated": true,
       "module": "assets/lote-07-port.js",
-      "deployment": "pending_pages",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_isolated_study",
       "batch": "lote-07",
       "approved_html_archive": "https://drive.google.com/file/d/1F7rnwZUsfNK020d3mjoBW2DjM3nftQ84/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_pending_deployment",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "8db4c00cb64495cb0212bfd3e642a96cbb7244bb",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
         "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; implantação e renderização efetiva pendentes."
+        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
+      },
+      "public_verification": {
+        "date": "2026-12-17",
+        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+        "pages_run": 50185868718,
+        "route": "#p-2741275478963137599",
+        "browser": "Chrome (extension)",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "source_sha256_match": true,
+        "audio_ready_state": 4
       }
     },
     {
@@ -1284,18 +1306,29 @@
       "approved_html_sha256": "d9651f7e0c13edf17d58beda57bcadcf5b475fee272be070d6fdfa3775db7f23",
       "integrated": true,
       "module": "assets/lote-07-port.js",
-      "deployment": "pending_pages",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_isolated_study",
       "batch": "lote-07",
       "approved_html_archive": "https://drive.google.com/file/d/1JDCrlkY0QQa8VA6lpdRXZgKRAi10no66/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_pending_deployment",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "74fb49de90146e19dcec1b8e900ba51d02c6ad0e",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
         "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; implantação e renderização efetiva pendentes."
+        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
+      },
+      "public_verification": {
+        "date": "2026-12-17",
+        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+        "pages_run": 50185868718,
+        "route": "#p-7681281464011456536",
+        "browser": "Chrome (extension)",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "source_sha256_match": true,
+        "audio_ready_state": 4
       }
     },
     {
@@ -1369,18 +1402,29 @@
       "approved_html_sha256": "22b2e64ce3ce037cf42d061d0d79c4053a08ddfacd09e4f25bace7366782a253",
       "integrated": true,
       "module": "assets/lote-07-port.js",
-      "deployment": "pending_pages",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_isolated_study",
       "batch": "lote-07",
       "approved_html_archive": "https://drive.google.com/file/d/1gZLOTyJtg61NFB0q1GSixPCyIDAcZazf/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_pending_deployment",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "b1714236832346926f38c3721cdee10597c245d9",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
         "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; implantação e renderização efetiva pendentes."
+        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
+      },
+      "public_verification": {
+        "date": "2026-12-17",
+        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+        "pages_run": 50185868718,
+        "route": "#p-8458747309726566818",
+        "browser": "Chrome (extension)",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "source_sha256_match": true,
+        "audio_ready_state": 4
       }
     },
     {
@@ -1394,18 +1438,29 @@
       "approved_html_sha256": "4f80cdf1aadd1c5f04f48478027c7a2d5fd7a9e61e03c6aff06250f408ecb660",
       "integrated": true,
       "module": "assets/lote-07-port.js",
-      "deployment": "pending_pages",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_isolated_study",
       "batch": "lote-07",
       "approved_html_archive": "https://drive.google.com/file/d/1SrErrZO0mLtJMymE2PO-VV-X0BuXgDY7/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_pending_deployment",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "5b17961612b65cd7025df7f9845888a4c315b354",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
         "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; implantação e renderização efetiva pendentes."
+        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
+      },
+      "public_verification": {
+        "date": "2026-12-17",
+        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+        "pages_run": 50185868718,
+        "route": "#p-3657037202863761900",
+        "browser": "Chrome (extension)",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "source_sha256_match": true,
+        "audio_ready_state": 4
       }
     },
     {
@@ -1449,18 +1504,29 @@
       "approved_html_sha256": "01f94ca686e78b3155bb08d9d5bbbd7c8c49c61fde1a4d1125c43fc463aa5fdf",
       "integrated": true,
       "module": "assets/lote-07-port.js",
-      "deployment": "pending_pages",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_isolated_study",
       "batch": "lote-07",
       "approved_html_archive": "https://drive.google.com/file/d/1MfWfhmYGh3KytGqpZ1uUQkhLiRD1v4Jk/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_pending_deployment",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "811570bab48d77b2b24fa25fb34559081032df45",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
         "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; implantação e renderização efetiva pendentes."
+        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
+      },
+      "public_verification": {
+        "date": "2026-12-17",
+        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+        "pages_run": 50185868718,
+        "route": "#p-4048199546631747279",
+        "browser": "Chrome (extension)",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "source_sha256_match": true,
+        "audio_ready_state": 4
       }
     },
     {
@@ -1474,18 +1540,29 @@
       "approved_html_sha256": "030cad4cf669c546904a0d6e0619d21049b365a611f4786933c9350830e3dd25",
       "integrated": true,
       "module": "assets/lote-07-port.js",
-      "deployment": "pending_pages",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_isolated_study",
       "batch": "lote-07",
       "approved_html_archive": "https://drive.google.com/file/d/1k4F53pFN2-NEuJhCmeX9_r9v7kgH2lI6/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_pending_deployment",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "609d295b959e9ec5d0d0b1fd1db7636809753949",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
         "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; implantação e renderização efetiva pendentes."
+        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
+      },
+      "public_verification": {
+        "date": "2026-12-17",
+        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+        "pages_run": 50185868718,
+        "route": "#p-6348614780508552393",
+        "browser": "Chrome (extension)",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "source_sha256_match": true,
+        "audio_ready_state": "not_applicable"
       }
     },
     {
@@ -1499,18 +1576,29 @@
       "approved_html_sha256": "3bf53fef419b6e023bbf693e39c19b5c155484b5c3278c7db3d805f2df79110a",
       "integrated": true,
       "module": "assets/lote-07-port.js",
-      "deployment": "pending_pages",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_isolated_study",
       "batch": "lote-07",
       "approved_html_archive": "https://drive.google.com/file/d/1lYlUXirJBi_3WEePEJfZtHsQcb_rObwc/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_pending_deployment",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "d98b5fa85c4302ccd34d8518a62026e61a1b5a4e",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
         "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; implantação e renderização efetiva pendentes."
+        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
+      },
+      "public_verification": {
+        "date": "2026-12-17",
+        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+        "pages_run": 50185868718,
+        "route": "#p-264841064782355187",
+        "browser": "Chrome (extension)",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "source_sha256_match": true,
+        "audio_ready_state": "not_applicable"
       }
     },
     {
@@ -1524,18 +1612,29 @@
       "approved_html_sha256": "5c1289835c45ed143cfbc81a4f6ce1d152ef590e2a35f89c650a7f65fc302786",
       "integrated": true,
       "module": "assets/lote-07-port.js",
-      "deployment": "pending_pages",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_isolated_study",
       "batch": "lote-07",
       "approved_html_archive": "https://drive.google.com/file/d/1GE7CYB8LBnpD9pivfS-JIytXsOh7t3-o/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_pending_deployment",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "48d4c4099b8653a2311a549f5e949246a6b92edc",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
         "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; implantação e renderização efetiva pendentes."
+        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
+      },
+      "public_verification": {
+        "date": "2026-12-17",
+        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+        "pages_run": 50185868718,
+        "route": "#p-1878197306729166741",
+        "browser": "Chrome (extension)",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "source_sha256_match": true,
+        "audio_ready_state": 4
       }
     },
     {
@@ -1549,18 +1648,31 @@
       "approved_html_sha256": "b575ef874aa6567d1d0b7866080798a32fe04c6e076163bc33a92a1d42a91d29",
       "integrated": true,
       "module": "assets/lote-07-port.js",
-      "deployment": "pending_pages",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "not_confirmed",
       "batch": "lote-07",
       "approved_html_archive": "https://drive.google.com/file/d/1ClSyUorVi4w1KttVme42_Kp_VNvowM6N/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_pending_deployment",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "06977fa625252c7d9078e3f701af8e38e5332c92",
       "integration_prepared": true,
       "port_evidence": {
         "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
         "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; implantação e renderização efetiva pendentes."
+        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
+      },
+      "public_verification": {
+        "date": "2026-12-17",
+        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+        "pages_run": 50185868718,
+        "route": "#p-6790962272696797424",
+        "browser": "Chrome (extension)",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "source_sha256_match": true,
+        "audio_ready_state": 4,
+        "content_only_mode": true,
+        "composition_return": true
       }
     },
     {
@@ -8293,16 +8405,23 @@
     "batch": "lote-07",
     "integrated_total": 100,
     "previous_integrations_preserved": 90,
-    "published_batch_entries": 0,
-    "deployment": "pending",
-    "public_verification": "pending",
+    "published_batch_entries": 10,
+    "deployment": "success",
+    "public_verification": "verified_on_public_site",
     "remaining_hold": [
       "p-1663457707945711118"
     ],
     "isolated_study_gap": [
       "p-921942397207799434"
     ],
-    "next_batch": "lote-08 somente após confirmação da implantação"
+    "next_batch": "lote-08",
+    "candidate_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+    "integration_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+    "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+    "pages_run": 50185868718,
+    "temporary_media_hold": [
+      "p-8812773331083856423"
+    ]
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
