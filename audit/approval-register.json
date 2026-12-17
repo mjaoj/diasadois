@@ -845,10 +845,10 @@
       "approved_html_sha256": null,
       "integrated": true,
       "module": "assets/academias-ca.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "passed_integrated_browser",
       "batch": "lote-03",
-      "integration_status": "integrated_pending_public_verification",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "previous_route": "?estudo=academias-anterior#academias",
       "previous_public_verification": {
@@ -862,6 +862,21 @@
         "approved_js_blob": "66c91d9c184f9a29ff0bced0e7279d8d9d109657",
         "approved_css_blob": "480ef4dafa61402fc676beb25b8fa8e8473234e1",
         "verified": "Chrome local, 1440×900 / 390×844 / 320×568; sete movimentos, rolagem até 7, campo mobile 30%, sem overflow; variante anterior preservada."
+      },
+      "public_verification": {
+        "date": "2026-12-17",
+        "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
+        "integration_commit": "8ea5e35a4281005aca97fff51ce293155197cf7a",
+        "pages_run": 49980384409,
+        "browser": "Chrome (macOS)",
+        "route": "#academias",
+        "legacy_route": "?estudo=academias-anterior#academias",
+        "composition_rendered": true,
+        "movements_observed": [
+          1,
+          7
+        ],
+        "mobile_field_ratio": 0.3
       }
     },
     {
@@ -7741,5 +7756,11 @@
       "p-1663457707945711118"
     ],
     "next_batch": "lote-05"
+  },
+  "latest_academias_publication": {
+    "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
+    "pages_run": 49980384409,
+    "integrated_total": 70,
+    "route": "#academias"
   }
 }
