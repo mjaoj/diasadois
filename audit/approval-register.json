@@ -44,7 +44,8 @@
     "17/12/2026 — Urquhart Estudo 02 aprovado; Estudo 01 preservado sem adoção; arquivo privado e SHA-256 conferidos. Lote 05: 6/10. Lacuna da apresentação fotográfica histórica permanece documentada.",
     "17/12/2026 — Arnaldo Antunes Estudo 01 aprovado, exclusivamente cópia literal com SHA-256 confirmado. Lote 05: 7/10.",
     "17/12/2026 — The Couch Estudo 04 aprovado, arquivo privado e SHA-256 conferidos. Lote 05: 8/10.",
-    "17/12/2026 — Volume Dynamics in Direct Complaints Estudo 01 aprovado. Lote 05: 9/10."
+    "17/12/2026 — Volume Dynamics in Direct Complaints Estudo 01 aprovado. Lote 05: 9/10.",
+    "17/12/2026 — Mauro Ramos Estudo 01 aprovado; lote 05: 10/10, publicação autorizada."
   ],
   "entries": [
     {
@@ -571,15 +572,18 @@
       "title": "Mauro Ramos' Extended Drum Solo, Templários, 13.02.08, 5*",
       "author": "Angelus",
       "publication_date": "2008-02-17",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Nove momentos",
+      "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 a6e3051bb5760e6a3af165f5141f202f786255d9dd57cc029841a566bfad1eb5; publicação do lote 05 autorizada.",
+      "approved_html_sha256": "a6e3051bb5760e6a3af165f5141f202f786255d9dd57cc029841a566bfad1eb5",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-05",
+      "approved_html_archive": "https://drive.google.com/file/d/195uroy8nEjBzeHZSBBlY1BRieVKV17Ln/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "approved_awaiting_batch_publication"
     },
     {
       "id": "p-9208986990248612184",
