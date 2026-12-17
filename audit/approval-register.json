@@ -750,15 +750,39 @@
       "approved_version": "Estudo 01 — Pulso e desvio",
       "approval_evidence": "Miguel, 17/12/2026: «Aprovo Frederico Thordendal — Estudo 01, Pulso e desvio, SHA-256 7849d09dcf7a682b07375acea8adf12c7e5946b5de48bb0837d084e3d746b663. Registre e apresente a próxima composição do lote 06.»",
       "approved_html_sha256": "7849d09dcf7a682b07375acea8adf12c7e5946b5de48bb0837d084e3d746b663",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-06-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_isolated_integration_harness_public_pending",
       "batch": "lote-06",
       "approved_html_archive": "https://drive.google.com/file/d/1vvsXWwQ3-D7qFoO6G2-6dANXEdfekJGs/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch",
-      "work_record_commit": "ba339994a8c5d28e59c7a09071faab3563596405"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "work_record_commit": "ba339994a8c5d28e59c7a09071faab3563596405",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "source_git_parts": [
+          {
+            "path": "audit/lote-06/approved/p-7386315050996339698.html.part1",
+            "git_blob": "dfa29d9d9eabc7abf74ea992e9bd6e89576f4b4c"
+          },
+          {
+            "path": "audit/lote-06/approved/p-7386315050996339698.html.part2",
+            "git_blob": "ab785a8a53bc4187c5da05c8bfd81498d4efd8b7"
+          }
+        ],
+        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+        "source_manifest": "audit/lote-06/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "pages_run": 50021962988,
+        "conclusion": "success",
+        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+      }
     },
     {
       "id": "p-1957178500253215312",
@@ -769,15 +793,35 @@
       "approved_version": "Estudo 01 — Enquadramentos",
       "approval_evidence": "Miguel, 17/12/2026: «Aprovo Before the Devil Knows You're Dead — Estudo 01, Enquadramentos, SHA-256 0ef885b0f03a25d9ab93b3531fb5c96fdf2bce543b2e6a3a60e62722e227e21e. Registre e apresente a próxima composição do lote 06.»",
       "approved_html_sha256": "0ef885b0f03a25d9ab93b3531fb5c96fdf2bce543b2e6a3a60e62722e227e21e",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-06-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_isolated_integration_harness_public_pending",
       "batch": "lote-06",
       "approved_html_archive": "https://drive.google.com/file/d/1cR3rceTKf9fSj4KbTDCWHCajUPNJvTGX/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch",
-      "work_record_commit": "d0e474930f58a1abcf3db5d0f194eec1f59a75a3"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "work_record_commit": "d0e474930f58a1abcf3db5d0f194eec1f59a75a3",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "source_git_parts": [
+          {
+            "path": "audit/lote-06/approved/p-1957178500253215312.html",
+            "git_blob": "55a5454b6471644953a142248b7e087c0d2d6c97"
+          }
+        ],
+        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+        "source_manifest": "audit/lote-06/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "pages_run": 50021962988,
+        "conclusion": "success",
+        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+      }
     },
     {
       "id": "p-5837030586832222434",
@@ -788,15 +832,35 @@
       "approved_version": "Estudo 01 — A exceção",
       "approval_evidence": "Miguel, 17/12/2026: «Aprovo Ele Há Tantas — Estudo 01, A exceção, SHA-256 21e502c96fe14df7b037d306d58fba509a42ca8ff1f5a4b567e69dfdc2492f6e. Registre e apresente a próxima composição do lote 06.»",
       "approved_html_sha256": "21e502c96fe14df7b037d306d58fba509a42ca8ff1f5a4b567e69dfdc2492f6e",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-06-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_isolated_integration_harness_public_pending",
       "batch": "lote-06",
       "approved_html_archive": "https://drive.google.com/file/d/1WLQgn7MNc2mcqHFHq7j89HOL94ghU-gg/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch",
-      "work_record_commit": "1f87c30fc7e9e9a51915ad7ba5543c1e4b23b507"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "work_record_commit": "1f87c30fc7e9e9a51915ad7ba5543c1e4b23b507",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "source_git_parts": [
+          {
+            "path": "audit/lote-06/approved/p-5837030586832222434.html",
+            "git_blob": "7623c2e60d0723b85b49ac67cbda1fe4fe5c14be"
+          }
+        ],
+        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+        "source_manifest": "audit/lote-06/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "pages_run": 50021962988,
+        "conclusion": "success",
+        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+      }
     },
     {
       "id": "p-8958872205963291533",
@@ -807,15 +871,35 @@
       "approved_version": "Estudo 01 — A exceção em espelho",
       "approval_evidence": "Miguel, 17/12/2026: «Aprovo There Are So Many — Estudo 01, A exceção em espelho, SHA-256 6915b63c3c89822cebd2f784caa2fea57382c4f025b8dce1a855c85a0d5f510d. Registre e apresente a próxima composição do lote 06.»",
       "approved_html_sha256": "6915b63c3c89822cebd2f784caa2fea57382c4f025b8dce1a855c85a0d5f510d",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-06-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_isolated_integration_harness_public_pending",
       "batch": "lote-06",
       "approved_html_archive": "https://drive.google.com/file/d/1BSP-8kWuAiOzbXFI5QDbMOBcLAEkDxTZ/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch",
-      "work_record_commit": "537b9db8954c0b0f0510c506e1b02e6bb42ec6ca"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "work_record_commit": "537b9db8954c0b0f0510c506e1b02e6bb42ec6ca",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "source_git_parts": [
+          {
+            "path": "audit/lote-06/approved/p-8958872205963291533.html",
+            "git_blob": "ab5286df759ba7a253f88fd1bf427b2bdb91a734"
+          }
+        ],
+        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+        "source_manifest": "audit/lote-06/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "pages_run": 50021962988,
+        "conclusion": "success",
+        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+      }
     },
     {
       "id": "p-1026430077101873362",
@@ -826,15 +910,35 @@
       "approved_version": "Estudo 02 — A distância crítica",
       "approval_evidence": "Miguel, 17/12/2026: «Aprovo Maria Dawn and the Literature Scene in Madeira — Estudo 02, A distância crítica, SHA-256 391f9e9d77b467c6c56641ab43a5e9e453754c3ff8d0a07e7ff01cd13e4ad5c3. Registre e apresente a próxima composição do lote 06.»",
       "approved_html_sha256": "391f9e9d77b467c6c56641ab43a5e9e453754c3ff8d0a07e7ff01cd13e4ad5c3",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-06-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_isolated_integration_harness_public_pending",
       "batch": "lote-06",
       "approved_html_archive": "https://drive.google.com/file/d/1spzkW-PaGZaqDP9ETjzzwVx8OEtb4Nre/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch",
-      "work_record_commit": "155eb3bcdabb1c3b008703476861b37c267426dc"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "work_record_commit": "155eb3bcdabb1c3b008703476861b37c267426dc",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "source_git_parts": [
+          {
+            "path": "audit/lote-06/approved/p-1026430077101873362.html",
+            "git_blob": "9e4f78e7b64cca04b08bf95ebfd1bb08fad49a6a"
+          }
+        ],
+        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+        "source_manifest": "audit/lote-06/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "pages_run": 50021962988,
+        "conclusion": "success",
+        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+      }
     },
     {
       "id": "p-6594238775137908467",
@@ -845,15 +949,47 @@
       "approved_version": "Estudo 01 — A última fala",
       "approval_evidence": "Miguel, 17/12/2026: «Aprovo Ele Há Tantas - Pt2 — Estudo 01, A última fala, SHA-256 c4c5be3bae5b661f1536e78bb3f6d8cb69f9c6dbe7e899649c5a4ebddb270668. Registre e apresente a próxima composição do lote 06.»",
       "approved_html_sha256": "c4c5be3bae5b661f1536e78bb3f6d8cb69f9c6dbe7e899649c5a4ebddb270668",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-06-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_isolated_integration_harness_public_pending",
       "batch": "lote-06",
       "approved_html_archive": "https://drive.google.com/file/d/1gRwPk87xjvUc_tGS13ppQem8txKPqTSZ/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch",
-      "work_record_commit": "1de21d6c538dee37491d82bd015c9cf73490298d"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "work_record_commit": "1de21d6c538dee37491d82bd015c9cf73490298d",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "source_git_parts": [
+          {
+            "path": "audit/lote-06/approved/p-6594238775137908467.html.part1",
+            "git_blob": "d31e8b3b07fb5c032c48836b798dcdfd89c16e10"
+          },
+          {
+            "path": "audit/lote-06/approved/p-6594238775137908467.html.part2",
+            "git_blob": "06a491c2f65788a122da93f64c1b3794ab6884ad"
+          },
+          {
+            "path": "audit/lote-06/approved/p-6594238775137908467.html.part3",
+            "git_blob": "b8471b634f6382d4c157bb60bf96fef55df6d72d"
+          },
+          {
+            "path": "audit/lote-06/approved/p-6594238775137908467.html.part4",
+            "git_blob": "37f977d07ef1216b7164a1d170ac2570d849f273"
+          }
+        ],
+        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+        "source_manifest": "audit/lote-06/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "pages_run": 50021962988,
+        "conclusion": "success",
+        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+      }
     },
     {
       "id": "p-7023450566639187425",
@@ -864,15 +1000,47 @@
       "approved_version": "Estudo 01 — Sem retorno",
       "approval_evidence": "Miguel, 17/12/2026: «Aprovo There Are So Many - Pt2 — Estudo 01, Sem retorno, SHA-256 08fb22ebe5d8152dec0608a0797bbd424477e5f52f26a4af2a315da445616766. Registre e apresente a próxima composição do lote 06.»",
       "approved_html_sha256": "08fb22ebe5d8152dec0608a0797bbd424477e5f52f26a4af2a315da445616766",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-06-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_isolated_integration_harness_public_pending",
       "batch": "lote-06",
       "approved_html_archive": "https://drive.google.com/file/d/1r0nWRQzVntvJv15GLB8_ckb2copcB--_/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch",
-      "work_record_commit": "01c0319c6fd5d8931cb58892047a5353f0866486"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "work_record_commit": "01c0319c6fd5d8931cb58892047a5353f0866486",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "source_git_parts": [
+          {
+            "path": "audit/lote-06/approved/p-7023450566639187425.html.part1",
+            "git_blob": "ba95e4cbe3e9474154c212b6b5090f8ec2cbe848"
+          },
+          {
+            "path": "audit/lote-06/approved/p-7023450566639187425.html.part2",
+            "git_blob": "622fbc9772b223fb7c210e6e9c5d529bbdc63d60"
+          },
+          {
+            "path": "audit/lote-06/approved/p-7023450566639187425.html.part3",
+            "git_blob": "96d23ad78b7ee63f2a2389b162af76e64e961cbd"
+          },
+          {
+            "path": "audit/lote-06/approved/p-7023450566639187425.html.part4",
+            "git_blob": "d28b6bd78fc4b177191efb5b118740a878cf205c"
+          }
+        ],
+        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+        "source_manifest": "audit/lote-06/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "pages_run": 50021962988,
+        "conclusion": "success",
+        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+      }
     },
     {
       "id": "p-921942397207799434",
@@ -898,15 +1066,39 @@
       "approved_version": "Estudo 01 — Diferença escrita",
       "approval_evidence": "Miguel, 17/12/2026: «Aprovo Uma opinião fonológica sobre o Novo Acordo — Estudo 01, Diferença escrita, SHA-256 de8161750844fd0315233eabdc1a0322a2dc57af8c97781aa8ef95b4dab03bb7. Registre e apresente a próxima composição do lote 06.»",
       "approved_html_sha256": "de8161750844fd0315233eabdc1a0322a2dc57af8c97781aa8ef95b4dab03bb7",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-06-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_isolated_integration_harness_public_pending",
       "batch": "lote-06",
       "approved_html_archive": "https://drive.google.com/file/d/1_9oEKactlJal-EbZJFR66BBkI_DD3RFx/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch",
-      "work_record_commit": "11d478c84d8fcea199380540e213553a52fc0d81"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "work_record_commit": "11d478c84d8fcea199380540e213553a52fc0d81",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "source_git_parts": [
+          {
+            "path": "audit/lote-06/approved/p-5537424894513188976.html.part1",
+            "git_blob": "fc2b304cc5927e656dd7a86d73b01e9a4555ab3e"
+          },
+          {
+            "path": "audit/lote-06/approved/p-5537424894513188976.html.part2",
+            "git_blob": "acdb39b089bed5f7997dc3f40b5fd4946b7dbe3b"
+          }
+        ],
+        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+        "source_manifest": "audit/lote-06/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "pages_run": 50021962988,
+        "conclusion": "success",
+        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+      }
     },
     {
       "id": "p-915344731115499141",
@@ -917,15 +1109,35 @@
       "approved_version": "Estudo 01 — O que resta",
       "approval_evidence": "Miguel, 17/12/2026: «Aprovo There Are So Many - Pt3 — Estudo 01, O que resta, SHA-256 c374f810fd5694ea6699232e2ce8120d51350a339a01bb0d776907c16f6aae8d. Registre e apresente a próxima composição do lote 06.»",
       "approved_html_sha256": "c374f810fd5694ea6699232e2ce8120d51350a339a01bb0d776907c16f6aae8d",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-06-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_isolated_integration_harness_public_pending",
       "batch": "lote-06",
       "approved_html_archive": "https://drive.google.com/file/d/1QMlt6turoO9OSKzil4Ujt1XDhbKjBQuE/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch",
-      "work_record_commit": "c6704014e2f2d7c734996acf08e89b7f245b2b77"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "work_record_commit": "c6704014e2f2d7c734996acf08e89b7f245b2b77",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "source_git_parts": [
+          {
+            "path": "audit/lote-06/approved/p-915344731115499141.html",
+            "git_blob": "5946f197642a79d7a8fbccab31605a03081724de"
+          }
+        ],
+        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+        "source_manifest": "audit/lote-06/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "pages_run": 50021962988,
+        "conclusion": "success",
+        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+      }
     },
     {
       "id": "p-8374504579995487321",
@@ -936,15 +1148,35 @@
       "approved_version": "Estudo 01 — O que resta em espelho",
       "approval_evidence": "Miguel, 17/12/2026: «Aprovo Ele Há Tantas - Pt3 — Estudo 01, O que resta em espelho, SHA-256 fe490c3ecf5ee932c78d13a2c6e05c1185264cdffb58e2dc67f2dcf7aaef16e4. Integre e publique o lote 06 conforme o Prompt Mestre vigente.»",
       "approved_html_sha256": "fe490c3ecf5ee932c78d13a2c6e05c1185264cdffb58e2dc67f2dcf7aaef16e4",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-06-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_isolated_integration_harness_public_pending",
       "batch": "lote-06",
       "approved_html_archive": "https://drive.google.com/file/d/1NsRRR2UNyIykTiDqd1pz2UriIMkJpA1_/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch",
-      "work_record_commit": "8ea1ee37469d572e7acbeca393ee92b61b472f8d"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "work_record_commit": "8ea1ee37469d572e7acbeca393ee92b61b472f8d",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "source_git_parts": [
+          {
+            "path": "audit/lote-06/approved/p-8374504579995487321.html",
+            "git_blob": "d7a6943846b5ccd335d9c71ade4567077df2efd6"
+          }
+        ],
+        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+        "source_manifest": "audit/lote-06/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+        "pages_run": 50021962988,
+        "conclusion": "success",
+        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+      }
     },
     {
       "id": "p-333292607390581403",
@@ -7958,20 +8190,23 @@
     }
   ],
   "latest_checkpoint": {
-    "batch": "lote-05",
-    "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-    "integration_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-    "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-    "pages_run": 49999661434,
-    "integrated_total": 80,
-    "previous_integrations_preserved": 70,
+    "batch": "lote-06",
+    "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+    "integration_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+    "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+    "pages_run": 50021962988,
+    "integrated_total": 90,
+    "previous_integrations_preserved": 80,
     "published_batch_entries": 10,
     "deployment": "success",
     "public_verification": "pending",
     "remaining_hold": [
       "p-1663457707945711118"
     ],
-    "next_batch": "lote-06"
+    "isolated_study_gap": [
+      "p-921942397207799434"
+    ],
+    "next_batch": "lote-07"
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",

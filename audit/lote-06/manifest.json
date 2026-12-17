@@ -3,7 +3,7 @@
   "batch": "lote-06",
   "base_commit": "ccbc26867adf7c7dab079dfd778ee2942a8e1804",
   "governance": "Prompt Mestre v1.8",
-  "state": "candidate_prepared",
+  "state": "integrated_pages_deployment_success_public_verification_pending",
   "entries": [
     {
       "id": "p-7386315050996339698",
@@ -178,5 +178,25 @@
     "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
     "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou."
   },
-  "known_gap": "Meshuggah, obZeno, 5*: imagem histórica não recuperada; fora do lote. Retenção Escrita preservada."
+  "known_gap": "Meshuggah, obZeno, 5*: imagem histórica não recuperada; fora do lote. Retenção Escrita preservada.",
+  "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+  "integration_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+  "deployed_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+  "pages_run": 50021962988,
+  "integrated_total": 90,
+  "previous_integrations_preserved": 80,
+  "public_verification": {
+    "status": "pending",
+    "reason": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+  },
+  "deployment": {
+    "conclusion": "success",
+    "completed_at": "2026-12-17T09:37:04Z",
+    "jobs": [
+      "build",
+      "report-build-status",
+      "deploy"
+    ],
+    "artifact_id": 17098704590
+  }
 }
