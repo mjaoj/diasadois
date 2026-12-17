@@ -3,7 +3,7 @@
   "batch": "lote-05",
   "base_commit": "b0243aa64938296f3d1f11e6e4175f72c6dac432",
   "governance": "Prompt Mestre v1.8",
-  "state": "candidate_prepared",
+  "state": "integrated_pages_deployment_success_public_browser_pending",
   "entries": [
     {
       "id": "p-6417309694499277632",
@@ -104,5 +104,20 @@
     "browser": "Chromium; snapshot integral cadef53 com módulo novo, CSS principal e corpus idênticos aos atuais; set_content e fetch local interceptado; 20/20 montagens 1440×900 e 390×844; áudio busca/play/pause, modo só conteúdo, gráficos Pt1/Pt2, índice Mauro vii; sem erros ou overflow.",
     "limitation": "Não corresponde a execução integral da main vigente: site.js e módulos posteriores não estão no snapshot. Navegação direta HTTP e file bloqueada no ambiente."
   },
-  "known_gap": "Urquhart: slideshow Photobucket histórico não recuperado."
+  "known_gap": "Urquhart: slideshow Photobucket histórico não recuperado.",
+  "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+  "integration_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+  "deployed_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+  "pages_run": 49999661434,
+  "integrated_total": 80,
+  "previous_integrations_preserved": 70,
+  "public_verification": {
+    "status": "pending",
+    "reason": "Navegação Chromium direta bloqueada por política do ambiente; web retorna cópia anterior e novos ativos indisponíveis pela ferramenta. Não afirmar renderização pública individual.",
+    "local_tests": {
+      "browser": "Chromium; snapshot integral cadef53 com módulo novo, CSS principal e corpus idênticos aos atuais; set_content e fetch local interceptado; 20/20 montagens 1440×900 e 390×844; áudio busca/play/pause, modo só conteúdo, gráficos Pt1/Pt2, índice Mauro vii; sem erros ou overflow.",
+      "limitation": "Não corresponde a execução integral da main vigente: site.js e módulos posteriores não estão no snapshot. Navegação direta HTTP e file bloqueada no ambiente."
+    }
+  },
+  "next_action": "Verificar individualmente as dez rotas no site público e registrar evidências; não repetir estudos ou aprovações."
 }

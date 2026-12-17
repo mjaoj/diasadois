@@ -45,7 +45,8 @@
     "17/12/2026 — Arnaldo Antunes Estudo 01 aprovado, exclusivamente cópia literal com SHA-256 confirmado. Lote 05: 7/10.",
     "17/12/2026 — The Couch Estudo 04 aprovado, arquivo privado e SHA-256 conferidos. Lote 05: 8/10.",
     "17/12/2026 — Volume Dynamics in Direct Complaints Estudo 01 aprovado. Lote 05: 9/10.",
-    "17/12/2026 — Mauro Ramos Estudo 01 aprovado; lote 05: 10/10, publicação autorizada."
+    "17/12/2026 — Mauro Ramos Estudo 01 aprovado; lote 05: 10/10, publicação autorizada.",
+    "17/12/2026 — Lote 05: dez composições integradas em 7cc63ee e implantação GitHub Pages 49999661434 concluída com sucesso. 80 integradas; inspeção individual do site público ainda pendente por bloqueio de acesso direto."
   ],
   "entries": [
     {
@@ -369,14 +370,28 @@
       "approved_version": "Estudo 01 — A escuta e o traço",
       "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 142d35816da23435a51d52ed4f56e228bbcf88792327eea6f046c45ef1f9dd04.",
       "approved_html_sha256": "142d35816da23435a51d52ed4f56e228bbcf88792327eea6f046c45ef1f9dd04",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-05-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_archived_site_browser_public_pending",
       "batch": "lote-05",
       "approved_html_archive": "https://drive.google.com/file/d/1uomy_L_lMSDcPYsDYtVk4uwfqBPDo_rE/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch_publication"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "source_git_blob": "56cc971ce642667f895cf3829024b6cd418fb68f",
+        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+        "source_manifest": "audit/lote-05/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "pages_run": 49999661434,
+        "conclusion": "success",
+        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+      }
     },
     {
       "id": "p-4678198761672823710",
@@ -387,14 +402,28 @@
       "approved_version": "Estudo 01 — Entre a fala e a música",
       "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 e811a2bd78ed69e2479b2dc3537eac100b7d5d2ffa6f30f0d5183b71ba5034e7.",
       "approved_html_sha256": "e811a2bd78ed69e2479b2dc3537eac100b7d5d2ffa6f30f0d5183b71ba5034e7",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-05-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_archived_site_browser_public_pending",
       "batch": "lote-05",
       "approved_html_archive": "https://drive.google.com/file/d/1gIGv7JRuWoDYaig7zW5M71vNLcJlTV_U/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch_publication"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "source_git_blob": "00e75fa381f9628179db3a9dd874c60ecce9e958",
+        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+        "source_manifest": "audit/lote-05/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "pages_run": 49999661434,
+        "conclusion": "success",
+        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+      }
     },
     {
       "id": "p-1174621368282982230",
@@ -405,14 +434,28 @@
       "approved_version": "Estudo 04 — O espaço que se abre",
       "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 04 e SHA-256 08d89474c6813e5fccb980e8ccfd8e427bd48cef2931b0f9a1f5395fafc141b7.",
       "approved_html_sha256": "08d89474c6813e5fccb980e8ccfd8e427bd48cef2931b0f9a1f5395fafc141b7",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-05-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_archived_site_browser_public_pending",
       "batch": "lote-05",
       "approved_html_archive": "https://drive.google.com/file/d/1iZcuo1XOqrYKfrtGgDnKahw-G2TjgYau/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch_publication"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "source_git_blob": "a771bc5749f1912a545c04e7764aacf62890d69a",
+        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+        "source_manifest": "audit/lote-05/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "pages_run": 49999661434,
+        "conclusion": "success",
+        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+      }
     },
     {
       "id": "p-1798082612882213234",
@@ -423,14 +466,28 @@
       "approved_version": "Estudo 05",
       "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 05 e SHA-256 765e69d33a036fbacbd5000f62e0a75132b7ed859b73cebe26f2a81db06ffd2e.",
       "approved_html_sha256": "765e69d33a036fbacbd5000f62e0a75132b7ed859b73cebe26f2a81db06ffd2e",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-05-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_archived_site_browser_public_pending",
       "batch": "lote-05",
       "approved_html_archive": "https://drive.google.com/file/d/1bxqA1TZ2iMg-HO3HfhNKrCOKkaN9gTDC/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch_publication"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "source_git_blob": "48d0914ac718b0022d22dfa15d9b6f27e95a6d13",
+        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+        "source_manifest": "audit/lote-05/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "pages_run": 49999661434,
+        "conclusion": "success",
+        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+      }
     },
     {
       "id": "p-2341817417597671878",
@@ -471,14 +528,28 @@
       "approved_version": "Estudo 01 — Periodicidades em contraponto",
       "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 13d4ff76f0a0cc3059816a62720a2a294ce49e18bcdbb298227bedb5953a8bfb.",
       "approved_html_sha256": "13d4ff76f0a0cc3059816a62720a2a294ce49e18bcdbb298227bedb5953a8bfb",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-05-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_archived_site_browser_public_pending",
       "batch": "lote-05",
       "approved_html_archive": "https://drive.google.com/file/d/1GeDEJRfACG_-ANd3UH7UCYb7PA9veDdF/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch_publication"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "source_git_blob": "30a57098a8576a11729a41e465d3f03b51ad63cd",
+        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+        "source_manifest": "audit/lote-05/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "pages_run": 49999661434,
+        "conclusion": "success",
+        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+      }
     },
     {
       "id": "p-5253543606380180816",
@@ -489,14 +560,28 @@
       "approved_version": "Estudo 02 — O que se revela",
       "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 02 e SHA-256 5fddc90ec0eb49752bf43f78d85980844ee629ca927b66db7cae6c9c479725b7.",
       "approved_html_sha256": "5fddc90ec0eb49752bf43f78d85980844ee629ca927b66db7cae6c9c479725b7",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-05-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_archived_site_browser_public_pending",
       "batch": "lote-05",
       "approved_html_archive": "https://drive.google.com/file/d/1-NNmsKPwAbzJMUMeVK6_QrJlq_SilxQH/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch_publication"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "source_git_blob": "4acb338f7893a277459083b2479efcb073766411",
+        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+        "source_manifest": "audit/lote-05/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "pages_run": 49999661434,
+        "conclusion": "success",
+        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+      }
     },
     {
       "id": "p-2912986941400061549",
@@ -507,14 +592,28 @@
       "approved_version": "Estudo 01 — Zero ou um",
       "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 1dd10bb86d62667fda0c5662669c46e4d1a6fe330f147d01e7d24e8f8ce35c69.",
       "approved_html_sha256": "1dd10bb86d62667fda0c5662669c46e4d1a6fe330f147d01e7d24e8f8ce35c69",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-05-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_archived_site_browser_public_pending",
       "batch": "lote-05",
       "approved_html_archive": "https://drive.google.com/file/d/1jnmmMAiti2hXFh1_tQiB-eNHvzBtooSn/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch_publication"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "source_git_blob": "100387beff7d6f440e4dce48dcd551f1ef855c33",
+        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+        "source_manifest": "audit/lote-05/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "pages_run": 49999661434,
+        "conclusion": "success",
+        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+      }
     },
     {
       "id": "p-5359564701190078618",
@@ -525,14 +624,28 @@
       "approved_version": "Estudo 04 — A marca que se forma",
       "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 04 e SHA-256 40ce2fe6733a4d7a3aa988394f2bbe2ffdfb91e50bc16e7118e2d79efa9480f0.",
       "approved_html_sha256": "40ce2fe6733a4d7a3aa988394f2bbe2ffdfb91e50bc16e7118e2d79efa9480f0",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-05-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_archived_site_browser_public_pending",
       "batch": "lote-05",
       "approved_html_archive": "https://drive.google.com/file/d/1cJiJQcIconOAU83fTVp5N_uWaUntHxx7/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch_publication"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "source_git_blob": "cb09429f56ca748910bccee954b72686baf9d6d6",
+        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+        "source_manifest": "audit/lote-05/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "pages_run": 49999661434,
+        "conclusion": "success",
+        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+      }
     },
     {
       "id": "p-2135954948135863952",
@@ -543,14 +656,28 @@
       "approved_version": "Estudo 01 — A intensidade que se acumula",
       "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 4182510a5bb36cee09b6a3b458a408780dda5f2f6725d2e85bbd400dd058c8e4.",
       "approved_html_sha256": "4182510a5bb36cee09b6a3b458a408780dda5f2f6725d2e85bbd400dd058c8e4",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-05-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_archived_site_browser_public_pending",
       "batch": "lote-05",
       "approved_html_archive": "https://drive.google.com/file/d/1a1dOP78SQ0YKwFN2isBMoGyYNtMq5uSo/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch_publication"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "source_git_blob": "8a4be5a9614ea05c4a1082093d7570830c893395",
+        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+        "source_manifest": "audit/lote-05/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "pages_run": 49999661434,
+        "conclusion": "success",
+        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+      }
     },
     {
       "id": "p-1631626455689249598",
@@ -576,14 +703,28 @@
       "approved_version": "Estudo 01 — Nove momentos",
       "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 a6e3051bb5760e6a3af165f5141f202f786255d9dd57cc029841a566bfad1eb5; publicação do lote 05 autorizada.",
       "approved_html_sha256": "a6e3051bb5760e6a3af165f5141f202f786255d9dd57cc029841a566bfad1eb5",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-05-port.js",
+      "deployment": "pages_deployment_success_public_browser_pending",
+      "functional_homologation": "passed_archived_site_browser_public_pending",
       "batch": "lote-05",
       "approved_html_archive": "https://drive.google.com/file/d/195uroy8nEjBzeHZSBBlY1BRieVKV17Ln/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "approved_awaiting_batch_publication"
+      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_prepared": true,
+      "port_evidence": {
+        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "source_git_blob": "5c67dd661faa5640b8b8f7a09d3dc54de6c405c3",
+        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+        "source_manifest": "audit/lote-05/manifest.json"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-17",
+        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+        "pages_run": 49999661434,
+        "conclusion": "success",
+        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+      }
     },
     {
       "id": "p-9208986990248612184",
@@ -7777,21 +7918,20 @@
     }
   ],
   "latest_checkpoint": {
-    "batch": "lote-04",
-    "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a",
-    "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
-    "source_commit": "05198f8f4e04507624d43427ab37695baa19f776",
-    "pages_run": 49979341458,
-    "integrated_total": 69,
-    "verified_previous_integrations_preserved": 59,
+    "batch": "lote-05",
+    "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+    "integration_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+    "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+    "pages_run": 49999661434,
+    "integrated_total": 80,
+    "previous_integrations_preserved": 70,
     "published_batch_entries": 10,
-    "verified_opt_in": [
-      "academias"
-    ],
+    "deployment": "success",
+    "public_verification": "pending",
     "remaining_hold": [
       "p-1663457707945711118"
     ],
-    "next_batch": "lote-05"
+    "next_batch": "lote-06"
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
