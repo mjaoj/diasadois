@@ -42,7 +42,8 @@
     "17/12/2026 — Fuga da Prisão - Prison Break, Série 3, 3* Estudo 05 aprovado; versões 01–04 preservadas sem adoção; arquivo privado e SHA-256 conferidos. Lote 05: 4/10.",
     "17/12/2026 — Silo Back! Estudo 01 aprovado; arquivo privado e SHA-256 conferidos. Lote 05: 5/10.",
     "17/12/2026 — Urquhart Estudo 02 aprovado; Estudo 01 preservado sem adoção; arquivo privado e SHA-256 conferidos. Lote 05: 6/10. Lacuna da apresentação fotográfica histórica permanece documentada.",
-    "17/12/2026 — Arnaldo Antunes Estudo 01 aprovado, exclusivamente cópia literal com SHA-256 confirmado. Lote 05: 7/10."
+    "17/12/2026 — Arnaldo Antunes Estudo 01 aprovado, exclusivamente cópia literal com SHA-256 confirmado. Lote 05: 7/10.",
+    "17/12/2026 — The Couch Estudo 04 aprovado, arquivo privado e SHA-256 conferidos. Lote 05: 8/10."
   ],
   "entries": [
     {
@@ -518,15 +519,18 @@
       "title": "The Couch",
       "author": "Saavedra",
       "publication_date": "2008-01-30",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 04 — A marca que se forma",
+      "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 04 e SHA-256 40ce2fe6733a4d7a3aa988394f2bbe2ffdfb91e50bc16e7118e2d79efa9480f0.",
+      "approved_html_sha256": "40ce2fe6733a4d7a3aa988394f2bbe2ffdfb91e50bc16e7118e2d79efa9480f0",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-05",
+      "approved_html_archive": "https://drive.google.com/file/d/1cJiJQcIconOAU83fTVp5N_uWaUntHxx7/view",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "approved_awaiting_batch_publication"
     },
     {
       "id": "p-2135954948135863952",
