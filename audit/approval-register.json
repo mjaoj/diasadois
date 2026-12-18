@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-17",
+  "updated_on": "2026-12-18",
   "baseline": {
     "protocol_blob": "48253d7ce2d8d4b2f2687fe6616c7e4488b357ae",
     "index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
@@ -46,7 +46,8 @@
     "17/12/2026 — The Couch Estudo 04 aprovado, arquivo privado e SHA-256 conferidos. Lote 05: 8/10.",
     "17/12/2026 — Volume Dynamics in Direct Complaints Estudo 01 aprovado. Lote 05: 9/10.",
     "17/12/2026 — Mauro Ramos Estudo 01 aprovado; lote 05: 10/10, publicação autorizada.",
-    "17/12/2026 — Lote 05: dez composições integradas em 7cc63ee e implantação GitHub Pages 49999661434 concluída com sucesso. 80 integradas; inspeção individual do site público ainda pendente por bloqueio de acesso direto."
+    "17/12/2026 — Lote 05: dez composições integradas em 7cc63ee e implantação GitHub Pages 49999661434 concluída com sucesso. 80 integradas; inspeção individual do site público ainda pendente por bloqueio de acesso direto.",
+    "18/12/2026 — Last Romance Estudo 01 — Coda aprovado, HTML SHA-256 625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d; ZIP privado Drive SHA-256 803b75e9a1f7a8d02f57164635f1eb000469fc17be936250ecb4f7f38ee1d82b. Lote 08: 2/10; sem integração/publicação. Próximo estudo: Último Romance."
   ],
   "entries": [
     {
@@ -1697,15 +1698,18 @@
       "title": "Last Romance",
       "author": "Angelus",
       "publication_date": "2008-11-29",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Coda",
+      "approval_evidence": "Miguel, 18/12/2026: «Aprovo Last Romance — Estudo 01 — Coda, SHA-256 625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d. Registre a aprovação no lote 08 e prossiga para Último Romance.»",
+      "approved_html_sha256": "625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-08",
+      "approved_html_archive": "https://drive.google.com/file/d/1a872PCbbM0Gmy7S3olKVkggVhR_TWxo0/view",
+      "archive_status": "zip_approved_html_extracted_sha256_verified",
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-5404435154875788231",
