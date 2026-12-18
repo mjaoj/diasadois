@@ -508,3 +508,8 @@ Estudo 02 — Interseção: nova composição, campo persistente à esquerda (38
 Corpo do Atom (2023 bytes, SHA-256 89407f1fc7186302d059ce1e8c759095ddf4abfe4ed253823ed0b65ecd3b215f) e comentário LIVE (87 bytes, SHA-256 f0ed84d93aea7e02ebf918e1cb3147a34a4ff118be07faeadd0bf8ac247cfc24) comparados literalmente. Capa e áudio idênticos aos ativos originais conciliados no Estudo 01, sem conversão. Sintaxe JavaScript passou em node --check. Renderização, movimento, responsividade e reprodução não comprovados nesta sessão: Chromium local indisponível e restrição de abertura privada automatizada já documentada no Estudo 01. Não houve reteste de destinos históricos, escuta ou hospedagem pública.
 
 HTML 2444501 bytes, SHA-256 b7799869400ec3b8144610857bfd6e0c867637134a0cce7ad00982f9847d1857; ZIP 1829866 bytes, SHA-256 93e7cce600a170b3f1a532e65e9c591531c8c0ae164091534290caaf8ff51e51. Arquivo Drive https://drive.google.com/file/d/1RLUml1L6EcxcHCl99HtXFjnfxAnkswjP/view recuperado e comparado byte a byte, inclusive HTML extraído; cópia HTML salva na Library para abertura local. Nenhum estudo publicado. Próxima ação: avaliar individualmente Sou Estudo 02. Arnold Antunes permanece retida pela fotografia.
+
+
+## 17/12/2026 — Lote 08: Sou Estudo 04 aprovado
+
+Miguel rejeitou os Estudos 01, 02 e 03 e aprovou explicitamente Sou — Estudo 04 (p-786208632970583564), SHA-256 3206c9758c69860283a90fd3099eab75133cfccb2176edaf003c5a8dee7bb47c. Aprovação registrada no commit 22fca2c839c15f1a273b03a607f78b2542bf1a6e. Lote 08: 1/10. Recuperação do HTML exato pendente nesta sessão; nenhuma alteração ao HTML ou publicação. Prosseguir com próxima obra elegível conforme inventário.
