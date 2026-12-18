@@ -1897,7 +1897,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": null,
+      "study_checkpoint": {
+        "version": "Estudo 01 — O instante do olhar",
+        "status": "awaiting_individual_decision",
+        "html_sha256": "90c7e8ac06650f68a47aa382dd0628f366c554118f5d6ac2525309adad9b717f",
+        "archive": "ZIP privado no Drive do titular",
+        "not_published": true
+      }
     },
     {
       "id": "p-5515196175712266752",
@@ -8519,7 +8526,8 @@
     "next_study": {
       "id": "p-6928598899108947450",
       "title": "Felippa",
-      "status": "eligible_next"
+      "version": "Estudo 01 — O instante do olhar",
+      "status": "awaiting_individual_decision"
     },
     "remaining_hold": [
       "p-1663457707945711118"
