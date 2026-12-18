@@ -1847,18 +1847,18 @@
       "title": "Madeira",
       "author": "Saavedra",
       "publication_date": "2009-08-01",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 04 — A luz do abajur — revisão 1",
+      "approval_evidence": "Miguel, 18/12/2026: selecionou «Aprovar a revisão 1» no controle vinculado ao HTML Madeira — Estudo 04, revisão 1 (SHA-256 0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5).",
+      "approved_html_sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null,
+      "batch": "lote-08",
       "study_checkpoint": {
         "version": "Estudo 04 — A luz do abajur — revisão 1",
-        "status": "awaiting_individual_decision",
+        "status": "approved_pending_batch",
         "html_sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
         "archive": "ZIP privado no Drive do titular",
         "not_published": true
@@ -1878,7 +1878,11 @@
           "archive": "ZIP privado no Drive do titular",
           "not_published": true
         }
-      ]
+      ],
+      "approved_zip_sha256": "d332bc59e23c1d1dd6ea1d539016b34b29871c3f0a5928e85bc08109d62fca1f",
+      "approved_html_archive": "Drive privado do titular: Madeira — Estudo 04 — revisão 1.zip",
+      "archive_status": "zip_approved_html_extracted_sha256_verified",
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-6928598899108947450",
@@ -8513,9 +8517,9 @@
     "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
     "pages_run": 50383132339,
     "next_study": {
-      "id": "p-4342982096839287995",
-      "version": "Estudo 04 — A luz do abajur — revisão 1",
-      "status": "awaiting_individual_decision"
+      "id": "p-6928598899108947450",
+      "title": "Felippa",
+      "status": "eligible_next"
     },
     "remaining_hold": [
       "p-1663457707945711118"
