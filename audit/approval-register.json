@@ -1857,12 +1857,21 @@
       "functional_homologation": "not_confirmed",
       "batch": null,
       "study_checkpoint": {
-        "version": "Estudo 03 — A pergunta e os escritos",
+        "version": "Estudo 04 — A luz do abajur",
         "status": "awaiting_individual_decision",
-        "html_sha256": "6222c5b8c46e6c788690dd3d5b4baa495642167d6736bc3fc27f25143ea7cadb",
+        "html_sha256": "68b54803ecfcfc3af5eab6df2b0dc8ced2720cb1faf4af3ba2b9c9c190832ffa",
         "archive": "ZIP privado no Drive do titular",
         "not_published": true
-      }
+      },
+      "previous_study_checkpoints": [
+        {
+          "version": "Estudo 03 — A pergunta e os escritos",
+          "status": "superseded_by_feedback_not_approved",
+          "html_sha256": "6222c5b8c46e6c788690dd3d5b4baa495642167d6736bc3fc27f25143ea7cadb",
+          "archive": "ZIP privado no Drive do titular",
+          "not_published": true
+        }
+      ]
     },
     {
       "id": "p-6928598899108947450",
@@ -8498,8 +8507,8 @@
     "pages_run": 50383132339,
     "next_study": {
       "id": "p-4342982096839287995",
-      "status": "awaiting_individual_decision",
-      "version": "Estudo 03 — A pergunta e os escritos"
+      "version": "Estudo 04 — A luz do abajur",
+      "status": "awaiting_individual_decision"
     },
     "remaining_hold": [
       "p-1663457707945711118"
