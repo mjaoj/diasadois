@@ -1690,15 +1690,26 @@
       "approved_version": "Estudo 04",
       "approval_evidence": "Miguel, 17/12/2026: «Aprovo Sou — Estudo 04, SHA-256 3206c9758c69860283a90fd3099eab75133cfccb2176edaf003c5a8dee7bb47c. Registre a aprovação e apresente o próximo estudo.»",
       "approved_html_sha256": "3206c9758c69860283a90fd3099eab75133cfccb2176edaf003c5a8dee7bb47c",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-08/port.js",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-08",
       "archive_status": "zip_approved_html_extracted_sha256_verified",
       "approved_html_archive": "Drive privado do titular: Sou — Estudo 04 — HTML aprovado.zip",
       "approved_zip_sha256": "dd59a8043629a1538320fcf747b383a6eb651d3845f851115343bab895a9deaf",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+      "public_verification": {
+        "source_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+        "pages_run": 50383132339,
+        "date": "2026-12-18",
+        "route": "#p-786208632970583564",
+        "browser": "Chromium desktop 1440×900 e mobile 390×844",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
+      }
     },
     {
       "id": "p-3949423304395641811",
@@ -1709,14 +1720,25 @@
       "approved_version": "Estudo 01 — Coda",
       "approval_evidence": "Miguel, 18/12/2026: «Aprovo Last Romance — Estudo 01 — Coda, SHA-256 625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d. Registre a aprovação no lote 08 e prossiga para Último Romance.»",
       "approved_html_sha256": "625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-08/port.js",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-08",
       "approved_html_archive": "https://drive.google.com/file/d/1a872PCbbM0Gmy7S3olKVkggVhR_TWxo0/view",
       "archive_status": "zip_approved_html_extracted_sha256_verified",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+      "public_verification": {
+        "source_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+        "pages_run": 50383132339,
+        "date": "2026-12-18",
+        "route": "#p-3949423304395641811",
+        "browser": "Chromium desktop 1440×900 e mobile 390×844",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
+      }
     },
     {
       "id": "p-5404435154875788231",
@@ -1727,14 +1749,25 @@
       "approved_version": "Estudo 01 — Inflexão e espelho",
       "approval_evidence": "Miguel, 18/12/2026: «APROVAR, mas nunca colocar nenhum link de publicação histórica!»; aprovação do HTML Último Romance — Estudo 01 — Inflexão e espelho apresentado imediatamente antes, SHA-256 4208302a903b2c649de3bd84ef630d84253c620640d417e670ae8cf7eb57f5a3.",
       "approved_html_sha256": "4208302a903b2c649de3bd84ef630d84253c620640d417e670ae8cf7eb57f5a3",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-08/port.js",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-08",
       "archive_status": "sha256_verified_library_private",
       "approved_html_archive": "Library privada: /Dias a Dois/Último Romance — Estudo 01 — Inflexão e espelho.html (libfile_64922332497c81918b37acb0e54dfbc1)",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+      "public_verification": {
+        "source_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+        "pages_run": 50383132339,
+        "date": "2026-12-18",
+        "route": "#p-5404435154875788231",
+        "browser": "Chromium desktop 1440×900 e mobile 390×844",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
+      }
     },
     {
       "id": "p-1991973810824756521",
@@ -1745,14 +1778,25 @@
       "approved_version": "Estudo 01 — O muro atravessado",
       "approval_evidence": "Miguel, 18/12/2026: «Aprovo Camelo — Estudo 01 — O muro atravessado, SHA-256 4d1509c2eb3ad862f90c6fa6d2be02cfc9c751e180cba21e7730399c52a49ab5. Registre no lote 08, preserve o HTML exato, respeite a proibição de links para publicações históricas e prossiga para a próxima obra elegível.»",
       "approved_html_sha256": "4d1509c2eb3ad862f90c6fa6d2be02cfc9c751e180cba21e7730399c52a49ab5",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-08/port.js",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-08",
       "archive_status": "sha256_verified_library_private",
       "approved_html_archive": "Library privada /Dias a Dois/Camelo — Estudo 01 — O muro atravessado.html (libfile_f064ab49701881919e12f90205f25bf0)",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+      "public_verification": {
+        "source_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+        "pages_run": 50383132339,
+        "date": "2026-12-18",
+        "route": "#p-1991973810824756521",
+        "browser": "Chromium desktop 1440×900 e mobile 390×844",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true
+      }
     },
     {
       "id": "p-8493091643744715237",
@@ -1778,14 +1822,25 @@
       "approved_version": "Estudo 01 — O tempo de uma fratura",
       "approval_evidence": "Miguel, 18/12/2026: «Aprovo It Came So Slow — Estudo 01 — O tempo de uma fratura, SHA-256 0504fd23a8599a1efd7878e264d54fea569c575fe54a8633a8e467efd6a3f308. Registre no lote 08, preserve o HTML exato, não introduza links para publicações históricas e prossiga para Madeira.»",
       "approved_html_sha256": "0504fd23a8599a1efd7878e264d54fea569c575fe54a8633a8e467efd6a3f308",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-08/port.js",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-08",
       "archive_status": "sha256_verified_library_private",
       "approved_html_archive": "Library privada /Dias a Dois/It Came So Slow — Estudo 01 — O tempo de uma fratura.html (libfile_67de8ffbd68481919c0c21b030cd4b50)",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+      "public_verification": {
+        "source_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+        "pages_run": 50383132339,
+        "date": "2026-12-18",
+        "route": "#p-3703402877385437828",
+        "browser": "Chromium desktop 1440×900 e mobile 390×844",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": false
+      }
     },
     {
       "id": "p-4342982096839287995",
@@ -1800,7 +1855,14 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": null,
+      "study_checkpoint": {
+        "version": "Estudo 03 — A pergunta e os escritos",
+        "status": "awaiting_individual_decision",
+        "html_sha256": "6222c5b8c46e6c788690dd3d5b4baa495642167d6736bc3fc27f25143ea7cadb",
+        "archive": "ZIP privado no Drive do titular",
+        "not_published": true
+      }
     },
     {
       "id": "p-6928598899108947450",
@@ -8424,23 +8486,24 @@
     }
   ],
   "latest_checkpoint": {
-    "batch": "lote-07",
-    "integrated_total": 100,
-    "previous_integrations_preserved": 90,
-    "published_batch_entries": 10,
+    "batch": "lote-08",
+    "integrated_total": 105,
+    "previous_integrations_preserved": 100,
+    "published_batch_entries": 5,
+    "publication_scope": "publicação parcial expressamente autorizada em 18/12; não estende aprovações",
     "deployment": "success",
     "public_verification": "verified_on_public_site",
+    "source_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+    "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+    "pages_run": 50383132339,
+    "next_study": {
+      "id": "p-4342982096839287995",
+      "status": "awaiting_individual_decision",
+      "version": "Estudo 03 — A pergunta e os escritos"
+    },
     "remaining_hold": [
       "p-1663457707945711118"
     ],
-    "isolated_study_gap": [
-      "p-921942397207799434"
-    ],
-    "next_batch": "lote-08",
-    "candidate_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
-    "integration_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
-    "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
-    "pages_run": 50185868718,
     "temporary_media_hold": [
       "p-8812773331083856423"
     ]
@@ -8469,5 +8532,27 @@
       "p-921942397207799434"
     ],
     "next_batch": "lote-07"
+  },
+  "previous_checkpoint_lote07": {
+    "batch": "lote-07",
+    "integrated_total": 100,
+    "previous_integrations_preserved": 90,
+    "published_batch_entries": 10,
+    "deployment": "success",
+    "public_verification": "verified_on_public_site",
+    "remaining_hold": [
+      "p-1663457707945711118"
+    ],
+    "isolated_study_gap": [
+      "p-921942397207799434"
+    ],
+    "next_batch": "lote-08",
+    "candidate_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+    "integration_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+    "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+    "pages_run": 50185868718,
+    "temporary_media_hold": [
+      "p-8812773331083856423"
+    ]
   }
 }
