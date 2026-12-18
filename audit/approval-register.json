@@ -48,7 +48,8 @@
     "17/12/2026 — Mauro Ramos Estudo 01 aprovado; lote 05: 10/10, publicação autorizada.",
     "17/12/2026 — Lote 05: dez composições integradas em 7cc63ee e implantação GitHub Pages 49999661434 concluída com sucesso. 80 integradas; inspeção individual do site público ainda pendente por bloqueio de acesso direto.",
     "18/12/2026 — Last Romance Estudo 01 — Coda aprovado, HTML SHA-256 625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d; ZIP privado Drive SHA-256 803b75e9a1f7a8d02f57164635f1eb000469fc17be936250ecb4f7f38ee1d82b. Lote 08: 2/10; sem integração/publicação. Próximo estudo: Último Romance.",
-    "18/12/2026 — Último Romance — Estudo 01 — Inflexão e espelho aprovado pelo autor; SHA-256 4208302a903b2c649de3bd84ef630d84253c620640d417e670ae8cf7eb57f5a3. Lote 08 3/10, sem publicação. Nova ordem expressa: nunca colocar links navegáveis para publicações históricas em estudos e apresentações; preservar URLs originais na documentação sem apagar texto autoral nem alterar HTMLs aprovados."
+    "18/12/2026 — Último Romance — Estudo 01 — Inflexão e espelho aprovado pelo autor; SHA-256 4208302a903b2c649de3bd84ef630d84253c620640d417e670ae8cf7eb57f5a3. Lote 08 3/10, sem publicação. Nova ordem expressa: nunca colocar links navegáveis para publicações históricas em estudos e apresentações; preservar URLs originais na documentação sem apagar texto autoral nem alterar HTMLs aprovados.",
+    "18/12/2026 — Camelo — Estudo 01 — O muro atravessado aprovado (SHA-256 4d1509c2eb3ad862f90c6fa6d2be02cfc9c751e180cba21e7730399c52a49ab5), HTML preservado e sem links navegáveis para Blogger histórico, lote 08: 4/10. Próxima obra elegível: It Came So Slow (p-3703402877385437828), após Nós (já aprovado/integrado)."
   ],
   "entries": [
     {
@@ -1735,15 +1736,18 @@
       "title": "Camelo",
       "author": "Saavedra",
       "publication_date": "2008-12-03",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — O muro atravessado",
+      "approval_evidence": "Miguel, 18/12/2026: «Aprovo Camelo — Estudo 01 — O muro atravessado, SHA-256 4d1509c2eb3ad862f90c6fa6d2be02cfc9c751e180cba21e7730399c52a49ab5. Registre no lote 08, preserve o HTML exato, respeite a proibição de links para publicações históricas e prossiga para a próxima obra elegível.»",
+      "approved_html_sha256": "4d1509c2eb3ad862f90c6fa6d2be02cfc9c751e180cba21e7730399c52a49ab5",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-08",
+      "archive_status": "sha256_verified_library_private",
+      "approved_html_archive": "Library privada /Dias a Dois/Camelo — Estudo 01 — O muro atravessado.html (libfile_f064ab49701881919e12f90205f25bf0)",
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-8493091643744715237",
