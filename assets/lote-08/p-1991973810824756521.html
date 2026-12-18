@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camelo — Estudo 01 — O muro atravessado | Dias a Dois</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Newsreader:opsz,wght@6..72,200..800&display=swap');
+:root{--ink:#292a30;--blue:#568cbe;--yellow:#e0bf43;--paper:#f5f3ed;--head:60px;--player:72px}
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{font-family:'Bricolage Grotesque',Arial,sans-serif;color:var(--ink);background:var(--paper);overflow:hidden}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+header{position:fixed;z-index:20;left:0;right:0;top:0;height:var(--head);display:flex;align-items:center;justify-content:space-between;padding:0 2.6%;background:var(--paper);border-bottom:1px solid #292a3030}
+.brand{font-weight:800;letter-spacing:-.075em;font-size:clamp(18px,2.4vw,26px);text-decoration:none;color:var(--ink)}.brand span{color:#66845b;font-weight:500}.nav{display:flex;align-items:center;gap:clamp(8px,2vw,20px)}.nav a{color:var(--ink);text-decoration:none;font-size:12px;letter-spacing:.03em}.mode{border:1px solid var(--ink);padding:7px 12px;background:transparent;color:var(--ink);font-size:11px}
+.stage{position:fixed;inset:var(--head) 0 var(--player);display:grid;grid-template-columns:44% 56%;min-height:0}
+.graphic{position:relative;min-height:0;overflow:hidden;background:var(--ink);isolation:isolate}
+.plane{position:absolute;top:-4%;bottom:-4%;width:58%;transition:transform 1000ms cubic-bezier(.18,.82,.22,1),width 1000ms ease}
+.plane.blue{left:-12%;background:var(--blue);transform:translateX(0)}.plane.ink{right:-19%;background:#1c232c;transform:translateX(0)}
+.graphic[data-phase="1"] .plane.blue{transform:translateX(-6%)}.graphic[data-phase="1"] .plane.ink{transform:translateX(6%)}
+.graphic[data-phase="2"] .plane.blue{transform:translateX(-17%)}.graphic[data-phase="2"] .plane.ink{transform:translateX(17%)}
+.seam{position:absolute;left:57%;top:0;bottom:0;width:6px;z-index:1;pointer-events:none;transform:rotate(0deg);transition:transform 900ms ease}
+.seam .upper,.seam .lower{position:absolute;left:0;right:0;background:var(--yellow);transition:height 1100ms cubic-bezier(.18,.78,.22,1),top 1100ms cubic-bezier(.18,.78,.22,1)}
+.seam .upper{top:0;height:58%}.seam .lower{top:58%;height:42%}
+.graphic[data-phase="1"] .seam .upper{height:48%}.graphic[data-phase="1"] .seam .lower{top:64%;height:36%}
+.graphic[data-phase="2"] .seam .upper{height:27%}.graphic[data-phase="2"] .seam .lower{top:80%;height:20%}
+.graphic .graph-title{position:absolute;z-index:4;top:12%;left:10%;font:italic 400 clamp(70px,9.8vw,168px)/.84 'Newsreader',Georgia,serif;letter-spacing:-.08em;color:var(--paper);margin:0}
+.graphic .graph-sub{position:absolute;top:33%;left:11%;z-index:4;color:var(--paper);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.image-button{position:absolute;z-index:5;left:11%;bottom:10%;width:min(70%,440px);padding:0;border:7px solid var(--paper);background:var(--paper);display:block;transform:translateX(0);transition:transform 900ms ease}
+.image-button img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+.graphic[data-phase="2"] .image-button{transform:translateX(5%)}
+.image-button .photo-tip{position:absolute;right:0;bottom:0;background:var(--paper);padding:5px 7px;font-size:10px;color:var(--ink)}
+.graphic .step{position:absolute;right:9%;top:10%;color:var(--paper);font-size:11px;z-index:6;letter-spacing:.13em}
+.reader{min-width:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:clamp(40px,6vh,84px) clamp(28px,7vw,116px) 100px clamp(28px,6vw,88px);background:var(--paper)}
+.reader-inner{max-width:690px;margin:0 auto}.eyebrow{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#62656b}.reading-title{font:400 clamp(54px,6.1vw,94px)/.98 'Newsreader',Georgia,serif;letter-spacing:-.064em;margin:18px 0 10px}.meta{font-size:12px;line-height:1.6;color:#62656b;margin-bottom:clamp(30px,5vh,64px)}
+.author-body{font-family:'Newsreader',Georgia,serif;font-size:clamp(19px,1.9vw,25px);line-height:1.48;letter-spacing:-.005em;overflow-wrap:break-word}.author-body a{color:#285e89;text-underline-offset:3px}.former-link{border-bottom:0}.author-body br{display:inline}
+.original-photo-focus{display:none;max-width:400px;padding:0;border:0;background:none;margin:0 0 24px;width:100%}.original-photo-focus img{display:block;width:100%;height:auto}
+.audio-bar{height:var(--player);position:fixed;inset:auto 0 0;display:flex;align-items:center;gap:14px;z-index:30;padding:10px 3%;background:var(--ink);color:var(--paper)}
+.audio-bar .play{background:var(--paper);border:0;color:var(--ink);padding:9px 13px;min-width:90px;font-size:12px}.audio-bar .a-label{font-size:12px;min-width:102px}.audio-bar input[type="range"]{flex:1;accent-color:var(--yellow);min-width:70px}.time{font-variant-numeric:tabular-nums;font-size:11px;white-space:nowrap;min-width:91px;text-align:right}
+.content-only .stage{grid-template-columns:1fr}.content-only .graphic{display:none}.content-only .reader{padding-left:clamp(24px,10vw,220px);padding-right:clamp(24px,10vw,220px)}.content-only .original-photo-focus{display:block}
+dialog{background:var(--paper);border:0;padding:15px;color:var(--ink);max-width:min(95vw,920px);max-height:95vh}dialog::backdrop{background:rgba(8,12,20,.87)}dialog img{display:block;max-width:100%;max-height:75vh;object-fit:contain}dialog .close{display:block;margin-left:auto;margin-bottom:12px;border:1px solid var(--ink);background:transparent;padding:7px 12px}
+@media(max-width:700px){:root{--head:54px;--player:76px}.nav a{font-size:11px}.nav{gap:10px}header{padding:0 4%}.brand{font-size:20px}.stage{grid-template-columns:1fr;grid-template-rows:30% 70%}.graphic .graph-title{font-size:clamp(55px,15vw,102px);top:17%;left:6%}.graphic .graph-sub{font-size:9px;top:54%;left:7%}.image-button{right:5%;left:auto;bottom:12%;width:min(36%,194px);border-width:3px}.image-button .photo-tip{font-size:8px}.graphic .step{top:10%;right:6%}.seam{left:55%}.reader{padding:30px 6% 76px}.reading-title{font-size:clamp(50px,12vw,76px)}.meta{margin-bottom:30px}.author-body{font-size:19.5px;line-height:1.49}.a-label{display:none}.audio-bar{padding:10px 3%;gap:7px}.audio-bar .play{min-width:66px;padding:11px 5px}.audio-bar .time{min-width:82px;font-size:10px}.content-only .stage{grid-template-rows:1fr}.content-only .reader{padding:30px 6% 80px}}
+@media(max-width:350px){.nav a:nth-child(1){display:none}.graphic .graph-title{font-size:54px}.image-button{width:32%}.time{min-width:73px!important}}
+</style>
+<style>body>header{justify-content:flex-end!important}body>header nav{margin-left:auto}html,body{overscroll-behavior-y:auto}</style></head>
+<body data-dad-approved-source="4d1509c2eb3ad862f90c6fa6d2be02cfc9c751e180cba21e7730399c52a49ab5">
+<header><nav class="nav"><button class="mode" id="mode" type="button">Só conteúdo</button></nav></header>
+<main class="stage">
+<aside class="graphic" id="graphic" data-phase="0">
+<div class="plane blue"></div><div class="plane ink"></div>
+<div class="seam" aria-hidden="true"><i class="upper"></i><i class="lower"></i></div>
+<h1 class="graph-title">Camelo</h1><div class="graph-sub">Saavedra · 03.12.2008</div>
+<div class="step" id="step">01 / 03</div>
+<button class="image-button" id="imageOpen" type="button" aria-label="Ampliar fotografia original"><img src="../../assets/lote-08/fa9696c8d90ccc798cf48ae2c70f0aba31a27ed54d5bdffb7b8499d7f44161ab.jpg" alt="Fotografia original de Marcelo Camelo, arquivada na publicação"><span class="photo-tip">Ampliar fotografia</span></button>
+</aside>
+<section class="reader" id="reading"><div class="reader-inner"><div class="eyebrow">Dias a Dois · Músic(a) / P(e)r(o)fil(e)s / E(n)ssay(o)s</div><h1 class="reading-title">Camelo</h1><div class="meta">Saavedra · 03 de dezembro de 2008</div>
+<button type="button" class="original-photo-focus" id="imageOpenContent" aria-label="Ampliar fotografia original"><img src="../../assets/lote-08/fa9696c8d90ccc798cf48ae2c70f0aba31a27ed54d5bdffb7b8499d7f44161ab.jpg" alt="Fotografia original de Marcelo Camelo"></button>
+<article class="author-body" id="author-body">O Marcelo Camelo é conhecido por sua estranheza, e é o seu irmão <a href="http://festadasemana.pop.com.br/curitiba/noticia_view.php?id=2008">Thiago</a> quem o atesta: "alcançar o universo dele é difícil." A verdade é que, de uma maneira ou de outra, somos todos peculiares. Uns mais que os outros, eu compreendo. Assim, por exemplo, já nos debruçamos os três, eu, a <a href="http://moodswing.blogs.sapo.pt/">batukada</a> e o angelus, sobre a questão: quem seria o mais estranho de um outro trio: o angelus, o <span class="former-link">honoré de balzac</span> ou o saavedra? Eu apostava que seria o balzac. A batukada teria sugerido o angelus. O angelus, por sua vez, achava-me a mim o mais estranho de todos. Seremos então estranhos para diferentes pessoas por diferentes razões - e de estranho esta conclusão não tem nada, convenhamos.<br><br>A estranheza do Marcelo Camelo estaria em seu isolamento. Pois é, há pessoas que são necessariamente sós. Ou, para parafrasear o que escreve o irmão do Marcelo Camelo, há pessoas que circulam em universos impenetráveis. E não é porque queiram, não confiem, desconfiem, nada! É porque simplesmente falta-lhes desenvoltura para serem mais mundanas.<br><br>Para o Thiago Camelo, foi <span class="former-link">Sou</span>, o primeiro disco solo do irmão, que o ajudou a atravessar o muro que os seperava. O certo é que o Marcelo Camelo apresenta-se amanhã, na noite da quinta para a sexta-feira, no <a href="http://www.teatro-tivoli.com/">Teatro Tivoli</a>, em Lisboa. Para quem se interessa por outros mundos possíveis, e mora em Lisboa, eis um espetáculo imperdível.</article>
+</div></section>
+</main>
+<div class="audio-bar"><button class="play" id="play" type="button">Reproduzir</button><span class="a-label">Gravação original</span><input type="range" min="0" max="1000" value="0" step="1" id="seek" aria-label="Posição da gravação"><span class="time" id="time">0:00 / --:--</span><audio id="audio" preload="auto" src="../../media/local/audio/7ac320aa442060d6038a49149a0640d2a8d304fe4abc70c1934c4e1bf4d19bfb.mp3"></audio></div>
+<dialog id="photoDialog"><button class="close" type="button" id="closePhoto">Fechar</button><img src="../../assets/lote-08/fa9696c8d90ccc798cf48ae2c70f0aba31a27ed54d5bdffb7b8499d7f44161ab.jpg" alt="Fotografia original em tamanho integral"></dialog>
+<script>
+(function(){
+'use strict';
+const reading=document.getElementById('reading'),graphic=document.getElementById('graphic'),body=document.getElementById('author-body'),step=document.getElementById('step');
+const brs=Array.from(body.querySelectorAll('br'));const markers=[brs[1],brs[3]];let phase=-1;
+function updatePhase(){let n=0;const line=reading.getBoundingClientRect().top + Math.min(190,reading.clientHeight*.30);for(const mark of markers){if(mark && mark.getBoundingClientRect().top<=line)n++;}if(reading.scrollTop + reading.clientHeight >= reading.scrollHeight-8)n=2;if(n!==phase){phase=n;graphic.dataset.phase=String(n);step.textContent=String(n+1).padStart(2,'0')+' / 03';}}
+reading.addEventListener('scroll',updatePhase,{passive:true});window.addEventListener('resize',updatePhase);updatePhase();
+const mode=document.getElementById('mode');mode.addEventListener('click',()=>{const on=document.body.classList.toggle('content-only');mode.textContent=on?'Ver composição':'Só conteúdo';updatePhase();});
+const dlg=document.getElementById('photoDialog');function showPhoto(){if(typeof dlg.showModal==='function')dlg.showModal();else dlg.setAttribute('open','');}
+document.getElementById('imageOpen').addEventListener('click',showPhoto);document.getElementById('imageOpenContent').addEventListener('click',showPhoto);document.getElementById('closePhoto').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+const a=document.getElementById('audio'),play=document.getElementById('play'),seek=document.getElementById('seek'),time=document.getElementById('time');function fmt(sec){if(!Number.isFinite(sec))return '--:--';return Math.floor(sec/60)+':'+String(Math.floor(sec%60)).padStart(2,'0')}
+function syncAudio(){play.textContent=a.paused?'Reproduzir':'Pausar';time.textContent=fmt(a.currentTime)+' / '+fmt(a.duration);seek.value=a.duration?String(Math.round(a.currentTime/a.duration*1000)):'0';}
+play.addEventListener('click',()=>{if(a.paused)a.play().catch(()=>{});else a.pause();syncAudio();});seek.addEventListener('input',()=>{if(a.duration)a.currentTime=(Number(seek.value)/1000)*a.duration;syncAudio();});a.addEventListener('loadedmetadata',syncAudio);a.addEventListener('timeupdate',syncAudio);a.addEventListener('play',syncAudio);a.addEventListener('pause',syncAudio);a.addEventListener('ended',syncAudio);
+// Tentativa não bloqueante: o navegador pode negar autoplay com áudio.
+a.play().catch(()=>{syncAudio();});syncAudio();
+})();
+</script>
+</body></html>

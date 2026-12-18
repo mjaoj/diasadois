@@ -1,0 +1,88 @@
+[
+  {
+    "id": "p-786208632970583564",
+    "title": "Sou",
+    "version": "Estudo 04",
+    "approved_sha256": "3206c9758c69860283a90fd3099eab75133cfccb2176edaf003c5a8dee7bb47c",
+    "render_path": "assets/lote-08/p-786208632970583564.html",
+    "render_sha256": "925590b717a981e480122b7d4c09d8e2a838deb0f96ba8fbbb8bed9feec92437",
+    "media": {
+      "media/local/audio/f0bf6045d9dce53e40e073447a0d398e4ce2aeb419493b9f006ea98902699689.mp3": {
+        "sha256": "f0bf6045d9dce53e40e073447a0d398e4ce2aeb419493b9f006ea98902699689",
+        "bytes": 1816101
+      },
+      "media/local/images/5d1e6544f0e50c111ac619b95e0257b4a17569bd3d924a15d5effd4021df59b6.jpg": {
+        "sha256": "5d1e6544f0e50c111ac619b95e0257b4a17569bd3d924a15d5effd4021df59b6",
+        "bytes": 8007
+      }
+    },
+    "historical_links_disabled": 0
+  },
+  {
+    "id": "p-3949423304395641811",
+    "title": "Last Romance",
+    "version": "Estudo 01 — Coda",
+    "approved_sha256": "625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d",
+    "render_path": "assets/lote-08/p-3949423304395641811.html",
+    "render_sha256": "776a67285e071d2e284e81a785d8f8a8caf2adc481f54b0a53923633bcdcada5",
+    "media": {
+      "media/local/audio/e8ebf216b6049610aa9dfc6d649f069b3cda83bbf728ab9429dde68b8fc9bdb0.mp3": {
+        "sha256": "e8ebf216b6049610aa9dfc6d649f069b3cda83bbf728ab9429dde68b8fc9bdb0",
+        "bytes": 3025278
+      },
+      "media/local/audio/981053be58699e583586cff8b590c82d92ea3e8af15309df815a2507667ee34c.mp3": {
+        "sha256": "981053be58699e583586cff8b590c82d92ea3e8af15309df815a2507667ee34c",
+        "bytes": 6527529
+      },
+      "media/local/audio/b84c493cc3de85cd918d2b2864538f30f79f43c3e0819f98d8e3c87bfa61a505.mp3": {
+        "sha256": "b84c493cc3de85cd918d2b2864538f30f79f43c3e0819f98d8e3c87bfa61a505",
+        "bytes": 5694959
+      }
+    },
+    "historical_links_disabled": 0
+  },
+  {
+    "id": "p-5404435154875788231",
+    "title": "Último Romance",
+    "version": "Estudo 01 — Inflexão e espelho",
+    "approved_sha256": "4208302a903b2c649de3bd84ef630d84253c620640d417e670ae8cf7eb57f5a3",
+    "render_path": "assets/lote-08/p-5404435154875788231.html",
+    "render_sha256": "1ac2463ff6eb3d13be9ff2ceca57f59a28fbb021411f6a416e724b2648f9a8cc",
+    "media": {
+      "media/local/audio/16a5902afbe3d9bde2961e12aae9c958481ca6d94c60524b32ec3e61f9ea065a.mp3": {
+        "sha256": "16a5902afbe3d9bde2961e12aae9c958481ca6d94c60524b32ec3e61f9ea065a",
+        "bytes": 2204842
+      }
+    },
+    "historical_links_disabled": 1
+  },
+  {
+    "id": "p-1991973810824756521",
+    "title": "Camelo",
+    "version": "Estudo 01 — O muro atravessado",
+    "approved_sha256": "4d1509c2eb3ad862f90c6fa6d2be02cfc9c751e180cba21e7730399c52a49ab5",
+    "render_path": "assets/lote-08/p-1991973810824756521.html",
+    "render_sha256": "ac90473c54b99a7e52ec9d3d9423cf94c27fdb61cca162e6a73144c3b941af3a",
+    "media": {
+      "assets/lote-08/fa9696c8d90ccc798cf48ae2c70f0aba31a27ed54d5bdffb7b8499d7f44161ab.jpg": {
+        "sha256": "fa9696c8d90ccc798cf48ae2c70f0aba31a27ed54d5bdffb7b8499d7f44161ab",
+        "bytes": 19057
+      },
+      "media/local/audio/7ac320aa442060d6038a49149a0640d2a8d304fe4abc70c1934c4e1bf4d19bfb.mp3": {
+        "sha256": "7ac320aa442060d6038a49149a0640d2a8d304fe4abc70c1934c4e1bf4d19bfb",
+        "bytes": 1441206
+      }
+    },
+    "historical_links_disabled": 0
+  },
+  {
+    "id": "p-3703402877385437828",
+    "title": "It Came So Slow",
+    "version": "Estudo 01 — O tempo de uma fratura",
+    "approved_sha256": "0504fd23a8599a1efd7878e264d54fea569c575fe54a8633a8e467efd6a3f308",
+    "render_path": "assets/lote-08/p-3703402877385437828.html",
+    "render_sha256": "2577cf73f9c86257f57c7e77b047c1cecd03adcf9a85344512768ef60d03954a",
+    "media": {},
+    "historical_links_disabled": 0
+  }
+]

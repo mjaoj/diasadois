@@ -1,0 +1,3 @@
+#generic.lote08-active:not([hidden]){display:block}
+#generic.lote08-active>.field,#generic.lote08-active>.reading{display:none!important}
+.lote08-shell>iframe{display:block;width:100%;height:calc(100vh - var(--lote08-head,64px));height:calc(100dvh - var(--lote08-head,64px));border:0}

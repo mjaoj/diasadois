@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Último Romance — Angelus | Dias a Dois — Estudo 01</title>
+<meta name="description" content="Prévia privada de estudo gráfico de Último Romance, Angelus, 29/11/2008. Texto e áudio originais preservados.">
+<style>
+:root { --ink:#252730; --blue:#2e5374; --blue-deep:#244562; --yellow:#e0bf43; --paper:#f6f4ee; --white:#fffefa; --hair:#d5d0c5; --bar:78px; --top:66px; --step:0; }
+* { box-sizing:border-box; }
+html,body {height:100%;margin:0;overflow:hidden; }
+body {font-family:Arial,Helvetica,sans-serif; background:var(--paper); color:var(--ink);}
+button,a { -webkit-tap-highlight-color:transparent; }
+button { cursor:pointer; font:inherit;}
+.header {height:var(--top);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,3.9vw,62px);position:fixed;inset:0 0 auto;z-index:20;background:var(--white);border-bottom:1px solid var(--hair);}
+.brand {color:var(--ink);text-decoration:none;font-size:19px;font-weight:700;letter-spacing:-.075em;white-space:nowrap;}
+.header-nav {display:flex;align-items:center;gap:clamp(12px,2vw,30px);font-size:12px;}
+.header-nav a {color:var(--ink);text-decoration:none;}
+.header-nav a:hover{text-decoration:underline;text-underline-offset:4px;}
+.mode {border:1px solid var(--hair);background:transparent;color:var(--ink);padding:9px 16px;border-radius:24px;font-size:12px;white-space:nowrap;}
+.mode:hover {border-color:var(--blue);}
+.frame {position:fixed;inset:var(--top) 0 var(--bar);display:grid;grid-template-columns:minmax(0,58%) minmax(0,42%);overflow:hidden;}
+.reading {grid-column:1;min-width:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;scroll-behavior:smooth;padding: clamp(32px,5.6vw,94px) clamp(28px,5.7vw,94px) 80px clamp(20px,6vw,108px);background:var(--paper);}
+.reading-intro {margin:0 0 clamp(50px,6vw,96px);}
+.reading-intro h1 {font-weight:normal;line-height:.86;letter-spacing:-.072em;margin:0;color:var(--ink);}
+.reading-intro h1 .last {font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;font-size:clamp(66px,7.6vw,126px);display:block;letter-spacing:-.085em;}
+.reading-intro h1 .romance {font:600 clamp(48px,6.3vw,104px)/1 Arial,Helvetica,sans-serif;display:block;text-transform:uppercase;letter-spacing:-.09em;}
+.metadata {display:flex;align-items:center;gap:16px;flex-wrap:wrap;color:#68676b;margin-top:26px;font-size:11px;letter-spacing:.02em;}
+.metadata strong {color:var(--ink);font-size:11px;letter-spacing:.09em;}
+.metadata .separator {width:22px;height:1px;background:var(--hair)}
+.prose {font:400 clamp(20px,1.64vw,25px)/1.68 Georgia,'Times New Roman',serif;letter-spacing:-.006em;max-width:800px;overflow-wrap:break-word;}
+.prose a {color:inherit;text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:1.5px;text-underline-offset:4px;}
+.prose em {font-style:italic;}
+.prose a:focus-visible,.header a:focus-visible,.mode:focus-visible{outline:3px solid var(--yellow);outline-offset:4px;}
+.end-note {border-top:1px solid var(--hair);max-width:710px;margin-top:82px;padding-top:18px;display:flex;gap:15px;flex-wrap:wrap;color:#767574;font:11px Arial,Helvetica,sans-serif;}
+.graphic {grid-column:2;position:relative;overflow:hidden;background:var(--blue-deep);color:var(--white);border-left:1px solid #c9c5bc;display:flex;flex-direction:column;justify-content:space-between;isolation:isolate;}
+.graphic:before {content:"";position:absolute;left:0;top:0;width:100%;height:100%;background:linear-gradient(90deg,rgba(0,0,0,.035),transparent 30%);pointer-events:none;}
+.graphic .head {display:flex;justify-content:space-between;align-items:flex-start;padding:clamp(20px,3.3vw,52px);gap:18px;position:relative;z-index:2;}
+.art-label {font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.95;}
+.art-number {font-family:Georgia,serif;font-style:italic;font-size:26px;color:var(--yellow);line-height:.9;}
+.graphic-center {position:relative;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;}
+.art {width:100%;height:100%;max-height:690px;overflow:visible;}
+.art .track {fill:none;stroke-width:15;stroke-linejoin:miter;stroke-linecap:square;}
+.art #trackA {stroke:var(--white);}
+.art #trackB {stroke:var(--yellow);}
+.art .pulse {fill:var(--yellow);}
+.art .guide {stroke:rgba(255,255,255,.24);stroke-width:1.5;}
+.art .slash {fill:none;stroke:rgba(255,255,255,.16);stroke-width:1.6;}
+.graphic-footer {position:relative;z-index:2;padding:0 clamp(20px,3.3vw,52px) clamp(19px,3.3vw,52px);display:flex;justify-content:space-between;align-items:end;gap:12px;}
+.graphic-footer .interpretation {font:italic clamp(13px,1.4vw,20px)/1.3 Georgia,serif;color:var(--white);max-width:190px;}
+.graphic-footer .state {font-size:11px;opacity:.8;letter-spacing:.04em;white-space:nowrap;}
+.player {position:fixed;z-index:25;inset:auto 0 0;height:var(--bar);display:flex;align-items:center;gap:24px;padding:10px clamp(18px,3.9vw,62px);border-top:1px solid var(--hair);background:var(--white);}
+.player .tag {padding:7px 10px;border:1px solid var(--hair);border-radius:40px;white-space:nowrap;font-size:10px;}
+.player .track-title {font-size:12px;font-weight:700;white-space:nowrap;}
+.player audio {height:43px;min-width:0;max-width:640px;flex:1;}
+.player .clock {margin-left:auto;min-width:84px;text-align:right;color:#646369;font-variant-numeric:tabular-nums;font-size:11px;}
+.player .time-progress {height:2px;position:absolute;top:0;left:0;width:0;background:var(--yellow);transition:width .15s linear;}
+body.content-only .graphic {display:none;}
+body.content-only .frame {grid-template-columns:1fr;}
+body.content-only .reading {grid-column:1;padding-right:clamp(24px,11vw,180px);}
+body.content-only .prose {max-width:850px;}
+@media (max-width:760px) {
+ :root {--top:56px;--bar:76px}
+ .header {padding:0 16px;}
+ .brand {font-size:17px;}
+ .header-nav {gap:12px;}
+ .header-nav a {font-size:11px;}
+ .mode {padding:8px 10px;font-size:11px;}
+ .frame {grid-template-columns:1fr;grid-template-rows:minmax(0,30%) minmax(0,70%);}
+ .graphic {grid-column:1;grid-row:1;border-left:0;border-bottom:1px solid var(--hair);min-height:0;}
+ .graphic .head {padding:12px 18px;}
+ .graphic .head .art-number {font-size:21px;}
+ .graphic-footer {padding:0 18px 10px;align-items:end;}
+ .graphic-footer .interpretation {font-size:13px;}
+ .graphic .art-label {font-size:10px;}
+ .graphic .state {font-size:10px;}
+ .art {max-height:none;}
+ .reading {grid-column:1;grid-row:2;padding:28px 22px 65px;background:var(--paper);scrollbar-gutter:auto;}
+ .reading-intro {margin-bottom:44px;}
+ .reading-intro h1 .last {font-size:clamp(50px,14vw,83px);}
+ .reading-intro h1 .romance {font-size:clamp(40px,11.2vw,70px);}
+ .metadata {font-size:10px;margin-top:20px;gap:9px;}
+ .prose {font-size:clamp(18px,5.2vw,21px);line-height:1.63;}
+ .player {padding:8px 14px;gap:8px;}
+ .player audio {flex:1;width:100%;height:42px;}
+ .player .clock {display:none;}
+ .player .track-title {font-size:11px;}
+ .player .tag {display:none;}
+ body.content-only .frame {grid-template-rows:1fr;}
+ body.content-only .reading {grid-row:1;padding:28px 20px 55px;}
+ }
+@media (max-width:360px){
+ .header-nav {gap:8px;}
+ .header-nav a {display:none;}
+ .player .track-title {max-width:67px;overflow:hidden;text-overflow:ellipsis;}
+ }
+@media (max-height:500px) and (min-width:761px){ .graphic .head{padding:10px 20px;} .graphic-footer{padding:0 20px 10px;} .reading {padding-top:22px;} .reading-intro{margin-bottom:18px;} }
+</style><style>body>header{justify-content:flex-end!important}body>header nav{margin-left:auto}html,body{overscroll-behavior-y:auto}</style></head>
+<body data-step="0" data-study="Último Romance — Estudo 01 — Inflexão e espelho" data-source-id="p-5404435154875788231" data-dad-approved-source="4208302a903b2c649de3bd84ef630d84253c620640d417e670ae8cf7eb57f5a3">
+<header class="header">
+
+<nav class="header-nav" aria-label="Navegação"><button class="mode" type="button" id="mode">Só conteúdo</button></nav>
+</header>
+<main class="frame">
+<div class="reading" id="reading" tabindex="0"><div class="reading-intro"><h1><span class="last">Último</span><span class="romance">Romance</span></h1><div class="metadata"><strong>ANGELUS</strong><span class="separator" aria-hidden="true"></span><span>29.11.2008</span><span class="separator" aria-hidden="true"></span><span>Músic(a)</span></div></div>
+<article class="prose" id="author-body" lang="pt-BR" data-source="data/posts-1.js#p-5404435154875788231">Os Hermanos são uma daquelas bandas de rock que, pela quantidade de trabalho que põem nas suas canções, e a pensar o que é que resulta aqui e ali (também conhecido como arranjos) merecem o estatuto de heróis. Quer dizer, não é por acaso que a Maria Rita e a Maria João até fazem versões d<a href="http://uk.youtube.com/watch?v=NzEBfL33IuU">os rapazes</a>. E, curiosamente, são uma banda quase desconhecida e já extinta.<br><br>Quer dizer, contemplemos uma estrutura como a do <a href="http://rapidshare.com/files/168469338/04__ltimo_Romance.mp3">Último Romance</a>: a melodia vocal é simplesmente indefectível. Toda a deambulação tonal do<br><br>'e até quem me ver lendo o jornal - uh uh uh - na fila do pão sabe que eu te encontrei' / 'e ninguém dirá que é tarde demais, que é tão diferente assim, do nosso amor a gente é que sabe...' / 'ah vai, me diz o que é o sufoco que eu te mostro alguém a fim de te acompanhar' / 'eu encontrei ah ah ah e quis...' / até chegar ao inacreditável de tão bom e tão bem conseguido 'e só te de te ver eu penso em trocar - uh uh uh - a minha TV no jeito de te levar a qualquer lugar que você queira e ir onde o vento for, que pra nós dois sair de casa já é se aventurar', e a melodia brutal (no sentido mesmo pesado do termo) que se segue. Foda-se, estes gajos são demais!<br><br>And just by seeing you I think about changing - uh uh uh - my TV player as a way of taking you somewhere you want to go to and to go with the wind and to both us to leave home is to take a stride' Wow! Is this poetry or something? How many solid rock guys will you have making lyrics of this calibre? Okay okay, maybe Dave Matthews, I can grant you that. But not much more people.<br><br>And about the beautifully elusive of <em>Le Petit Prince</em><br><br>Põe mais um na mesa de jantar, porque hoje eu vou para aí te ver, e tira o som dessa TV para a gente conversar<br><br>Fetch one more for dinner tonight, for today I'm going there to see you, take the sound off that TV so that we can talk<br><br>Boy, can these guys play with people's concepts!<br><br>04/08/2008</article>
+<div class="end-note"><span>Data de escrita registrada: 04.08.2008</span><span>Fonte: Dias a Dois, arquivo de publicações</span><span></span></div>
+</div>
+<aside class="graphic" id="graphic" aria-label="Composição gráfica interpretativa: inflexão e espelho">
+ <div class="head"><div class="art-label">dias a dois <span style="opacity:.45;padding:0 5px;">/</span> estudo 01</div><div class="art-number">02</div></div>
+ <div class="graphic-center"><svg class="art" id="art" viewbox="0 0 620 620" preserveaspectratio="xMidYMid meet" aria-hidden="true">
+ <line class="guide" x1="68" y1="310" x2="552" y2="310"></line>
+ <path class="slash" d="M125 60L76 140 M530 488L481 565 M550 95L500 172 M156 468L102 548"></path>
+ <path id="trackA" class="track" d="M86 235 L194 235 L304 300 L416 300 L535 250"></path>
+ <path id="trackB" class="track" d="M86 400 L194 400 L304 360 L416 360 L535 420"></path>
+ <circle id="dotA" class="pulse" cx="535" cy="250" r="8"></circle>
+ <circle id="dotB" cx="535" cy="420" r="8" fill="#fffefa"></circle>
+ </svg></div>
+ <div class="graphic-footer"><div class="interpretation">duas línguas;<br>uma escuta</div><div class="state" id="stateLabel">01 / 09</div></div>
+</aside>
+</main>
+<footer class="player"><div class="time-progress" id="timeProgress"></div><span class="tag">Áudio original</span><span class="track-title">Último Romance</span><audio id="audio" preload="auto" controls src="../../media/local/audio/16a5902afbe3d9bde2961e12aae9c958481ca6d94c60524b32ec3e61f9ea065a.mp3"></audio><span class="clock" id="clock">0:00 / --:--</span></footer>
+<script>
+(function(){
+ 'use strict';
+ const body=document.body, reading=document.getElementById('reading'), article=document.getElementById('author-body');
+ const marker=Array.from(article.querySelectorAll('br')).filter(function(_,i){return i%2===1;});
+ const pathA=document.getElementById('trackA'),pathB=document.getElementById('trackB'),dotA=document.getElementById('dotA'),dotB=document.getElementById('dotB');
+ const count=document.getElementById('stateLabel'), mode=document.getElementById('mode'), audio=document.getElementById('audio');
+ const rail=document.getElementById('timeProgress'), clock=document.getElementById('clock');
+ const stages=[
+ [[235,235,300,300,250],[400,400,360,360,420]],
+ [[245,245,278,285,270],[395,385,370,355,405]],
+ [[260,180,225,310,236],[420,412,340,365,432]],
+ [[310,205,125,258,204],[430,360,388,340,398]],
+ [[255,347,268,328,240],[412,296,370,300,410]],
+ [[245,190,290,190,250],[416,400,300,400,410]],
+ [[280,325,280,325,275],[405,360,410,360,410]],
+ [[245,325,245,325,245],[410,320,410,320,410]],
+ [[290,290,290,290,290],[336,336,336,336,336]]
+ ];
+ let last=-1;
+ function draw(n){
+  n=Math.max(0,Math.min(n,stages.length-1));if(n===last)return;last=n; body.dataset.step=String(n);
+  const coords=[86,194,304,416,535];const pair=stages[n];
+  function path(ys){return ys.map(function(y,i){return (i?' L':'M')+coords[i]+' '+y}).join('');}
+  pathA.setAttribute('d',path(pair[0]));pathB.setAttribute('d',path(pair[1]));
+  dotA.setAttribute('cx','535');dotA.setAttribute('cy',pair[0][4]);dotB.setAttribute('cy',pair[1][4]);
+  count.textContent=String(n+1).padStart(2,'0')+' / 09';
+ }
+ function update(){
+  if(body.classList.contains('content-only'))return;
+  const r=reading.getBoundingClientRect(),limit=r.top+r.height*.75;
+  let passed=0;for(const el of marker){if(el.getBoundingClientRect().top < limit)passed++;}
+  draw(passed);
+ }
+ reading.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);
+ mode.addEventListener('click',function(){body.classList.toggle('content-only');mode.textContent=body.classList.contains('content-only')?'Ver composição':'Só conteúdo';requestAnimationFrame(update);});
+ function clockFormat(x){if(!Number.isFinite(x))return '--:--';return Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0');}
+ function updateAudio(){const dur=audio.duration, cur=audio.currentTime||0;rail.style.width=(Number.isFinite(dur)&&dur>0?100*cur/dur:0)+'%';clock.textContent=clockFormat(cur)+' / '+clockFormat(dur);}
+ audio.addEventListener('timeupdate',updateAudio);audio.addEventListener('loadedmetadata',updateAudio);audio.addEventListener('ended',updateAudio);
+ update();updateAudio();
+ // Browsers may reject autoplay; native controls remain operable.
+ audio.play().catch(function(){});
+})();
+</script>
+</body></html>
