@@ -1680,15 +1680,17 @@
       "title": "Sou",
       "author": "Saavedra",
       "publication_date": "2008-10-27",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 04",
+      "approval_evidence": "Miguel, 17/12/2026: «Aprovo Sou — Estudo 04, SHA-256 3206c9758c69860283a90fd3099eab75133cfccb2176edaf003c5a8dee7bb47c. Registre a aprovação e apresente o próximo estudo.»",
+      "approved_html_sha256": "3206c9758c69860283a90fd3099eab75133cfccb2176edaf003c5a8dee7bb47c",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-08",
+      "archive_status": "pending_recovery",
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-3949423304395641811",
