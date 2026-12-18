@@ -1695,7 +1695,9 @@
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
       "batch": "lote-08",
-      "archive_status": "pending_recovery",
+      "archive_status": "zip_approved_html_extracted_sha256_verified",
+      "approved_html_archive": "Drive privado do titular: Sou — Estudo 04 — HTML aprovado.zip",
+      "approved_zip_sha256": "dd59a8043629a1538320fcf747b383a6eb651d3845f851115343bab895a9deaf",
       "integration_status": "approved_pending_batch"
     },
     {
