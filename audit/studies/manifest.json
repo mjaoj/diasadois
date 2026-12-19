@@ -300,6 +300,128 @@
       "media": [],
       "author_decision": "Aprovação estética expressa anterior preservada; recuperação das cópias privadas e conferência de sete fotografias pendentes",
       "functional_homologation": "not_confirmed"
+    },
+    {
+      "post_id": "p-3637295212473149874",
+      "title": "A Lagoa do Cais",
+      "variant_id": "estudo-01-a-travessia",
+      "variant_name": "Estudo 01 — A travessia",
+      "date": "2026-12-19",
+      "state": "awaiting_aesthetic_approval",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "A-Lagoa-do-Cais-Estudo-01-A-Travessia.html",
+        "sha256": "a73859226f2fbf7451cebcd5bbd519a66997def3276ceff6b7142778dbe3af95",
+        "bytes": 80238,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "a73859226f2fbf7451cebcd5bbd519a66997def3276ceff6b7142778dbe3af95",
+            "verified_bytes": 80238
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "a73859226f2fbf7451cebcd5bbd519a66997def3276ceff6b7142778dbe3af95",
+            "verified_bytes": 80238
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Corpo HTML de data/posts-2.js preservado sem alteração textual (3.613 caracteres HTML); texto visível normalizado por HTML parser coincide caractere a caractere com Atom original do Blogger Takeout (3.442 caracteres; ver audit/continuity-control.md)."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "file": "17.jpg",
+          "sha256": "b0fa8b42d903f90005ffc45b019f0163cc16434742cfbf6da85a5a4967806bfd",
+          "bytes": 11434,
+          "dimensions": [
+            400,
+            300
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/17.jpg; URL e posição confirmadas no Atom de A Lagoa do Cais",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "b0fa8b42d903f90005ffc45b019f0163cc16434742cfbf6da85a5a4967806bfd",
+              "verified_bytes": 11434
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "b0fa8b42d903f90005ffc45b019f0163cc16434742cfbf6da85a5a4967806bfd",
+              "verified_bytes": 11434
+            }
+          ]
+        },
+        {
+          "file": "18.jpg",
+          "sha256": "835ceb5d5e730664ac8daa0326fadde7de6a025e82ee851e55ef45906b9fed56",
+          "bytes": 32590,
+          "dimensions": [
+            400,
+            300
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/18.jpg; URL e posição confirmadas no Atom de A Lagoa do Cais",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "835ceb5d5e730664ac8daa0326fadde7de6a025e82ee851e55ef45906b9fed56",
+              "verified_bytes": 32590
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "835ceb5d5e730664ac8daa0326fadde7de6a025e82ee851e55ef45906b9fed56",
+              "verified_bytes": 32590
+            }
+          ]
+        },
+        {
+          "file": "20.jpg",
+          "sha256": "788c6f173616234c5edc0ebc0aff9700da37700f25b473364c82d028ccee151f",
+          "bytes": 6294,
+          "dimensions": [
+            400,
+            296
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/20.jpg; URL e posição confirmadas no Atom de A Lagoa do Cais",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "788c6f173616234c5edc0ebc0aff9700da37700f25b473364c82d028ccee151f",
+              "verified_bytes": 6294
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "788c6f173616234c5edc0ebc0aff9700da37700f25b473364c82d028ccee151f",
+              "verified_bytes": 6294
+            }
+          ]
+        }
+      ],
+      "author_decision": "Aguardando apreciação individual de Miguel; não aprovada nem publicada",
+      "functional_homologation": "not_confirmed",
+      "tests": "Chromium por page.set_content em desktop 1440×900 e celular 390×844: fases 1/2/3, três imagens, modal/Escape, Só conteúdo, sem overflow horizontal, sem JS errors; reduced-motion transições 0s no celular; file:// bloqueado, teclado/zoom/leitor de tela e integração ainda não homologados."
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
