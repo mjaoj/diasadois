@@ -30,6 +30,8 @@ node audit/check-study-archive.mjs --id p-4907349557938095065 --variant estudo-0
 
 O último comando **deve falhar** enquanto não existirem aprovação explícita, segunda cópia independente e homologação funcional. Um `--gate review` exige duas cópias independentes dos arquivos, mas não é homologação nem aprovação estética. A passagem no validador exige evidência humana e verificações no navegador para cada etapa. O relatório simples **não prova a recuperação** de arquivos de estudos antigos.
 
+**Situação em 19/12/2026:** *Sebastião* tem original e versão corrigida, cada HTML com duas cópias recuperadas e a nova fotografia fornecida pelo titular em ambas; *Madeira* e *Felippa* têm HTMLs aprovados recuperados, com duas cópias confirmadas, mas a associação de suas mídias incorporadas ainda requer conciliação; *Descendo — Miradouros* conserva o hash e a aprovação, mas não foi localizado nas fontes privadas acessíveis nesta rodada e não é apresentado como recuperado. Nenhuma composição foi integrada ou publicada por essa auditoria.
+
 ## Situação herdada e tratamento do legado
 
 O registro de aprovações abrange as 170 publicações; **não** se deve criar automaticamente variantes fictícias para todas elas. Os estudos comprovados permanecem identificados com suas evidências. Para cada estudo histórico, reconciliar separadamente o arquivo físico e o respectivo hash, preservando versões aprovadas, rejeitadas e provisórias. A [linha de base de 19/12](baseline-2026-12-19.md) identifica lacunas sem tratá-las como perdas comprovadas.
