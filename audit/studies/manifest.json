@@ -591,7 +591,7 @@
       "variant_id": "estudo-01-o-lugar-vazio",
       "variant_name": "Estudo 01 — O lugar vazio",
       "date": "2026-12-19",
-      "state": "pending_author_review",
+      "state": "rejected",
       "approved": false,
       "integrated": false,
       "html": {
@@ -623,6 +623,48 @@
       "media_reconciliation": "source_verified",
       "functional_homologation": "not_confirmed",
       "tests": "Chromium desktop 1440×900 e móvel 390×844: cinco fases ligadas à leitura, modo Só conteúdo, zero exceções JS, rede externa e rolagem horizontal; campo móvel 236,9 px (~30%).",
+      "publication": "not_authorized",
+      "author_decision": "Miguel selecionou «REJEITAR» para o Estudo 01 — O lugar vazio em 19/12/2026; sem justificativa adicional. Arquivo preservado."
+    },
+    {
+      "post_id": "p-6064491475622953146",
+      "title": "A Igreja de São Jorge",
+      "variant_id": "estudo-02-de-ouvido",
+      "variant_name": "Estudo 02 — De ouvido",
+      "based_on": "estudo-01-o-lugar-vazio",
+      "date": "2026-12-19",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "A-Igreja-de-Sao-Jorge-Estudo-02-De-ouvido.html",
+        "sha256": "c74b893768f661da129514ffe1d669a12d0fa0dc8ad441016f8ff22dd3d4195d",
+        "bytes": 10131,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "c74b893768f661da129514ffe1d669a12d0fa0dc8ad441016f8ff22dd3d4195d",
+            "verified_bytes": 10131
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "c74b893768f661da129514ffe1d669a12d0fa0dc8ad441016f8ff22dd3d4195d",
+            "verified_bytes": 10131
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Corpo Atom inserido byte a byte; oito quebras preservadas; SHA-256 b690322f89527d594a97f10f0d75976bbcaf92858e26efe83c044d459c9e392e."
+      },
+      "media": [],
+      "media_reconciliation": "source_verified",
+      "functional_homologation": "not_confirmed",
+      "tests": "Chromium 1440×900 e 390×844: três estados ligados à leitura, modo Só conteúdo nos dois sentidos, zero exceções JS, requisições externas e rolagem horizontal; campo móvel 236,9 px (~30%).",
       "publication": "not_authorized"
     }
   ],

@@ -2327,16 +2327,31 @@
       "batch": "lote-09",
       "study_checkpoint": {
         "date": "2026-12-19",
-        "variant_id": "estudo-01-o-lugar-vazio",
-        "variant_name": "Estudo 01 — O lugar vazio",
-        "html_file": "A-Igreja-de-Sao-Jorge-Estudo-01-O-lugar-vazio.html",
-        "html_sha256": "c95fbba6bb07e1d093ae20fcc1f2677b95a26f3160a3c6f75a0fdde8d3193af5",
-        "html_bytes": 10630,
-        "tests": "Chromium desktop 1440×900 e móvel 390×844: cinco fases ligadas à leitura, modo Só conteúdo, zero exceções JS, rede externa e rolagem horizontal; campo móvel 236,9 px (~30%).",
+        "variant_id": "estudo-02-de-ouvido",
+        "variant_name": "Estudo 02 — De ouvido",
+        "html_file": "A-Igreja-de-Sao-Jorge-Estudo-02-De-ouvido.html",
+        "html_sha256": "c74b893768f661da129514ffe1d669a12d0fa0dc8ad441016f8ff22dd3d4195d",
+        "html_bytes": 10131,
+        "tests": "Chromium 1440×900 e 390×844: três estados ligados à leitura, modo Só conteúdo nos dois sentidos, zero exceções JS, requisições externas e rolagem horizontal; campo móvel 236,9 px (~30%).",
         "state": "pending_author_review",
-        "archives": "Library privada e Drive privado relidos e idênticos. Nenhuma aprovação ou publicação.",
+        "archives": "Library privada e Drive privado relidos e idênticos.",
         "contains_original_media": false
-      }
+      },
+      "previous_study_checkpoints": [
+        {
+          "date": "2026-12-19",
+          "variant_id": "estudo-01-o-lugar-vazio",
+          "variant_name": "Estudo 01 — O lugar vazio",
+          "html_file": "A-Igreja-de-Sao-Jorge-Estudo-01-O-lugar-vazio.html",
+          "html_sha256": "c95fbba6bb07e1d093ae20fcc1f2677b95a26f3160a3c6f75a0fdde8d3193af5",
+          "html_bytes": 10630,
+          "tests": "Chromium desktop 1440×900 e móvel 390×844: cinco fases ligadas à leitura, modo Só conteúdo, zero exceções JS, rede externa e rolagem horizontal; campo móvel 236,9 px (~30%).",
+          "state": "rejected",
+          "archives": "Library privada e Drive privado relidos e idênticos. Nenhuma aprovação ou publicação.",
+          "contains_original_media": false,
+          "author_decision": "Rejeição explícita de Miguel em 19/12/2026; sem justificativa adicional."
+        }
+      ]
     },
     {
       "id": "p-1057243028551411118",
