@@ -1882,7 +1882,23 @@
       "approved_zip_sha256": "d332bc59e23c1d1dd6ea1d539016b34b29871c3f0a5928e85bc08109d62fca1f",
       "approved_html_archive": "Drive privado do titular: Madeira — Estudo 04 — revisão 1.zip",
       "archive_status": "zip_approved_html_extracted_sha256_verified",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "approved_pending_batch",
+      "archive_evidence_2026_12_19": {
+        "filename": "Madeira — Estudo 04 — revisão 1.html",
+        "sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
+        "bytes": 33016,
+        "providers": [
+          "Library",
+          "Google Drive"
+        ],
+        "both_readback_sha256_verified": true,
+        "media_embedded": true,
+        "media_reconciliation": "pending",
+        "media_notes": [
+          "imagem JPEG incorporada ao HTML: associação histórica pendente"
+        ],
+        "publication_unchanged": true
+      }
     },
     {
       "id": "p-6928598899108947450",
@@ -1919,7 +1935,24 @@
       ],
       "approved_html_archive": "Library privada do titular: Felippa-Estudo-02-Contraponto.html",
       "archive_status": "exact_html_sha256_verified_after_materialization",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "approved_pending_batch",
+      "archive_evidence_2026_12_19": {
+        "filename": "Felippa-Estudo-02-Contraponto.html",
+        "sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
+        "bytes": 529548,
+        "providers": [
+          "Library",
+          "Google Drive"
+        ],
+        "both_readback_sha256_verified": true,
+        "media_embedded": true,
+        "media_reconciliation": "pending",
+        "media_notes": [
+          "imagem JPEG incorporada ao HTML: associação histórica pendente",
+          "áudio MP3 incorporado ao HTML: fonte histórica pendente"
+        ],
+        "publication_unchanged": true
+      }
     },
     {
       "id": "p-5515196175712266752",
@@ -2022,7 +2055,16 @@
       ],
       "approved_html_archive": "Library privada do titular: Descendo-Estudo-04-Miradouros.html",
       "archive_status": "exact_html_sha256_verified_after_materialization",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "approved_pending_batch",
+      "archive_evidence_2026_12_19": {
+        "filename": "Descendo-Estudo-04-Miradouros.html",
+        "expected_sha256": "db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9",
+        "expected_bytes": 462704,
+        "current_recovery": "not_located_in_accessible_Library_or_Drive",
+        "historical_approval_preserved": true,
+        "needs_original_artifact": true,
+        "not_integrated": true
+      }
     },
     {
       "id": "p-4907349557938095065",
