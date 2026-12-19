@@ -633,7 +633,7 @@
       "variant_name": "Estudo 02 — De ouvido",
       "based_on": "estudo-01-o-lugar-vazio",
       "date": "2026-12-19",
-      "state": "pending_author_review",
+      "state": "rejected",
       "approved": false,
       "integrated": false,
       "html": {
@@ -665,6 +665,48 @@
       "media_reconciliation": "source_verified",
       "functional_homologation": "not_confirmed",
       "tests": "Chromium 1440×900 e 390×844: três estados ligados à leitura, modo Só conteúdo nos dois sentidos, zero exceções JS, requisições externas e rolagem horizontal; campo móvel 236,9 px (~30%).",
+      "publication": "not_authorized",
+      "author_decision": "Miguel rejeitou expressamente o Estudo 02 — De ouvido e determinou considerar os HTMLs aprovados como referência."
+    },
+    {
+      "post_id": "p-6064491475622953146",
+      "title": "A Igreja de São Jorge",
+      "variant_id": "estudo-03-tres-passagens",
+      "variant_name": "Estudo 03 — Três passagens",
+      "based_on": "estudo-02-de-ouvido",
+      "date": "2026-12-19",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "A-Igreja-de-Sao-Jorge-Estudo-03-Tres-passagens.html",
+        "sha256": "82807d8f830273eb9f0755a046c469f47b4bcb71889d64ded1af7d757c44e357",
+        "bytes": 10100,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "82807d8f830273eb9f0755a046c469f47b4bcb71889d64ded1af7d757c44e357",
+            "verified_bytes": 10100
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "82807d8f830273eb9f0755a046c469f47b4bcb71889d64ded1af7d757c44e357",
+            "verified_bytes": 10100
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Corpo Atom inserido byte a byte; oito quebras preservadas; três recortes localizam texto literal sem modificar artigo."
+      },
+      "media": [],
+      "media_reconciliation": "source_verified",
+      "functional_homologation": "not_confirmed",
+      "tests": "Chromium 1440×900 e 390×844: três controles levam às passagens literais visíveis; seleção única, entrada e saída de Só conteúdo; campo móvel ~30%; sem erro JavaScript, solicitação externa ou rolagem horizontal.",
       "publication": "not_authorized"
     }
   ],
