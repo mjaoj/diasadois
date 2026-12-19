@@ -47,7 +47,8 @@
         }
       ],
       "author_decision": "Fotografia incorreta, substituir pela imagem fornecida",
-      "functional_homologation": "not_confirmed"
+      "functional_homologation": "not_confirmed",
+      "media_reconciliation": "contested"
     },
     {
       "post_id": "p-4907349557938095065",
@@ -118,8 +119,185 @@
       ],
       "author_decision": "Correção da fotografia autorizada pelo fornecimento explícito; avaliação da composição ainda pendente",
       "functional_homologation": "not_confirmed",
-      "tests": "Chromium desktop 1440×900 e celular 390×844, sem erros JS; leitor de tela, zoom ampliado e navegação direta não homologados"
+      "tests": "Chromium desktop 1440×900 e celular 390×844, sem erros JS; leitor de tela, zoom ampliado e navegação direta não homologados",
+      "media_reconciliation": "author_selection_verified"
+    },
+    {
+      "post_id": "p-4342982096839287995",
+      "title": "Madeira",
+      "variant_id": "estudo-04-luz-do-abajur-revisao-1",
+      "variant_name": "Estudo 04 — A luz do abajur — revisão 1",
+      "date": "2026-12-19",
+      "state": "aesthetically_approved",
+      "approved": true,
+      "integrated": false,
+      "media_reconciliation": "pending_source_or_author_confirmation",
+      "html": {
+        "file": "Madeira — Estudo 04 — revisão 1.html",
+        "sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
+        "bytes": 33016,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
+            "verified_bytes": 33016
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
+            "verified_bytes": 33016
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": false,
+        "evidence": "Aprovação anterior preservada; comparação literal com Atom/Takeout não repetida nesta auditoria de armazenamento"
+      },
+      "media": [
+        {
+          "file": "imagem-incorporada-01.jpg",
+          "sha256": "3aaa4d0d9525c9602791037ee1831cb16f3854a91f77ee7253b68cf9a50473e9",
+          "bytes": 18706,
+          "source": "data URI incorporado no HTML aprovado; procedência e associação histórica não reconferidas nesta rodada",
+          "association": "unreconciled",
+          "readback_verified": true,
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "3aaa4d0d9525c9602791037ee1831cb16f3854a91f77ee7253b68cf9a50473e9",
+              "verified_bytes": 18706
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "3aaa4d0d9525c9602791037ee1831cb16f3854a91f77ee7253b68cf9a50473e9",
+              "verified_bytes": 18706
+            }
+          ]
+        }
+      ],
+      "author_decision": "Aprovação individual anterior mantida no audit/approval-register.json; integração ainda não autorizada nesta ação",
+      "functional_homologation": "not_confirmed"
+    },
+    {
+      "post_id": "p-6928598899108947450",
+      "title": "Felippa",
+      "variant_id": "estudo-02-contraponto",
+      "variant_name": "Estudo 02 — Contraponto",
+      "date": "2026-12-19",
+      "state": "aesthetically_approved",
+      "approved": true,
+      "integrated": false,
+      "media_reconciliation": "pending_source_or_author_confirmation",
+      "html": {
+        "file": "Felippa-Estudo-02-Contraponto.html",
+        "sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
+        "bytes": 529548,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
+            "verified_bytes": 529548
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
+            "verified_bytes": 529548
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": false,
+        "evidence": "Aprovação anterior preservada; comparação literal com Atom/Takeout não repetida nesta auditoria de armazenamento"
+      },
+      "media": [
+        {
+          "file": "imagem-incorporada-01.jpg",
+          "sha256": "f9372cd35fe12d215c557c03b3d30977d14cbcacf3c7fdcb8b07f58d6aa8018f",
+          "bytes": 46656,
+          "source": "data URI incorporado no HTML aprovado; procedência e associação histórica não reconferidas nesta rodada",
+          "association": "unreconciled",
+          "readback_verified": true,
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "f9372cd35fe12d215c557c03b3d30977d14cbcacf3c7fdcb8b07f58d6aa8018f",
+              "verified_bytes": 46656
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "f9372cd35fe12d215c557c03b3d30977d14cbcacf3c7fdcb8b07f58d6aa8018f",
+              "verified_bytes": 46656
+            }
+          ]
+        },
+        {
+          "file": "audio-incorporado-01.mp3",
+          "sha256": "d0858f2933961c4939816210ba3cc5f8900a82b2b8064420faa4c90dcb1fb591",
+          "bytes": 338432,
+          "source": "data URI incorporado no HTML aprovado; procedência e associação histórica não reconferidas nesta rodada",
+          "association": "unreconciled",
+          "readback_verified": true,
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "d0858f2933961c4939816210ba3cc5f8900a82b2b8064420faa4c90dcb1fb591",
+              "verified_bytes": 338432
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-19",
+              "verified_sha256": "d0858f2933961c4939816210ba3cc5f8900a82b2b8064420faa4c90dcb1fb591",
+              "verified_bytes": 338432
+            }
+          ]
+        }
+      ],
+      "author_decision": "Aprovação individual anterior mantida no audit/approval-register.json; integração ainda não autorizada nesta ação",
+      "functional_homologation": "not_confirmed"
+    },
+    {
+      "post_id": "p-2861741222008789281",
+      "title": "Descendo",
+      "variant_id": "estudo-04-miradouros",
+      "variant_name": "Estudo 04 — Miradouros",
+      "date": "2026-12-19",
+      "state": "aesthetically_approved",
+      "approved": true,
+      "integrated": false,
+      "media_reconciliation": "pending_archive_recovery",
+      "html": {
+        "file": "Descendo-Estudo-04-Miradouros.html",
+        "sha256": "db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9",
+        "bytes": 462704,
+        "archive": []
+      },
+      "text_integrity": {
+        "verified": false,
+        "evidence": "Comparação e hash constam no checkpoint anterior; HTML privado exato não foi relido nesta sessão"
+      },
+      "media": [],
+      "author_decision": "Aprovação estética expressa anterior preservada; recuperação das cópias privadas e conferência de sete fotografias pendentes",
+      "functional_homologation": "not_confirmed"
     }
   ],
-  "legacy_scope": "O cadastro tem apenas as variantes reconciliadas nesta etapa; as 170 publicações e as 109 aprovações permanecem no registro canônico de aprovações. Nenhuma lacuna é preenchida por suposição."
+  "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
 }
