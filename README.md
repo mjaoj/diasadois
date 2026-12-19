@@ -6,6 +6,7 @@ Publicação experimental: https://mjaoj.github.io/diasadois/
 
 - [Inventário por publicação](audit/inventory.json): fotografia do corpus, não certificado de migração.
 - [Protocolo, gramática visual, decisões e pendências](audit/README.md): fonte vigente para o estado de cada obra, aprovações e próxima etapa de auditoria.
+- [Cadeia de custódia dos estudos](audit/studies/README.md), [manifesto](audit/studies/manifest.json), [validador](audit/check-study-archive.mjs) e [linha de base](audit/studies/baseline-2026-12-19.md): arquivos imutáveis, mídias, recuperação e lacunas de rastreabilidade.
 - Estudo 09 preservado no commit 9ee5cf0433dd239d3c73302320f5067b81051e8d.
 
 Sem serviços pagos ou backend.
