@@ -9,9 +9,9 @@ O caso *Sebastião* mostrou que **um hash em um documento não demonstra que o a
 Cada novo estudo e **cada revisão** deve ter:
 1. **Identidade imutável:** ID da obra, versão, arquivo HTML completo, SHA-256, tamanho, data, ancestral/revisão. Nunca substituir o arquivo antigo por outro de mesmo nome.
 2. **Conteúdo e mídia:** cotejo literal do texto com Atom/Takeout, contagem e estrutura; por mídia, procedência, hash, dimensão, localização na obra e inspeção **visual**. Confirmar com Miguel qualquer associação ambígua. Preservar fotografias contestadas e registrar a correção sem reescrever o histórico do inventário.
-3. **Arquivo privado efetivamente recuperável:** depositar o HTML e as mídias em Library privada; **ler de volta** os bytes e comparar SHA-256 e tamanho. Para redundância, manter outra cópia independente no Drive ou em armazenamento local offline e verificar sua leitura. Indicar separadamente o estado de cada cópia; nenhuma declaração de arquivamento sem readback.
+3. **Arquivo privado efetivamente recuperável:** depositar o HTML **e cada mídia** na Library privada; **ler de volta** os bytes e comparar SHA-256 e tamanho. **Antes de apresentar como estudo preservado ou candidato à aprovação**, guardar segunda cópia independente no Drive ou armazenamento offline e conferir sua leitura e hash. Caso a segunda cópia falhe, rotular somente como rascunho/recuperação, sem presumir arquivamento concluído. Indicar separadamente o estado de cada cópia.
 4. **Registro público sem exposição privada:** preencher [manifest.json](manifest.json) com metadados, versões e verificações; atualizar **no mesmo ciclo** `approval-register.json` e `continuity-control.md`. Não colocar HTMLs privados, conteúdo não autorizado, IDs de acesso ou URLs privadas no repositório público.
-5. **Porta de apresentação:** verificar o arquivo arquivado, disponibilizar **a mesma versão** (hash), apresentar a fotografia *da própria obra*, informar testes efetivamente executados e limites. Imagens ilustrativas/busca não podem representar a fotografia autêntica.
+5. **Porta de apresentação:** conferir duas cópias independentes do HTML e de cada mídia; verificar o arquivo arquivado, disponibilizar **a mesma versão** (hash), apresentar a fotografia *da própria obra*, informar testes efetivamente executados e limites. Imagens ilustrativas/busca não podem representar a fotografia autêntica.
 6. **Porta de aprovação:** aprovação individual inequívoca de Miguel **para aquela variante e hash**, registrada com data e escopo. Correção de foto ou pedido «continue» não aprova composição nem autoriza publicação.
 7. **Porta de integração:** conferir aprovação/hash, duas cópias independentes verificadas, integralidade e associação das mídias, auditoria funcional e autorização de publicar. A implantação e a URL pública são verificadas separadamente. O script valida registros, **não** substitui prova de teste humano nem publica.
 
@@ -28,7 +28,7 @@ node audit/check-study-archive.mjs --id p-4907349557938095065 --variant estudo-0
 node audit/check-study-archive.mjs --id p-4907349557938095065 --variant estudo-01-contracampo-foto-corrigida --gate integrate
 ```
 
-O último comando **deve falhar** enquanto não existirem aprovação explícita, segunda cópia independente e homologação funcional. Um `--gate review` bem-sucedido não é homologação nem aprovação estética. A passagem no validador exige evidência humana e verificações no navegador para cada etapa. O relatório simples **não prova a recuperação** de arquivos de estudos antigos.
+O último comando **deve falhar** enquanto não existirem aprovação explícita, segunda cópia independente e homologação funcional. Um `--gate review` exige duas cópias independentes dos arquivos, mas não é homologação nem aprovação estética. A passagem no validador exige evidência humana e verificações no navegador para cada etapa. O relatório simples **não prova a recuperação** de arquivos de estudos antigos.
 
 ## Situação herdada e tratamento do legado
 
