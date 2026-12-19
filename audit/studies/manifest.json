@@ -307,8 +307,8 @@
       "variant_id": "estudo-01-a-travessia",
       "variant_name": "Estudo 01 — A travessia",
       "date": "2026-12-19",
-      "state": "awaiting_aesthetic_approval",
-      "approved": false,
+      "state": "aesthetically_approved",
+      "approved": true,
       "integrated": false,
       "html": {
         "file": "A-Lagoa-do-Cais-Estudo-01-A-Travessia.html",
@@ -419,7 +419,7 @@
           ]
         }
       ],
-      "author_decision": "Aguardando apreciação individual de Miguel; não aprovada nem publicada",
+      "author_decision": "Miguel, 19/12/2026: aprovação expressa de A Lagoa do Cais — Estudo 01 — A travessia, SHA-256 a73859226f2fbf7451cebcd5bbd519a66997def3276ceff6b7142778dbe3af95; integração sujeita à porta vigente.",
       "functional_homologation": "not_confirmed",
       "tests": "Chromium por page.set_content em desktop 1440×900 e celular 390×844: fases 1/2/3, três imagens, modal/Escape, Só conteúdo, sem overflow horizontal, sem JS errors; reduced-motion transições 0s no celular; file:// bloqueado, teclado/zoom/leitor de tela e integração ainda não homologados."
     }
