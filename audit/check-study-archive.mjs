@@ -34,7 +34,7 @@ for (const r of manifest.records) {
   if (!r.html || !matchesHash(r.html.sha256) || !Number.isInteger(r.html.bytes) || r.html.bytes < 1 || !r.html.file) fail('HTML sem identidade: ' + key);
   if (!Array.isArray(r.html?.archive)) fail('Arquivo sem bloco de arquivamento: ' + key);
   for (const a of r.html?.archive ?? []) {
-    if (!['library','drive','local_offline'].includes(a.provider) || typeof a.readback_verified !== 'boolean' || (a.readback_verified && !a.verified_on)) fail('Evidência de cópia inválida: ' + key);
+    if (!['library','drive','local_offline'].includes(a.provider) || typeof a.readback_verified !== 'boolean' || (a.readback_verified && (!a.verified_on || a.verified_sha256!==r.html.sha256 || a.verified_bytes!==r.html.bytes))) fail('Evidência de leitura de volta insuficiente ou divergente: ' + key);
   }
   if (!Array.isArray(r.media)) fail('Mídia não inventariada (usar [] se nenhuma): ' + key);
   for (const m of r.media ?? []) if (!m.file || !matchesHash(m.sha256) || !m.source || !m.association) fail('Mídia sem fonte/associação/hash: ' + key);
@@ -51,15 +51,17 @@ if (argv.includes('--list-pending')) for (const e of missingHash) console.log('P
 const id = value('--id'), variant = value('--variant');
 const gate = value('--gate');
 const htmlFile = value('--verify-html');
-const mediaFile = value('--verify-media');
-if ((gate || htmlFile || mediaFile) && (!id || !variant)) fail('Informe --id e --variant');
+const mediaFiles = []; for (let i=0; i<argv.length; i++) if (argv[i]==='--verify-media') mediaFiles.push(argv[i+1] ?? '');
+if ((gate || htmlFile || mediaFiles.length) && (!id || !variant)) fail('Informe --id e --variant');
 if (gate && !['review','integrate'].includes(gate)) fail('--gate aceita review ou integrate');
 if (process.exitCode) process.exit();
-if (gate || htmlFile || mediaFile) {
+if (gate || htmlFile || mediaFiles.length) {
   const r = manifest.records.find(r => r.post_id === id && r.variant_id === variant);
   if (!r) { fail('Variante não registrada: ' + id + '/' + variant); process.exit(); }
   const verified = (r.html.archive ?? []).filter(a=>a.readback_verified);
   if (gate) {
+    if (!htmlFile) fail('Porta de decisão requer --verify-html com arquivo recuperado, não apenas metadados');
+    if (r.media.length && mediaFiles.length!==r.media.length) fail('Porta de decisão requer prova de cada mídia na ordem do manifesto: use --verify-media para cada arquivo');
     if (!r.text_integrity?.verified) fail('Texto autoral sem verificação: ' + variant);
     if (!verified.length) fail('Não há arquivo arquivado e relido: ' + variant);
     if (r.media.some(m=>m.association!=='author_selected' && m.association!=='source_verified')) fail('Associação fotográfica não validada: ' + variant);
@@ -69,7 +71,6 @@ if (gate || htmlFile || mediaFile) {
       if (new Set(verified.map(a=>a.provider)).size < 2) fail('Integração bloqueada: faltam duas cópias independentes com leitura de volta');
       if (r.functional_homologation!=='passed') fail('Integração bloqueada: homologação funcional não confirmada');
     }
-    if (!process.exitCode) console.log('PORTA ' + gate.toUpperCase() + ': evidências declaradas no manifesto consistentes; conferir evidência de testes e decisão humana. Nenhuma publicação automática.');
   }
   function verify(file, spec, label) {
     if (!file) return;
@@ -80,8 +81,11 @@ if (gate || htmlFile || mediaFile) {
     else console.log(label+': SHA-256 e bytes conferidos ('+hash+').');
   }
   verify(htmlFile,r.html,'HTML');
-  if (mediaFile) {
-    if (r.media.length!==1) fail('--verify-media requer exatamente uma mídia; use --media-name quando houver várias');
-    else verify(mediaFile,r.media[0],'MÍDIA');
+  for (let i=0; i<mediaFiles.length; i++) {
+    const name = mediaFiles[i];
+    const spec = r.media[i];
+    if (!spec) { fail('Mídia adicional não registrada: '+name); continue; }
+    verify(name,spec,'MÍDIA '+spec.file);
   }
+  if (gate && !process.exitCode) console.log('PORTA ' + gate.toUpperCase() + ': hashes locais e metadados consistentes. Atestar testes reais, autorizações e proveniência antes de qualquer ação. Nenhuma publicação automática.');
 }
