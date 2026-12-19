@@ -2071,18 +2071,18 @@
       "title": "Sebastião",
       "author": "Saavedra",
       "publication_date": "2009-08-05",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Contracampo (fotografia corrigida)",
+      "approval_evidence": "Miguel, 19/12/2026, nesta conversa após a apresentação do HTML com fotografia corrigida: «Aprovo o último estudo». Referente a Sebastião — Estudo 01 — Contracampo (fotografia corrigida), SHA-256 0e57c777f89087173b8e478fd25f199d28e5dccb47de51067172534c284afd5c. Aprovação exclusivamente estética, não autoriza integração ou publicação.",
+      "approved_html_sha256": "0e57c777f89087173b8e478fd25f199d28e5dccb47de51067172534c284afd5c",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null,
+      "batch": "lote-08",
       "study_checkpoint": {
         "version": "Estudo 01 — Contracampo",
-        "status": "awaiting_individual_decision",
+        "status": "aesthetically_approved_pending_integration_and_homologation",
         "html_sha256": "346ab9561f262be2876bfcded33b215a82f7216a73ce1fd9f90d343e4d818643",
         "archive": "HTML original recuperado e preservado em /Dias a Dois/Sebastiao-Estudo-01-Contracampo-ORIGINAL-recuperado.html; versão com fotografia indicada pelo autor preservada separadamente",
         "html_bytes": 63234,
@@ -2130,7 +2130,7 @@
           "old_html_preserved": true,
           "old_preview_superseded": true,
           "historical_image_reconciliation": "pending",
-          "visual_approval": "pending",
+          "visual_approval": "approved_2026-12-19_by_miguel",
           "functional_homologation": "pending",
           "integration": "not_authorized",
           "publication": "not_authorized",
@@ -2151,9 +2151,14 @@
           "manifest": "audit/studies/manifest.json",
           "archive_protocol": "audit/studies/README.md",
           "release_gate": "audit/check-study-archive.mjs",
-          "aesthetic_approval": "pending"
-        }
-      }
+          "aesthetic_approval": "approved_exact_version"
+        },
+        "approved_variant": "estudo-01-contracampo-foto-corrigida",
+        "approved_sha256": "0e57c777f89087173b8e478fd25f199d28e5dccb47de51067172534c284afd5c",
+        "approval_date": "2026-12-19"
+      },
+      "approved_html_archive": "Library e Google Drive privados; duas cópias relidas, SHA-256 confirmado; ver study_checkpoint.photo_correction.archives",
+      "archive_status": "sha256_verified_library_and_drive"
     },
     {
       "id": "p-3637295212473149874",
@@ -8731,14 +8736,16 @@
       "id": "p-4907349557938095065",
       "title": "Sebastião",
       "version": "Estudo 01 — Contracampo (fotografia corrigida)",
-      "status": "awaiting_individual_decision"
+      "status": "aesthetically_approved; next_study_to_be_selected"
     },
     "remaining_hold": [
       "p-1663457707945711118"
     ],
     "temporary_media_hold": [
       "p-8812773331083856423"
-    ]
+    ],
+    "approved_batch_entries": 9,
+    "next_action": "Identificar a décima obra do lote 08 pela ordem e os documentos canônicos; não integrar nem publicar sem escopo de autorização e homologação."
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
