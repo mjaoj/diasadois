@@ -36,7 +36,8 @@ for (const r of manifest.records) {
   for (const a of r.html?.archive ?? []) {
     if (!['library','drive','local_offline'].includes(a.provider) || typeof a.readback_verified !== 'boolean' || (a.readback_verified && (!a.verified_on || a.verified_sha256!==r.html.sha256 || a.verified_bytes!==r.html.bytes))) fail('Evidência de leitura de volta insuficiente ou divergente: ' + key);
   }
-  if (!Array.isArray(r.media)) fail('Mídia não inventariada (usar [] se nenhuma): ' + key);
+  if (!r.media_reconciliation) fail('Estado de conciliação de mídias ausente: ' + key);
+  if (!Array.isArray(r.media)) fail('Mídia não inventariada ou pendência não declarada: ' + key);
   for (const m of r.media ?? []) if (!m.file || !matchesHash(m.sha256) || !m.source || !m.association) fail('Mídia sem fonte/associação/hash: ' + key);
   if (r.approved && (r.state !== 'aesthetically_approved' && r.state !== 'integrated')) fail('Estado não corresponde à aprovação: ' + key);
   if (r.integrated && !r.approved) fail('Integração sem aprovação: ' + key);
@@ -62,6 +63,7 @@ if (gate || htmlFile || mediaFiles.length) {
   if (gate) {
     if (!htmlFile) fail('Porta de decisão requer --verify-html com arquivo recuperado, não apenas metadados');
     if (r.media.length && mediaFiles.length!==r.media.length) fail('Porta de decisão requer prova de cada mídia na ordem do manifesto: use --verify-media para cada arquivo');
+    if (!['source_verified','author_selection_verified'].includes(r.media_reconciliation)) fail('Mídias pendentes de conciliação visual/autoral: ' + variant);
     if (!r.text_integrity?.verified) fail('Texto autoral sem verificação: ' + variant);
     if (new Set(verified.map(a=>a.provider)).size < 2) fail('Estudo não preservado com redundância: são necessárias duas cópias independentes e relidas');
     for (const m of r.media) {
