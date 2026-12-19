@@ -1893,11 +1893,19 @@
         ],
         "both_readback_sha256_verified": true,
         "media_embedded": true,
-        "media_reconciliation": "pending",
+        "media_reconciliation": "source_verified",
         "media_notes": [
           "imagem JPEG incorporada ao HTML: associação histórica pendente"
         ],
         "publication_unchanged": true
+      },
+      "reconciliation_evidence_2026_12_19": {
+        "status": "source_verified",
+        "on": "2026-12-19",
+        "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
+        "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
+        "standalone": "Ampliação, entrada e saída de Só conteúdo e acionamento da luz na passagem do abajur. Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
+        "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
       }
     },
     {
@@ -1946,12 +1954,20 @@
         ],
         "both_readback_sha256_verified": true,
         "media_embedded": true,
-        "media_reconciliation": "pending",
+        "media_reconciliation": "source_verified",
         "media_notes": [
           "imagem JPEG incorporada ao HTML: associação histórica pendente",
           "áudio MP3 incorporado ao HTML: fonte histórica pendente"
         ],
         "publication_unchanged": true
+      },
+      "reconciliation_evidence_2026_12_19": {
+        "status": "source_verified",
+        "on": "2026-12-19",
+        "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
+        "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
+        "standalone": "Ampliação, entrada e saída de Só conteúdo e início/pausa do áudio (duração 36,69 s). Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
+        "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
       }
     },
     {
@@ -2060,10 +2076,18 @@
         "filename": "Descendo-Estudo-04-Miradouros.html",
         "expected_sha256": "db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9",
         "expected_bytes": 462704,
-        "current_recovery": "not_located_in_accessible_Library_or_Drive",
+        "current_recovery": "exact_html_recovered_drive_readback_verified_and_library_copy_saved",
         "historical_approval_preserved": true,
-        "needs_original_artifact": true,
+        "needs_original_artifact": false,
         "not_integrated": true
+      },
+      "reconciliation_evidence_2026_12_19": {
+        "status": "source_verified",
+        "on": "2026-12-19",
+        "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
+        "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
+        "standalone": "Ampliação e navegação pelas sete fotos, entrada e saída de Só conteúdo. Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
+        "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
       }
     },
     {

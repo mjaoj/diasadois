@@ -134,7 +134,7 @@
       "state": "aesthetically_approved",
       "approved": true,
       "integrated": false,
-      "media_reconciliation": "pending_source_or_author_confirmation",
+      "media_reconciliation": "source_verified",
       "html": {
         "file": "Madeira — Estudo 04 — revisão 1.html",
         "sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
@@ -162,11 +162,11 @@
       },
       "media": [
         {
-          "file": "imagem-incorporada-01.jpg",
+          "file": "01(2).jpg",
           "sha256": "3aaa4d0d9525c9602791037ee1831cb16f3854a91f77ee7253b68cf9a50473e9",
           "bytes": 18706,
-          "source": "data URI incorporado no HTML aprovado; procedência e associação histórica não reconferidas nesta rodada",
-          "association": "unreconciled",
+          "source": "Takeout/Blogger/Albums/Dias a Dois/01(2).jpg",
+          "association": "source_verified",
           "readback_verified": true,
           "archive": [
             {
@@ -183,11 +183,22 @@
               "verified_sha256": "3aaa4d0d9525c9602791037ee1831cb16f3854a91f77ee7253b68cf9a50473e9",
               "verified_bytes": 18706
             }
+          ],
+          "dimensions": [
+            400,
+            205
           ]
         }
       ],
       "author_decision": "Aprovação individual anterior mantida no audit/approval-register.json; integração ainda não autorizada nesta ação",
-      "functional_homologation": "not_confirmed"
+      "functional_homologation": "not_confirmed",
+      "reconciliation_evidence": {
+        "on": "2026-12-19",
+        "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
+        "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
+        "standalone": "Ampliação, entrada e saída de Só conteúdo e acionamento da luz na passagem do abajur. Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
+        "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
+      }
     },
     {
       "post_id": "p-6928598899108947450",
@@ -198,7 +209,7 @@
       "state": "aesthetically_approved",
       "approved": true,
       "integrated": false,
-      "media_reconciliation": "pending_source_or_author_confirmation",
+      "media_reconciliation": "source_verified",
       "html": {
         "file": "Felippa-Estudo-02-Contraponto.html",
         "sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
@@ -226,11 +237,11 @@
       },
       "media": [
         {
-          "file": "imagem-incorporada-01.jpg",
+          "file": "03(1).jpg",
           "sha256": "f9372cd35fe12d215c557c03b3d30977d14cbcacf3c7fdcb8b07f58d6aa8018f",
           "bytes": 46656,
-          "source": "data URI incorporado no HTML aprovado; procedência e associação histórica não reconferidas nesta rodada",
-          "association": "unreconciled",
+          "source": "Takeout/Blogger/Albums/Dias a Dois/03(1).jpg",
+          "association": "source_verified",
           "readback_verified": true,
           "archive": [
             {
@@ -247,14 +258,18 @@
               "verified_sha256": "f9372cd35fe12d215c557c03b3d30977d14cbcacf3c7fdcb8b07f58d6aa8018f",
               "verified_bytes": 46656
             }
+          ],
+          "dimensions": [
+            361,
+            365
           ]
         },
         {
-          "file": "audio-incorporado-01.mp3",
+          "file": "01.mp3",
           "sha256": "d0858f2933961c4939816210ba3cc5f8900a82b2b8064420faa4c90dcb1fb591",
           "bytes": 338432,
-          "source": "data URI incorporado no HTML aprovado; procedência e associação histórica não reconferidas nesta rodada",
-          "association": "unreconciled",
+          "source": "Atom: https://archive.org/download/Felippa/01.wma; derivado https://archive.org/download/Felippa/01.mp3 conferido byte a byte",
+          "association": "source_verified",
           "readback_verified": true,
           "archive": [
             {
@@ -275,7 +290,14 @@
         }
       ],
       "author_decision": "Aprovação individual anterior mantida no audit/approval-register.json; integração ainda não autorizada nesta ação",
-      "functional_homologation": "not_confirmed"
+      "functional_homologation": "not_confirmed",
+      "reconciliation_evidence": {
+        "on": "2026-12-19",
+        "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
+        "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
+        "standalone": "Ampliação, entrada e saída de Só conteúdo e início/pausa do áudio (duração 36,69 s). Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
+        "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
+      }
     },
     {
       "post_id": "p-2861741222008789281",
@@ -286,20 +308,119 @@
       "state": "aesthetically_approved",
       "approved": true,
       "integrated": false,
-      "media_reconciliation": "pending_archive_recovery",
+      "media_reconciliation": "source_verified",
       "html": {
         "file": "Descendo-Estudo-04-Miradouros.html",
         "sha256": "db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9",
         "bytes": 462704,
-        "archive": []
+        "archive": [
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9",
+            "verified_bytes": 462704
+          },
+          {
+            "provider": "library",
+            "readback_verified": false,
+            "verified_on": "2026-12-19",
+            "note": "Criação e tamanho confirmados; releitura independente dos bytes pendente."
+          }
+        ]
       },
       "text_integrity": {
         "verified": false,
         "evidence": "Comparação e hash constam no checkpoint anterior; HTML privado exato não foi relido nesta sessão"
       },
-      "media": [],
-      "author_decision": "Aprovação estética expressa anterior preservada; recuperação das cópias privadas e conferência de sete fotografias pendentes",
-      "functional_homologation": "not_confirmed"
+      "media": [
+        {
+          "file": "06.jpg",
+          "bytes": 44815,
+          "sha256": "325e83594cf56343d5d96927122e83703edecf14ac2e74ae8be31c66b469ae78",
+          "dimensions": [
+            400,
+            300
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/06(1).jpg",
+          "association": "source_verified"
+        },
+        {
+          "file": "07.jpg",
+          "bytes": 40922,
+          "sha256": "55cbe5062fdd54eb89952fd6bb5fe71011bf2cbc655c909115c708e510829984",
+          "dimensions": [
+            461,
+            319
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/07(1).jpg",
+          "association": "source_verified"
+        },
+        {
+          "file": "09.jpg",
+          "bytes": 71479,
+          "sha256": "cdd584e3c02be5edbafc51f37bba510d8d240e0caccdb16615bc57694d8d9314",
+          "dimensions": [
+            483,
+            362
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/09(2).jpg",
+          "association": "source_verified"
+        },
+        {
+          "file": "10.jpg",
+          "bytes": 39328,
+          "sha256": "a224160b0099b9afa7b030bc7d78474c4954f849a1464e17b2ebd115040685f4",
+          "dimensions": [
+            502,
+            282
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/10(2).jpg",
+          "association": "source_verified"
+        },
+        {
+          "file": "12.jpg",
+          "bytes": 36574,
+          "sha256": "c52471fe70be32d75e3189bcda1dd967de09d3f4ac39f8a30f435500562ce65e",
+          "dimensions": [
+            400,
+            300
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/12(1).jpg",
+          "association": "source_verified"
+        },
+        {
+          "file": "14.jpg",
+          "bytes": 61321,
+          "sha256": "e452d60f8307dc6bab52a6cce877d0b27a9bcf537295119c5bc28bd590dbea34",
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/14(1).jpg",
+          "association": "source_verified"
+        },
+        {
+          "file": "15.jpg",
+          "bytes": 35907,
+          "sha256": "7bf1d29b7084f275f21766991dd150493f6b7c2777d1e583b1b3f2ff854dcf44",
+          "dimensions": [
+            400,
+            237
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/15(1).jpg",
+          "association": "source_verified"
+        }
+      ],
+      "author_decision": "Aprovação anterior preservada. HTML exato recuperado; as sete imagens foram conciliadas com Atom e Takeout.",
+      "functional_homologation": "not_confirmed",
+      "reconciliation_evidence": {
+        "on": "2026-12-19",
+        "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
+        "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
+        "standalone": "Ampliação e navegação pelas sete fotos, entrada e saída de Só conteúdo. Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
+        "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
+      }
     },
     {
       "post_id": "p-3637295212473149874",
