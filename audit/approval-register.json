@@ -1889,18 +1889,18 @@
       "title": "Felippa",
       "author": "Saavedra",
       "publication_date": "2009-08-02",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 02 — Contraponto",
+      "approval_evidence": "Miguel, 19/12/2026: «Aprovo Felippa — Estudo 02 — Contraponto, SHA-256 c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4. Registre e prossiga.»",
+      "approved_html_sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null,
+      "batch": "lote-08",
       "study_checkpoint": {
         "version": "Estudo 02 — Contraponto",
-        "status": "awaiting_individual_decision",
+        "status": "approved_pending_batch",
         "html_sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
         "archive": "HTML autônomo privado na Library do titular; SHA-256 verificado após rematerialização",
         "not_published": true,
@@ -1916,7 +1916,10 @@
           "decision_date": "2026-12-19",
           "decision": "Rejeição estética explícita; Miguel exige retorno à direção artística e aos modelos de postagens aprovadas."
         }
-      ]
+      ],
+      "approved_html_archive": "Library privada do titular: Felippa-Estudo-02-Contraponto.html",
+      "archive_status": "exact_html_sha256_verified_after_materialization",
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-5515196175712266752",
@@ -8536,10 +8539,9 @@
     "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
     "pages_run": 50383132339,
     "next_study": {
-      "id": "p-6928598899108947450",
-      "title": "Felippa",
-      "version": "Estudo 02 — Contraponto",
-      "status": "awaiting_individual_decision"
+      "id": "p-2861741222008789281",
+      "title": "Descendo",
+      "status": "source_reconciliation_pending"
     },
     "remaining_hold": [
       "p-1663457707945711118"
