@@ -1951,17 +1951,16 @@
       "functional_homologation": "not_confirmed",
       "batch": null,
       "study_checkpoint": {
-        "version": "Estudo 02 — Sequência fotográfica — revisão 1",
+        "version": "Estudo 03 — Declive",
         "status": "awaiting_individual_decision",
-        "html_sha256": "0282f6188133d103e40368112cc6a86cd2da2acea8d8fd1286071e3ebf7e801c",
-        "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-02-revisao-1.html; bytes e SHA-256 confirmados por rematerialização",
-        "html_bytes": 459375,
+        "html_sha256": "3967bde7f8bd55cbecd48dbc5609df1322ad5b77df93df893d834125aebd19a0",
+        "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-03-Declive.html; SHA-256 e bytes confirmados após rematerialização",
+        "html_bytes": 461544,
         "atom_body_sha256": "e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc8537",
-        "source_evidence": "Atom/Takeout e corpus: 4.765 caracteres idênticos sem normalização, oito blocos, 14 quebras e sete fotografias originais idênticas. Nenhuma âncora histórica, comentário ou áudio acrescentado.",
-        "composition": "Aba persistente com título e autoria; sete fotografias originais sem recorte e sem grafismos ou animações adicionais, trocadas nos pontos correspondentes à leitura, com avanço/retorno para os respectivos trechos e manutenção da última durante a coda. Em Só conteúdo, fotografias nos pontos autorais.",
-        "tests": "Comparação literal de fonte/corpus, DOM autoral e imagens; sintaxe e lógica JavaScript idênticas, testes simulados anteriores repetidos com sucesso; CSS conferido estaticamente. Navegador impediu abertura do HTML privado; renderização efetiva e resolução visual ainda não confirmadas.",
-        "not_published": true,
-        "revision_scope": "Correção CSS do fundo explícito de toda área de leitura e dos limites de largura/colunas na versão móvel; composição, texto, mídias, navegação e JavaScript anteriores mantidos."
+        "source_evidence": "Atom/Takeout/corpus: 4.765 caracteres idênticos, oito blocos, 14 quebras e sete fotografias originais byte a byte; DOM autoral igual à revisão 1 anterior, sem novos links, áudio ou comentários.",
+        "composition": "Campo fotográfico persistente em grafite, texto em papel; fotografias como sequência vertical de passagem vinculada à rolagem no começo de cada trecho, sem temporizador ou formas adicionais. Alternância direita/esquerda documentada no Atom e escala relativa às larguras autênticas; imagem inteira quando assentada. A sétima permanece na coda. Só conteúdo e ampliação preservados.",
+        "tests": "Comparação literal, hashes de mídia, DOM autoral; sintaxe JS e DOM simulado: sete estados, passagem intermediária/assentada, retorno, dimensão móvel, navegação e ampliação de ambas as fotografias em deslocamento e modo Só conteúdo. Não foi possível confirmar renderização real no ambiente; prévia privada não publicada.",
+        "not_published": true
       },
       "previous_study_checkpoints": [
         {
@@ -1990,6 +1989,21 @@
           "not_published": true,
           "feedback_date": "2026-12-19",
           "feedback": "Captura fornecida por Miguel: área de leitura com fundo preto e corte lateral direito de texto, fotografia e controles; não configura rejeição estética explícita."
+        },
+        {
+          "version": "Estudo 02 — Sequência fotográfica — revisão 1",
+          "status": "superseded_by_aesthetic_study",
+          "html_sha256": "0282f6188133d103e40368112cc6a86cd2da2acea8d8fd1286071e3ebf7e801c",
+          "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-02-revisao-1.html; bytes e SHA-256 confirmados por rematerialização",
+          "html_bytes": 459375,
+          "atom_body_sha256": "e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc8537",
+          "source_evidence": "Atom/Takeout e corpus: 4.765 caracteres idênticos sem normalização, oito blocos, 14 quebras e sete fotografias originais idênticas. Nenhuma âncora histórica, comentário ou áudio acrescentado.",
+          "composition": "Aba persistente com título e autoria; sete fotografias originais sem recorte e sem grafismos ou animações adicionais, trocadas nos pontos correspondentes à leitura, com avanço/retorno para os respectivos trechos e manutenção da última durante a coda. Em Só conteúdo, fotografias nos pontos autorais.",
+          "tests": "Comparação literal de fonte/corpus, DOM autoral e imagens; sintaxe e lógica JavaScript idênticas, testes simulados anteriores repetidos com sucesso; CSS conferido estaticamente. Navegador impediu abertura do HTML privado; renderização efetiva e resolução visual ainda não confirmadas.",
+          "not_published": true,
+          "revision_scope": "Correção CSS do fundo explícito de toda área de leitura e dos limites de largura/colunas na versão móvel; composição, texto, mídias, navegação e JavaScript anteriores mantidos.",
+          "feedback_date": "2026-12-19",
+          "feedback": "Miguel: «This is a bit boring...»; insatisfação com o tratamento visual, sem aprovação individual ou rejeição formal da revisão."
         }
       ]
     },
@@ -8583,7 +8597,7 @@
     "next_study": {
       "id": "p-2861741222008789281",
       "title": "Descendo",
-      "version": "Estudo 02 — Sequência fotográfica — revisão 1",
+      "version": "Estudo 03 — Declive",
       "status": "awaiting_individual_decision"
     },
     "remaining_hold": [
