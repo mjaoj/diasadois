@@ -1951,16 +1951,32 @@
       "functional_homologation": "not_confirmed",
       "batch": null,
       "study_checkpoint": {
-        "version": "Estudo 01 — Cartografia oblíqua",
+        "version": "Estudo 02 — Sequência fotográfica",
         "status": "awaiting_individual_decision",
-        "html_sha256": "51e63cc07440cef93693c4b14dad2220ddf4bd1cb01f62323852e6d5fcb02953",
-        "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-01-Cartografia-obliqua.html; SHA-256 e bytes confirmados após rematerialização",
-        "html_bytes": 456680,
+        "html_sha256": "098184b4348a89813e829f800647fbe0428c7182259d49d8e515f5f323ca4604",
+        "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-02-Sequencia-fotografica.html; SHA-256 e bytes verificados após rematerialização",
+        "html_bytes": 458717,
         "atom_body_sha256": "e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc8537",
-        "source_evidence": "Atom/Takeout e corpus posts-1.js: 4.765 caracteres autorais idênticos sem normalização, oito blocos, 14 quebras, sete fotografias locais byte a byte do Takeout na ordem original; zero comentários/áudio/links históricos.",
-        "tests": "Sintaxe JS e testes de lógica com DOM simulado (oito estados, redimensionamento, Só conteúdo e sete ampliações); Chromium local não iniciou, renderização real e interações no navegador não confirmadas.",
+        "source_evidence": "Atom/Takeout e corpus: 4.765 caracteres idênticos sem normalização, oito blocos, 14 quebras e sete fotografias originais idênticas. Nenhuma âncora histórica, comentário ou áudio acrescentado.",
+        "composition": "Aba persistente com título e autoria; sete fotografias originais sem recorte e sem grafismos ou animações adicionais, trocadas nos pontos correspondentes à leitura, com avanço/retorno para os respectivos trechos e manutenção da última durante a coda. Em Só conteúdo, fotografias nos pontos autorais.",
+        "tests": "Comparação literal e hashes de imagens; sintaxe JS; DOM simulado: sequência, retorno, redimensionamento, navegação por foto, ampliação na aba e no modo Só conteúdo, alternância de modo. Chromium local não iniciou; renderização e funcionamento em navegador real não confirmados.",
         "not_published": true
-      }
+      },
+      "previous_study_checkpoints": [
+        {
+          "version": "Estudo 01 — Cartografia oblíqua",
+          "status": "rejected_explicitly",
+          "html_sha256": "51e63cc07440cef93693c4b14dad2220ddf4bd1cb01f62323852e6d5fcb02953",
+          "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-01-Cartografia-obliqua.html; SHA-256 e bytes confirmados após rematerialização",
+          "html_bytes": 456680,
+          "atom_body_sha256": "e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc8537",
+          "source_evidence": "Atom/Takeout e corpus posts-1.js: 4.765 caracteres autorais idênticos sem normalização, oito blocos, 14 quebras, sete fotografias locais byte a byte do Takeout na ordem original; zero comentários/áudio/links históricos.",
+          "tests": "Sintaxe JS e testes de lógica com DOM simulado (oito estados, redimensionamento, Só conteúdo e sete ampliações); Chromium local não iniciou, renderização real e interações no navegador não confirmadas.",
+          "not_published": true,
+          "decision_date": "2026-12-19",
+          "decision": "Miguel: «Não gostei. Prefiro uma solução em que as fotos vão aparecendo na aba fixa, como já temos em alguns exemplo. Também os grafismos e os movimentos não me parecem coerentes com o texto!»"
+        }
+      ]
     },
     {
       "id": "p-4907349557938095065",
@@ -8552,7 +8568,7 @@
     "next_study": {
       "id": "p-2861741222008789281",
       "title": "Descendo",
-      "version": "Estudo 01 — Cartografia oblíqua",
+      "version": "Estudo 02 — Sequência fotográfica",
       "status": "awaiting_individual_decision"
     },
     "remaining_hold": [
