@@ -2037,7 +2037,19 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": null,
+      "study_checkpoint": {
+        "version": "Estudo 01 — Contracampo",
+        "status": "awaiting_individual_decision",
+        "html_sha256": "346ab9561f262be2876bfcded33b215a82f7216a73ce1fd9f90d343e4d818643",
+        "archive": "HTML autônomo privado na Library do titular: Sebastiao-Estudo-01-Contracampo.html; bytes e SHA-256 confirmados após rematerialização",
+        "html_bytes": 63234,
+        "atom_body_sha256": "50e65036866dbe1f4795defac4c853aafb4ae81a1c0433c8b63014559f99e178",
+        "source_evidence": "Atom/Takeout, corpus vigente posts-2.js e HTML: 6.945 caracteres autorais idênticos sem normalização, sete blocos, 12 quebras; itálico autoral preservado. Uma fotografia 16.jpg (507×363, 34.506 bytes, ID 5366479037614712258), SHA-256 cc23b923b5cebf92545aaac720edad09c61c92752e2afdc0d787309df5816cfa; bytes idênticos ao Takeout; sem comentário, áudio ou links históricos. Divergência registrada: inventory.json informa comprimentos 5.771/5.771, não reproduzidos pelo corpus vigente e Atom. Evidência direta de identidade literal prevalece para este estudo; contagem do inventário não alterada silenciosamente. Nenhuma identidade atribuída à pessoa da fotografia.",
+        "composition": "Contracampo: faixa persistente com título, autoria e fotografia única integral; posição e escala da fotografia, espaço negativo, divisão vertical e tonalidades claras mudam em nove âncoras literais da leitura (evitar olhar a estrada, lenda, ambiguidade de Jorge, silêncio/imobilidade, sopa, Sebastião à frente, Jukebox, alternância do olhar, coda). Sem reprodução da música mencionada. Papel claro e coluna de leitura estável; Só conteúdo e ampliação da imagem.",
+        "tests": "Comparação literal da fonte, corpus e HTML, itálico, metadados e hash da fotografia; sintaxe JS e DOM simulado: dez estados, limites geométricos, imobilidade, retorno, faixa estreita, ampliação e modo Só conteúdo. Renderização e interações em navegador real não confirmadas.",
+        "not_published": true
+      }
     },
     {
       "id": "p-3637295212473149874",
@@ -8614,7 +8626,8 @@
     "next_study": {
       "id": "p-4907349557938095065",
       "title": "Sebastião",
-      "status": "source_reconciliation_pending"
+      "version": "Estudo 01 — Contracampo",
+      "status": "awaiting_individual_decision"
     },
     "remaining_hold": [
       "p-1663457707945711118"
