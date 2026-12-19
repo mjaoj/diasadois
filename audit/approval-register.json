@@ -2327,14 +2327,14 @@
       "batch": "lote-09",
       "study_checkpoint": {
         "date": "2026-12-19",
-        "variant_id": "estudo-03-tres-passagens",
-        "variant_name": "Estudo 03 — Três passagens",
-        "html_file": "A-Igreja-de-Sao-Jorge-Estudo-03-Tres-passagens.html",
-        "html_sha256": "82807d8f830273eb9f0755a046c469f47b4bcb71889d64ded1af7d757c44e357",
-        "html_bytes": 10100,
-        "tests": "Chromium 1440×900 e 390×844: três controles levam às passagens literais visíveis; seleção única, entrada e saída de Só conteúdo; campo móvel ~30%; sem erro JavaScript, solicitação externa ou rolagem horizontal.",
+        "variant_id": "estudo-04-um-banco-na-igreja",
+        "variant_name": "Estudo 04 — Um banco na igreja",
+        "html_file": "A-Igreja-de-Sao-Jorge-Estudo-04-Um-banco-na-igreja.html",
+        "html_sha256": "e678095e1e079b23a3d03a442fcbced11658e205efb8718319a3f9dc51f3dc3c",
+        "html_bytes": 8420,
+        "tests": "Chromium 1440×900 e 390×844: três estados entre a escuta e a volta, reversão ao voltar no texto, modo Só conteúdo nos dois sentidos, oito quebras, campo móvel 237,9 px (~30%), sem exceções JS, rede externa ou rolagem horizontal.",
         "state": "pending_author_review",
-        "archives": "Library privada e Drive privado relidos e idênticos.",
+        "archives": "Library privada relida e cotejada; Drive privado com SHA-256 e tamanho confirmados.",
         "contains_original_media": false
       },
       "previous_study_checkpoints": [
@@ -2363,6 +2363,19 @@
           "archives": "Library privada e Drive privado relidos e idênticos.",
           "contains_original_media": false,
           "author_decision": "Miguel rejeitou expressamente o Estudo 02 — De ouvido e determinou considerar os HTMLs aprovados como referência."
+        },
+        {
+          "date": "2026-12-19",
+          "variant_id": "estudo-03-tres-passagens",
+          "variant_name": "Estudo 03 — Três passagens",
+          "html_file": "A-Igreja-de-Sao-Jorge-Estudo-03-Tres-passagens.html",
+          "html_sha256": "82807d8f830273eb9f0755a046c469f47b4bcb71889d64ded1af7d757c44e357",
+          "html_bytes": 10100,
+          "tests": "Chromium 1440×900 e 390×844: três controles levam às passagens literais visíveis; seleção única, entrada e saída de Só conteúdo; campo móvel ~30%; sem erro JavaScript, solicitação externa ou rolagem horizontal.",
+          "state": "rejected",
+          "archives": "Library privada e Drive privado relidos e idênticos.",
+          "contains_original_media": false,
+          "author_decision": "Miguel selecionou «REJEITAR» para o Estudo 03 — Três passagens em 19/12/2026, sem justificativa adicional. Arquivo preservado."
         }
       ]
     },
