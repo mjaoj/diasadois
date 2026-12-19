@@ -1951,16 +1951,17 @@
       "functional_homologation": "not_confirmed",
       "batch": null,
       "study_checkpoint": {
-        "version": "Estudo 02 — Sequência fotográfica",
+        "version": "Estudo 02 — Sequência fotográfica — revisão 1",
         "status": "awaiting_individual_decision",
-        "html_sha256": "098184b4348a89813e829f800647fbe0428c7182259d49d8e515f5f323ca4604",
-        "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-02-Sequencia-fotografica.html; SHA-256 e bytes verificados após rematerialização",
-        "html_bytes": 458717,
+        "html_sha256": "0282f6188133d103e40368112cc6a86cd2da2acea8d8fd1286071e3ebf7e801c",
+        "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-02-revisao-1.html; bytes e SHA-256 confirmados por rematerialização",
+        "html_bytes": 459375,
         "atom_body_sha256": "e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc8537",
         "source_evidence": "Atom/Takeout e corpus: 4.765 caracteres idênticos sem normalização, oito blocos, 14 quebras e sete fotografias originais idênticas. Nenhuma âncora histórica, comentário ou áudio acrescentado.",
         "composition": "Aba persistente com título e autoria; sete fotografias originais sem recorte e sem grafismos ou animações adicionais, trocadas nos pontos correspondentes à leitura, com avanço/retorno para os respectivos trechos e manutenção da última durante a coda. Em Só conteúdo, fotografias nos pontos autorais.",
-        "tests": "Comparação literal e hashes de imagens; sintaxe JS; DOM simulado: sequência, retorno, redimensionamento, navegação por foto, ampliação na aba e no modo Só conteúdo, alternância de modo. Chromium local não iniciou; renderização e funcionamento em navegador real não confirmados.",
-        "not_published": true
+        "tests": "Comparação literal de fonte/corpus, DOM autoral e imagens; sintaxe e lógica JavaScript idênticas, testes simulados anteriores repetidos com sucesso; CSS conferido estaticamente. Navegador impediu abertura do HTML privado; renderização efetiva e resolução visual ainda não confirmadas.",
+        "not_published": true,
+        "revision_scope": "Correção CSS do fundo explícito de toda área de leitura e dos limites de largura/colunas na versão móvel; composição, texto, mídias, navegação e JavaScript anteriores mantidos."
       },
       "previous_study_checkpoints": [
         {
@@ -1975,6 +1976,20 @@
           "not_published": true,
           "decision_date": "2026-12-19",
           "decision": "Miguel: «Não gostei. Prefiro uma solução em que as fotos vão aparecendo na aba fixa, como já temos em alguns exemplo. Também os grafismos e os movimentos não me parecem coerentes com o texto!»"
+        },
+        {
+          "version": "Estudo 02 — Sequência fotográfica",
+          "status": "superseded_by_technical_revision",
+          "html_sha256": "098184b4348a89813e829f800647fbe0428c7182259d49d8e515f5f323ca4604",
+          "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-02-Sequencia-fotografica.html; SHA-256 e bytes verificados após rematerialização",
+          "html_bytes": 458717,
+          "atom_body_sha256": "e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc8537",
+          "source_evidence": "Atom/Takeout e corpus: 4.765 caracteres idênticos sem normalização, oito blocos, 14 quebras e sete fotografias originais idênticas. Nenhuma âncora histórica, comentário ou áudio acrescentado.",
+          "composition": "Aba persistente com título e autoria; sete fotografias originais sem recorte e sem grafismos ou animações adicionais, trocadas nos pontos correspondentes à leitura, com avanço/retorno para os respectivos trechos e manutenção da última durante a coda. Em Só conteúdo, fotografias nos pontos autorais.",
+          "tests": "Comparação literal e hashes de imagens; sintaxe JS; DOM simulado: sequência, retorno, redimensionamento, navegação por foto, ampliação na aba e no modo Só conteúdo, alternância de modo. Chromium local não iniciou; renderização e funcionamento em navegador real não confirmados.",
+          "not_published": true,
+          "feedback_date": "2026-12-19",
+          "feedback": "Captura fornecida por Miguel: área de leitura com fundo preto e corte lateral direito de texto, fotografia e controles; não configura rejeição estética explícita."
         }
       ]
     },
@@ -8568,7 +8583,7 @@
     "next_study": {
       "id": "p-2861741222008789281",
       "title": "Descendo",
-      "version": "Estudo 02 — Sequência fotográfica",
+      "version": "Estudo 02 — Sequência fotográfica — revisão 1",
       "status": "awaiting_individual_decision"
     },
     "remaining_hold": [
