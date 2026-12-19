@@ -57,8 +57,8 @@
       "variant_name": "Estudo 01 — Contracampo (fotografia corrigida)",
       "date": "2026-12-19",
       "based_on": "estudo-01-contracampo-original-recuperado",
-      "state": "awaiting_aesthetic_approval",
-      "approved": false,
+      "state": "aesthetically_approved",
+      "approved": true,
       "integrated": false,
       "html": {
         "file": "Sebastiao-Estudo-01-Contracampo-foto-corrigida.html",
@@ -117,10 +117,13 @@
           ]
         }
       ],
-      "author_decision": "Correção da fotografia autorizada pelo fornecimento explícito; avaliação da composição ainda pendente",
+      "author_decision": "Aprovação estética individual do Estudo 01 — Contracampo com fotografia 16.webp fornecida pelo autor. Não inclui integração, publicação nem homologação funcional.",
       "functional_homologation": "not_confirmed",
       "tests": "Chromium desktop 1440×900 e celular 390×844, sem erros JS; leitor de tela, zoom ampliado e navegação direta não homologados",
-      "media_reconciliation": "author_selection_verified"
+      "media_reconciliation": "author_selection_verified",
+      "approval_date": "2026-12-19",
+      "approval_evidence": "Miguel: «Aprovo o último estudo», em 19/12/2026, referente ao HTML de Sebastião com a fotografia corrigida, SHA-256 0e57c777f89087173b8e478fd25f199d28e5dccb47de51067172534c284afd5c",
+      "publication": "not_authorized"
     },
     {
       "post_id": "p-4342982096839287995",
