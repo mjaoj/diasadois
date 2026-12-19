@@ -1941,18 +1941,18 @@
       "title": "Descendo",
       "author": "Saavedra",
       "publication_date": "2009-08-04",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 04 — Miradouros",
+      "approval_evidence": "Miguel, 19/12/2026: «Aprovo Descendo — Estudo 04 — Miradouros, SHA-256 db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9. Registre e prossiga.»",
+      "approved_html_sha256": "db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null,
+      "batch": "lote-08",
       "study_checkpoint": {
         "version": "Estudo 04 — Miradouros",
-        "status": "awaiting_individual_decision",
+        "status": "approved_pending_batch",
         "html_sha256": "db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9",
         "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-04-Miradouros.html; SHA-256 e bytes confirmados após rematerialização",
         "html_bytes": 462704,
@@ -2019,7 +2019,10 @@
           "feedback_date": "2026-12-19",
           "feedback": "Miguel: «Não gostei do dark background. Talvez uns efeitos ou animações coerentes com o texto?»; rejeição expressa do fundo escuro, solicitação de efeitos coerentes com a publicação."
         }
-      ]
+      ],
+      "approved_html_archive": "Library privada do titular: Descendo-Estudo-04-Miradouros.html",
+      "archive_status": "exact_html_sha256_verified_after_materialization",
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-4907349557938095065",
@@ -8609,10 +8612,9 @@
     "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
     "pages_run": 50383132339,
     "next_study": {
-      "id": "p-2861741222008789281",
-      "title": "Descendo",
-      "version": "Estudo 04 — Miradouros",
-      "status": "awaiting_individual_decision"
+      "id": "p-4907349557938095065",
+      "title": "Sebastião",
+      "status": "source_reconciliation_pending"
     },
     "remaining_hold": [
       "p-1663457707945711118"
