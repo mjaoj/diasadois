@@ -1951,15 +1951,15 @@
       "functional_homologation": "not_confirmed",
       "batch": null,
       "study_checkpoint": {
-        "version": "Estudo 03 — Declive",
+        "version": "Estudo 04 — Miradouros",
         "status": "awaiting_individual_decision",
-        "html_sha256": "3967bde7f8bd55cbecd48dbc5609df1322ad5b77df93df893d834125aebd19a0",
-        "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-03-Declive.html; SHA-256 e bytes confirmados após rematerialização",
-        "html_bytes": 461544,
+        "html_sha256": "db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9",
+        "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-04-Miradouros.html; SHA-256 e bytes confirmados após rematerialização",
+        "html_bytes": 462704,
         "atom_body_sha256": "e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc8537",
-        "source_evidence": "Atom/Takeout/corpus: 4.765 caracteres idênticos, oito blocos, 14 quebras e sete fotografias originais byte a byte; DOM autoral igual à revisão 1 anterior, sem novos links, áudio ou comentários.",
-        "composition": "Campo fotográfico persistente em grafite, texto em papel; fotografias como sequência vertical de passagem vinculada à rolagem no começo de cada trecho, sem temporizador ou formas adicionais. Alternância direita/esquerda documentada no Atom e escala relativa às larguras autênticas; imagem inteira quando assentada. A sétima permanece na coda. Só conteúdo e ampliação preservados.",
-        "tests": "Comparação literal, hashes de mídia, DOM autoral; sintaxe JS e DOM simulado: sete estados, passagem intermediária/assentada, retorno, dimensão móvel, navegação e ampliação de ambas as fotografias em deslocamento e modo Só conteúdo. Não foi possível confirmar renderização real no ambiente; prévia privada não publicada.",
+        "source_evidence": "Atom/Takeout/corpus: 4.765 caracteres idênticos, oito blocos, 14 quebras e sete imagens autênticas byte a byte. DOM autoral idêntico ao Estudo 03 após retirar apenas seis spans técnicos que ancoram frases literais. Nenhum texto, link, comentário ou áudio acrescentado.",
+        "composition": "Aba fixa e leitura em tons claros; sete fotografias sem máscara ou recorte, com movimentos variados ligados a seis passagens literais: Atlas Medici (ampliação), descendo sempre (deslocamento oblíquo para baixo), miradouro (abertura e horizonte), homem diante do mar (imobilidade), sob determinada perspectiva (deslocamento lateral), deambulação até parar na praça, telefonema (corte e imobilidade). Traço horizontal discreto prolonga visualmente o horizonte das fotos 09/10 fora da área fotográfica, sem medida cartográfica. Sétima mantida na coda; modo Só conteúdo e ampliação.",
+        "tests": "Comparação literal, hashes de mídia, sintaxe JS e DOM simulado: sete estados com limites do campo e razão intrínseca, seis âncoras, movimentos distintos, pausas, retorno, adaptação móvel, navegação, ampliação e alternância de modo. Renderização real não confirmada no ambiente.",
         "not_published": true
       },
       "previous_study_checkpoints": [
@@ -2004,6 +2004,20 @@
           "revision_scope": "Correção CSS do fundo explícito de toda área de leitura e dos limites de largura/colunas na versão móvel; composição, texto, mídias, navegação e JavaScript anteriores mantidos.",
           "feedback_date": "2026-12-19",
           "feedback": "Miguel: «This is a bit boring...»; insatisfação com o tratamento visual, sem aprovação individual ou rejeição formal da revisão."
+        },
+        {
+          "version": "Estudo 03 — Declive",
+          "status": "superseded_by_aesthetic_study",
+          "html_sha256": "3967bde7f8bd55cbecd48dbc5609df1322ad5b77df93df893d834125aebd19a0",
+          "archive": "HTML autônomo privado na Library do titular: Descendo-Estudo-03-Declive.html; SHA-256 e bytes confirmados após rematerialização",
+          "html_bytes": 461544,
+          "atom_body_sha256": "e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc8537",
+          "source_evidence": "Atom/Takeout/corpus: 4.765 caracteres idênticos, oito blocos, 14 quebras e sete fotografias originais byte a byte; DOM autoral igual à revisão 1 anterior, sem novos links, áudio ou comentários.",
+          "composition": "Campo fotográfico persistente em grafite, texto em papel; fotografias como sequência vertical de passagem vinculada à rolagem no começo de cada trecho, sem temporizador ou formas adicionais. Alternância direita/esquerda documentada no Atom e escala relativa às larguras autênticas; imagem inteira quando assentada. A sétima permanece na coda. Só conteúdo e ampliação preservados.",
+          "tests": "Comparação literal, hashes de mídia, DOM autoral; sintaxe JS e DOM simulado: sete estados, passagem intermediária/assentada, retorno, dimensão móvel, navegação e ampliação de ambas as fotografias em deslocamento e modo Só conteúdo. Não foi possível confirmar renderização real no ambiente; prévia privada não publicada.",
+          "not_published": true,
+          "feedback_date": "2026-12-19",
+          "feedback": "Miguel: «Não gostei do dark background. Talvez uns efeitos ou animações coerentes com o texto?»; rejeição expressa do fundo escuro, solicitação de efeitos coerentes com a publicação."
         }
       ]
     },
@@ -8597,7 +8611,7 @@
     "next_study": {
       "id": "p-2861741222008789281",
       "title": "Descendo",
-      "version": "Estudo 03 — Declive",
+      "version": "Estudo 04 — Miradouros",
       "status": "awaiting_individual_decision"
     },
     "remaining_hold": [
