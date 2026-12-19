@@ -63,12 +63,15 @@ if (gate || htmlFile || mediaFiles.length) {
     if (!htmlFile) fail('Porta de decisão requer --verify-html com arquivo recuperado, não apenas metadados');
     if (r.media.length && mediaFiles.length!==r.media.length) fail('Porta de decisão requer prova de cada mídia na ordem do manifesto: use --verify-media para cada arquivo');
     if (!r.text_integrity?.verified) fail('Texto autoral sem verificação: ' + variant);
-    if (!verified.length) fail('Não há arquivo arquivado e relido: ' + variant);
+    if (new Set(verified.map(a=>a.provider)).size < 2) fail('Estudo não preservado com redundância: são necessárias duas cópias independentes e relidas');
+    for (const m of r.media) {
+      const copies=(m.archive??[]).filter(a=>a.readback_verified && a.verified_sha256===m.sha256 && a.verified_bytes===m.bytes);
+      if (new Set(copies.map(a=>a.provider)).size < 2) fail('Mídia sem duas cópias independentes verificadas: '+m.file);
+    }
     if (r.media.some(m=>m.association!=='author_selected' && m.association!=='source_verified')) fail('Associação fotográfica não validada: ' + variant);
     if (gate==='integrate') {
       const e=byId.get(id);
       if (!r.approved || e.study_state!=='approved' || e.approved_version!==r.variant_name || e.approved_html_sha256!==r.html.sha256) fail('Aprovação explícita e hash da variante não correspondem ao registro canônico');
-      if (new Set(verified.map(a=>a.provider)).size < 2) fail('Integração bloqueada: faltam duas cópias independentes com leitura de volta');
       if (r.functional_homologation!=='passed') fail('Integração bloqueada: homologação funcional não confirmada');
     }
   }
