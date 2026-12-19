@@ -2054,7 +2054,19 @@
           "author_supplied_file": "Sebastiao-Estudo-01-Contracampo.html",
           "sha256": "346ab9561f262be2876bfcded33b215a82f7216a73ce1fd9f90d343e4d818643",
           "bytes": 63234,
-          "library_path": "/Dias a Dois/Sebastiao-Estudo-01-Contracampo-ORIGINAL-recuperado.html"
+          "library_path": "/Dias a Dois/Sebastiao-Estudo-01-Contracampo-ORIGINAL-recuperado.html",
+          "archives": [
+            {
+              "provider": "Library",
+              "name": "Sebastiao-Estudo-01-Contracampo-ORIGINAL-recuperado.html",
+              "readback_sha256": "346ab9561f262be2876bfcded33b215a82f7216a73ce1fd9f90d343e4d818643"
+            },
+            {
+              "provider": "Google Drive",
+              "name": "Sebastiao-Estudo-01-Contracampo-ORIGINAL-recuperado.html",
+              "readback_sha256": "346ab9561f262be2876bfcded33b215a82f7216a73ce1fd9f90d343e4d818643"
+            }
+          ]
         },
         "photo_correction": {
           "status": "author_specified_photo_replaced_in_private_html",
@@ -2079,7 +2091,25 @@
           "visual_approval": "pending",
           "functional_homologation": "pending",
           "integration": "not_authorized",
-          "publication": "not_authorized"
+          "publication": "not_authorized",
+          "archives": [
+            {
+              "provider": "Library",
+              "html": "Sebastiao-Estudo-01-Contracampo-foto-corrigida.html",
+              "photo": "Sebastiao-fotografia-correta-16.webp",
+              "readback_verified": true
+            },
+            {
+              "provider": "Google Drive",
+              "html": "Sebastiao-Estudo-01-Contracampo-foto-corrigida.html",
+              "photo": "Sebastiao-fotografia-correta-16.webp",
+              "readback_verified": true
+            }
+          ],
+          "manifest": "audit/studies/manifest.json",
+          "archive_protocol": "audit/studies/README.md",
+          "release_gate": "audit/check-study-archive.mjs",
+          "aesthetic_approval": "pending"
         }
       }
     },
