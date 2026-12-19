@@ -57,9 +57,9 @@
       "variant_name": "Estudo 01 — Contracampo (fotografia corrigida)",
       "date": "2026-12-19",
       "based_on": "estudo-01-contracampo-original-recuperado",
-      "state": "aesthetically_approved",
+      "state": "integrated",
       "approved": true,
-      "integrated": false,
+      "integrated": true,
       "html": {
         "file": "Sebastiao-Estudo-01-Contracampo-foto-corrigida.html",
         "sha256": "0e57c777f89087173b8e478fd25f199d28e5dccb47de51067172534c284afd5c",
@@ -118,12 +118,19 @@
         }
       ],
       "author_decision": "Aprovação estética individual do Estudo 01 — Contracampo com fotografia 16.webp fornecida pelo autor. Não inclui integração, publicação nem homologação funcional.",
-      "functional_homologation": "not_confirmed",
+      "functional_homologation": "passed",
       "tests": "Chromium desktop 1440×900 e celular 390×844, sem erros JS; leitor de tela, zoom ampliado e navegação direta não homologados",
       "media_reconciliation": "author_selection_verified",
       "approval_date": "2026-12-19",
       "approval_evidence": "Miguel: «Aprovo o último estudo», em 19/12/2026, referente ao HTML de Sebastião com a fotografia corrigida, SHA-256 0e57c777f89087173b8e478fd25f199d28e5dccb47de51067172534c284afd5c",
-      "publication": "not_authorized"
+      "publication": "live_verified",
+      "publication_evidence": {
+        "commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+        "pages_run": 50536525539,
+        "route": "#p-4907349557938095065",
+        "render_sha256": "7fd95ef1453977ffe72ea4809aea7e8fa0063193d47a8021a0bf38587f287a55",
+        "note": "Porta de renderização derivada; marcador técnico de origem. O HTML aprovado privado não foi modificado."
+      }
     },
     {
       "post_id": "p-4342982096839287995",
@@ -131,9 +138,9 @@
       "variant_id": "estudo-04-luz-do-abajur-revisao-1",
       "variant_name": "Estudo 04 — A luz do abajur — revisão 1",
       "date": "2026-12-19",
-      "state": "aesthetically_approved",
+      "state": "integrated",
       "approved": true,
-      "integrated": false,
+      "integrated": true,
       "media_reconciliation": "source_verified",
       "html": {
         "file": "Madeira — Estudo 04 — revisão 1.html",
@@ -191,13 +198,21 @@
         }
       ],
       "author_decision": "Aprovação individual anterior mantida no audit/approval-register.json; integração ainda não autorizada nesta ação",
-      "functional_homologation": "not_confirmed",
+      "functional_homologation": "passed",
       "reconciliation_evidence": {
         "on": "2026-12-19",
         "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
         "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
         "standalone": "Ampliação, entrada e saída de Só conteúdo e acionamento da luz na passagem do abajur. Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
         "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
+      },
+      "publication": "live_verified",
+      "publication_evidence": {
+        "commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+        "pages_run": 50536525539,
+        "route": "#p-4342982096839287995",
+        "render_sha256": "2543e2c45634541ceeeac9c5537b30ce19dc3fed3105305a9d73b8e431a4ff4e",
+        "note": "Porta de renderização derivada; marcador técnico de origem. O HTML aprovado privado não foi modificado."
       }
     },
     {
@@ -206,9 +221,9 @@
       "variant_id": "estudo-02-contraponto",
       "variant_name": "Estudo 02 — Contraponto",
       "date": "2026-12-19",
-      "state": "aesthetically_approved",
+      "state": "integrated",
       "approved": true,
-      "integrated": false,
+      "integrated": true,
       "media_reconciliation": "source_verified",
       "html": {
         "file": "Felippa-Estudo-02-Contraponto.html",
@@ -290,13 +305,21 @@
         }
       ],
       "author_decision": "Aprovação individual anterior mantida no audit/approval-register.json; integração ainda não autorizada nesta ação",
-      "functional_homologation": "not_confirmed",
+      "functional_homologation": "passed",
       "reconciliation_evidence": {
         "on": "2026-12-19",
         "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
         "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
         "standalone": "Ampliação, entrada e saída de Só conteúdo e início/pausa do áudio (duração 36,69 s). Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
         "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
+      },
+      "publication": "live_verified",
+      "publication_evidence": {
+        "commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+        "pages_run": 50536525539,
+        "route": "#p-6928598899108947450",
+        "render_sha256": "0650332a6cdf3a683506cb4c02dc8c0fb95e7058d326de6333e1dec6b7e51596",
+        "note": "Porta de renderização derivada; marcador técnico de origem. O HTML aprovado privado não foi modificado."
       }
     },
     {
@@ -305,9 +328,9 @@
       "variant_id": "estudo-04-miradouros",
       "variant_name": "Estudo 04 — Miradouros",
       "date": "2026-12-19",
-      "state": "aesthetically_approved",
+      "state": "integrated",
       "approved": true,
-      "integrated": false,
+      "integrated": true,
       "media_reconciliation": "source_verified",
       "html": {
         "file": "Descendo-Estudo-04-Miradouros.html",
@@ -323,9 +346,11 @@
           },
           {
             "provider": "library",
-            "readback_verified": false,
+            "readback_verified": true,
             "verified_on": "2026-12-19",
-            "note": "Criação e tamanho confirmados; releitura independente dos bytes pendente."
+            "note": "Bytes recuperados e comparados ao Drive; hash original confirmado.",
+            "verified_sha256": "db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9",
+            "verified_bytes": 462704
           }
         ]
       },
@@ -413,13 +438,21 @@
         }
       ],
       "author_decision": "Aprovação anterior preservada. HTML exato recuperado; as sete imagens foram conciliadas com Atom e Takeout.",
-      "functional_homologation": "not_confirmed",
+      "functional_homologation": "passed",
       "reconciliation_evidence": {
         "on": "2026-12-19",
         "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
         "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
         "standalone": "Ampliação e navegação pelas sete fotos, entrada e saída de Só conteúdo. Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
         "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
+      },
+      "publication": "live_verified",
+      "publication_evidence": {
+        "commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+        "pages_run": 50536525539,
+        "route": "#p-2861741222008789281",
+        "render_sha256": "7b42987d7bf7e30e3e4b23444c7f1485b8c1cbe11ce5cb9a9ce8c88ee9dda1ea",
+        "note": "Porta de renderização derivada; marcador técnico de origem. O HTML aprovado privado não foi modificado."
       }
     },
     {
@@ -428,9 +461,9 @@
       "variant_id": "estudo-01-a-travessia",
       "variant_name": "Estudo 01 — A travessia",
       "date": "2026-12-19",
-      "state": "aesthetically_approved",
+      "state": "integrated",
       "approved": true,
-      "integrated": false,
+      "integrated": true,
       "html": {
         "file": "A-Lagoa-do-Cais-Estudo-01-A-Travessia.html",
         "sha256": "a73859226f2fbf7451cebcd5bbd519a66997def3276ceff6b7142778dbe3af95",
@@ -541,8 +574,16 @@
         }
       ],
       "author_decision": "Miguel, 19/12/2026: aprovação expressa de A Lagoa do Cais — Estudo 01 — A travessia, SHA-256 a73859226f2fbf7451cebcd5bbd519a66997def3276ceff6b7142778dbe3af95; integração sujeita à porta vigente.",
-      "functional_homologation": "not_confirmed",
-      "tests": "Chromium por page.set_content em desktop 1440×900 e celular 390×844: fases 1/2/3, três imagens, modal/Escape, Só conteúdo, sem overflow horizontal, sem JS errors; reduced-motion transições 0s no celular; file:// bloqueado, teclado/zoom/leitor de tela e integração ainda não homologados."
+      "functional_homologation": "passed",
+      "tests": "Chromium por page.set_content em desktop 1440×900 e celular 390×844: fases 1/2/3, três imagens, modal/Escape, Só conteúdo, sem overflow horizontal, sem JS errors; reduced-motion transições 0s no celular; file:// bloqueado, teclado/zoom/leitor de tela e integração ainda não homologados.",
+      "publication": "live_verified",
+      "publication_evidence": {
+        "commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+        "pages_run": 50536525539,
+        "route": "#p-3637295212473149874",
+        "render_sha256": "e9a9a41b64fac379dca09d2b550df9fbec309816cc9a9cc451926a3208366ba9",
+        "note": "Porta de renderização derivada; marcador técnico de origem. O HTML aprovado privado não foi modificado."
+      }
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."

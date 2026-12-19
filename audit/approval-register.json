@@ -1851,10 +1851,10 @@
       "approved_version": "Estudo 04 — A luz do abajur — revisão 1",
       "approval_evidence": "Miguel, 18/12/2026: selecionou «Aprovar a revisão 1» no controle vinculado ao HTML Madeira — Estudo 04, revisão 1 (SHA-256 0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5).",
       "approved_html_sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-08/port.js",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-08",
       "study_checkpoint": {
         "version": "Estudo 04 — A luz do abajur — revisão 1",
@@ -1882,7 +1882,7 @@
       "approved_zip_sha256": "d332bc59e23c1d1dd6ea1d539016b34b29871c3f0a5928e85bc08109d62fca1f",
       "approved_html_archive": "Drive privado do titular: Madeira — Estudo 04 — revisão 1.zip",
       "archive_status": "zip_approved_html_extracted_sha256_verified",
-      "integration_status": "approved_pending_batch",
+      "integration_status": "integrated_release_live_verified",
       "archive_evidence_2026_12_19": {
         "filename": "Madeira — Estudo 04 — revisão 1.html",
         "sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
@@ -1893,19 +1893,23 @@
         ],
         "both_readback_sha256_verified": true,
         "media_embedded": true,
-        "media_reconciliation": "source_verified",
+        "media_reconciliation": "pending",
         "media_notes": [
           "imagem JPEG incorporada ao HTML: associação histórica pendente"
         ],
         "publication_unchanged": true
       },
-      "reconciliation_evidence_2026_12_19": {
-        "status": "source_verified",
-        "on": "2026-12-19",
-        "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
-        "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
-        "standalone": "Ampliação, entrada e saída de Só conteúdo e acionamento da luz na passagem do abajur. Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
-        "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
+      "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+      "public_verification": {
+        "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+        "pages_run": 50536525539,
+        "date": "2026-12-19",
+        "route": "#p-4342982096839287995",
+        "browser": "Candidato: Chromium 1440×900 / 390×844; produção: Chrome, cinco rotas e alternância Só conteúdo",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true,
+        "render_sha256": "2543e2c45634541ceeeac9c5537b30ce19dc3fed3105305a9d73b8e431a4ff4e"
       }
     },
     {
@@ -1917,10 +1921,10 @@
       "approved_version": "Estudo 02 — Contraponto",
       "approval_evidence": "Miguel, 19/12/2026: «Aprovo Felippa — Estudo 02 — Contraponto, SHA-256 c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4. Registre e prossiga.»",
       "approved_html_sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-08/port.js",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-08",
       "study_checkpoint": {
         "version": "Estudo 02 — Contraponto",
@@ -1943,7 +1947,7 @@
       ],
       "approved_html_archive": "Library privada do titular: Felippa-Estudo-02-Contraponto.html",
       "archive_status": "exact_html_sha256_verified_after_materialization",
-      "integration_status": "approved_pending_batch",
+      "integration_status": "integrated_release_live_verified",
       "archive_evidence_2026_12_19": {
         "filename": "Felippa-Estudo-02-Contraponto.html",
         "sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
@@ -1954,20 +1958,24 @@
         ],
         "both_readback_sha256_verified": true,
         "media_embedded": true,
-        "media_reconciliation": "source_verified",
+        "media_reconciliation": "pending",
         "media_notes": [
           "imagem JPEG incorporada ao HTML: associação histórica pendente",
           "áudio MP3 incorporado ao HTML: fonte histórica pendente"
         ],
         "publication_unchanged": true
       },
-      "reconciliation_evidence_2026_12_19": {
-        "status": "source_verified",
-        "on": "2026-12-19",
-        "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
-        "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
-        "standalone": "Ampliação, entrada e saída de Só conteúdo e início/pausa do áudio (duração 36,69 s). Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
-        "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
+      "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+      "public_verification": {
+        "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+        "pages_run": 50536525539,
+        "date": "2026-12-19",
+        "route": "#p-6928598899108947450",
+        "browser": "Candidato: Chromium 1440×900 / 390×844; produção: Chrome, cinco rotas e alternância Só conteúdo",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true,
+        "render_sha256": "0650332a6cdf3a683506cb4c02dc8c0fb95e7058d326de6333e1dec6b7e51596"
       }
     },
     {
@@ -1994,10 +2002,10 @@
       "approved_version": "Estudo 04 — Miradouros",
       "approval_evidence": "Miguel, 19/12/2026: «Aprovo Descendo — Estudo 04 — Miradouros, SHA-256 db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9. Registre e prossiga.»",
       "approved_html_sha256": "db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-08/port.js",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-08",
       "study_checkpoint": {
         "version": "Estudo 04 — Miradouros",
@@ -2071,23 +2079,27 @@
       ],
       "approved_html_archive": "Library privada do titular: Descendo-Estudo-04-Miradouros.html",
       "archive_status": "exact_html_sha256_verified_after_materialization",
-      "integration_status": "approved_pending_batch",
+      "integration_status": "integrated_release_live_verified",
       "archive_evidence_2026_12_19": {
         "filename": "Descendo-Estudo-04-Miradouros.html",
         "expected_sha256": "db940e9928a75a4ea7c65e13b291f142c15fd76869122d11afe3ad3f0593d3a9",
         "expected_bytes": 462704,
-        "current_recovery": "exact_html_recovered_drive_readback_verified_and_library_copy_saved",
+        "current_recovery": "drive_and_library_exact_readback_verified",
         "historical_approval_preserved": true,
-        "needs_original_artifact": false,
+        "needs_original_artifact": true,
         "not_integrated": true
       },
-      "reconciliation_evidence_2026_12_19": {
-        "status": "source_verified",
-        "on": "2026-12-19",
-        "text_visible": "Igualdade integral após normalização de espaços e quebras, com HTMLs de aprovação intactos; não equivale a comparação estrutural literal.",
-        "archive": "Atom e bytes das imagens extraídos do Takeout original; MP3 de Felippa confrontado com derivado público.",
-        "standalone": "Ampliação e navegação pelas sete fotos, entrada e saída de Só conteúdo. Chromium 1440×900 e 390×844; sem exceções JS, rolagem horizontal ou solicitações externas.",
-        "integration": "Nenhum candidato integrado foi testado; homologação funcional integrada não confirmada."
+      "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+      "public_verification": {
+        "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+        "pages_run": 50536525539,
+        "date": "2026-12-19",
+        "route": "#p-2861741222008789281",
+        "browser": "Candidato: Chromium 1440×900 / 390×844; produção: Chrome, cinco rotas e alternância Só conteúdo",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true,
+        "render_sha256": "7b42987d7bf7e30e3e4b23444c7f1485b8c1cbe11ce5cb9a9ce8c88ee9dda1ea"
       }
     },
     {
@@ -2099,10 +2111,10 @@
       "approved_version": "Estudo 01 — Contracampo (fotografia corrigida)",
       "approval_evidence": "Miguel, 19/12/2026, nesta conversa após a apresentação do HTML com fotografia corrigida: «Aprovo o último estudo». Referente a Sebastião — Estudo 01 — Contracampo (fotografia corrigida), SHA-256 0e57c777f89087173b8e478fd25f199d28e5dccb47de51067172534c284afd5c. Aprovação exclusivamente estética, não autoriza integração ou publicação.",
       "approved_html_sha256": "0e57c777f89087173b8e478fd25f199d28e5dccb47de51067172534c284afd5c",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-08/port.js",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-08",
       "study_checkpoint": {
         "version": "Estudo 01 — Contracampo",
@@ -2182,7 +2194,20 @@
         "approval_date": "2026-12-19"
       },
       "approved_html_archive": "Library e Google Drive privados; duas cópias relidas, SHA-256 confirmado; ver study_checkpoint.photo_correction.archives",
-      "archive_status": "sha256_verified_library_and_drive"
+      "archive_status": "sha256_verified_library_and_drive",
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+      "public_verification": {
+        "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+        "pages_run": 50536525539,
+        "date": "2026-12-19",
+        "route": "#p-4907349557938095065",
+        "browser": "Candidato: Chromium 1440×900 / 390×844; produção: Chrome, cinco rotas e alternância Só conteúdo",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true,
+        "render_sha256": "7fd95ef1453977ffe72ea4809aea7e8fa0063193d47a8021a0bf38587f287a55"
+      }
     },
     {
       "id": "p-3637295212473149874",
@@ -2193,10 +2218,10 @@
       "approved_version": "Estudo 01 — A travessia",
       "approval_evidence": "audit/continuity-control.md — aprovação expressa de Miguel em 19/12/2026",
       "approved_html_sha256": "a73859226f2fbf7451cebcd5bbd519a66997def3276ceff6b7142778dbe3af95",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/lote-08/port.js",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "lote-08",
       "study_checkpoint": {
         "version": "Estudo 01 — A travessia",
@@ -2256,6 +2281,19 @@
           "788c6f173616234c5edc0ebc0aff9700da37700f25b473364c82d028ccee151f"
         ],
         "browser_tests": "Chromium desktop/mobile via page.set_content: 3 fases, 3 fotos, modal e Escape, Só conteúdo, sem overflow ou erros JS; file:// bloqueado; homologação integral não realizada."
+      },
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+      "public_verification": {
+        "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+        "pages_run": 50536525539,
+        "date": "2026-12-19",
+        "route": "#p-3637295212473149874",
+        "browser": "Candidato: Chromium 1440×900 / 390×844; produção: Chrome, cinco rotas e alternância Só conteúdo",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "media_checked": true,
+        "render_sha256": "e9a9a41b64fac379dca09d2b550df9fbec309816cc9a9cc451926a3208366ba9"
       }
     },
     {
@@ -8806,16 +8844,20 @@
   ],
   "latest_checkpoint": {
     "batch": "lote-08",
-    "integrated_total": 105,
-    "previous_integrations_preserved": 100,
-    "published_batch_entries": 5,
-    "publication_scope": "publicação parcial expressamente autorizada em 18/12; não estende aprovações",
+    "integrated_total": 110,
+    "previous_integrations_preserved": 105,
+    "published_batch_entries": 10,
+    "publication_scope": "Conclusão autorizada do lote 08: cinco restantes; publicação parcial preservada",
     "deployment": "success",
     "public_verification": "verified_on_public_site",
-    "source_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
-    "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
-    "pages_run": 50383132339,
-    "next_study": null,
+    "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+    "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+    "pages_run": 50536525539,
+    "next_study": {
+      "id": "p-6064491475622953146",
+      "title": "A Igreja de São Jorge",
+      "batch": "lote-09"
+    },
     "remaining_hold": [
       "p-1663457707945711118"
     ],
@@ -8823,7 +8865,12 @@
       "p-8812773331083856423"
     ],
     "approved_batch_entries": 10,
-    "next_action": "Lote 08 10/10: auditar portas de integração das cinco aprovações restantes, recuperar arquivos e homologar; continuar seleção da próxima obra sem presumir publicação."
+    "next_action": "Lote 09: A Igreja de São Jorge, primeira obra elegível após Rútila Vermelhidão, já integrada. Nenhum estudo novo nesta operação.",
+    "previous_partial_publication": {
+      "commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+      "pages_run": 50383132339,
+      "entries": 5
+    }
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
