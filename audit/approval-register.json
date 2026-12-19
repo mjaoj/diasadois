@@ -2173,7 +2173,42 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": null,
+      "study_checkpoint": {
+        "version": "Estudo 01 — a preparar",
+        "status": "source_media_association_verification_pending",
+        "phase": "source_reconciliation",
+        "reason": "As imagens com nomes genéricos 17.jpg,18.jpg,20.jpg do protótipo privado de 11/12 e assets públicos photo-005/006/007 não foram confirmadas visualmente como correspondentes a esta obra. Três nomes aparecem em outro item do protótipo; não usar nem apresentar como imagens autênticas antes de verificar originais por ID de foto.",
+        "source": "data/posts-2.js e audit/inventory.json em 19/12/2026",
+        "post_date": "2009-08-06",
+        "expected_pictures": [
+          {
+            "name": "17.jpg",
+            "photo_id": "5366781931670970354",
+            "asset": "photo-005"
+          },
+          {
+            "name": "18.jpg",
+            "photo_id": "5366782181469472930",
+            "asset": "photo-006"
+          },
+          {
+            "name": "20.jpg",
+            "photo_id": "5366782656833743394",
+            "asset": "photo-007"
+          }
+        ],
+        "provisional_candidate_image_sha256": [
+          "b0fa8b42d903f90005ffc45b019f0163cc16434742cfbf6da85a5a4967806bfd",
+          "835ceb5d5e730664ac8daa0326fadde7de6a025e82ee851e55ef45906b9fed56",
+          "788c6f173616234c5edc0ebc0aff9700da37700f25b473364c82d028ccee151f"
+        ],
+        "candidate_images_not_authenticated": true,
+        "design_approval": "pending",
+        "html_created": false,
+        "integrated": false,
+        "published": false
+      }
     },
     {
       "id": "p-2763300035128404368",
@@ -8733,10 +8768,10 @@
     "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
     "pages_run": 50383132339,
     "next_study": {
-      "id": "p-4907349557938095065",
-      "title": "Sebastião",
-      "version": "Estudo 01 — Contracampo (fotografia corrigida)",
-      "status": "aesthetically_approved; next_study_to_be_selected"
+      "id": "p-3637295212473149874",
+      "title": "A Lagoa do Cais",
+      "version": "Estudo 01 — a preparar",
+      "status": "media_source_verification_pending; not_yet_presented"
     },
     "remaining_hold": [
       "p-1663457707945711118"
@@ -8745,7 +8780,7 @@
       "p-8812773331083856423"
     ],
     "approved_batch_entries": 9,
-    "next_action": "Identificar a décima obra do lote 08 pela ordem e os documentos canônicos; não integrar nem publicar sem escopo de autorização e homologação."
+    "next_action": "Reconciliar três fotografias por IDs históricos e bytes originais (17.jpg, 18.jpg, 20.jpg), não confiar no nome; produzir Estudo 01 isolado apenas com mídia autêntica e conferir duas cópias antes de apresentar."
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
