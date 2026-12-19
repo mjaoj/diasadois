@@ -19,7 +19,9 @@
           {
             "provider": "library",
             "readback_verified": true,
-            "verified_on": "2026-12-19"
+            "verified_on": "2026-12-19",
+            "verified_sha256": "346ab9561f262be2876bfcded33b215a82f7216a73ce1fd9f90d343e4d818643",
+            "verified_bytes": 63234
           }
         ]
       },
@@ -33,7 +35,8 @@
           "sha256": "cc23b923b5cebf92545aaac720edad09c61c92752e2afdc0d787309df5816cfa",
           "source": "Takeout original mapeado no inventário",
           "association": "contested_by_author",
-          "readback_verified": true
+          "readback_verified": true,
+          "verified_sha256": "cc23b923b5cebf92545aaac720edad09c61c92752e2afdc0d787309df5816cfa"
         }
       ],
       "author_decision": "Fotografia incorreta, substituir pela imagem fornecida",
@@ -57,7 +60,9 @@
           {
             "provider": "library",
             "readback_verified": true,
-            "verified_on": "2026-12-19"
+            "verified_on": "2026-12-19",
+            "verified_sha256": "0e57c777f89087173b8e478fd25f199d28e5dccb47de51067172534c284afd5c",
+            "verified_bytes": 113437
           }
         ]
       },
@@ -76,7 +81,9 @@
           ],
           "source": "Imagem fornecida pelo autor em 19/12/2026",
           "association": "author_selected",
-          "readback_verified": true
+          "readback_verified": true,
+          "verified_sha256": "de6e26c24df0200cf6de349d70258f9ca2f3426e4d4b9402ae9900718b2749c6",
+          "verified_bytes": 72144
         }
       ],
       "author_decision": "Correção da fotografia autorizada pelo fornecimento explícito; avaliação da composição ainda pendente",
