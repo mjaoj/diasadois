@@ -584,6 +584,46 @@
         "render_sha256": "e9a9a41b64fac379dca09d2b550df9fbec309816cc9a9cc451926a3208366ba9",
         "note": "Porta de renderização derivada; marcador técnico de origem. O HTML aprovado privado não foi modificado."
       }
+    },
+    {
+      "post_id": "p-6064491475622953146",
+      "title": "A Igreja de São Jorge",
+      "variant_id": "estudo-01-o-lugar-vazio",
+      "variant_name": "Estudo 01 — O lugar vazio",
+      "date": "2026-12-19",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "A-Igreja-de-Sao-Jorge-Estudo-01-O-lugar-vazio.html",
+        "sha256": "c95fbba6bb07e1d093ae20fcc1f2677b95a26f3160a3c6f75a0fdde8d3193af5",
+        "bytes": 10630,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "c95fbba6bb07e1d093ae20fcc1f2677b95a26f3160a3c6f75a0fdde8d3193af5",
+            "verified_bytes": 10630
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-19",
+            "verified_sha256": "c95fbba6bb07e1d093ae20fcc1f2677b95a26f3160a3c6f75a0fdde8d3193af5",
+            "verified_bytes": 10630
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Corpo do Atom preservado byte a byte, inclusive oito quebras; SHA-256 b690322f89527d594a97f10f0d75976bbcaf92858e26efe83c044d459c9e392e."
+      },
+      "media": [],
+      "media_reconciliation": "source_verified",
+      "functional_homologation": "not_confirmed",
+      "tests": "Chromium desktop 1440×900 e móvel 390×844: cinco fases ligadas à leitura, modo Só conteúdo, zero exceções JS, rede externa e rolagem horizontal; campo móvel 236,9 px (~30%).",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
