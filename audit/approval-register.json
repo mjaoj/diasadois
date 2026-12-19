@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-18",
+  "updated_on": "2026-12-19",
   "baseline": {
     "protocol_blob": "48253d7ce2d8d4b2f2687fe6616c7e4488b357ae",
     "index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
@@ -1899,12 +1899,24 @@
       "functional_homologation": "not_confirmed",
       "batch": null,
       "study_checkpoint": {
-        "version": "Estudo 01 — O instante do olhar",
+        "version": "Estudo 02 — Contraponto",
         "status": "awaiting_individual_decision",
-        "html_sha256": "90c7e8ac06650f68a47aa382dd0628f366c554118f5d6ac2525309adad9b717f",
-        "archive": "ZIP privado no Drive do titular",
-        "not_published": true
-      }
+        "html_sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
+        "archive": "HTML autônomo privado na Library do titular; SHA-256 verificado após rematerialização",
+        "not_published": true,
+        "verification": "Integridade das seções autorais e mídias, sintaxe JS e SHA-256 verificados; renderização local não confirmada neste ambiente."
+      },
+      "previous_study_checkpoints": [
+        {
+          "version": "Estudo 01 — O instante do olhar",
+          "status": "rejected_explicitly",
+          "html_sha256": "90c7e8ac06650f68a47aa382dd0628f366c554118f5d6ac2525309adad9b717f",
+          "archive": "ZIP privado no Drive do titular",
+          "not_published": true,
+          "decision_date": "2026-12-19",
+          "decision": "Rejeição estética explícita; Miguel exige retorno à direção artística e aos modelos de postagens aprovadas."
+        }
+      ]
     },
     {
       "id": "p-5515196175712266752",
@@ -8526,7 +8538,7 @@
     "next_study": {
       "id": "p-6928598899108947450",
       "title": "Felippa",
-      "version": "Estudo 01 — O instante do olhar",
+      "version": "Estudo 02 — Contraponto",
       "status": "awaiting_individual_decision"
     },
     "remaining_hold": [
