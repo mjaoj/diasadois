@@ -4,7 +4,7 @@
 if(new URLSearchParams(location.search).get('estudo')==='musica-anterior')return;
 const page=document.getElementById('musica'),field=page?.querySelector('.field'),article=page?.querySelector('.original-prose'),player=page?.querySelector('.listen-line'),audio=player?.querySelector('audio'),post=window.DAD_POSTS?.find(p=>p.id==='musica');
 if(!field||!article||!player||!audio||!post)return;
-const source='https://archive.org/download/K2-SilenceIsSexy/K2.mp3';
+const source='media/local/audio/4db16d4e0cb30e2d845238661d5847bb9951a9f547ee4642161b0b99ee3af2b0.mp3';
 const imgSource='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_EzcGQdMR2rOXdg1YD0LKQmDxug1l2hQ2EJfSr2jTBWAK39JsG-WAQdEoHl0223fqKudG2IKHtxkHzoLpMbVLix08JexJb3k_-LiB3XiSJJSlOhz_Qc3nxRsP5QiPLKKovJ94rpbTkUEd/s200/Complemento.gif';
 // Recover only the canonical authorial body; media placeholders are presentation, not prose.
 const tpl=document.createElement('template');tpl.innerHTML=post.body;
@@ -21,6 +21,7 @@ if(normalize(paragraphs.map(p=>p.textContent).join(' '))!==normalize(tpl.content
 // BR nodes do not contribute to textContent; compare each original paragraph independently.
 if(pieces.some((h,i)=>{const t=document.createElement('template');t.innerHTML=h;return normalize(t.content.textContent)!==normalize(paragraphs[i].textContent)}))return;
 }
+for(const p of paragraphs)for(const a of p.querySelectorAll('a[href]'))if(/K2\.mp3$/i.test(a.getAttribute('href'))){a.removeAttribute('target');a.removeAttribute('rel');a.href=source;a.addEventListener('click',e=>{e.preventDefault();select('full')})}
 article.replaceChildren(...paragraphs);article.classList.remove('photo-flow-prose');field.classList.remove('photo-flow-field');
 field.querySelectorAll('.art,.photo-flow-stage,.photo-flow-controls').forEach(n=>n.remove());
 const title=field.querySelector('.title');title.setAttribute('aria-label','Música e Silêncio');title.innerHTML='<span class="ms-first">Música</span><span class="ms-last"><i>e</i> Silêncio</span>';
@@ -30,9 +31,9 @@ const imageLink=composition.querySelector('a'),image=composition.querySelector('
 let fallback=false;image.addEventListener('error',()=>{if(!fallback){fallback=true;image.src=imgSource}else{image.hidden=true;composition.querySelector('.ms-unavailable').hidden=false}});
 field.append(composition);
 player.replaceChildren();player.classList.add('ms-player');
-player.innerHTML='<button type="button" class="ms-control" data-mode="full"><span aria-hidden="true" class="ms-action">▷</span><span>Integral</span></button><div class="ms-track"><label for="ms-nav-seek">K2 · Silo</label><input id="ms-nav-seek" type="range" min="0" max="1" value="0" step="1" disabled aria-label="Posição na faixa K2"><span class="ms-time">0:00</span></div><button type="button" class="ms-control" data-mode="point"><span aria-hidden="true" class="ms-action">▷</span><span>4:26</span></button><p class="media-status" role="status"></p><a class="ms-original" hidden target="_blank" rel="noopener noreferrer">Abrir áudio original</a>';
-audio.removeAttribute('controls');audio.preload='none';audio.src=source;player.append(audio);field.append(player);player.querySelector('.ms-original').href=source;
-const full=player.querySelector('[data-mode=full]'),jump=player.querySelector('[data-mode=point]'),seek=player.querySelector('input'),clock=player.querySelector('.ms-time'),status=player.querySelector('.media-status'),original=player.querySelector('.ms-original'),comment=page.querySelector('.original-comments');
+player.innerHTML='<button type="button" class="ms-control" data-mode="full"><span aria-hidden="true" class="ms-action">▷</span><span>Integral</span></button><div class="ms-track"><label for="ms-nav-seek">K2 · Silo</label><input id="ms-nav-seek" type="range" min="0" max="1" value="0" step="1" disabled aria-label="Posição na faixa K2"><span class="ms-time">0:00</span></div><button type="button" class="ms-control" data-mode="point"><span aria-hidden="true" class="ms-action">▷</span><span>4:26</span></button><p class="media-status" role="status"></p>';
+audio.removeAttribute('controls');audio.preload='none';audio.src=source;player.append(audio);field.append(player);
+const full=player.querySelector('[data-mode=full]'),jump=player.querySelector('[data-mode=point]'),seek=player.querySelector('input'),clock=player.querySelector('.ms-time'),status=player.querySelector('.media-status'),comment=page.querySelector('.original-comments');
 const style=document.createElement('style');style.textContent=
 '#musica.ms-nav{--ms-accent:#3e5b62;--ms-rule:#737d7e;display:grid;grid-template-columns:46% 54%;padding-top:var(--head);align-items:start;min-height:100svh}'+
 '#musica.ms-nav .field{position:sticky;top:var(--head);align-self:start;z-index:8;isolation:isolate;overflow:visible;height:calc(100svh - var(--head));min-height:0;padding:clamp(28px,6vh,72px) var(--gutter) 20px;background:var(--paper);display:flex;flex-direction:column;gap:0;min-width:0}'+
@@ -50,7 +51,7 @@ document.head.append(style);page.classList.add('ms-nav');
 let active=false,autoPending=true,mode=null,starting=false,pending=null,seq=0,baseline=0,navClick=false,navTimer=0;
 const visible=()=>!page.hidden&&document.body.dataset.page==='musica';
 const format=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
-function say(message,link=false){status.textContent=message;original.hidden=!link}
+function say(message){status.textContent=message}
 function render(){for(const [b,m,label] of [[full,'full','Integral'],[jump,'point','4:26']]){const on=mode===m&&(!audio.paused||starting);b.dataset.active=String(on);b.querySelector('.ms-action').textContent=on?'Ⅱ':'▷';b.setAttribute('aria-label',on?'Pausar K2':mode===m&&audio.paused&&audio.currentTime>0&&!audio.ended?'Retomar K2 — '+label:m==='full'?'Ouvir K2 desde o início':'Ouvir K2 a partir de 4 minutos e 26 segundos')}const duration=audio.duration;seek.disabled=!Number.isFinite(duration)||duration<=0;if(!seek.disabled){seek.max=duration;seek.value=audio.currentTime;clock.textContent=format(audio.currentTime)+' / '+format(duration)}else clock.textContent=format(audio.currentTime||0)}
 function stop(){autoPending=false;++seq;starting=false;pending=null;audio.pause();say('');render()}
 function position(){if(pending===null)return true;if(Number.isFinite(audio.duration)&&audio.duration<pending){pending=null;stop();say('O arquivo não alcança 4:26.',true);return false}try{audio.currentTime=pending;if(audio.readyState>=1)pending=null}catch{}return true}
@@ -61,9 +62,9 @@ audio.addEventListener('loadedmetadata',()=>{position();render()});for(const ev 
 audio.addEventListener('playing',()=>{if(visible())page.dataset.escuta='playing'});audio.addEventListener('ended',()=>{autoPending=false;starting=false;mode=null;render()});audio.addEventListener('error',()=>{if(!visible())return;autoPending=false;starting=false;mode=null;say('Não foi possível carregar o áudio.',true);render()});
 seek.oninput=()=>{autoPending=false;pending=null;audio.currentTime=Number(seek.value);render()};
 // Capture trusted navigation in this same document. Browser activation is not fabricated,
-// persisted across page loads, or assumed to authorize Safari. No sound starts on navigation.
+// persisted across page loads, or assumed to authorize Safari. The attempt starts on navigation and may be blocked by the browser.
 document.addEventListener('click',e=>{if(!e.isTrusted)return;const control=e.target.closest('#drift,#archive-drift,[data-step],#archive .entry,a[href^="#"]');if(!control)return;navClick=true;clearTimeout(navTimer);navTimer=setTimeout(()=>{navClick=false},0)},true);
-function syncPage(){const now=visible();if(now===active)return;if(!now){active=false;stop();mode=null;audio.preload='none';return}active=true;++seq;starting=false;mode=null;pending=null;autoPending=true;baseline=scrollY;audio.pause();try{audio.currentTime=0}catch{}audio.preload='metadata';say('');page.dataset.escuta='ready';page.dataset.navigation=navClick?'internal':navigator.userActivation?.hasBeenActive?'activated':'direct';render();updateGraphic()}
+function syncPage(){const now=visible();if(now===active)return;if(!now){active=false;stop();mode=null;audio.preload='none';return}active=true;++seq;starting=false;mode=null;pending=null;autoPending=true;baseline=scrollY;audio.pause();try{audio.currentTime=0}catch{}audio.preload='metadata';say('');page.dataset.escuta='ready';page.dataset.navigation=navClick?'internal':navigator.userActivation?.hasBeenActive?'activated':'direct';render();updateGraphic();start('full',0,true)}
 function updateGraphic(){if(!visible())return;const boundary=innerWidth<=800?field.getBoundingClientRect().bottom+32:innerHeight*.38;let phase='0';for(const p of paragraphs)if(p.getBoundingClientRect().top<=boundary)phase=p.dataset.p;if(comment&&comment.getBoundingClientRect().top<=boundary)phase='comment';page.dataset.stage=phase}
 function scroll(){if(!visible()||!active)return;updateGraphic();if(!autoPending||document.querySelector('dialog[open]')||scrollY-baseline<16)return;page.dataset.activation=String(Boolean(navigator.userActivation?.hasBeenActive));start('full',0,true)}
 new MutationObserver(syncPage).observe(document.body,{attributes:true,attributeFilter:['data-page']});new MutationObserver(syncPage).observe(page,{attributes:true,attributeFilter:['hidden']});
