@@ -2532,14 +2532,14 @@
       "archive_status": "sha256_remote_verified",
       "study_checkpoint": {
         "date": "2026-12-20",
-        "variant_id": "estudo-02-netos-do-mar",
-        "variant_name": "Estudo 02 — Netos do Mar",
-        "html_file": "Machico-Estudo-02-Netos-do-Mar.html",
-        "html_sha256": "2c0ab771f2b67288c418c8b42044bed76b55974a7ba40b89517fc46e7c14af8b",
-        "html_bytes": 9561,
+        "variant_id": "estudo-03-mare-tipografica",
+        "variant_name": "Estudo 03 — Maré tipográfica",
+        "html_file": "Machico-Estudo-03-Mare-tipografica.html",
+        "html_sha256": "a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288",
+        "html_bytes": 10412,
         "state": "pending_author_review",
-        "tests": "Corpo de 3800 bytes idêntico ao Estudo 01 já cotejado ao Atom, SHA-256 3ba6598374593821c729cc3460bab741cf7fa0efe14ce294cd7fd3bb65ae62fc; JS sintaticamente válido. DOM simulado em Node em 1440×900, 390×844 e 320×568: Mar → Marinha → Marinhos, retorno nos dois sentidos e modo Só conteúdo. Sem binário Chromium local; renderização efetiva em navegador não confirmada.",
-        "archives": "Library privada criação confirmada 9561 bytes; Drive privado tamanho e SHA-256 conferidos, sem compartilhamento. Estudo 01 preservado.",
+        "tests": "Corpo de 3800 bytes preservado byte a byte frente à versão anterior já cotejada ao Atom, SHA-256 3ba6598374593821c729cc3460bab741cf7fa0efe14ce294cd7fd3bb65ae62fc. Sintaxe JS válida. DOM simulado Node em 1440×900, 390×844, 320×568: 24 faixas, interpolação entre seis ancoragens literais, retorno, recomposição final sem deslocamento e modo Só conteúdo. Renderização e interação efetiva em navegador não confirmadas (ausência de binário Chromium).",
+        "archives": "Library privada criação confirmada 10412 bytes; Drive privado tamanho e SHA-256 confirmados, sem compartilhamento. HTMLs 01 e 02 preservados.",
         "contains_original_media": false,
         "media_reconciliation": "Atom e inventário não apresentam foto, áudio, vídeo ou comentários associados; nenhuma mídia inventada."
       },
@@ -2558,6 +2558,21 @@
           "media_reconciliation": "Atom e inventário não apresentam foto, áudio, vídeo ou comentários associados; nenhuma mídia inventada.",
           "author_decision": "Miguel selecionou «REJEITAR» para Machico — Estudo 01 — A voz e a ilha, SHA-256 bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654, em 20/12/2026; sem indicação de motivo. HTML preservado.",
           "rejected_on": "2026-12-20"
+        },
+        {
+          "date": "2026-12-20",
+          "variant_id": "estudo-02-netos-do-mar",
+          "variant_name": "Estudo 02 — Netos do Mar",
+          "html_file": "Machico-Estudo-02-Netos-do-Mar.html",
+          "html_sha256": "2c0ab771f2b67288c418c8b42044bed76b55974a7ba40b89517fc46e7c14af8b",
+          "html_bytes": 9561,
+          "state": "superseded_after_negative_feedback",
+          "tests": "Corpo de 3800 bytes idêntico ao Estudo 01 já cotejado ao Atom, SHA-256 3ba6598374593821c729cc3460bab741cf7fa0efe14ce294cd7fd3bb65ae62fc; JS sintaticamente válido. DOM simulado em Node em 1440×900, 390×844 e 320×568: Mar → Marinha → Marinhos, retorno nos dois sentidos e modo Só conteúdo. Sem binário Chromium local; renderização efetiva em navegador não confirmada.",
+          "archives": "Library privada criação confirmada 9561 bytes; Drive privado tamanho e SHA-256 conferidos, sem compartilhamento. Estudo 01 preservado.",
+          "contains_original_media": false,
+          "media_reconciliation": "Atom e inventário não apresentam foto, áudio, vídeo ou comentários associados; nenhuma mídia inventada.",
+          "author_decision": "Miguel, 20/12/2026: «This is too fucking boring!» — avaliação estética negativa do Estudo 02; substituído na fila pela nova proposta, sem inferir aprovação.",
+          "feedback_on": "2026-12-20"
         }
       ]
     },
@@ -9122,21 +9137,21 @@
     "next_study": {
       "id": "p-7344521993868236727",
       "title": "Machico",
-      "variant": "Estudo 02 — Netos do Mar",
-      "variant_id": "estudo-02-netos-do-mar",
-      "sha256": "2c0ab771f2b67288c418c8b42044bed76b55974a7ba40b89517fc46e7c14af8b",
-      "html_file": "Machico-Estudo-02-Netos-do-Mar.html",
+      "variant": "Estudo 03 — Maré tipográfica",
+      "variant_id": "estudo-03-mare-tipografica",
+      "sha256": "a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288",
+      "html_file": "Machico-Estudo-03-Mare-tipografica.html",
       "state": "awaiting_individual_review"
     },
-    "next_action": "Aguardar decisão estética individual sobre Machico — Estudo 02 — Netos do Mar; aprovação implica registro e próxima obra O Bailinho da Madeira; rejeição implica nova variante.",
+    "next_action": "Aguardar decisão estética individual sobre Machico — Estudo 03 — Maré tipográfica; aprovação implica registro e próxima obra O Bailinho da Madeira.",
     "last_decision": {
       "id": "p-7344521993868236727",
       "title": "Machico",
-      "variant": "estudo-01-a-voz-e-a-ilha",
-      "sha256": "bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654",
-      "decision": "rejected",
+      "variant": "estudo-02-netos-do-mar",
+      "sha256": "2c0ab771f2b67288c418c8b42044bed76b55974a7ba40b89517fc46e7c14af8b",
+      "decision": "negative_feedback",
       "date": "2026-12-20",
-      "evidence": "Miguel selecionou «REJEITAR» para Machico — Estudo 01 — A voz e a ilha, SHA-256 bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654, em 20/12/2026; sem indicação de motivo. HTML preservado."
+      "evidence": "Miguel, 20/12/2026: «This is too fucking boring!» — avaliação estética negativa do Estudo 02; substituído na fila pela nova proposta, sem inferir aprovação."
     }
   }
 }
