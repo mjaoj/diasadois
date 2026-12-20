@@ -2313,8 +2313,8 @@
       "variant_id": "estudo-01-o-passo-certo",
       "variant_name": "Estudo 01 — O passo certo",
       "date": "2026-12-20",
-      "state": "pending_author_review",
-      "approved": false,
+      "state": "aesthetically_approved",
+      "approved": true,
       "integrated": false,
       "html": {
         "file": "Paula-Estudo-01-O-passo-certo.html",
@@ -2356,7 +2356,9 @@
       "design": "Duas linhas cromáticas em azul-petróleo e ocre modulam distância, inclinação e extensão com os dez parágrafos: passos em falso, deslocamento, escuta, constrangimento, aparição discreta (ponto luminoso), dança e convergência final em proximidade. Campo claro, identidade tipográfica persistente, sem imagens adicionadas nem simulação de medições acústicas. Modos composição e Só conteúdo; controles sonoros em ambos, a palavra «cantava» ativa o mesmo player. Retoma o contraponto e a persistência de Machico 03 e Descendo 04 sem replicar maré tipográfica ou visadas fotográficas.",
       "tests": "Texto Atom/corpus idêntico após normalizar apenas a serialização br; corpo autoral preservado integralmente exceto URL técnica da âncora de áudio e dez marcadores vazios. Título, autoria, data, categorias, ausência de comentários e imagens cotejados. MP3 GitHub recuperado: bytes, SHA-256, Git blob e formato MP3 (65,306 s) conferidos por ffprobe. HTML de 14433 bytes recuperado de Library e Drive, comparação byte a byte idêntica. JS validado e simulado em Node para 1440×900, 390×844, 320×568 e 844×390, dez fases, retorno, Só conteúdo, tentativa de autoplay permitida/bloqueada, alternância pela âncora e pausa ao sair. Chromium wrapper sem binário; sem renderização real, inspeção visual de layout ou reprodução efetiva confirmadas.",
       "functional_homologation": "not_confirmed",
-      "publication": "not_authorized"
+      "publication": "approved_pending_batch",
+      "approved_on": "2026-12-20",
+      "author_decision": "Miguel, 20/12/2026: «Aprovo Paula — Estudo 01 — O passo certo, SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c. Registre e continue.»"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
