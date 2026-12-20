@@ -2438,7 +2438,7 @@
       "title": "O Pico Ruivo",
       "author": "Saavedra",
       "publication_date": "2009-08-10",
-      "study_state": "awaiting_individual_review",
+      "study_state": "rejected",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2456,10 +2456,12 @@
         "html_sha256": "f286babea31cc59b4c40ce9fb3ef9d4da52b68360b2be322ee7249ff74fe3f65",
         "html_bytes": 522641,
         "tests": "Corpo Atom reconciliação literal/estrutural; 7 JPEGs embutidos com hashes iguais às rendições s0, 7 pares de rendições conferidos visualmente, nenhum link externo ou recurso carregado por rede. DOM simulado em Node: 1440×900, 390×844, 320×568, seleção de sete passagens nos dois sentidos, ampliação/fechamento de cada foto e modo Só conteúdo. Chromium local sem binário; renderização visual e interação efetiva em navegador não confirmadas.",
-        "state": "pending_author_review_render_pending",
+        "state": "rejected",
         "archives": "HTML e sete JPEGs em Drive e Library privados, todos relidos com SHA-256 e bytes idênticos.",
         "contains_original_media": true,
-        "media_reconciliation": "Inventário vigente (blob 7bb15a7ced5a84f3b23b5317542447a98eb14c0d) associa apenas por nome quatro arquivos do Takeout (36/37/38/39.jpg, photo-011/012/013/014) à obra, mas os bytes/visuais são de outras cenas (incluindo placa de divisa PB–RN); metadados de criação 22/09/2009 não coincidem com IDs Atom 10/08/2009. URLs do Atom devolveram JPEGs autênticos distintos; todos os sete IDs recuperados em s0 sem recompressão. A versão em estudo corrige a associação; preservar arquivos do Takeout sem alterar nem excluir, e substituir mapeamentos incorretos exclusivamente na futura integração aprovada. Nenhum conteúdo do site foi alterado nesta etapa."
+        "media_reconciliation": "Inventário vigente (blob 7bb15a7ced5a84f3b23b5317542447a98eb14c0d) associa apenas por nome quatro arquivos do Takeout (36/37/38/39.jpg, photo-011/012/013/014) à obra, mas os bytes/visuais são de outras cenas (incluindo placa de divisa PB–RN); metadados de criação 22/09/2009 não coincidem com IDs Atom 10/08/2009. URLs do Atom devolveram JPEGs autênticos distintos; todos os sete IDs recuperados em s0 sem recompressão. A versão em estudo corrige a associação; preservar arquivos do Takeout sem alterar nem excluir, e substituir mapeamentos incorretos exclusivamente na futura integração aprovada. Nenhum conteúdo do site foi alterado nesta etapa.",
+        "author_decision": "Miguel, 20/12/2026: «Rejeito O Pico Ruivo — Estudo 01 — Entre a bruma. Apresente o Estudo 02.»",
+        "rejected_on": "2026-12-20"
       }
     },
     {
@@ -9038,12 +9040,9 @@
     "next_study": {
       "id": "p-8093491598519804459",
       "title": "O Pico Ruivo",
-      "variant": "Estudo 01 — Entre a bruma",
-      "variant_id": "estudo-01-entre-a-bruma",
-      "sha256": "f286babea31cc59b4c40ce9fb3ef9d4da52b68360b2be322ee7249ff74fe3f65",
-      "html_file": "O-Pico-Ruivo-Estudo-01-Entre-a-bruma.html",
-      "state": "awaiting_individual_review"
+      "variant": "Estudo 02",
+      "state": "in_preparation"
     },
-    "next_action": "Aguardar decisão estética sobre O Pico Ruivo — Estudo 01 — Entre a bruma; aprovação implica inclusão no lote 09 e próxima obra Machico. Rejeição implica variante 02 isolada. Em integração futura, não usar as quatro associações fotográficas anteriores erradas."
+    "next_action": "Elaborar nova composição distinta, fundamentada no texto integral e nas sete fotografias reconciliadas; preservar Estudo 01 rejeitado."
   }
 }
