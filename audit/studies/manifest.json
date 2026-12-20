@@ -2306,6 +2306,57 @@
       "publication": "approved_pending_batch",
       "approved_on": "2026-12-20",
       "author_decision": "Miguel, 20/12/2026: «Aprovo O Miradouro do Radar — Estudo 01 — Enquadramentos, SHA-256 81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700. Registre e continue.»"
+    },
+    {
+      "post_id": "p-6482840177698718276",
+      "title": "Paula",
+      "variant_id": "estudo-01-o-passo-certo",
+      "variant_name": "Estudo 01 — O passo certo",
+      "date": "2026-12-20",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "Paula-Estudo-01-O-passo-certo.html",
+        "sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
+        "bytes": 14433,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
+            "verified_bytes": 14433
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
+            "verified_bytes": 14433
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "ZIP canônico SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe; entrada Atom serializada SHA-256 6a6cbfdbc1e47c8f0f197cafe1d25fed80d3fd0c1fe2808664d21b2ab9df559f; corpo SHA-256 14a0cce2d799889156ac24381764909c29e6f40ef3f39dc0f7deba62936d299b. Corpo Atom/corpus literal exceto serialização br; HTML reconstituível byte a byte removendo dez marcadores vazios e revertendo apenas href técnico da âncora sonora. Metadados e ausência de comentários confirmados."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [],
+      "audio_delivery": {
+        "path": "media/local/audio/eedeab99cee41c597d4847f2e22296073d5e72c6663249236a62ccca230aa71a.mp3",
+        "url": "https://mjaoj.github.io/diasadois/media/local/audio/eedeab99cee41c597d4847f2e22296073d5e72c6663249236a62ccca230aa71a.mp3",
+        "bytes": 531413,
+        "git_blob_sha": "43a26259ba12116e75336afb6641719dc0e515cc",
+        "sha256": "eedeab99cee41c597d4847f2e22296073d5e72c6663249236a62ccca230aa71a",
+        "evidence": "Sem fotografia ou comentário na entrada canônica. Gravação de Felippa associada à palavra «cantava» no Atom; correspondência com mapa de recuperação DAD_RECOVERED_AUDIO.local e MP3 existente no GitHub; sem novo arquivo de mídia.",
+        "autoplay": "native autoplay declarada e tentativa inicial via JS; controles preservados em caso de bloqueio",
+        "functional_test": "Simulação de permissão/bloqueio; reprodução efetiva via GitHub Pages não confirmada"
+      },
+      "design": "Duas linhas cromáticas em azul-petróleo e ocre modulam distância, inclinação e extensão com os dez parágrafos: passos em falso, deslocamento, escuta, constrangimento, aparição discreta (ponto luminoso), dança e convergência final em proximidade. Campo claro, identidade tipográfica persistente, sem imagens adicionadas nem simulação de medições acústicas. Modos composição e Só conteúdo; controles sonoros em ambos, a palavra «cantava» ativa o mesmo player. Retoma o contraponto e a persistência de Machico 03 e Descendo 04 sem replicar maré tipográfica ou visadas fotográficas.",
+      "tests": "Texto Atom/corpus idêntico após normalizar apenas a serialização br; corpo autoral preservado integralmente exceto URL técnica da âncora de áudio e dez marcadores vazios. Título, autoria, data, categorias, ausência de comentários e imagens cotejados. MP3 GitHub recuperado: bytes, SHA-256, Git blob e formato MP3 (65,306 s) conferidos por ffprobe. HTML de 14433 bytes recuperado de Library e Drive, comparação byte a byte idêntica. JS validado e simulado em Node para 1440×900, 390×844, 320×568 e 844×390, dez fases, retorno, Só conteúdo, tentativa de autoplay permitida/bloqueada, alternância pela âncora e pausa ao sair. Chromium wrapper sem binário; sem renderização real, inspeção visual de layout ou reprodução efetiva confirmadas.",
+      "functional_homologation": "not_confirmed",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
