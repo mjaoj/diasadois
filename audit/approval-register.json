@@ -2784,7 +2784,23 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-09",
+      "archive_status": "dual_private_readback_sha256_verified",
+      "study_checkpoint": {
+        "date": "2026-12-20",
+        "variant_id": "estudo-01-enquadramentos",
+        "variant_name": "Estudo 01 — Enquadramentos",
+        "html_file": "O-Miradouro-do-Radar-Estudo-01-Enquadramentos.html",
+        "html_sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
+        "html_bytes": 243196,
+        "state": "pending_author_review",
+        "tests": "Equivalência literal Atom/corpus, quatro JPEGs SHA-256 idênticos; dois comentários, sem áudio associado. Library e Drive: HTML e quatro imagens recuperados de cada e comparados byte a byte (5/5 em cada). JS validado; DOM simulado Node 1440×900, 390×844, 320×568 e 844×390: quatro fases, progressão/retorno, quatro diálogos de fotografia e ida/volta em Só conteúdo. Chromium wrapper sem binário; sem renderização real ou inspeção visual de layout em navegador.",
+        "archives": "HTML e quatro fotografias privados em Library e Drive, recuperados e bytes idênticos; sem compartilhamento.",
+        "contains_original_media": true,
+        "media_reconciliation": "Quatro fotos do Atom, correspondência por ID/timestamp/nome e dimensões; associação visual confirmada; sem áudio. JPEGs autênticos incorporados, todos relidos de Library e Drive.",
+        "design": "Campo persistente com identidade tipográfica em contraponto à leitura; moldura de enquadramento e planos cromáticos correspondem às quatro fotos (panorama pedregoso, close no carro, mãos em preto e branco, fotógrafo e gesto diante do mar). Quatro mudanças vinculadas exclusivamente às posições autorais das fotos, sem duplicá-las no campo gráfico, mantendo os JPEGs íntegros e na ordem original. Tons de terra, rosa, cinza e azul interpretam as fotografias; modo Só conteúdo, faixa móvel persistente e ampliação. Retoma a estrutura de Descendo 04, Machico 03 e O Vinho de Volta 01, cujos HTMLs aprovados foram recuperados e hashes conferidos; varia o mecanismo por enquadramento, não rotação nem maré tipográfica."
+      },
+      "integration_status": "pending_author_review"
     },
     {
       "id": "p-6482840177698718276",
@@ -9288,9 +9304,9 @@
       "id": "p-2950888701244843335",
       "title": "O Miradouro do Radar",
       "batch": "lote-09",
-      "state": "not_started"
+      "state": "pending_author_review"
     },
-    "next_action": "Aplicar regra transversal de áudio local/autoplay à interface pública e aos módulos existentes, preservando texto, mídia, versões aprovadas e registros. Em seguida, O Miradouro do Radar (8/10).",
+    "next_action": "Receber decisão estética individual sobre O Miradouro do Radar, Estudo 01 — Enquadramentos; manter lote 09 7/10 até aprovação. Continuar em paralelo a migração sonora transversal no ramo candidato, sem promover alterações incompletas.",
     "last_decision": {
       "id": "p-2246828270682064613",
       "title": "Nume",
@@ -9302,34 +9318,26 @@
     },
     "current_study": {
       "date": "2026-12-20",
-      "variant_id": "estudo-01-dois-cadernos-rev1-audio",
-      "variant_name": "Estudo 01 — Dois cadernos — revisão 1 (áudio)",
-      "html_file": "Nume-Estudo-01-Dois-cadernos-rev1-audio.html",
-      "html_sha256": "14dbd3cd3c987b7ac82c79a79eab9f30ae0b58adbf53b0d7950bf8e6233b733e",
-      "html_bytes": 88379,
-      "state": "aesthetically_approved",
-      "tests": "Comparação byte a byte com Estudo 01: alteração exclusivamente do elemento áudio/remoção do link de fonte; corpo textual, fotografia, CSS e JS idênticos. HTML revisado 88379 bytes relido de Library e Drive e comparado exatamente. Arquivo MP3 já no GitHub, identidade binária conferida. Sem renderização real nem reprodução confirmada; autoplay declarado e sujeito à política do navegador.",
-      "archives": "HTML e fotografia privados em Library e Drive, ambos relidos e comparados byte a byte; sem compartilhamento.",
+      "variant_id": "estudo-01-enquadramentos",
+      "variant_name": "Estudo 01 — Enquadramentos",
+      "html_file": "O-Miradouro-do-Radar-Estudo-01-Enquadramentos.html",
+      "html_sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
+      "html_bytes": 243196,
+      "state": "pending_author_review",
+      "tests": "Equivalência literal Atom/corpus, quatro JPEGs SHA-256 idênticos; dois comentários, sem áudio associado. Library e Drive: HTML e quatro imagens recuperados de cada e comparados byte a byte (5/5 em cada). JS validado; DOM simulado Node 1440×900, 390×844, 320×568 e 844×390: quatro fases, progressão/retorno, quatro diálogos de fotografia e ida/volta em Só conteúdo. Chromium wrapper sem binário; sem renderização real ou inspeção visual de layout em navegador.",
+      "archives": "HTML e quatro fotografias privados em Library e Drive, recuperados e bytes idênticos; sem compartilhamento.",
       "contains_original_media": true,
-      "media_reconciliation": "Foto Atom BLOGGER_PHOTO_ID_5369172959047504050, 52.jpg; timestamp 1250107995 coincide exatamente com metadado 52.jpg(1).json do Takeout, tamanho 54341 e associação photo-099 no inventário. JPEG 52(1).jpg original do acervo, 500×375, visualmente inspecionado: volumes de escritos I e II. Sem recompressão. MP3 histórico http://www.archive.org/download/EmGeral/Em_geral.mp3 preservado em referência e URL HTTPS normalizada, verificado anteriormente em inventory.json/media-availability.md; acesso nesta sessão expirou, não houve audição nem arquivo local inventado.",
-      "design": "Duas lâminas editoriais em campo grafite, amarelo e azul, com proporções, inclinação e distância alternadas conforme o entremeado de prosa e versos. Os volumes I e II na fotografia autêntica motivam o contraponto. O título e autoria permanecem no campo persistente; os planos tornam-se estreitos em «o silêncio» e se afastam na fuga e no final. Não representa medições sonoras. Foto íntegra no início; controles do som original, ampliação e Só conteúdo. Retoma contraponto e transformação dos HTMLs aprovados Machico 03 e O Vinho de Volta 01, relidos com hashes coincidentes, sem replicar faixas tipográficas ou rotação 3D.",
-      "audio_delivery": {
-        "path": "media/local/audio/d9c1fdcde69a9881a6f3cda6459c15a7ea0ff725ddf49f7e8ea2cbf3b3c3ba6f.mp3",
-        "url": "https://mjaoj.github.io/diasadois/media/local/audio/d9c1fdcde69a9881a6f3cda6459c15a7ea0ff725ddf49f7e8ea2cbf3b3c3ba6f.mp3",
-        "bytes": 1339520,
-        "git_blob_sha": "39aae2f5384cba585f89f14550e99b5423bd5abe",
-        "sha256": "d9c1fdcde69a9881a6f3cda6459c15a7ea0ff725ddf49f7e8ea2cbf3b3c3ba6f",
-        "evidence": "Arquivo existente no main e mapeado em assets/site.js. Cópia Drive de Em_geral.mp3 1339520 bytes gera exatamente o mesmo Git blob SHA (sem novo arquivo no repositório).",
-        "autoplay": "native autoplay declarada; política do navegador pode bloquear; controles preservados.",
-        "functional_test": "não confirmado em navegador"
-      },
-      "approval_evidence": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora."
+      "media_reconciliation": "Quatro fotos do Atom, correspondência por ID/timestamp/nome e dimensões; associação visual confirmada; sem áudio. JPEGs autênticos incorporados, todos relidos de Library e Drive.",
+      "design": "Campo persistente com identidade tipográfica em contraponto à leitura; moldura de enquadramento e planos cromáticos correspondem às quatro fotos (panorama pedregoso, close no carro, mãos em preto e branco, fotógrafo e gesto diante do mar). Quatro mudanças vinculadas exclusivamente às posições autorais das fotos, sem duplicá-las no campo gráfico, mantendo os JPEGs íntegros e na ordem original. Tons de terra, rosa, cinza e azul interpretam as fotografias; modo Só conteúdo, faixa móvel persistente e ampliação. Retoma a estrutura de Descendo 04, Machico 03 e O Vinho de Volta 01, cujos HTMLs aprovados foram recuperados e hashes conferidos; varia o mecanismo por enquadramento, não rotação nem maré tipográfica."
     },
     "audio_policy": {
       "date": "2026-12-20",
       "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
       "inventory_status": "80/80 referências nas obras com originalAudio encontram mapeamento para arquivos existentes no GitHub; 138 MP3 no diretório local; ainda não verifica comportamento público.",
-      "status": "implementation_in_progress"
+      "status": "partial_candidate_not_deployed",
+      "candidate_branch": "audio-local-autoplay-20261220-candidate",
+      "candidate_commit": "c76a00e3924f900c8e8bb6ae1893e43558457ce4",
+      "assessment": "Candidato parcial isolado: ramo audio-local-autoplay-20261220-candidate, commit c76a00e3924f900c8e8bb6ae1893e43558457ce4, base d14bccfc5b0667a2b933bb62a926b60475928766. assets/site.js, index.html, assets/musica-escuta-nav.js e audit/test-audio-local.cjs. Núcleo de reprodução genérica: resolução estrita dos caminhos locais, retomada e sequência, tentativa de início por visita nas rotas genéricas ainda não individualizadas; Matins usa o mesmo player e Música e Silêncio passa a tentar início na entrada. Removidos fallback e link para fontes sonoras na camada genérica; controles preservados. Ensaio Node com doubles: 80/80 referências do inventário resolvidas para caminhos MP3 locais, bloqueio de autoplay, pausa/retomada, troca, sequência, URL não mapeada e saída de rota. Blobs dos três arquivos confirmados pelo hash Git. Ainda não abrange todos os módulos individualizados (incluindo ports shadow/iframe e opt-ins), nem teste real de navegador; sem merge, sem implantação. Nenhum arquivo aprovado modificado."
     }
   }
 }
