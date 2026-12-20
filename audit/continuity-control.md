@@ -993,3 +993,9 @@ Fonte Atom SHA-256 `e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc
 - Corpo #author-body integral idêntico byte a byte ao Estudo 04 recuperado (SHA-256 9a34b131778c2c78fe83ffe0e83f3032b4113be0830ccf48867fecda64d75623), documentação anterior do cotejo ao Atom mantida. JPEG original preservado sem recompressão. Nove âncoras literais únicas, na ordem correta. Contraste papel/vinho 10,99:1 e amarelo/vinho 6,80:1. Sintaxe JS validada; DOM simulado em Node, 1440×900, 390×844, 320×568 e 844×390: avanço/retorno, modo Só conteúdo, movimento reduzido e handlers de diálogo. Chromium apontava para executável inexistente: sem renderização, inspeção visual do layout em navegador, zoom ou homologação funcional nesta sessão.
 - Aguarda avaliação estética. Lote 09 permanece 5/10, 110 integrações anteriores preservadas. Nenhuma nova composição publicada ou integrada.
 - Corrigida lacuna histórica do manifesto do Estudo 03 (já rejeitado): inventário da fotografia e estado de conciliação ausentes formalmente, provenientes do checkpoint anterior. Nenhuma aprovação, reavaliação ou mudança de artefato.
+
+### 20/12/2026 — O Vinho de Volta: aprovação do Estudo 01 — Volta e fecho
+
+- Miguel, 20/12/2026: «Aprove o estudo 1 de Vinho da Volta.» — seleção expressa do Estudo 01, após apresentação do Estudo 05; reiterada ordem de registro e continuidade.
+- HTML imutável `O-Vinho-de-Volta-Estudo-01-Volta-e-fecho.html`, 96301 bytes, SHA-256 `014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de`; arquivos privados preservados conforme checkpoint original. Estudo 05 substituído pela seleção expressa, não rejeitado; demais decisões preservadas.
+- Lote 09: 6/10; 110 integrações anteriores preservadas. Próxima obra: Nume (p-2246828270682064613), estudo 7/10. Sem integração ou publicação individual. Evidências anteriores mantidas; renderização real em Chromium não confirmada na elaboração.
