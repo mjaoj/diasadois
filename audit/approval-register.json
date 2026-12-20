@@ -2586,7 +2586,7 @@
       "title": "O Bailinho da Madeira",
       "author": "Saavedra",
       "publication_date": "2009-08-12",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "awaiting_individual_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2594,7 +2594,21 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-09",
+      "archive_status": "sha256_remote_verified",
+      "study_checkpoint": {
+        "date": "2026-12-20",
+        "variant_id": "estudo-01-quatro-e-tres",
+        "variant_name": "Estudo 01 — Quatro e três",
+        "html_file": "O-Bailinho-da-Madeira-Estudo-01-Quatro-e-tres.html",
+        "html_sha256": "b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886",
+        "html_bytes": 44799,
+        "state": "pending_author_review",
+        "tests": "Atom e corpus literalmente iguais após serialização das 18 quebras e descarte apenas dos invólucros técnicos da foto; 1 posição de mídia confirmada. JPEG embutido com SHA-256 da rendição s0. JS sintaticamente válido e DOM simulado 1440×900,390×844,320×568: 4+3 círculos, quatro fases, transformação contínua e retorno, modal fotográfico e Só conteúdo nos dois sentidos. Chromium local indisponível; renderização e interação efetiva não confirmadas.",
+        "archives": "HTML e JPEG s0 privados arquivados em Library e Drive, tamanho e SHA-256 de ambos conferidos no Drive, sem compartilhamento.",
+        "contains_original_media": true,
+        "media_reconciliation": "Divergência: inventário associa 49.jpg/ photo-015 por nome. Takeout 49.jpg 400×300 16421 bytes SHA-256 d3aac94cb732cd5676cc59ad5b95ccd3f26cab6dc1a202d8e81baa128841b980, fotografia distinta, metadata de criação 22/09/2009. Atom referencia ID 5368859484263148098, rendição histórica s200 200×82 SHA-256 5538ff7bae6a6fd345b5af5534026132ea00f53ac3e225830b9e784ff3b22157. Recuperada rendição s0 do mesmo URL 500×205, 21991 bytes SHA-256 77b660d48907730e452f1fef4c0451e32f68222eaef4df5ecba342bca36b08e2, correspondência visual confirmada com s200; incorporada sem recompressão no lugar original. Foto de pessoa de boné em veículo, sem inferir identidade. Preservar JPEG errado no acervo; ajustar mapeamento somente após aprovação e integração autorizada."
+      }
     },
     {
       "id": "p-6796195907213985036",
@@ -9142,9 +9156,13 @@
     "next_study": {
       "id": "p-8522849280570779717",
       "title": "O Bailinho da Madeira",
-      "state": "to_prepare"
+      "variant": "Estudo 01 — Quatro e três",
+      "variant_id": "estudo-01-quatro-e-tres",
+      "sha256": "b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886",
+      "html_file": "O-Bailinho-da-Madeira-Estudo-01-Quatro-e-tres.html",
+      "state": "awaiting_individual_review"
     },
-    "next_action": "Preparar O Bailinho da Madeira — Estudo 01, fonte Atom cotejada e foto original; sem publicação individual.",
+    "next_action": "Aguardar decisão estética individual de O Bailinho da Madeira — Estudo 01 — Quatro e três; aprovação implica registro e continuação para O Vinho de Volta.",
     "last_decision": {
       "id": "p-7344521993868236727",
       "title": "Machico",
