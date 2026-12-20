@@ -2841,10 +2841,10 @@
       "title": "A Flor do Mal",
       "author": "Saavedra",
       "publication_date": "2009-08-17",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Antes de abrir",
+      "approval_evidence": "Miguel, 20/12/2026: «Aprovo A Flor do Mal — Estudo 01 — Antes de abrir, SHA-256 e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66. Registre e continue.»",
+      "approved_html_sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2858,14 +2858,15 @@
         "html_file": "A-Flor-do-Mal-Estudo-01-Antes-de-abrir.html",
         "html_sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
         "html_bytes": 278507,
-        "state": "pending_author_review",
+        "state": "aesthetically_approved",
         "tests": "Atom/corpus: equivalência literal após normalização exclusivamente técnica dos wrappers de três fotos, br, itálico span/em. Corpo Atom reconstituído byte a byte retirando cinco marcadores vazios e revertendo wrappers fotográficos. Título, autoria, data, categorias, ausência de comentários e áudio associado cotejados. Três JPEGs autênticos identificados por ID/timestamp/nome/dimensões, inspecionados visualmente, incorporados byte a byte. Library e Drive: HTML e três fotografias recuperados e comparados byte a byte (4/4 em cada). JS validado em Node; simulação DOM em 1440×900, 390×844, 320×568 e 844×390: cinco estados, progressão/retorno, modo Só conteúdo, três ampliações e fechamento. Chromium wrapper sem binário; sem renderização real ou inspeção visual de layout em navegador.",
         "archives": "HTML e três JPEGs privados em Library e Drive, recuperados de ambos e bytes idênticos; sem compartilhamento.",
         "contains_original_media": true,
         "media_reconciliation": "Três fotografias vinculadas por ID, timestamp e nome no Takeout, confirmadas pelo inventário e visualmente (flores alaranjadas, ramos floridos, folhagens castanhas); 500×375, sem recompressão; não há áudio associado nem comentários.",
-        "design": "Cinco planos afilados de cor, dispostos em leque sobre um vinco vertical, abrem-se segundo os cinco parágrafos: manhã contida, jardim, lembrança dos versos, diálogo delicado entre Saavedra e Angelus (maior abertura), retorno à espera, sem floração plena. Título em contraponto abaixo do campo, serifada em duas linhas; fundos claros e tons de oliva, âmbar e sépia derivados das três fotografias do acervo. A primeira foto contém flores alaranjadas, a segunda ramos floridos e a terceira folhagens de samambaia; nenhuma é afirmada como imagem de Amorphophallus titanum. Fotografias no corpo, ordem original, distribuição alternada e ampliação. Só conteúdo, faixa persistente móvel. Dialoga com o palco persistente de Descendo 04 e Machico 03; diferencia-se das molduras de Radar e das fitas de Paula pelo leque e abertura incompleta, não simula medições."
+        "design": "Cinco planos afilados de cor, dispostos em leque sobre um vinco vertical, abrem-se segundo os cinco parágrafos: manhã contida, jardim, lembrança dos versos, diálogo delicado entre Saavedra e Angelus (maior abertura), retorno à espera, sem floração plena. Título em contraponto abaixo do campo, serifada em duas linhas; fundos claros e tons de oliva, âmbar e sépia derivados das três fotografias do acervo. A primeira foto contém flores alaranjadas, a segunda ramos floridos e a terceira folhagens de samambaia; nenhuma é afirmada como imagem de Amorphophallus titanum. Fotografias no corpo, ordem original, distribuição alternada e ampliação. Só conteúdo, faixa persistente móvel. Dialoga com o palco persistente de Descendo 04 e Machico 03; diferencia-se das molduras de Radar e das fitas de Paula pelo leque e abertura incompleta, não simula medições.",
+        "approval_evidence": "Miguel, 20/12/2026: «Aprovo A Flor do Mal — Estudo 01 — Antes de abrir, SHA-256 e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66. Registre e continue.»"
       },
-      "integration_status": "pending_author_review"
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-8123599039063385752",
@@ -9327,29 +9328,24 @@
   },
   "active_study_checkpoint": {
     "batch": "lote-09",
-    "approved_batch_entries": 9,
+    "approved_batch_entries": 10,
     "integrated_total": 110,
     "last_approval": {
-      "id": "p-6482840177698718276",
-      "title": "Paula",
-      "variant": "estudo-01-o-passo-certo",
-      "sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c"
-    },
-    "next_study": {
       "id": "p-3798335440704150338",
       "title": "A Flor do Mal",
-      "batch": "lote-09",
-      "state": "pending_author_review"
+      "variant": "estudo-01-antes-de-abrir",
+      "sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66"
     },
-    "next_action": "Aguardar decisão estética sobre A Flor do Mal (10/10), SHA-256 e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66; nove aprovações do lote 09 permanecem. A décima aprovação disparará integração/publicação conjunta conforme política vigente.",
+    "next_study": null,
+    "next_action": "Lote 09 completo (10/10). Integrar e publicar conjuntamente as dez versões aprovadas; confirmar implantação e rotas públicas, preservando as 110 integrações anteriores. Só então iniciar lote 10.",
     "last_decision": {
-      "id": "p-6482840177698718276",
-      "title": "Paula",
-      "variant": "estudo-01-o-passo-certo",
-      "sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
+      "id": "p-3798335440704150338",
+      "title": "A Flor do Mal",
+      "variant": "estudo-01-antes-de-abrir",
+      "sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
       "decision": "approved",
       "date": "2026-12-20",
-      "evidence": "Miguel, 20/12/2026: «Aprovo Paula — Estudo 01 — O passo certo, SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c. Registre e continue.»"
+      "evidence": "Miguel, 20/12/2026: «Aprovo A Flor do Mal — Estudo 01 — Antes de abrir, SHA-256 e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66. Registre e continue.»"
     },
     "current_study": {
       "date": "2026-12-20",
@@ -9358,12 +9354,13 @@
       "html_file": "A-Flor-do-Mal-Estudo-01-Antes-de-abrir.html",
       "html_sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
       "html_bytes": 278507,
-      "state": "pending_author_review",
+      "state": "aesthetically_approved",
       "tests": "Atom/corpus: equivalência literal após normalização exclusivamente técnica dos wrappers de três fotos, br, itálico span/em. Corpo Atom reconstituído byte a byte retirando cinco marcadores vazios e revertendo wrappers fotográficos. Título, autoria, data, categorias, ausência de comentários e áudio associado cotejados. Três JPEGs autênticos identificados por ID/timestamp/nome/dimensões, inspecionados visualmente, incorporados byte a byte. Library e Drive: HTML e três fotografias recuperados e comparados byte a byte (4/4 em cada). JS validado em Node; simulação DOM em 1440×900, 390×844, 320×568 e 844×390: cinco estados, progressão/retorno, modo Só conteúdo, três ampliações e fechamento. Chromium wrapper sem binário; sem renderização real ou inspeção visual de layout em navegador.",
       "archives": "HTML e três JPEGs privados em Library e Drive, recuperados de ambos e bytes idênticos; sem compartilhamento.",
       "contains_original_media": true,
       "media_reconciliation": "Três fotografias vinculadas por ID, timestamp e nome no Takeout, confirmadas pelo inventário e visualmente (flores alaranjadas, ramos floridos, folhagens castanhas); 500×375, sem recompressão; não há áudio associado nem comentários.",
-      "design": "Cinco planos afilados de cor, dispostos em leque sobre um vinco vertical, abrem-se segundo os cinco parágrafos: manhã contida, jardim, lembrança dos versos, diálogo delicado entre Saavedra e Angelus (maior abertura), retorno à espera, sem floração plena. Título em contraponto abaixo do campo, serifada em duas linhas; fundos claros e tons de oliva, âmbar e sépia derivados das três fotografias do acervo. A primeira foto contém flores alaranjadas, a segunda ramos floridos e a terceira folhagens de samambaia; nenhuma é afirmada como imagem de Amorphophallus titanum. Fotografias no corpo, ordem original, distribuição alternada e ampliação. Só conteúdo, faixa persistente móvel. Dialoga com o palco persistente de Descendo 04 e Machico 03; diferencia-se das molduras de Radar e das fitas de Paula pelo leque e abertura incompleta, não simula medições."
+      "design": "Cinco planos afilados de cor, dispostos em leque sobre um vinco vertical, abrem-se segundo os cinco parágrafos: manhã contida, jardim, lembrança dos versos, diálogo delicado entre Saavedra e Angelus (maior abertura), retorno à espera, sem floração plena. Título em contraponto abaixo do campo, serifada em duas linhas; fundos claros e tons de oliva, âmbar e sépia derivados das três fotografias do acervo. A primeira foto contém flores alaranjadas, a segunda ramos floridos e a terceira folhagens de samambaia; nenhuma é afirmada como imagem de Amorphophallus titanum. Fotografias no corpo, ordem original, distribuição alternada e ampliação. Só conteúdo, faixa persistente móvel. Dialoga com o palco persistente de Descendo 04 e Machico 03; diferencia-se das molduras de Radar e das fitas de Paula pelo leque e abertura incompleta, não simula medições.",
+      "approval_evidence": "Miguel, 20/12/2026: «Aprovo A Flor do Mal — Estudo 01 — Antes de abrir, SHA-256 e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66. Registre e continue.»"
     },
     "audio_policy": {
       "date": "2026-12-20",
