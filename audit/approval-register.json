@@ -2632,16 +2632,17 @@
       "archive_status": "sha256_remote_verified",
       "study_checkpoint": {
         "date": "2026-12-20",
-        "variant_id": "estudo-03-a-dobra",
-        "variant_name": "Estudo 03 — A dobra",
-        "html_file": "O-Vinho-de-Volta-Estudo-03-A-dobra.html",
-        "html_sha256": "e76e6ac21af798174e087aa3cc4ba564cf1d03923cfd42ceaf11c16d8d123084",
-        "html_bytes": 95282,
+        "variant_id": "estudo-04-ida-e-retorno",
+        "variant_name": "Estudo 04 — Ida e retorno",
+        "html_file": "O-Vinho-de-Volta-Estudo-04-Ida-e-retorno.html",
+        "html_sha256": "9a34b131778c2c78fe83ffe0e83f3032b4113be0830ccf48867fecda64d75623",
+        "html_bytes": 96912,
         "state": "pending_author_review",
-        "tests": "Corpo autoral exatamente equivalente ao Estudo 02 após remover apenas wrappers de apresentação adicionados; pontuação, espaços e separadores originais preservados, JPEG embutido único SHA-256 idêntico ao original. Sintaxe JS válida; interação de fotografia original, fechamento e modo Só conteúdo simuladas em Node. CSS responsivo por reorganização de grade, sem campo persistente; navegador executável indisponível, sem renderização real verificada.",
-        "archives": "HTML em Library e Drive privados; tamanho conferido nos dois, SHA-256 conferido no Drive, sem compartilhamento. Estudos 01 e 02 e JPEG preservados.",
+        "tests": "Corpo completo #author-body idêntico byte a byte ao Estudo 01 (hash do HTML 014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de), previamente cotejado com Atom; JPEG original incorporado e inspecionado visualmente, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5. JS sintaticamente válido; DOM simulado em Node 1440×900, 390×844 e 320×568: seis estados, retorno, modo Só conteúdo, ampliação/fechamento, movimento reduzido. Chromium sem executável real; sem homologação visual ou funcional em navegador nesta sessão.",
+        "archives": "HTML privado em Library e Drive, recuperados e comparados byte a byte (96912 bytes, SHA-256 idêntico); não publicado.",
         "contains_original_media": true,
-        "media_reconciliation": "Atom contém uma fotografia ID 5368860572255018674, 51.jpg, sem arquivo no álbum Takeout; corpus conserva referência externa. Recuperados JPEG s200 (151×200, 18227 bytes, SHA-256 05d5fdd15909a5097c616b716106b7f6076b0b680aae6c7b5e7df3209274d510) e s0 (337×446, 63178 bytes, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5); correspondência visual conferida, livros e objetos. Rendição s0 incorporada sem recompressão na posição original; conservar referência de origem; futura integração deve servir arquivo local."
+        "media_reconciliation": "Atom contém uma fotografia ID 5368860572255018674, 51.jpg, sem arquivo no álbum Takeout; corpus conserva referência externa. Recuperados JPEG s200 (151×200, 18227 bytes, SHA-256 05d5fdd15909a5097c616b716106b7f6076b0b680aae6c7b5e7df3209274d510) e s0 (337×446, 63178 bytes, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5); correspondência visual conferida, livros e objetos. Rendição s0 incorporada sem recompressão na posição original; conservar referência de origem; futura integração deve servir arquivo local.",
+        "design": "Campo persistente neutro, título e autoria; quatro polígonos azul, vinho, amarelo e laranja em seis configurações interpoladas com os trechos autorais. Ida, retorno, conversa, álbuns, quarto e fechamento. No quarto a composição dialoga com os livros inclinados e a tesoura laranja da fotografia original, no fluxo autoral e sem duplicação. Abertura e fechamento por afastamento ou aproximação de planos em 2D, não rotação tridimensional. Lidos os HTMLs efetivamente aprovados de Machico — Estudo 03, O Bailinho da Madeira — Estudo 01 e A Igreja de São Jorge — Estudo 05; retoma seu contraponto de zonas, movimento associado à leitura e economia geométrica, sem reproduzir mecanismos específicos."
       },
       "previous_study_checkpoints": [
         {
@@ -2672,6 +2673,21 @@
           "contains_original_media": true,
           "media_reconciliation": "Atom contém uma fotografia ID 5368860572255018674, 51.jpg, sem arquivo no álbum Takeout; corpus conserva referência externa. Recuperados JPEG s200 (151×200, 18227 bytes, SHA-256 05d5fdd15909a5097c616b716106b7f6076b0b680aae6c7b5e7df3209274d510) e s0 (337×446, 63178 bytes, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5); correspondência visual conferida, livros e objetos. Rendição s0 incorporada sem recompressão na posição original; conservar referência de origem; futura integração deve servir arquivo local.",
           "author_decision": "Miguel, 20/12/2026: «Desinteressante, repetitivo, feio.» — feedback estético negativo; composição substituída, sem aprovação.",
+          "feedback_on": "2026-12-20"
+        },
+        {
+          "date": "2026-12-20",
+          "variant_id": "estudo-03-a-dobra",
+          "variant_name": "Estudo 03 — A dobra",
+          "html_file": "O-Vinho-de-Volta-Estudo-03-A-dobra.html",
+          "html_sha256": "e76e6ac21af798174e087aa3cc4ba564cf1d03923cfd42ceaf11c16d8d123084",
+          "html_bytes": 95282,
+          "state": "rejected",
+          "tests": "Corpo autoral exatamente equivalente ao Estudo 02 após remover apenas wrappers de apresentação adicionados; pontuação, espaços e separadores originais preservados, JPEG embutido único SHA-256 idêntico ao original. Sintaxe JS válida; interação de fotografia original, fechamento e modo Só conteúdo simuladas em Node. CSS responsivo por reorganização de grade, sem campo persistente; navegador executável indisponível, sem renderização real verificada.",
+          "archives": "HTML em Library e Drive privados; tamanho conferido nos dois, SHA-256 conferido no Drive, sem compartilhamento. Estudos 01 e 02 e JPEG preservados.",
+          "contains_original_media": true,
+          "media_reconciliation": "Atom contém uma fotografia ID 5368860572255018674, 51.jpg, sem arquivo no álbum Takeout; corpus conserva referência externa. Recuperados JPEG s200 (151×200, 18227 bytes, SHA-256 05d5fdd15909a5097c616b716106b7f6076b0b680aae6c7b5e7df3209274d510) e s0 (337×446, 63178 bytes, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5); correspondência visual conferida, livros e objetos. Rendição s0 incorporada sem recompressão na posição original; conservar referência de origem; futura integração deve servir arquivo local.",
+          "author_decision": "Miguel, 20/12/2026: rejeição explícita do Estudo 03; ausência de relação com a direção gráfica e os HTMLs aprovados.",
           "feedback_on": "2026-12-20"
         }
       ]
@@ -9207,21 +9223,21 @@
     "next_study": {
       "id": "p-6796195907213985036",
       "title": "O Vinho de Volta",
-      "variant": "Estudo 03 — A dobra",
-      "variant_id": "estudo-03-a-dobra",
-      "sha256": "e76e6ac21af798174e087aa3cc4ba564cf1d03923cfd42ceaf11c16d8d123084",
-      "html_file": "O-Vinho-de-Volta-Estudo-03-A-dobra.html",
+      "variant": "Estudo 04 — Ida e retorno",
+      "variant_id": "estudo-04-ida-e-retorno",
+      "sha256": "9a34b131778c2c78fe83ffe0e83f3032b4113be0830ccf48867fecda64d75623",
+      "html_file": "O-Vinho-de-Volta-Estudo-04-Ida-e-retorno.html",
       "state": "awaiting_individual_review"
     },
-    "next_action": "Aguardar decisão estética individual de O Vinho de Volta — Estudo 03 — A dobra; aprovação implica registro e continuação para Nume.",
+    "next_action": "Aguardar avaliação individual do Estudo 04 — Ida e retorno; aprovação implica registro e avanço para Nume. Não reapresentar versões rejeitadas.",
     "last_decision": {
       "id": "p-6796195907213985036",
       "title": "O Vinho de Volta",
-      "variant": "estudo-02-um-olhar-para-o-quarto",
-      "sha256": "d279a79718cbe9684a50448889b0c52fe729f7fb63684e85efcfdc4ae59dce5a",
-      "decision": "negative_feedback",
+      "variant": "estudo-03-a-dobra",
+      "sha256": "e76e6ac21af798174e087aa3cc4ba564cf1d03923cfd42ceaf11c16d8d123084",
+      "decision": "rejected",
       "date": "2026-12-20",
-      "evidence": "Miguel, 20/12/2026: «Desinteressante, repetitivo, feio.» — feedback estético negativo; composição substituída, sem aprovação."
+      "evidence": "Miguel, 20/12/2026: rejeição explícita do Estudo 03; ausência de relação com a direção gráfica e os HTMLs aprovados."
     }
   }
 }
