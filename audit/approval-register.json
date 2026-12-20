@@ -2320,9 +2320,9 @@
       "approved_version": "Estudo 05 — A dobra do tempo",
       "approval_evidence": "Miguel, 20/12/2026: «Aprovo A Igreja de São Jorge — Estudo 05 — A dobra do tempo, SHA-256 1423d9183ffac7738aa817aeb655c986d0d2a178bf93b451b1e0900e30bb9987. Registre e continue.»",
       "approved_html_sha256": "1423d9183ffac7738aa817aeb655c986d0d2a178bf93b451b1e0900e30bb9987",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "assets/lote-09/port.js",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "not_confirmed",
       "batch": "lote-09",
       "study_checkpoint": {
@@ -2397,7 +2397,18 @@
       ],
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "Library privada /Dias a Dois e Drive privado do projeto; arquivo A-Igreja-de-Sao-Jorge-Estudo-05-A-dobra-do-tempo.html (duas cópias relidas; sem URL privada).",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "public_verification": {
+        "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+        "pages_run": 50688361124,
+        "date": "2026-12-20",
+        "route": "?v=l9-20261220#p-6064491475622953146",
+        "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "approved_source_sha256": "1423d9183ffac7738aa817aeb655c986d0d2a178bf93b451b1e0900e30bb9987"
+      }
     },
     {
       "id": "p-1057243028551411118",
@@ -2408,9 +2419,9 @@
       "approved_version": "Estudo 01 — Intervalos",
       "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Jardim do Mar — Estudo 01 — Intervalos, SHA-256 e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a. Registre e continue.»",
       "approved_html_sha256": "e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "assets/lote-09/port.js",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "not_confirmed",
       "batch": "lote-09",
       "study_checkpoint": {
@@ -2431,7 +2442,18 @@
       },
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "Library privada e Drive privado; O-Jardim-do-Mar-Estudo-01-Intervalos.html, SHA-256 conferido com cópia durável Drive na sessão de aprovação.",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "public_verification": {
+        "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+        "pages_run": 50688361124,
+        "date": "2026-12-20",
+        "route": "?v=l9-20261220#p-1057243028551411118",
+        "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "approved_source_sha256": "e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a"
+      }
     },
     {
       "id": "p-8093491598519804459",
@@ -2442,9 +2464,9 @@
       "approved_version": "Estudo 04 — Acima das nuvens",
       "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Pico Ruivo — Estudo 04 — Acima das nuvens, SHA-256 afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5. Registre e continue.»",
       "approved_html_sha256": "afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "assets/lote-09/port.js",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "not_confirmed",
       "batch": "lote-09",
       "archive_status": "sha256_remote_verified",
@@ -2513,7 +2535,18 @@
         }
       ],
       "approved_html_archive": "Library privada e Drive privado; tamanho e SHA-256 do Drive previamente conferidos, sem alterar a versão.",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "public_verification": {
+        "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+        "pages_run": 50688361124,
+        "date": "2026-12-20",
+        "route": "?v=l9-20261220#p-8093491598519804459",
+        "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "approved_source_sha256": "afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5"
+      }
     },
     {
       "id": "p-7344521993868236727",
@@ -2524,9 +2557,9 @@
       "approved_version": "Estudo 03 — Maré tipográfica",
       "approval_evidence": "Miguel, 20/12/2026: «Aprovo Machico — Estudo 03 — Maré tipográfica, SHA-256 a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288. Registre e continue.»",
       "approved_html_sha256": "a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "assets/lote-09/port.js",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "not_confirmed",
       "batch": "lote-09",
       "archive_status": "sha256_remote_verified",
@@ -2579,7 +2612,18 @@
         }
       ],
       "approved_html_archive": "Library privada e Drive privado; SHA-256 e tamanho do Drive conferidos na elaboração, sem alteração do HTML.",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "public_verification": {
+        "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+        "pages_run": 50688361124,
+        "date": "2026-12-20",
+        "route": "?v=l9-20261220#p-7344521993868236727",
+        "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "approved_source_sha256": "a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288"
+      }
     },
     {
       "id": "p-8522849280570779717",
@@ -2590,9 +2634,9 @@
       "approved_version": "Estudo 01 — Quatro e três",
       "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Bailinho da Madeira — Estudo 01 — Quatro e três, SHA-256 b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886. Registre e continue.»",
       "approved_html_sha256": "b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "assets/lote-09/port.js",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "not_confirmed",
       "batch": "lote-09",
       "archive_status": "sha256_remote_verified",
@@ -2613,7 +2657,18 @@
         "approval_scope": "Aprovação estética individual do HTML exato; inclusão autorizada no lote 09, sem publicação individual."
       },
       "approved_html_archive": "Library privada e Drive privado; HTML e fotografia recuperada conferidos por tamanho e SHA-256 no Drive na elaboração.",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "public_verification": {
+        "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+        "pages_run": 50688361124,
+        "date": "2026-12-20",
+        "route": "?v=l9-20261220#p-8522849280570779717",
+        "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "approved_source_sha256": "b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886"
+      }
     },
     {
       "id": "p-6796195907213985036",
@@ -2624,9 +2679,9 @@
       "approved_version": "Estudo 01 — Volta e fecho",
       "approval_evidence": "Miguel, 20/12/2026: «Aprove o estudo 1 de Vinho da Volta.» — seleção expressa do Estudo 01, após apresentação do Estudo 05; reiterada ordem de registro e continuidade.",
       "approved_html_sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "assets/lote-09/port.js",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "not_confirmed",
       "batch": "lote-09",
       "archive_status": "sha256_remote_verified",
@@ -2710,7 +2765,18 @@
         }
       ],
       "approved_html_archive": "HTML e JPEG s0 privados em Library e Drive; tamanho e SHA-256 de ambos conferidos no Drive, sem compartilhamento.",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "public_verification": {
+        "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+        "pages_run": 50688361124,
+        "date": "2026-12-20",
+        "route": "?v=l9-20261220#p-6796195907213985036",
+        "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "approved_source_sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de"
+      }
     },
     {
       "id": "p-2246828270682064613",
@@ -2721,9 +2787,9 @@
       "approved_version": "Estudo 01 — Dois cadernos — revisão 1 (áudio)",
       "approval_evidence": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
       "approved_html_sha256": "14dbd3cd3c987b7ac82c79a79eab9f30ae0b58adbf53b0d7950bf8e6233b733e",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "assets/lote-09/port.js",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "not_confirmed",
       "batch": "lote-09",
       "archive_status": "dual_private_readback_sha256_verified",
@@ -2769,7 +2835,19 @@
         }
       ],
       "approved_html_archive": "HTML revisionado em Library e Drive privados; ambas as cópias relidas e comparadas byte a byte.",
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "public_verification": {
+        "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+        "pages_run": 50688361124,
+        "date": "2026-12-20",
+        "route": "?v=l9-20261220#p-2246828270682064613",
+        "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "approved_source_sha256": "14dbd3cd3c987b7ac82c79a79eab9f30ae0b58adbf53b0d7950bf8e6233b733e",
+        "audio": "MP3 GitHub Pages, autoplay=true, readyState=4, paused=false durante inspeção real."
+      }
     },
     {
       "id": "p-2950888701244843335",
@@ -2780,9 +2858,9 @@
       "approved_version": "Estudo 01 — Enquadramentos",
       "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Miradouro do Radar — Estudo 01 — Enquadramentos, SHA-256 81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700. Registre e continue.»",
       "approved_html_sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "assets/lote-09/port.js",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "not_confirmed",
       "batch": "lote-09",
       "archive_status": "dual_private_readback_sha256_verified",
@@ -2801,8 +2879,19 @@
         "design": "Campo persistente com identidade tipográfica em contraponto à leitura; moldura de enquadramento e planos cromáticos correspondem às quatro fotos (panorama pedregoso, close no carro, mãos em preto e branco, fotógrafo e gesto diante do mar). Quatro mudanças vinculadas exclusivamente às posições autorais das fotos, sem duplicá-las no campo gráfico, mantendo os JPEGs íntegros e na ordem original. Tons de terra, rosa, cinza e azul interpretam as fotografias; modo Só conteúdo, faixa móvel persistente e ampliação. Retoma a estrutura de Descendo 04, Machico 03 e O Vinho de Volta 01, cujos HTMLs aprovados foram recuperados e hashes conferidos; varia o mecanismo por enquadramento, não rotação nem maré tipográfica.",
         "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Miradouro do Radar — Estudo 01 — Enquadramentos, SHA-256 81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700. Registre e continue.»"
       },
-      "integration_status": "approved_pending_batch",
-      "approved_html_archive": "HTML e quatro JPEGs: duas cópias privadas recuperadas e verificadas no checkpoint do Estudo 01."
+      "integration_status": "integrated_release_live_verified",
+      "approved_html_archive": "HTML e quatro JPEGs: duas cópias privadas recuperadas e verificadas no checkpoint do Estudo 01.",
+      "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "public_verification": {
+        "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+        "pages_run": 50688361124,
+        "date": "2026-12-20",
+        "route": "?v=l9-20261220#p-2950888701244843335",
+        "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "approved_source_sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700"
+      }
     },
     {
       "id": "p-6482840177698718276",
@@ -2813,9 +2902,9 @@
       "approved_version": "Estudo 01 — O passo certo",
       "approval_evidence": "Miguel, 20/12/2026: «Aprovo Paula — Estudo 01 — O passo certo, SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c. Registre e continue.»",
       "approved_html_sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "assets/lote-09/port.js",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "not_confirmed",
       "batch": "lote-09",
       "archive_status": "dual_private_readback_sha256_verified",
@@ -2834,7 +2923,19 @@
         "design": "Duas linhas cromáticas em azul-petróleo e ocre modulam distância, inclinação e extensão com os dez parágrafos: passos em falso, deslocamento, escuta, constrangimento, aparição discreta (ponto luminoso), dança e convergência final em proximidade. Campo claro, identidade tipográfica persistente, sem imagens adicionadas nem simulação de medições acústicas. Modos composição e Só conteúdo; controles sonoros em ambos, a palavra «cantava» ativa o mesmo player. Retoma o contraponto e a persistência de Machico 03 e Descendo 04 sem replicar maré tipográfica ou visadas fotográficas.",
         "approval_evidence": "Miguel, 20/12/2026: «Aprovo Paula — Estudo 01 — O passo certo, SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c. Registre e continue.»"
       },
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "public_verification": {
+        "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+        "pages_run": 50688361124,
+        "date": "2026-12-20",
+        "route": "?v=l9-20261220#p-6482840177698718276",
+        "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "approved_source_sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
+        "audio": "MP3 GitHub Pages, autoplay=true, readyState=4, paused=false durante inspeção real."
+      }
     },
     {
       "id": "p-3798335440704150338",
@@ -2845,9 +2946,9 @@
       "approved_version": "Estudo 01 — Antes de abrir",
       "approval_evidence": "Miguel, 20/12/2026: «Aprovo A Flor do Mal — Estudo 01 — Antes de abrir, SHA-256 e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66. Registre e continue.»",
       "approved_html_sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
+      "integrated": true,
+      "module": "assets/lote-09/port.js",
+      "deployment": "verified_on_public_site",
       "functional_homologation": "not_confirmed",
       "batch": "lote-09",
       "archive_status": "dual_private_readback_sha256_verified",
@@ -2866,7 +2967,19 @@
         "design": "Cinco planos afilados de cor, dispostos em leque sobre um vinco vertical, abrem-se segundo os cinco parágrafos: manhã contida, jardim, lembrança dos versos, diálogo delicado entre Saavedra e Angelus (maior abertura), retorno à espera, sem floração plena. Título em contraponto abaixo do campo, serifada em duas linhas; fundos claros e tons de oliva, âmbar e sépia derivados das três fotografias do acervo. A primeira foto contém flores alaranjadas, a segunda ramos floridos e a terceira folhagens de samambaia; nenhuma é afirmada como imagem de Amorphophallus titanum. Fotografias no corpo, ordem original, distribuição alternada e ampliação. Só conteúdo, faixa persistente móvel. Dialoga com o palco persistente de Descendo 04 e Machico 03; diferencia-se das molduras de Radar e das fitas de Paula pelo leque e abertura incompleta, não simula medições.",
         "approval_evidence": "Miguel, 20/12/2026: «Aprovo A Flor do Mal — Estudo 01 — Antes de abrir, SHA-256 e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66. Registre e continue.»"
       },
-      "integration_status": "approved_pending_batch"
+      "integration_status": "integrated_release_live_verified",
+      "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "public_verification": {
+        "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+        "pages_run": 50688361124,
+        "date": "2026-12-20",
+        "route": "?v=l9-20261220#p-3798335440704150338",
+        "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
+        "composition_rendered": true,
+        "legacy_hidden": true,
+        "approved_source_sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
+        "interactions": "Três JPEGs decodificaram 500×375, ida/volta Só conteúdo, abertura/fechamento da primeira foto."
+      }
     },
     {
       "id": "p-8123599039063385752",
@@ -9250,34 +9363,24 @@
     }
   ],
   "latest_checkpoint": {
-    "batch": "lote-08",
-    "integrated_total": 110,
-    "previous_integrations_preserved": 105,
+    "batch": "lote-09",
+    "integrated_total": 120,
+    "previous_integrations_preserved": 110,
     "published_batch_entries": 10,
-    "publication_scope": "Conclusão autorizada do lote 08: cinco restantes; publicação parcial preservada",
+    "approved_batch_entries": 10,
+    "publication_scope": "Integração conjunta 10/10",
     "deployment": "success",
     "public_verification": "verified_on_public_site",
-    "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
-    "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
-    "pages_run": 50536525539,
+    "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+    "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+    "pages_run": 50688361124,
     "next_study": {
-      "id": "p-6064491475622953146",
-      "title": "A Igreja de São Jorge",
-      "batch": "lote-09"
+      "id": "p-8123599039063385752",
+      "title": "O Paul da Serra",
+      "batch": "lote-10",
+      "state": "no_individual_review_recorded"
     },
-    "remaining_hold": [
-      "p-1663457707945711118"
-    ],
-    "temporary_media_hold": [
-      "p-8812773331083856423"
-    ],
-    "approved_batch_entries": 10,
-    "next_action": "Lote 09: A Igreja de São Jorge, primeira obra elegível após Rútila Vermelhidão, já integrada. Nenhum estudo novo nesta operação.",
-    "previous_partial_publication": {
-      "commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
-      "pages_run": 50383132339,
-      "entries": 5
-    }
+    "next_action": "Iniciar lote 10 com O Paul da Serra; retomar regra sonora transversal em candidato separado."
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
@@ -9327,6 +9430,42 @@
     ]
   },
   "active_study_checkpoint": {
+    "batch": "lote-10",
+    "approved_batch_entries": 0,
+    "integrated_total": 120,
+    "last_approval": {
+      "id": "p-3798335440704150338",
+      "title": "A Flor do Mal",
+      "variant": "estudo-01-antes-de-abrir",
+      "sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66"
+    },
+    "last_decision": {
+      "id": "p-3798335440704150338",
+      "title": "A Flor do Mal",
+      "variant": "estudo-01-antes-de-abrir",
+      "sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
+      "decision": "approved",
+      "date": "2026-12-20",
+      "evidence": "Miguel, 20/12/2026: «Aprovo A Flor do Mal — Estudo 01 — Antes de abrir, SHA-256 e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66. Registre e continue.»"
+    },
+    "next_study": {
+      "id": "p-8123599039063385752",
+      "title": "O Paul da Serra",
+      "batch": "lote-10",
+      "state": "no_individual_review_recorded"
+    },
+    "next_action": "Preparar O Paul da Serra, estudo 01, com fontes canônicas; não presumir aprovação.",
+    "audio_policy": {
+      "date": "2026-12-20",
+      "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
+      "inventory_status": "80/80 referências nas obras com originalAudio encontram mapeamento para arquivos existentes no GitHub; 138 MP3 no diretório local; ainda não verifica comportamento público.",
+      "status": "partial_candidate_not_deployed",
+      "candidate_branch": "audio-local-autoplay-20261220-candidate",
+      "candidate_commit": "c76a00e3924f900c8e8bb6ae1893e43558457ce4",
+      "assessment": "Candidato parcial isolado: ramo audio-local-autoplay-20261220-candidate, commit c76a00e3924f900c8e8bb6ae1893e43558457ce4, base d14bccfc5b0667a2b933bb62a926b60475928766. assets/site.js, index.html, assets/musica-escuta-nav.js e audit/test-audio-local.cjs. Núcleo de reprodução genérica: resolução estrita dos caminhos locais, retomada e sequência, tentativa de início por visita nas rotas genéricas ainda não individualizadas; Matins usa o mesmo player e Música e Silêncio passa a tentar início na entrada. Removidos fallback e link para fontes sonoras na camada genérica; controles preservados. Ensaio Node com doubles: 80/80 referências do inventário resolvidas para caminhos MP3 locais, bloqueio de autoplay, pausa/retomada, troca, sequência, URL não mapeada e saída de rota. Blobs dos três arquivos confirmados pelo hash Git. Ainda não abrange todos os módulos individualizados (incluindo ports shadow/iframe e opt-ins), nem teste real de navegador; sem merge, sem implantação. Nenhum arquivo aprovado modificado."
+    }
+  },
+  "previous_checkpoint_lote09": {
     "batch": "lote-09",
     "approved_batch_entries": 10,
     "integrated_total": 110,
@@ -9370,6 +9509,26 @@
       "candidate_branch": "audio-local-autoplay-20261220-candidate",
       "candidate_commit": "c76a00e3924f900c8e8bb6ae1893e43558457ce4",
       "assessment": "Candidato parcial isolado: ramo audio-local-autoplay-20261220-candidate, commit c76a00e3924f900c8e8bb6ae1893e43558457ce4, base d14bccfc5b0667a2b933bb62a926b60475928766. assets/site.js, index.html, assets/musica-escuta-nav.js e audit/test-audio-local.cjs. Núcleo de reprodução genérica: resolução estrita dos caminhos locais, retomada e sequência, tentativa de início por visita nas rotas genéricas ainda não individualizadas; Matins usa o mesmo player e Música e Silêncio passa a tentar início na entrada. Removidos fallback e link para fontes sonoras na camada genérica; controles preservados. Ensaio Node com doubles: 80/80 referências do inventário resolvidas para caminhos MP3 locais, bloqueio de autoplay, pausa/retomada, troca, sequência, URL não mapeada e saída de rota. Blobs dos três arquivos confirmados pelo hash Git. Ainda não abrange todos os módulos individualizados (incluindo ports shadow/iframe e opt-ins), nem teste real de navegador; sem merge, sem implantação. Nenhum arquivo aprovado modificado."
+    },
+    "publication": {
+      "batch": "lote-09",
+      "integrated_total": 120,
+      "previous_integrations_preserved": 110,
+      "published_batch_entries": 10,
+      "approved_batch_entries": 10,
+      "publication_scope": "Integração conjunta 10/10",
+      "deployment": "success",
+      "public_verification": "verified_on_public_site",
+      "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+      "pages_run": 50688361124,
+      "next_study": {
+        "id": "p-8123599039063385752",
+        "title": "O Paul da Serra",
+        "batch": "lote-10",
+        "state": "no_individual_review_recorded"
+      },
+      "next_action": "Iniciar lote 10 com O Paul da Serra; retomar regra sonora transversal em candidato separado."
     }
   }
 }
