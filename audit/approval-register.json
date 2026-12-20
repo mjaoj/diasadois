@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-20",
   "baseline": {
     "protocol_blob": "48253d7ce2d8d4b2f2687fe6616c7e4488b357ae",
     "index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
@@ -2326,16 +2326,17 @@
       "functional_homologation": "not_confirmed",
       "batch": "lote-09",
       "study_checkpoint": {
-        "date": "2026-12-19",
-        "variant_id": "estudo-04-um-banco-na-igreja",
-        "variant_name": "Estudo 04 — Um banco na igreja",
-        "html_file": "A-Igreja-de-Sao-Jorge-Estudo-04-Um-banco-na-igreja.html",
-        "html_sha256": "e678095e1e079b23a3d03a442fcbced11658e205efb8718319a3f9dc51f3dc3c",
-        "html_bytes": 8420,
-        "tests": "Chromium 1440×900 e 390×844: três estados entre a escuta e a volta, reversão ao voltar no texto, modo Só conteúdo nos dois sentidos, oito quebras, campo móvel 237,9 px (~30%), sem exceções JS, rede externa ou rolagem horizontal.",
-        "state": "pending_author_review",
-        "archives": "Library privada relida e cotejada; Drive privado com SHA-256 e tamanho confirmados.",
-        "contains_original_media": false
+        "date": "2026-12-20",
+        "variant_id": "estudo-05-a-dobra-do-tempo",
+        "variant_name": "Estudo 05 — A dobra do tempo",
+        "html_file": "A-Igreja-de-Sao-Jorge-Estudo-05-A-dobra-do-tempo.html",
+        "html_sha256": "1423d9183ffac7738aa817aeb655c986d0d2a178bf93b451b1e0900e30bb9987",
+        "html_bytes": 14239,
+        "tests": "Corpo Atom 4264 bytes idênticos ao trecho HTML, oito quebras, sem mídia incorporada nem link Blogger. JS sintaticamente válido; simulação isolada Node de posições 1440×900 e 390×844: seis estados, reversão, modo Só conteúdo e polígonos finitos. Não é ensaio de renderização: Chromium local ausente e navegador conectado expirou na abertura. Renderização e comportamento efetivo não confirmados.",
+        "state": "pending_author_review_render_pending",
+        "archives": "Library e Drive privados relidos byte a byte; duas cópias idênticas.",
+        "contains_original_media": false,
+        "references": "O Medo — Estudo 01 (b575ef874aa6567d1d0b7866080798a32fe04c6e076163bc33a92a1d42a91d29); Último Romance — Estudo 01 (4208302a903b2c649de3bd84ef630d84253c620640d417e670ae8cf7eb57f5a3); Camelo — Estudo 01 (4d1509c2eb3ad862f90c6fa6d2be02cfc9c751e180cba21e7730399c52a49ab5); A Lagoa do Cais — Estudo 01 (a73859226f2fbf7451cebcd5bbd519a66997def3276ceff6b7142778dbe3af95). HTMLs efetivamente recuperados e hashes conferidos."
       },
       "previous_study_checkpoints": [
         {
@@ -2376,6 +2377,19 @@
           "archives": "Library privada e Drive privado relidos e idênticos.",
           "contains_original_media": false,
           "author_decision": "Miguel selecionou «REJEITAR» para o Estudo 03 — Três passagens em 19/12/2026, sem justificativa adicional. Arquivo preservado."
+        },
+        {
+          "date": "2026-12-19",
+          "variant_id": "estudo-04-um-banco-na-igreja",
+          "variant_name": "Estudo 04 — Um banco na igreja",
+          "html_file": "A-Igreja-de-Sao-Jorge-Estudo-04-Um-banco-na-igreja.html",
+          "html_sha256": "e678095e1e079b23a3d03a442fcbced11658e205efb8718319a3f9dc51f3dc3c",
+          "html_bytes": 8420,
+          "tests": "Chromium 1440×900 e 390×844: três estados entre a escuta e a volta, reversão ao voltar no texto, modo Só conteúdo nos dois sentidos, oito quebras, campo móvel 237,9 px (~30%), sem exceções JS, rede externa ou rolagem horizontal.",
+          "state": "superseded_unapproved",
+          "archives": "Library privada relida e cotejada; Drive privado com SHA-256 e tamanho confirmados.",
+          "contains_original_media": false,
+          "author_decision": "Em 20/12/2026 Miguel pediu retomar a obra e apresentar Estudo 05 tomando os HTMLs aprovados como referência; nenhuma aprovação do Estudo 04. Não se infere rejeição explícita."
         }
       ]
     },
