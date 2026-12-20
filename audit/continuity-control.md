@@ -857,3 +857,9 @@ Fonte Atom SHA-256 `e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc
 - HTML autônomo recuperado, não alterado. Campo de escuta visual alterna as cinco fotografias, vinculadas à posição das suas passagens na leitura; miniaturas acessam passagem e a fotografia pode ser ampliada; modo Só conteúdo conserva as posições originais. A direção mantém o protagonismo do texto e do acervo fotográfico, sem fotografia externa ou inventada.
 - Cinco JPEGs embutidos com SHA-256 idêntico às fontes reconciliadas; inspeção individual dos cinco arquivos compatível com descrições. JS executado em DOM simulado Node: cinco miniaturas, seleção única, alternância de lado, ampliação/fechamento, modo Só conteúdo e mudança de fotografia pela rolagem. Não equivale a teste em navegador; renderização visual e interação efetiva não revalidadas nesta sessão.
 - Pendente de decisão estética individual. Lote 09 permanece 1/10 e 110 integrações anteriores; nenhuma promoção ou publicação de composição nova.
+
+### 20/12/2026 — O Jardim do Mar: aprovação estética do Estudo 01
+
+- Miguel, 20/12/2026: «Aprovo O Jardim do Mar — Estudo 01 — Intervalos, SHA-256 e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a. Registre e continue.»
+- HTML imutável de 111.818 bytes, SHA-256 `e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a`; cópia durável do Drive recuperada e comparada nesta sessão, exatamente igual ao HTML e à cópia Library anteriormente relida. Nada foi alterado no estudo aprovado.
+- Lote 09: 2/10, 110 integrações anteriores preservadas, sem publicação individual. Próxima obra conforme a sequência do registro: O Pico Ruivo, Saavedra, 10/08/2009. Preparar o Estudo 01 com os sete IDs de imagem da fonte Atom.
