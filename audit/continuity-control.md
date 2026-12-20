@@ -873,3 +873,9 @@ Fonte Atom SHA-256 `e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc
 - Duas zonas: grafite azulado e título tipográfico persistente, trajetória abstrata com sete miniaturas navegáveis (não mapa nem perfil altimétrico); fotografias de resolução maior, sem recorte e vinculadas à posição autoral, no campo de leitura. O progresso acompanha a alternância entre o nevoeiro, o percurso e os encontros/pausas, iluminando a trajetória. No móvel, faixa persistente em ~30% da altura útil, com linha horizontal e sete controles; alternativa Só conteúdo. Diferente da galeria de fotografias únicas alternadas de O Jardim do Mar. Direção artística v0.1 e gramática visual consultadas.
 - Corpo Atom reconciliação literal/estrutural; 7 JPEGs embutidos com hashes iguais às rendições s0, 7 pares de rendições conferidos visualmente, nenhum link externo ou recurso carregado por rede. DOM simulado em Node: 1440×900, 390×844, 320×568, seleção de sete passagens nos dois sentidos, ampliação/fechamento de cada foto e modo Só conteúdo. Chromium local sem binário; renderização visual e interação efetiva em navegador não confirmadas.
 - Lote 09 permanece 2/10, 110 integrações anteriores; nenhuma promoção ou publicação nova. Aguardar decisão individual.
+
+### 20/12/2026 — O Pico Ruivo: rejeição do Estudo 01
+
+- Miguel, 20/12/2026: «Rejeito O Pico Ruivo — Estudo 01 — Entre a bruma. Apresente o Estudo 02.»
+- Preservar integralmente o HTML rejeitado SHA-256 `f286babea31cc59b4c40ce9fb3ef9d4da52b68360b2be322ee7249ff74fe3f65`, a reconciliação fotográfica e as duas cópias duráveis verificadas. Não inferir motivo específico para a rejeição.
+- Lote 09 permanece 2/10; próxima ação: Estudo 02 da mesma obra, com solução gráfica distinta. Não publicar.
