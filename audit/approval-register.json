@@ -2620,7 +2620,7 @@
       "title": "O Vinho de Volta",
       "author": "Saavedra",
       "publication_date": "2009-08-13",
-      "study_state": "rejected",
+      "study_state": "awaiting_individual_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2632,20 +2632,17 @@
       "archive_status": "sha256_remote_verified",
       "study_checkpoint": {
         "date": "2026-12-20",
-        "variant_id": "estudo-04-ida-e-retorno",
-        "variant_name": "Estudo 04 — Ida e retorno",
-        "html_file": "O-Vinho-de-Volta-Estudo-04-Ida-e-retorno.html",
-        "html_sha256": "9a34b131778c2c78fe83ffe0e83f3032b4113be0830ccf48867fecda64d75623",
-        "html_bytes": 96912,
-        "state": "rejected",
-        "tests": "Corpo completo #author-body idêntico byte a byte ao Estudo 01 (hash do HTML 014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de), previamente cotejado com Atom; JPEG original incorporado e inspecionado visualmente, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5. JS sintaticamente válido; DOM simulado em Node 1440×900, 390×844 e 320×568: seis estados, retorno, modo Só conteúdo, ampliação/fechamento, movimento reduzido. Chromium sem executável real; sem homologação visual ou funcional em navegador nesta sessão.",
-        "archives": "HTML privado em Library e Drive, recuperados e comparados byte a byte (96912 bytes, SHA-256 idêntico); não publicado.",
+        "variant_id": "estudo-05-dois-v",
+        "variant_name": "Estudo 05 — Dois V",
+        "html_file": "O-Vinho-de-Volta-Estudo-05-Dois-V.html",
+        "html_sha256": "8b09a19a19f04d474a3fbb4244fe9c3c017e1f21e6b8e0e97c89bb65d7cc458c",
+        "html_bytes": 98674,
+        "state": "pending_author_review",
+        "tests": "Corpo #author-body integral idêntico byte a byte ao Estudo 04 recuperado (SHA-256 9a34b131778c2c78fe83ffe0e83f3032b4113be0830ccf48867fecda64d75623), documentação anterior do cotejo ao Atom mantida. JPEG original preservado sem recompressão. Nove âncoras literais únicas, na ordem correta. Contraste papel/vinho 10,99:1 e amarelo/vinho 6,80:1. Sintaxe JS validada; DOM simulado em Node, 1440×900, 390×844, 320×568 e 844×390: avanço/retorno, modo Só conteúdo, movimento reduzido e handlers de diálogo. Chromium apontava para executável inexistente: sem renderização, inspeção visual do layout em navegador, zoom ou homologação funcional nesta sessão.",
+        "archives": "HTML em Library e Drive privados recuperados e comparados byte a byte; mídia original incorporada verificável nas duas cópias.",
         "contains_original_media": true,
         "media_reconciliation": "Atom contém uma fotografia ID 5368860572255018674, 51.jpg, sem arquivo no álbum Takeout; corpus conserva referência externa. Recuperados JPEG s200 (151×200, 18227 bytes, SHA-256 05d5fdd15909a5097c616b716106b7f6076b0b680aae6c7b5e7df3209274d510) e s0 (337×446, 63178 bytes, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5); correspondência visual conferida, livros e objetos. Rendição s0 incorporada sem recompressão na posição original; conservar referência de origem; futura integração deve servir arquivo local.",
-        "design": "Campo persistente neutro, título e autoria; quatro polígonos azul, vinho, amarelo e laranja em seis configurações interpoladas com os trechos autorais. Ida, retorno, conversa, álbuns, quarto e fechamento. No quarto a composição dialoga com os livros inclinados e a tesoura laranja da fotografia original, no fluxo autoral e sem duplicação. Abertura e fechamento por afastamento ou aproximação de planos em 2D, não rotação tridimensional. Lidos os HTMLs efetivamente aprovados de Machico — Estudo 03, O Bailinho da Madeira — Estudo 01 e A Igreja de São Jorge — Estudo 05; retoma seu contraponto de zonas, movimento associado à leitura e economia geométrica, sem reproduzir mecanismos específicos.",
-        "author_decision": "Miguel, 20/12/2026: «Rejeito O Vinho de Volta — Estudo 04 — Ida e retorno.»",
-        "feedback_on": "2026-12-20",
-        "rejected_on": "2026-12-20"
+        "design": "Título como campo gráfico persistente: dois V em serifada itálica, em contraponto à composição sem serifa do restante, sobre fundo vinho escuro com papel e amarelo. Dois grupos tipográficos percorrem o espaço em nove passagens literais: partida, retorno, nomeação, encontro, álbuns, conversa, quarto, afastamento e coda. Aproximação e alinhamento tipográfico ao quarto evocam as inscrições e volumes na fotografia autêntica, sem duplicar a imagem nem adicionar polígonos. Mantém a arquitetura de duas zonas e restaura a navegação dos HTMLs aprovados de O Medo e A Igreja de São Jorge, relidos e hash conferido, sem copiar seus mecanismos específicos. Esquema móvel condensado, Só conteúdo e movimento reduzido."
       },
       "previous_study_checkpoints": [
         {
@@ -2692,6 +2689,23 @@
           "media_reconciliation": "Atom contém uma fotografia ID 5368860572255018674, 51.jpg, sem arquivo no álbum Takeout; corpus conserva referência externa. Recuperados JPEG s200 (151×200, 18227 bytes, SHA-256 05d5fdd15909a5097c616b716106b7f6076b0b680aae6c7b5e7df3209274d510) e s0 (337×446, 63178 bytes, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5); correspondência visual conferida, livros e objetos. Rendição s0 incorporada sem recompressão na posição original; conservar referência de origem; futura integração deve servir arquivo local.",
           "author_decision": "Miguel, 20/12/2026: rejeição explícita do Estudo 03; ausência de relação com a direção gráfica e os HTMLs aprovados.",
           "feedback_on": "2026-12-20"
+        },
+        {
+          "date": "2026-12-20",
+          "variant_id": "estudo-04-ida-e-retorno",
+          "variant_name": "Estudo 04 — Ida e retorno",
+          "html_file": "O-Vinho-de-Volta-Estudo-04-Ida-e-retorno.html",
+          "html_sha256": "9a34b131778c2c78fe83ffe0e83f3032b4113be0830ccf48867fecda64d75623",
+          "html_bytes": 96912,
+          "state": "rejected",
+          "tests": "Corpo completo #author-body idêntico byte a byte ao Estudo 01 (hash do HTML 014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de), previamente cotejado com Atom; JPEG original incorporado e inspecionado visualmente, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5. JS sintaticamente válido; DOM simulado em Node 1440×900, 390×844 e 320×568: seis estados, retorno, modo Só conteúdo, ampliação/fechamento, movimento reduzido. Chromium sem executável real; sem homologação visual ou funcional em navegador nesta sessão.",
+          "archives": "HTML privado em Library e Drive, recuperados e comparados byte a byte (96912 bytes, SHA-256 idêntico); não publicado.",
+          "contains_original_media": true,
+          "media_reconciliation": "Atom contém uma fotografia ID 5368860572255018674, 51.jpg, sem arquivo no álbum Takeout; corpus conserva referência externa. Recuperados JPEG s200 (151×200, 18227 bytes, SHA-256 05d5fdd15909a5097c616b716106b7f6076b0b680aae6c7b5e7df3209274d510) e s0 (337×446, 63178 bytes, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5); correspondência visual conferida, livros e objetos. Rendição s0 incorporada sem recompressão na posição original; conservar referência de origem; futura integração deve servir arquivo local.",
+          "design": "Campo persistente neutro, título e autoria; quatro polígonos azul, vinho, amarelo e laranja em seis configurações interpoladas com os trechos autorais. Ida, retorno, conversa, álbuns, quarto e fechamento. No quarto a composição dialoga com os livros inclinados e a tesoura laranja da fotografia original, no fluxo autoral e sem duplicação. Abertura e fechamento por afastamento ou aproximação de planos em 2D, não rotação tridimensional. Lidos os HTMLs efetivamente aprovados de Machico — Estudo 03, O Bailinho da Madeira — Estudo 01 e A Igreja de São Jorge — Estudo 05; retoma seu contraponto de zonas, movimento associado à leitura e economia geométrica, sem reproduzir mecanismos específicos.",
+          "author_decision": "Miguel, 20/12/2026: «Rejeito O Vinho de Volta — Estudo 04 — Ida e retorno.»",
+          "feedback_on": "2026-12-20",
+          "rejected_on": "2026-12-20"
         }
       ]
     },
@@ -9226,13 +9240,13 @@
     "next_study": {
       "id": "p-6796195907213985036",
       "title": "O Vinho de Volta",
-      "variant": "Estudo 04 — Ida e retorno",
-      "variant_id": "estudo-04-ida-e-retorno",
-      "sha256": "9a34b131778c2c78fe83ffe0e83f3032b4113be0830ccf48867fecda64d75623",
-      "html_file": "O-Vinho-de-Volta-Estudo-04-Ida-e-retorno.html",
-      "state": "rejected"
+      "variant": "Estudo 05 — Dois V",
+      "variant_id": "estudo-05-dois-v",
+      "sha256": "8b09a19a19f04d474a3fbb4244fe9c3c017e1f21e6b8e0e97c89bb65d7cc458c",
+      "html_file": "O-Vinho-de-Volta-Estudo-05-Dois-V.html",
+      "state": "awaiting_individual_review"
     },
-    "next_action": "Aguardar instrução de Miguel para retomar O Vinho de Volta; se solicitado novo estudo, elaborar Estudo 05 distinto, sem reapresentar os Estudos 03 e 04 rejeitados. Não integrar nem publicar variante rejeitada.",
+    "next_action": "Aguardar avaliação individual do Estudo 05 — Dois V; variante não homologada nem publicada. Registrar aprovação ou rejeição explícita antes de prosseguir.",
     "last_decision": {
       "id": "p-6796195907213985036",
       "title": "O Vinho de Volta",
