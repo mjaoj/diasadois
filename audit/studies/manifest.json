@@ -2154,6 +2154,156 @@
         "autoplay": "native autoplay declarada; política do navegador pode bloquear; controles preservados.",
         "functional_test": "não confirmado em navegador"
       }
+    },
+    {
+      "post_id": "p-2950888701244843335",
+      "title": "O Miradouro do Radar",
+      "variant_id": "estudo-01-enquadramentos",
+      "variant_name": "Estudo 01 — Enquadramentos",
+      "date": "2026-12-20",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "O-Miradouro-do-Radar-Estudo-01-Enquadramentos.html",
+        "sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
+        "bytes": 243196,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
+            "verified_bytes": 243196
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
+            "verified_bytes": 243196
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "ZIP canônico SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe; entrada Atom serializada SHA-256 31f43f5644bb5265ed5836bbd7f729f49a5e32c601fe228aeccf062c4473aa0d; corpo 7560 bytes SHA-256 f862c3d1f3f69a45cdd7cfb641fd1960cd81e809fe4613ab3210e500cc355a9e. Corpus posts-2.js blob a2f060ad3f3af6c07312354836054a2b3af0b893: equivalência literal após substituir apenas wrappers técnicos das quatro imagens, serialização br e span itálico/em; SHA-256 de comparação ae71c048c376d375c4f896093d80daf132b6c56b55106b0f72c6d37206db3d4a. No HTML, corpo Atom preservado byte a byte exceto wrappers fotográficos; título, Saavedra, data, categorias e dois comentários comparados ao Atom, em ordem."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "file": "O-Miradouro-do-Radar-fotografia-53.jpg",
+          "sha256": "fa675cd6facdf56bfa42c7ad9fa6d655906950443b3ebb28eb20cffec52fd3a2",
+          "bytes": 23727,
+          "dimensions": [
+            500,
+            100
+          ],
+          "source": "Takeout, 53.jpg; Atom BLOGGER_PHOTO_ID_5369182857683381794; timestamp 1250110300000 coincide com metadado de álbum; associação photo-107 do inventário. Original inspecionado visualmente e embutido sem recompressão.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "fa675cd6facdf56bfa42c7ad9fa6d655906950443b3ebb28eb20cffec52fd3a2",
+              "verified_bytes": 23727
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "fa675cd6facdf56bfa42c7ad9fa6d655906950443b3ebb28eb20cffec52fd3a2",
+              "verified_bytes": 23727
+            }
+          ]
+        },
+        {
+          "file": "O-Miradouro-do-Radar-fotografia-55.jpg",
+          "sha256": "39d918171a82a0e2202b8c01eb14930c2323bfc7e67d6d30b2b3a03982c289bd",
+          "bytes": 54409,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Takeout, 55(1).jpg; Atom BLOGGER_PHOTO_ID_5369183089103664658; timestamp 1250110354000 coincide com metadado de álbum; associação photo-108 do inventário. Original inspecionado visualmente e embutido sem recompressão.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "39d918171a82a0e2202b8c01eb14930c2323bfc7e67d6d30b2b3a03982c289bd",
+              "verified_bytes": 54409
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "39d918171a82a0e2202b8c01eb14930c2323bfc7e67d6d30b2b3a03982c289bd",
+              "verified_bytes": 54409
+            }
+          ]
+        },
+        {
+          "file": "O-Miradouro-do-Radar-fotografia-60.jpg",
+          "sha256": "1b382e7f5cd582bc0556a3cad187a6740e159b6255c70e3a5fdeb36318838ca2",
+          "bytes": 47248,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Takeout, 60(1).jpg; Atom BLOGGER_PHOTO_ID_5369183553464643842; timestamp 1250110462000 coincide com metadado de álbum; associação photo-109 do inventário. Original inspecionado visualmente e embutido sem recompressão.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "1b382e7f5cd582bc0556a3cad187a6740e159b6255c70e3a5fdeb36318838ca2",
+              "verified_bytes": 47248
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "1b382e7f5cd582bc0556a3cad187a6740e159b6255c70e3a5fdeb36318838ca2",
+              "verified_bytes": 47248
+            }
+          ]
+        },
+        {
+          "file": "O-Miradouro-do-Radar-fotografia-Untitled63.jpg",
+          "sha256": "c73588829742c9eb0c436fbd5d2833787ef3e1bf665a539570641adb08fff93f",
+          "bytes": 46139,
+          "dimensions": [
+            377,
+            356
+          ],
+          "source": "Takeout, Untitled63.jpg; Atom BLOGGER_PHOTO_ID_5369184329817448034; timestamp 1250110643000 coincide com metadado de álbum; associação photo-016 do inventário. Original inspecionado visualmente e embutido sem recompressão.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "c73588829742c9eb0c436fbd5d2833787ef3e1bf665a539570641adb08fff93f",
+              "verified_bytes": 46139
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "c73588829742c9eb0c436fbd5d2833787ef3e1bf665a539570641adb08fff93f",
+              "verified_bytes": 46139
+            }
+          ]
+        }
+      ],
+      "design": "Campo persistente com identidade tipográfica em contraponto à leitura; moldura de enquadramento e planos cromáticos correspondem às quatro fotos (panorama pedregoso, close no carro, mãos em preto e branco, fotógrafo e gesto diante do mar). Quatro mudanças vinculadas exclusivamente às posições autorais das fotos, sem duplicá-las no campo gráfico, mantendo os JPEGs íntegros e na ordem original. Tons de terra, rosa, cinza e azul interpretam as fotografias; modo Só conteúdo, faixa móvel persistente e ampliação. Retoma a estrutura de Descendo 04, Machico 03 e O Vinho de Volta 01, cujos HTMLs aprovados foram recuperados e hashes conferidos; varia o mecanismo por enquadramento, não rotação nem maré tipográfica.",
+      "tests": "Equivalência literal Atom/corpus, quatro JPEGs SHA-256 idênticos; dois comentários, sem áudio associado. Library e Drive: HTML e quatro imagens recuperados de cada e comparados byte a byte (5/5 em cada). JS validado; DOM simulado Node 1440×900, 390×844, 320×568 e 844×390: quatro fases, progressão/retorno, quatro diálogos de fotografia e ida/volta em Só conteúdo. Chromium wrapper sem binário; sem renderização real ou inspeção visual de layout em navegador.",
+      "functional_homologation": "not_confirmed",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
