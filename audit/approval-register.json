@@ -2620,7 +2620,7 @@
       "title": "O Vinho de Volta",
       "author": "Saavedra",
       "publication_date": "2009-08-13",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "awaiting_individual_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2628,7 +2628,21 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-09",
+      "archive_status": "sha256_remote_verified",
+      "study_checkpoint": {
+        "date": "2026-12-20",
+        "variant_id": "estudo-01-volta-e-fecho",
+        "variant_name": "Estudo 01 — Volta e fecho",
+        "html_file": "O-Vinho-de-Volta-Estudo-01-Volta-e-fecho.html",
+        "html_sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de",
+        "html_bytes": 96301,
+        "state": "pending_author_review",
+        "tests": "Atom e corpus literalmente iguais após normalizar exclusivamente 12 quebras e wrapper técnico da foto. Corpo Atom preservado integral, JPEG embutido SHA-256 idêntico ao s0. Sintaxe JS válida. DOM simulado Node 1440×900,390×844,320×568: rotação 360°, seis fases, fecho 88°, retorno, ampliação da foto e modo Só conteúdo. Chromium local ausente; renderização e interação real não confirmadas.",
+        "archives": "HTML e JPEG s0 privados em Library e Drive; tamanho e SHA-256 de ambos conferidos no Drive, sem compartilhamento.",
+        "contains_original_media": true,
+        "media_reconciliation": "Atom contém uma fotografia ID 5368860572255018674, 51.jpg, sem arquivo no álbum Takeout; corpus conserva referência externa. Recuperados JPEG s200 (151×200, 18227 bytes, SHA-256 05d5fdd15909a5097c616b716106b7f6076b0b680aae6c7b5e7df3209274d510) e s0 (337×446, 63178 bytes, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5); correspondência visual conferida, livros e objetos. Rendição s0 incorporada sem recompressão na posição original; conservar referência de origem; futura integração deve servir arquivo local."
+      }
     },
     {
       "id": "p-2246828270682064613",
@@ -9161,9 +9175,13 @@
     "next_study": {
       "id": "p-6796195907213985036",
       "title": "O Vinho de Volta",
-      "state": "to_prepare"
+      "variant": "Estudo 01 — Volta e fecho",
+      "variant_id": "estudo-01-volta-e-fecho",
+      "sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de",
+      "html_file": "O-Vinho-de-Volta-Estudo-01-Volta-e-fecho.html",
+      "state": "awaiting_individual_review"
     },
-    "next_action": "Preparar O Vinho de Volta — Estudo 01, cotejar Atom e fotografia original; sem publicação individual.",
+    "next_action": "Aguardar decisão estética individual de O Vinho de Volta — Estudo 01 — Volta e fecho; aprovação implica registro e continuação para Nume.",
     "last_decision": {
       "id": "p-8522849280570779717",
       "title": "O Bailinho da Madeira",
