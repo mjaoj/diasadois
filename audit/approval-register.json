@@ -2455,13 +2455,15 @@
         "html_file": "O-Pico-Ruivo-Estudo-04-Acima-das-nuvens.html",
         "html_sha256": "afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5",
         "html_bytes": 521355,
-        "state": "approved",
+        "state": "aesthetically_approved",
         "tests": "Corpo autoral integral idêntico em bytes ao Estudo 03 (SHA-256 e91f859d73ce8ee25b7c8e34b3e3daade590d9afd69bd29634a1d9b473b0513a); sete JPEGs na mesma ordem com hashes idênticos. JS sintaticamente válido e simulação Node de quatro estados e retorno, sete acionamentos de fotografia e modo Só conteúdo em 1440×900, 390×844 e 320×568. Chromium local sem binário executável; renderização e interação efetiva em navegador não confirmadas.",
         "archives": "Library privada: criação confirmada, tamanho 521355; Drive privado: tamanho e SHA-256 conferidos, sem compartilhamento. Estudo 03 preservado, sem sobrescrita.",
         "contains_original_media": true,
         "media_reconciliation": "Inventário vigente (blob 7bb15a7ced5a84f3b23b5317542447a98eb14c0d) associa apenas por nome quatro arquivos do Takeout (36/37/38/39.jpg, photo-011/012/013/014) à obra, mas os bytes/visuais são de outras cenas (incluindo placa de divisa PB–RN); metadados de criação 22/09/2009 não coincidem com IDs Atom 10/08/2009. URLs do Atom devolveram JPEGs autênticos distintos; todos os sete IDs recuperados em s0 sem recompressão. A versão em estudo corrige a associação; preservar arquivos do Takeout sem alterar nem excluir, e substituir mapeamentos incorretos exclusivamente na futura integração aprovada. Nenhum conteúdo do site foi alterado nesta etapa.",
         "author_decision": "Miguel, 20/12/2026: «Aprovo O Pico Ruivo — Estudo 04 — Acima das nuvens, SHA-256 afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5. Registre e continue.»",
-        "approved_on": "2026-12-20"
+        "approved_on": "2026-12-20",
+        "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Pico Ruivo — Estudo 04 — Acima das nuvens, SHA-256 afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5. Registre e continue.»",
+        "approval_scope": "Aprovação estética individual do HTML exato; inclusão autorizada no lote 09, sem publicação individual."
       },
       "previous_study_checkpoints": [
         {
@@ -2509,14 +2511,16 @@
           "author_decision": "Miguel, 20/12/2026: «Rejeito O Pico Ruivo — Estudo 03 — A pausa e o passo, SHA-256 0cd07d0090b12ce18be3259a96363b74ab88c8cc660f64ac2dca2ee36714bef3. Apresente o próximo estudo.»",
           "rejected_on": "2026-12-20"
         }
-      ]
+      ],
+      "approved_html_archive": "Library privada e Drive privado; tamanho e SHA-256 do Drive previamente conferidos, sem alterar a versão.",
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-7344521993868236727",
       "title": "Machico",
       "author": "Saavedra",
       "publication_date": "2009-08-11",
-      "study_state": "no_individual_review_recorded",
+      "study_state": "awaiting_individual_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2524,7 +2528,21 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-09",
+      "archive_status": "sha256_remote_verified",
+      "study_checkpoint": {
+        "date": "2026-12-20",
+        "variant_id": "estudo-01-a-voz-e-a-ilha",
+        "variant_name": "Estudo 01 — A voz e a ilha",
+        "html_file": "Machico-Estudo-01-A-voz-e-a-ilha.html",
+        "html_sha256": "bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654",
+        "html_bytes": 9636,
+        "state": "pending_author_review",
+        "tests": "Atom e corpo HTML idênticos byte a byte; corpus posts-2.js idêntico após serialização das 12 quebras de linha; JS sintaticamente válido; simulação Node em 1440×900, 390×844, 320×568, seis estados e reversão, Só conteúdo nos dois sentidos. Sem binário Chromium no ambiente, renderização/interação efetiva não confirmada.",
+        "archives": "Library privada criação confirmada de 9636 bytes; Drive privado tamanho e SHA-256 confirmados, sem compartilhamento.",
+        "contains_original_media": false,
+        "media_reconciliation": "Atom e inventário não apresentam foto, áudio, vídeo ou comentários associados; nenhuma mídia inventada."
+      }
     },
     {
       "id": "p-8522849280570779717",
@@ -9087,8 +9105,12 @@
     "next_study": {
       "id": "p-7344521993868236727",
       "title": "Machico",
-      "state": "to_prepare"
+      "variant": "Estudo 01 — A voz e a ilha",
+      "variant_id": "estudo-01-a-voz-e-a-ilha",
+      "sha256": "bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654",
+      "html_file": "Machico-Estudo-01-A-voz-e-a-ilha.html",
+      "state": "awaiting_individual_review"
     },
-    "next_action": "Preparar Machico — Estudo 01, fonte Atom/Takeout cotejada ao corpus; sem publicação isolada."
+    "next_action": "Aguardar decisão estética individual de Machico — Estudo 01 — A voz e a ilha; aprovação implica registro e continuação para O Bailinho da Madeira."
   }
 }
