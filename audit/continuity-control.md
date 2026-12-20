@@ -879,3 +879,7 @@ Fonte Atom SHA-256 `e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc
 - Miguel, 20/12/2026: «Rejeito O Pico Ruivo — Estudo 01 — Entre a bruma. Apresente o Estudo 02.»
 - Preservar integralmente o HTML rejeitado SHA-256 `f286babea31cc59b4c40ce9fb3ef9d4da52b68360b2be322ee7249ff74fe3f65`, a reconciliação fotográfica e as duas cópias duráveis verificadas. Não inferir motivo específico para a rejeição.
 - Lote 09 permanece 2/10; próxima ação: Estudo 02 da mesma obra, com solução gráfica distinta. Não publicar.
+
+### 20/12/2026 — O Pico Ruivo: Estudo 02 rejeitado
+
+- Miguel selecionou «REJEITAR» para o Estudo 02 — A distância entre nós em 20/12/2026; sem indicação de motivo. HTML preservado. SHA-256 `c76b604ddc645b9701ecdb813745d83a096bb13b437f7b98f071e5c8e7cb1ac0`. Estudo 01 também permanece rejeitado e preservado. Nenhuma integração ou publicação; lote 09 em 2/10. Próxima ação: apresentar Estudo 03 da mesma composição.

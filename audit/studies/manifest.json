@@ -1246,7 +1246,7 @@
       "variant_name": "Estudo 02 — A distância entre nós",
       "based_on": "estudo-01-entre-a-bruma",
       "date": "2026-12-20",
-      "state": "pending_author_review_render_pending",
+      "state": "rejected",
       "approved": false,
       "integrated": false,
       "html": {
@@ -1498,7 +1498,9 @@
       "functional_homologation": "not_confirmed",
       "tests": "DOM simulado em Node, dimensões 1440×900, 390×844 e 320×568: sete estados nos dois sentidos, fotografia atual e anterior correspondentes, abertura/fechamento de ambas e modo Só conteúdo nos dois sentidos. Estrutura textual e sete JPEGs verificados; nenhum link externo/recurso remoto. Chromium local sem binário; renderização em navegador não confirmada.",
       "design": "A rejeição não indicou motivo específico. Nova composição: leitura à esquerda, campo gráfico/fotográfico persistente à direita, título tipográfico, planos oblíquos discretos em verde e azul e díptico assimétrico sem miniaturas ou percurso diagramático. O primeiro estado mostra a fotografia inicial; os seguintes colocam a atual em primeiro plano e a anterior em dimensão menor, memória do percurso; no desfecho a distância entre as duas imagens aumenta. A estrutura remete à convivência, às pausas e ao afastamento final narrados, não a um mapa ou perfil altimétrico. Em celular, faixa fotográfica persistente (~30% da altura útil) e díptico horizontal; modo Só conteúdo restitui as fotos nas posições autorais. Direção artística e HTMLs aprovados de Igreja, Jardim, Camelo, Último Romance e O Medo tomados como referência, sem replicar a solução rejeitada.",
-      "publication": "not_authorized"
+      "publication": "not_authorized",
+      "author_decision": "Miguel selecionou «REJEITAR» para o Estudo 02 — A distância entre nós em 20/12/2026; sem indicação de motivo. HTML preservado.",
+      "rejected_on": "2026-12-20"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."

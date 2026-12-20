@@ -2438,7 +2438,7 @@
       "title": "O Pico Ruivo",
       "author": "Saavedra",
       "publication_date": "2009-08-10",
-      "study_state": "awaiting_individual_review",
+      "study_state": "awaiting_new_variant",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2455,11 +2455,13 @@
         "html_file": "O-Pico-Ruivo-Estudo-02-A-distancia-entre-nos.html",
         "html_sha256": "c76b604ddc645b9701ecdb813745d83a096bb13b437f7b98f071e5c8e7cb1ac0",
         "html_bytes": 522705,
-        "state": "pending_author_review_render_pending",
+        "state": "rejected",
         "tests": "DOM simulado em Node, dimensões 1440×900, 390×844 e 320×568: sete estados nos dois sentidos, fotografia atual e anterior correspondentes, abertura/fechamento de ambas e modo Só conteúdo nos dois sentidos. Estrutura textual e sete JPEGs verificados; nenhum link externo/recurso remoto. Chromium local sem binário; renderização em navegador não confirmada.",
         "archives": "HTML em Drive e Library privados relido e comparado byte a byte; sete imagens das cópias duráveis preservadas sem recriação.",
         "contains_original_media": true,
-        "media_reconciliation": "Inventário vigente (blob 7bb15a7ced5a84f3b23b5317542447a98eb14c0d) associa apenas por nome quatro arquivos do Takeout (36/37/38/39.jpg, photo-011/012/013/014) à obra, mas os bytes/visuais são de outras cenas (incluindo placa de divisa PB–RN); metadados de criação 22/09/2009 não coincidem com IDs Atom 10/08/2009. URLs do Atom devolveram JPEGs autênticos distintos; todos os sete IDs recuperados em s0 sem recompressão. A versão em estudo corrige a associação; preservar arquivos do Takeout sem alterar nem excluir, e substituir mapeamentos incorretos exclusivamente na futura integração aprovada. Nenhum conteúdo do site foi alterado nesta etapa."
+        "media_reconciliation": "Inventário vigente (blob 7bb15a7ced5a84f3b23b5317542447a98eb14c0d) associa apenas por nome quatro arquivos do Takeout (36/37/38/39.jpg, photo-011/012/013/014) à obra, mas os bytes/visuais são de outras cenas (incluindo placa de divisa PB–RN); metadados de criação 22/09/2009 não coincidem com IDs Atom 10/08/2009. URLs do Atom devolveram JPEGs autênticos distintos; todos os sete IDs recuperados em s0 sem recompressão. A versão em estudo corrige a associação; preservar arquivos do Takeout sem alterar nem excluir, e substituir mapeamentos incorretos exclusivamente na futura integração aprovada. Nenhum conteúdo do site foi alterado nesta etapa.",
+        "author_decision": "Miguel selecionou «REJEITAR» para o Estudo 02 — A distância entre nós em 20/12/2026; sem indicação de motivo. HTML preservado.",
+        "rejected_on": "2026-12-20"
       },
       "previous_study_checkpoints": [
         {
