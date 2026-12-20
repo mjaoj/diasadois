@@ -2438,7 +2438,7 @@
       "title": "O Pico Ruivo",
       "author": "Saavedra",
       "publication_date": "2009-08-10",
-      "study_state": "rejected",
+      "study_state": "awaiting_individual_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2450,19 +2450,34 @@
       "archive_status": "sha256_remote_verified",
       "study_checkpoint": {
         "date": "2026-12-20",
-        "variant_id": "estudo-01-entre-a-bruma",
-        "variant_name": "Estudo 01 — Entre a bruma",
-        "html_file": "O-Pico-Ruivo-Estudo-01-Entre-a-bruma.html",
-        "html_sha256": "f286babea31cc59b4c40ce9fb3ef9d4da52b68360b2be322ee7249ff74fe3f65",
-        "html_bytes": 522641,
-        "tests": "Corpo Atom reconciliação literal/estrutural; 7 JPEGs embutidos com hashes iguais às rendições s0, 7 pares de rendições conferidos visualmente, nenhum link externo ou recurso carregado por rede. DOM simulado em Node: 1440×900, 390×844, 320×568, seleção de sete passagens nos dois sentidos, ampliação/fechamento de cada foto e modo Só conteúdo. Chromium local sem binário; renderização visual e interação efetiva em navegador não confirmadas.",
-        "state": "rejected",
-        "archives": "HTML e sete JPEGs em Drive e Library privados, todos relidos com SHA-256 e bytes idênticos.",
+        "variant_id": "estudo-02-a-distancia-entre-nos",
+        "variant_name": "Estudo 02 — A distância entre nós",
+        "html_file": "O-Pico-Ruivo-Estudo-02-A-distancia-entre-nos.html",
+        "html_sha256": "c76b604ddc645b9701ecdb813745d83a096bb13b437f7b98f071e5c8e7cb1ac0",
+        "html_bytes": 522705,
+        "state": "pending_author_review_render_pending",
+        "tests": "DOM simulado em Node, dimensões 1440×900, 390×844 e 320×568: sete estados nos dois sentidos, fotografia atual e anterior correspondentes, abertura/fechamento de ambas e modo Só conteúdo nos dois sentidos. Estrutura textual e sete JPEGs verificados; nenhum link externo/recurso remoto. Chromium local sem binário; renderização em navegador não confirmada.",
+        "archives": "HTML em Drive e Library privados relido e comparado byte a byte; sete imagens das cópias duráveis preservadas sem recriação.",
         "contains_original_media": true,
-        "media_reconciliation": "Inventário vigente (blob 7bb15a7ced5a84f3b23b5317542447a98eb14c0d) associa apenas por nome quatro arquivos do Takeout (36/37/38/39.jpg, photo-011/012/013/014) à obra, mas os bytes/visuais são de outras cenas (incluindo placa de divisa PB–RN); metadados de criação 22/09/2009 não coincidem com IDs Atom 10/08/2009. URLs do Atom devolveram JPEGs autênticos distintos; todos os sete IDs recuperados em s0 sem recompressão. A versão em estudo corrige a associação; preservar arquivos do Takeout sem alterar nem excluir, e substituir mapeamentos incorretos exclusivamente na futura integração aprovada. Nenhum conteúdo do site foi alterado nesta etapa.",
-        "author_decision": "Miguel, 20/12/2026: «Rejeito O Pico Ruivo — Estudo 01 — Entre a bruma. Apresente o Estudo 02.»",
-        "rejected_on": "2026-12-20"
-      }
+        "media_reconciliation": "Inventário vigente (blob 7bb15a7ced5a84f3b23b5317542447a98eb14c0d) associa apenas por nome quatro arquivos do Takeout (36/37/38/39.jpg, photo-011/012/013/014) à obra, mas os bytes/visuais são de outras cenas (incluindo placa de divisa PB–RN); metadados de criação 22/09/2009 não coincidem com IDs Atom 10/08/2009. URLs do Atom devolveram JPEGs autênticos distintos; todos os sete IDs recuperados em s0 sem recompressão. A versão em estudo corrige a associação; preservar arquivos do Takeout sem alterar nem excluir, e substituir mapeamentos incorretos exclusivamente na futura integração aprovada. Nenhum conteúdo do site foi alterado nesta etapa."
+      },
+      "previous_study_checkpoints": [
+        {
+          "date": "2026-12-20",
+          "variant_id": "estudo-01-entre-a-bruma",
+          "variant_name": "Estudo 01 — Entre a bruma",
+          "html_file": "O-Pico-Ruivo-Estudo-01-Entre-a-bruma.html",
+          "html_sha256": "f286babea31cc59b4c40ce9fb3ef9d4da52b68360b2be322ee7249ff74fe3f65",
+          "html_bytes": 522641,
+          "tests": "Corpo Atom reconciliação literal/estrutural; 7 JPEGs embutidos com hashes iguais às rendições s0, 7 pares de rendições conferidos visualmente, nenhum link externo ou recurso carregado por rede. DOM simulado em Node: 1440×900, 390×844, 320×568, seleção de sete passagens nos dois sentidos, ampliação/fechamento de cada foto e modo Só conteúdo. Chromium local sem binário; renderização visual e interação efetiva em navegador não confirmadas.",
+          "state": "rejected",
+          "archives": "HTML e sete JPEGs em Drive e Library privados, todos relidos com SHA-256 e bytes idênticos.",
+          "contains_original_media": true,
+          "media_reconciliation": "Inventário vigente (blob 7bb15a7ced5a84f3b23b5317542447a98eb14c0d) associa apenas por nome quatro arquivos do Takeout (36/37/38/39.jpg, photo-011/012/013/014) à obra, mas os bytes/visuais são de outras cenas (incluindo placa de divisa PB–RN); metadados de criação 22/09/2009 não coincidem com IDs Atom 10/08/2009. URLs do Atom devolveram JPEGs autênticos distintos; todos os sete IDs recuperados em s0 sem recompressão. A versão em estudo corrige a associação; preservar arquivos do Takeout sem alterar nem excluir, e substituir mapeamentos incorretos exclusivamente na futura integração aprovada. Nenhum conteúdo do site foi alterado nesta etapa.",
+          "author_decision": "Miguel, 20/12/2026: «Rejeito O Pico Ruivo — Estudo 01 — Entre a bruma. Apresente o Estudo 02.»",
+          "rejected_on": "2026-12-20"
+        }
+      ]
     },
     {
       "id": "p-7344521993868236727",
@@ -9040,9 +9055,12 @@
     "next_study": {
       "id": "p-8093491598519804459",
       "title": "O Pico Ruivo",
-      "variant": "Estudo 02",
-      "state": "in_preparation"
+      "variant": "Estudo 02 — A distância entre nós",
+      "variant_id": "estudo-02-a-distancia-entre-nos",
+      "sha256": "c76b604ddc645b9701ecdb813745d83a096bb13b437f7b98f071e5c8e7cb1ac0",
+      "html_file": "O-Pico-Ruivo-Estudo-02-A-distancia-entre-nos.html",
+      "state": "awaiting_individual_review"
     },
-    "next_action": "Elaborar nova composição distinta, fundamentada no texto integral e nas sete fotografias reconciliadas; preservar Estudo 01 rejeitado."
+    "next_action": "Aguardar decisão sobre O Pico Ruivo — Estudo 02 — A distância entre nós; aprovação implica registro e próxima obra Machico, rejeição implica nova variante, sem publicação isolada."
   }
 }
