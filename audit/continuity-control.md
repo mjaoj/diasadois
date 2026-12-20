@@ -980,3 +980,8 @@ Fonte Atom SHA-256 `e53e059e9e11c6cac167e24aa3b022214c3179e00d564dd1759e18de37dc
 - `O-Vinho-de-Volta-Estudo-04-Ida-e-retorno.html`, 96912 bytes, SHA-256 `9a34b131778c2c78fe83ffe0e83f3032b4113be0830ccf48867fecda64d75623`. HTML privado em Library e Drive, recuperados e comparados byte a byte (96912 bytes, SHA-256 idêntico); não publicado.
 - Corpo completo #author-body idêntico byte a byte ao Estudo 01 (hash do HTML 014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de), previamente cotejado com Atom; JPEG original incorporado e inspecionado visualmente, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5. JS sintaticamente válido; DOM simulado em Node 1440×900, 390×844 e 320×568: seis estados, retorno, modo Só conteúdo, ampliação/fechamento, movimento reduzido. Chromium sem executável real; sem homologação visual ou funcional em navegador nesta sessão.
 - Lote 09: 5/10; 110 composições integradas preservadas; aguarda decisão estética individual. Nenhuma nova composição publicada.
+
+### 20/12/2026 — O Vinho de Volta: rejeição do Estudo 04 — Ida e retorno
+
+- Miguel, 20/12/2026: «Rejeito O Vinho de Volta — Estudo 04 — Ida e retorno.» HTML identificado pelo SHA-256 `9a34b131778c2c78fe83ffe0e83f3032b4113be0830ccf48867fecda64d75623`; preservado no histórico, sem autorização de integração ou publicação.
+- Lote 09 permanece 5/10; 110 composições integradas anteriores permanecem inalteradas. Aguardar instrução de Miguel antes de elaborar nova variante; não reapresentar estudos rejeitados. Nenhuma nova composição criada, integrada ou publicada.
