@@ -2520,7 +2520,7 @@
       "title": "Machico",
       "author": "Saavedra",
       "publication_date": "2009-08-11",
-      "study_state": "awaiting_individual_review",
+      "study_state": "rejected",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2537,11 +2537,13 @@
         "html_file": "Machico-Estudo-01-A-voz-e-a-ilha.html",
         "html_sha256": "bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654",
         "html_bytes": 9636,
-        "state": "pending_author_review",
+        "state": "rejected",
         "tests": "Atom e corpo HTML idênticos byte a byte; corpus posts-2.js idêntico após serialização das 12 quebras de linha; JS sintaticamente válido; simulação Node em 1440×900, 390×844, 320×568, seis estados e reversão, Só conteúdo nos dois sentidos. Sem binário Chromium no ambiente, renderização/interação efetiva não confirmada.",
         "archives": "Library privada criação confirmada de 9636 bytes; Drive privado tamanho e SHA-256 confirmados, sem compartilhamento.",
         "contains_original_media": false,
-        "media_reconciliation": "Atom e inventário não apresentam foto, áudio, vídeo ou comentários associados; nenhuma mídia inventada."
+        "media_reconciliation": "Atom e inventário não apresentam foto, áudio, vídeo ou comentários associados; nenhuma mídia inventada.",
+        "author_decision": "Miguel selecionou «REJEITAR» para Machico — Estudo 01 — A voz e a ilha, SHA-256 bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654, em 20/12/2026; sem indicação de motivo. HTML preservado.",
+        "rejected_on": "2026-12-20"
       }
     },
     {
@@ -9105,12 +9107,18 @@
     "next_study": {
       "id": "p-7344521993868236727",
       "title": "Machico",
-      "variant": "Estudo 01 — A voz e a ilha",
-      "variant_id": "estudo-01-a-voz-e-a-ilha",
-      "sha256": "bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654",
-      "html_file": "Machico-Estudo-01-A-voz-e-a-ilha.html",
-      "state": "awaiting_individual_review"
+      "variant": "Estudo 02",
+      "state": "pending_creation"
     },
-    "next_action": "Aguardar decisão estética individual de Machico — Estudo 01 — A voz e a ilha; aprovação implica registro e continuação para O Bailinho da Madeira."
+    "next_action": "Elaborar e apresentar Machico — Estudo 02, com título a definir; preservar integralmente o Estudo 01 rejeitado, sem inferir motivo da rejeição. Lote 09 permanece 3/10, sem integração ou publicação individual.",
+    "last_decision": {
+      "id": "p-7344521993868236727",
+      "title": "Machico",
+      "variant": "estudo-01-a-voz-e-a-ilha",
+      "sha256": "bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654",
+      "decision": "rejected",
+      "date": "2026-12-20",
+      "evidence": "Miguel selecionou «REJEITAR» para Machico — Estudo 01 — A voz e a ilha, SHA-256 bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654, em 20/12/2026; sem indicação de motivo. HTML preservado."
+    }
   }
 }
