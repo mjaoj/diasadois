@@ -2520,7 +2520,7 @@
       "title": "Machico",
       "author": "Saavedra",
       "publication_date": "2009-08-11",
-      "study_state": "rejected",
+      "study_state": "awaiting_individual_review",
       "approved_version": null,
       "approval_evidence": null,
       "approved_html_sha256": null,
@@ -2532,19 +2532,34 @@
       "archive_status": "sha256_remote_verified",
       "study_checkpoint": {
         "date": "2026-12-20",
-        "variant_id": "estudo-01-a-voz-e-a-ilha",
-        "variant_name": "Estudo 01 — A voz e a ilha",
-        "html_file": "Machico-Estudo-01-A-voz-e-a-ilha.html",
-        "html_sha256": "bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654",
-        "html_bytes": 9636,
-        "state": "rejected",
-        "tests": "Atom e corpo HTML idênticos byte a byte; corpus posts-2.js idêntico após serialização das 12 quebras de linha; JS sintaticamente válido; simulação Node em 1440×900, 390×844, 320×568, seis estados e reversão, Só conteúdo nos dois sentidos. Sem binário Chromium no ambiente, renderização/interação efetiva não confirmada.",
-        "archives": "Library privada criação confirmada de 9636 bytes; Drive privado tamanho e SHA-256 confirmados, sem compartilhamento.",
+        "variant_id": "estudo-02-netos-do-mar",
+        "variant_name": "Estudo 02 — Netos do Mar",
+        "html_file": "Machico-Estudo-02-Netos-do-Mar.html",
+        "html_sha256": "2c0ab771f2b67288c418c8b42044bed76b55974a7ba40b89517fc46e7c14af8b",
+        "html_bytes": 9561,
+        "state": "pending_author_review",
+        "tests": "Corpo de 3800 bytes idêntico ao Estudo 01 já cotejado ao Atom, SHA-256 3ba6598374593821c729cc3460bab741cf7fa0efe14ce294cd7fd3bb65ae62fc; JS sintaticamente válido. DOM simulado em Node em 1440×900, 390×844 e 320×568: Mar → Marinha → Marinhos, retorno nos dois sentidos e modo Só conteúdo. Sem binário Chromium local; renderização efetiva em navegador não confirmada.",
+        "archives": "Library privada criação confirmada 9561 bytes; Drive privado tamanho e SHA-256 conferidos, sem compartilhamento. Estudo 01 preservado.",
         "contains_original_media": false,
-        "media_reconciliation": "Atom e inventário não apresentam foto, áudio, vídeo ou comentários associados; nenhuma mídia inventada.",
-        "author_decision": "Miguel selecionou «REJEITAR» para Machico — Estudo 01 — A voz e a ilha, SHA-256 bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654, em 20/12/2026; sem indicação de motivo. HTML preservado.",
-        "rejected_on": "2026-12-20"
-      }
+        "media_reconciliation": "Atom e inventário não apresentam foto, áudio, vídeo ou comentários associados; nenhuma mídia inventada."
+      },
+      "previous_study_checkpoints": [
+        {
+          "date": "2026-12-20",
+          "variant_id": "estudo-01-a-voz-e-a-ilha",
+          "variant_name": "Estudo 01 — A voz e a ilha",
+          "html_file": "Machico-Estudo-01-A-voz-e-a-ilha.html",
+          "html_sha256": "bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654",
+          "html_bytes": 9636,
+          "state": "rejected",
+          "tests": "Atom e corpo HTML idênticos byte a byte; corpus posts-2.js idêntico após serialização das 12 quebras de linha; JS sintaticamente válido; simulação Node em 1440×900, 390×844, 320×568, seis estados e reversão, Só conteúdo nos dois sentidos. Sem binário Chromium no ambiente, renderização/interação efetiva não confirmada.",
+          "archives": "Library privada criação confirmada de 9636 bytes; Drive privado tamanho e SHA-256 confirmados, sem compartilhamento.",
+          "contains_original_media": false,
+          "media_reconciliation": "Atom e inventário não apresentam foto, áudio, vídeo ou comentários associados; nenhuma mídia inventada.",
+          "author_decision": "Miguel selecionou «REJEITAR» para Machico — Estudo 01 — A voz e a ilha, SHA-256 bdbb6b37e098a70a6b0de0842c614da0ad5f679f0e9bfa8acb4a9e7db3fc3654, em 20/12/2026; sem indicação de motivo. HTML preservado.",
+          "rejected_on": "2026-12-20"
+        }
+      ]
     },
     {
       "id": "p-8522849280570779717",
@@ -9107,10 +9122,13 @@
     "next_study": {
       "id": "p-7344521993868236727",
       "title": "Machico",
-      "variant": "Estudo 02",
-      "state": "pending_creation"
+      "variant": "Estudo 02 — Netos do Mar",
+      "variant_id": "estudo-02-netos-do-mar",
+      "sha256": "2c0ab771f2b67288c418c8b42044bed76b55974a7ba40b89517fc46e7c14af8b",
+      "html_file": "Machico-Estudo-02-Netos-do-Mar.html",
+      "state": "awaiting_individual_review"
     },
-    "next_action": "Elaborar e apresentar Machico — Estudo 02, com título a definir; preservar integralmente o Estudo 01 rejeitado, sem inferir motivo da rejeição. Lote 09 permanece 3/10, sem integração ou publicação individual.",
+    "next_action": "Aguardar decisão estética individual sobre Machico — Estudo 02 — Netos do Mar; aprovação implica registro e próxima obra O Bailinho da Madeira; rejeição implica nova variante.",
     "last_decision": {
       "id": "p-7344521993868236727",
       "title": "Machico",
