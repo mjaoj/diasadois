@@ -2404,10 +2404,10 @@
       "title": "O Jardim do Mar",
       "author": "Saavedra",
       "publication_date": "2009-08-09",
-      "study_state": "awaiting_individual_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Intervalos",
+      "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Jardim do Mar — Estudo 01 — Intervalos, SHA-256 e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a. Registre e continue.»",
+      "approved_html_sha256": "e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2421,12 +2421,17 @@
         "html_sha256": "e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a",
         "html_bytes": 111818,
         "tests": "Cinco JPEGs embutidos com SHA-256 idêntico às fontes reconciliadas; inspeção individual dos cinco arquivos compatível com descrições. JS executado em DOM simulado Node: cinco miniaturas, seleção única, alternância de lado, ampliação/fechamento, modo Só conteúdo e mudança de fotografia pela rolagem. Não equivale a teste em navegador; renderização visual e interação efetiva não revalidadas nesta sessão.",
-        "state": "pending_author_review_render_pending",
+        "state": "aesthetically_approved",
         "archives": "HTML e cinco fotografias em Library privada e Drive privado, duas cópias relidas com igualdade byte a byte.",
         "contains_original_media": true,
-        "media_reconciliation": "Cinco IDs e posições Atom confirmados; duas fotos do Takeout e três rendições s200 do arquivo histórico do Blogger, com hashes confirmados."
+        "media_reconciliation": "Cinco IDs e posições Atom confirmados; duas fotos do Takeout e três rendições s200 do arquivo histórico do Blogger, com hashes confirmados.",
+        "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Jardim do Mar — Estudo 01 — Intervalos, SHA-256 e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a. Registre e continue.»",
+        "approved_on": "2026-12-20",
+        "approval_scope": "Aprovação estética individual do HTML exato; inclusão autorizada no lote 09, sem publicação individual."
       },
-      "archive_status": "sha256_remote_verified"
+      "archive_status": "sha256_remote_verified",
+      "approved_html_archive": "Library privada e Drive privado; O-Jardim-do-Mar-Estudo-01-Intervalos.html, SHA-256 conferido com cópia durável Drive na sessão de aprovação.",
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-8093491598519804459",
@@ -9008,23 +9013,19 @@
   },
   "active_study_checkpoint": {
     "batch": "lote-09",
-    "approved_batch_entries": 1,
+    "approved_batch_entries": 2,
     "integrated_total": 110,
     "last_approval": {
-      "id": "p-6064491475622953146",
-      "title": "A Igreja de São Jorge",
-      "variant": "estudo-05-a-dobra-do-tempo",
-      "sha256": "1423d9183ffac7738aa817aeb655c986d0d2a178bf93b451b1e0900e30bb9987"
-    },
-    "next_study": {
       "id": "p-1057243028551411118",
       "title": "O Jardim do Mar",
-      "variant": "Estudo 01 — Intervalos",
-      "variant_id": "estudo-01-intervalos",
-      "sha256": "e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a",
-      "html_file": "O-Jardim-do-Mar-Estudo-01-Intervalos.html",
-      "state": "awaiting_individual_review"
+      "variant": "estudo-01-intervalos",
+      "sha256": "e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a"
     },
-    "next_action": "Aguardar decisão estética de Miguel sobre O Jardim do Mar — Estudo 01 — Intervalos; se aprovado, registrar o HTML/hash exato e avançar ao próximo estudo do lote 09; se rejeitado, preservar o Estudo 01 e propor variante seguinte."
+    "next_study": {
+      "id": "p-8093491598519804459",
+      "title": "O Pico Ruivo",
+      "variant": "Estudo 01"
+    },
+    "next_action": "Elaborar Estudo 01 de O Pico Ruivo com corpo Atom e sete fotografias reconciliadas; apresentar HTML isolado e aguardar decisão."
   }
 }
