@@ -983,7 +983,7 @@
       "variant_id": "estudo-01-entre-a-bruma",
       "variant_name": "Estudo 01 — Entre a bruma",
       "date": "2026-12-20",
-      "state": "pending_author_review_render_pending",
+      "state": "rejected",
       "approved": false,
       "integrated": false,
       "html": {
@@ -1235,7 +1235,9 @@
       "functional_homologation": "not_confirmed",
       "tests": "Corpo Atom reconciliação literal/estrutural; 7 JPEGs embutidos com hashes iguais às rendições s0, 7 pares de rendições conferidos visualmente, nenhum link externo ou recurso carregado por rede. DOM simulado em Node: 1440×900, 390×844, 320×568, seleção de sete passagens nos dois sentidos, ampliação/fechamento de cada foto e modo Só conteúdo. Chromium local sem binário; renderização visual e interação efetiva em navegador não confirmadas.",
       "design": "Duas zonas: grafite azulado e título tipográfico persistente, trajetória abstrata com sete miniaturas navegáveis (não mapa nem perfil altimétrico); fotografias de resolução maior, sem recorte e vinculadas à posição autoral, no campo de leitura. O progresso acompanha a alternância entre o nevoeiro, o percurso e os encontros/pausas, iluminando a trajetória. No móvel, faixa persistente em ~30% da altura útil, com linha horizontal e sete controles; alternativa Só conteúdo. Diferente da galeria de fotografias únicas alternadas de O Jardim do Mar. Direção artística v0.1 e gramática visual consultadas.",
-      "publication": "not_authorized"
+      "publication": "not_authorized",
+      "author_decision": "Miguel, 20/12/2026: «Rejeito O Pico Ruivo — Estudo 01 — Entre a bruma. Apresente o Estudo 02.»",
+      "rejected_on": "2026-12-20"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
