@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Paula — dias a dois</title>
+<style>
+:root{--paper:#f7f4ed;--ink:#272a2b;--head:52px;--blue:#27576a;--ochre:#ac5a24;--field:#eae5d9}
+*{box-sizing:border-box}
+html,body{margin:0;min-width:0;background:var(--paper);color:var(--ink)}
+body{font:15px/1.45 Arial,Helvetica,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+.bar{height:var(--head);position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 clamp(16px,4vw,60px);background:var(--paper);border-bottom:1px solid #272a2b30}
+.brand{font-size:21px;letter-spacing:-.07em;font-weight:750;white-space:nowrap}
+#mode{border:0;background:transparent;text-decoration:underline;text-underline-offset:4px;padding:10px 0;font-size:13px;white-space:nowrap}
+main{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:start}
+.field{position:sticky;top:var(--head);height:calc(100svh - var(--head));min-width:0;overflow:hidden;background:var(--field);display:flex;flex-direction:column;justify-content:space-between;padding:clamp(26px,5.8vh,72px) clamp(24px,4vw,65px) clamp(22px,4vh,54px);isolation:isolate;transition:background .8s}
+.identity{z-index:2;position:relative;flex:none}
+.identity h1{margin:0;font:400 clamp(62px,10vw,160px)/.82 Georgia,"Times New Roman",serif;letter-spacing:-.085em;color:var(--ink)}
+.meta{font:12px/1.55 Arial,sans-serif;margin:18px 0 0;color:var(--ink)}
+.meta strong{font-weight:700}
+.stage{position:relative;flex:1;min-height:0;min-width:0;overflow:hidden;margin-top:clamp(20px,6vh,75px);container-type:size}
+.stage::before{content:"";position:absolute;left:6%;right:6%;top:50%;height:1px;background:#272a2b25}
+.ribbon{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:clamp(7px,1.7cqh,18px);background:var(--color);transform:translate(-50%,-50%) rotate(var(--angle));transition:left .8s cubic-bezier(.21,.7,.2,1),top .8s cubic-bezier(.21,.7,.2,1),width .8s,transform .8s,opacity .55s;transform-origin:50% 50%}
+.ribbon.a{--color:var(--blue);--x:30%;--y:34%;--w:57%;--angle:-23deg}
+.ribbon.b{--color:var(--ochre);--x:66%;--y:64%;--w:57%;--angle:19deg}
+.light{position:absolute;left:50%;top:50%;width:clamp(7px,2.25cqw,19px);height:clamp(7px,2.25cqw,19px);border-radius:50%;background:#f7f1c7;box-shadow:0 0 30px 12px #f7f1c76b;transform:translate(-50%,-50%);opacity:0;transition:opacity .7s,top .8s,left .8s}
+.field[data-phase="1"] .a{--x:56%;--y:28%;--w:70%;--angle:20deg}
+.field[data-phase="1"] .b{--x:38%;--y:73%;--w:62%;--angle:-24deg}
+.field[data-phase="2"] .a{--x:30%;--y:48%;--w:35%;--angle:0deg}
+.field[data-phase="2"] .b{--x:78%;--y:48%;--w:23%;--angle:90deg}
+.field[data-phase="3"] .a{--x:35%;--y:43%;--w:42%;--angle:-7deg}
+.field[data-phase="3"] .b{--x:70%;--y:68%;--w:32%;--angle:32deg}
+.field[data-phase="4"] .a{--x:36%;--y:53%;--w:50%;--angle:0deg}
+.field[data-phase="4"] .b{--x:78%;--y:52%;--w:25%;--angle:-10deg}
+.field[data-phase="5"]{background:#eee8d4}
+.field[data-phase="5"] .light{opacity:1;left:58%;top:37%}
+.field[data-phase="5"] .a{--x:33%;--y:61%;--w:43%;--angle:-10deg}
+.field[data-phase="5"] .b{--x:73%;--y:60%;--w:40%;--angle:13deg}
+.field[data-phase="6"]{background:#eee5d4}
+.field[data-phase="6"] .light{opacity:1;left:63%;top:43%}
+.field[data-phase="6"] .a{--x:35%;--y:60%;--w:48%;--angle:18deg}
+.field[data-phase="6"] .b{--x:68%;--y:42%;--w:51%;--angle:-17deg}
+.field[data-phase="7"]{background:#e4e8df}
+.field[data-phase="7"] .light{opacity:.75;left:66%;top:26%}
+.field[data-phase="7"] .a{--x:47%;--y:48%;--w:66%;--angle:-28deg}
+.field[data-phase="7"] .b{--x:58%;--y:53%;--w:66%;--angle:-28deg}
+.field[data-phase="8"]{background:#e6e9e3}
+.field[data-phase="8"] .a{--x:50%;--y:47%;--w:66%;--angle:0deg}
+.field[data-phase="8"] .b{--x:50%;--y:53%;--w:66%;--angle:0deg}
+.field[data-phase="9"]{background:#e6e9e3}
+.field[data-phase="9"] .a{--x:50%;--y:49%;--w:43%;--angle:0deg}
+.field[data-phase="9"] .b{--x:50%;--y:51%;--w:43%;--angle:0deg}
+.reading{min-width:0;max-width:100%;padding:clamp(35px,7vh,80px) clamp(25px,5vw,85px) max(90px,46vh)}
+.reader-title{display:none}
+.listen{display:flex;flex-direction:column;gap:6px;margin:0 0 2.3rem;max-width:320px}
+.listen label{font:12px/1.4 Arial,sans-serif;color:var(--ink)}
+audio{display:block;width:100%;height:45px;max-width:100%}
+#sound-status{font:12px/1.4 Arial,sans-serif;color:var(--ink);margin:0}
+#sound-status:empty{display:none}
+.prose{font:clamp(19px,1.65vw,24px)/1.72 Georgia,"Times New Roman",serif;overflow-wrap:break-word;max-width:710px}
+.prose a{color:#27576a;text-decoration-thickness:1px;text-underline-offset:3px}
+.cue{display:inline-block;width:0;height:0;vertical-align:baseline}
+body.only main{display:block}
+body.only .field{display:none}
+body.only .reading{max-width:760px;margin:auto}
+body.only .reader-title{display:block;margin:0 0 30px}
+.reader-title h1{font:400 clamp(49px,9vw,92px)/.9 Georgia,serif;letter-spacing:-.07em;margin:0 0 12px}
+.reader-title .meta{margin:0}
+@media(max-width:800px){main{display:block}.field{height:calc((100svh - var(--head)) * .30);display:grid;grid-template-columns:minmax(0,41%) minmax(0,59%);align-items:center;gap:10px;padding:12px 18px;z-index:8}.identity h1{font-size:clamp(35px,10vw,70px)}.meta{font-size:10px;margin-top:10px}.stage{height:100%;margin:0}.reading{padding:30px clamp(20px,5.2vw,45px) max(65px,46vh)}.listen{margin-bottom:1.6rem}}
+@media(max-width:800px) and (max-height:570px){.field{padding:8px 14px}.identity h1{font-size:clamp(26px,8vw,48px)}.meta{margin-top:6px;font-size:9px;line-height:1.3}}
+@media(min-width:801px) and (max-height:530px){.field{padding:16px 28px}.identity h1{font-size:clamp(55px,8vw,92px)}.meta{margin-top:9px}.stage{margin-top:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+</style></head>
+<body data-dad-approved-source="09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c"><header class="bar"><span class="brand">dias a dois</span><button id="mode" type="button" aria-pressed="false">Só conteúdo</button></header>
+<main>
+<aside class="field" data-phase="0"><div class="identity"><h1>Paula</h1><p class="meta"><strong>Saavedra</strong><br>16 de agosto de 2009<br>Trip(e)s · Memorabília</p></div><div class="stage" aria-hidden="true"><span class="ribbon a"></span><span class="ribbon b"></span><span class="light"></span></div></aside>
+<section class="reading"><div class="reader-title"><h1>Paula</h1><p class="meta"><strong>Saavedra</strong><br>16 de agosto de 2009<br>Trip(e)s · Memorabília</p></div>
+<div class="listen"><label for="recording">Felippa</label><audio id="recording" controls autoplay preload="metadata" src="https://mjaoj.github.io/diasadois/media/local/audio/eedeab99cee41c597d4847f2e22296073d5e72c6663249236a62ccca230aa71a.mp3"></audio><p id="sound-status" role="status"></p></div>
+<article id="author-body" class="prose"><span class="cue" data-phase="0"></span>A discussão começou antes mesmo de terminarmos o jantar. Cortando com uma precisão quase calculada a pizza de alicci, Angelus argumentava a favor do silêncio como uma forma de evitar os que ele chamava “passos em falso.” Não entendia nada daquilo. O meu posicionamento é obviamente muito mais latino. Mas o debate correu de uma maneira absolutamente européia. Ou seja, não chegamos a lugar nenhum.<br /><br /><span class="cue" data-phase="1"></span>Subíamos e descíamos as ruas do Funchal, desviando-nos de um ou outro carro, ainda seguindo: quais os limites da mediocridade e o que significava exatamente ultrapassá-los? A cerveja estava relativamente boa no Jota naquele dia, embora a música continuasse fraca. Era tempo de irmos ao Latino, um bar de estudantes, todos apinhados no balcão, sacudindo uns dedos, gritando uma imperial se faz favor. Com a imperial ganhamos uma peça de quebra-cabeças e, porque acertamos onde iam as nossas peças, recebemos cada um uma prenda das raparigas cheias de batom e sorriso e lantejoulas na cara. O que havíamos de fazer com um relógio e uma bolsa? O relógio dizia que estava quase na hora do show da Felippa. Então nos dirigimos ao Monge.<br /><br /><span class="cue" data-phase="2"></span>Havia muito pouca gente interessada na música, mas eram educados o suficiente para não conversarem. Felippa, sentada num banquinho de madeira, uma mão sobre o colo, a outra segurando languidamente o microfone, os olhos fechados, uma roupa muito sóbria, os cabelos soltos, quase despenteados, cobrindo-lhe às vezes o rosto, <a href="https://mjaoj.github.io/diasadois/media/local/audio/eedeab99cee41c597d4847f2e22296073d5e72c6663249236a62ccca230aa71a.mp3">cantava</a> num inglês muitíssimo bom. Angelus não parecia impressionado: foi buscar uma vodka ao balcão. Voltou com o seu copo já pela metade. Entregou-me o meu ainda buscando qualquer coisa. Eu procurava disfarçar o incômodo que a voz de Felippa e aquela música me causavam.<br /><br /><span class="cue" data-phase="3"></span>Quando terminou, saiu do banco com uma naturalidade de quem ainda continua a cantar, e foi trocar umas palavras com o rapaz do violão, absolutamente alheia às poucas palmas de polidez. Terá sido a minha insistência que fez com que ela, afinal, virasse o rosto em minha direção, sorrisse, acenasse a mão, voltasse a conversar com o rapaz de longos cabelos desalinhados e me deixasse vermelho de constrangimento? «Acho que a Felippa gostou de te ver,» murmurou o Angelus, ainda procurando a Paula. Em pouco tempo, eu já estava com um segundo copo de vodka na mão.<br /><br /><span class="cue" data-phase="4"></span>Não sabia muito bem se devia tecer algum comentário, dizer que tinha gostado, etc. Não queria soar polido como as palmas. Eu tinha gostado bastante, de fato, mas temia não parecer verdadeiro, ou antes: não desejava colocá-la numa situação pouco cômoda. O que quer que fosse, decidi apenas falar sobre o tempo. Ela respondia, fazia perguntas, ria e evidenciava naturalidade. Estudava, sim, canto lírico. Mas não julgava que fosse seguir carreira: o seu registro de voz era bastante limitado. Então cantava porque o Fausto precisava de alguém, tinha umas composições, tinha o espaço no Monge... Morava em Lisboa, sim, morava. Mas era da Madeira. Voltava sempre nas férias de verão. «É a Paula!»<br /><br /><span class="cue" data-phase="5"></span>Sempre imaginei como seria a Paula pessoalmente, mas nada do que eu tivesse imaginado correspondia àquela aparição. A Paula é quase uma aparição, quase irradia, mas de uma maneira diferente. Não chegava a chamar atenção. Na verdade, pouco chamava atenção sobre si. Entretanto, quem desse pelo fato, ficava com a mesma alegria de quem vê uma estrela cadente. A Paula é uma estrela cadente. Após as devidas apresentações, ela quis saber o que estávamos bebendo, e Angelus imediatamente se ofereceu para ir buscar uma vodka. Ela agradeu, muito simpática, rindo, olhando para uma mesa adjacente. Podia ter ido cumprimentar o amigo da mesa ao lado, mas quis saber o que eu estava achando da Madeira.<br /><br /><span class="cue" data-phase="6"></span>Conversamos ainda por cerca de uma hora sobre assustos variados, mas muito triviais. Angelus pouco participava; parecia inquieto. Ao fim de algum tempo, Paula levantou da cadeira e quis saber se queríamos acompanhá-la. Ia dançar, estava a fim de dançar. Sim, claro, boa idéia – juntávamos os copos, um pouco sem saber exatamente o que fazer com o resto de vodka – mas para onde? «Olha, por exemplo o Copacabana.» O Copacabana, ótimo.<br /><br /><span class="cue" data-phase="7"></span>Chegamos ao Copacabana por volta das três da madrugada, mas as pessoas estavam frescas e animadas como se ainda fosse meia-noite. Eu não sabia ao certo por onde começar, e portanto fui com o Angelus buscar mais uma vodka. Quando voltamos, Felippa e Paula dançavam como que sozinhas em casa. Tentamos, um tanto quanto desastradamente, acompanhá-las. Ao fim de algum tempo, estávamos dançando tão sem pudor como dançara Sebastião naquele sábado em São Jorge. <br /><br /><span class="cue" data-phase="8"></span>O Copacabana, infelizmente, fecha às quatro da madrugada, de sorte que tivemos de abandonar a pista justamente quando achávamos que enfim tínhamos encontrado o passo certo. Então a saideira. Paramos num bar que ficava perto do cais, bastante simpático, e pedimos uma sangria para cada. Já não tínhamos muito o que dizer um para o outro. E assim estava ótimo.<br /><br /><span class="cue" data-phase="9"></span>Já em casa, Angelus fechou a porta com um ar muito sério. Olhou para mim um tanto trágico, e não pôde aguentar por muito tempo a vontade de rir. Olhava para mim, ria, e eu também ria muito, ainda sem que soubesse exatamente porquê. Somente depois do abraço é que eu percebi tudo.</article></section>
+</main>
+<script>
+(()=>{'use strict';
+const field=document.querySelector('.field'),mode=document.querySelector('#mode'),cues=[...document.querySelectorAll('.cue')],audio=document.querySelector('#recording'),status=document.querySelector('#sound-status'),link=document.querySelector('#author-body a');let raf=0;
+function update(){raf=0;const y=innerWidth<=800?Math.max(field.getBoundingClientRect().bottom+24,innerHeight*.58):innerHeight*.52;let phase=0;for(const p of cues){if(p.getBoundingClientRect().top<=y)phase=Number(p.dataset.phase)}field.dataset.phase=String(phase)}
+function queue(){if(!raf)raf=requestAnimationFrame(update)}
+mode.onclick=()=>{let on=document.body.classList.toggle('only');mode.textContent=on?'Mostrar composição':'Só conteúdo';mode.setAttribute('aria-pressed',String(on));queue()};
+function play(){try{const result=audio.play();if(result&&typeof result.catch==='function')result.catch(()=>{if(audio.paused)status.textContent='Use o controle de reprodução para ouvir.'})}catch(e){status.textContent='Use o controle de reprodução para ouvir.'}}
+audio.addEventListener('playing',()=>{status.textContent=''});
+audio.addEventListener('error',()=>{status.textContent='Não foi possível carregar o áudio.'});
+link.addEventListener('click',e=>{e.preventDefault();if(audio.paused)play();else audio.pause()});
+addEventListener('pagehide',()=>audio.pause());
+addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue);update();if(audio.paused)play();
+})();
+</script></body></html>

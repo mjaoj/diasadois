@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Igreja de São Jorge · Dias a Dois</title>
+<style>
+:root {
+  --paper:#f5f3ed; --ink:#292a30; --blue:#2e5374; --yellow:#e0bf43;
+  --rule:#d0ccc2; --head:64px; --sans:"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;color:var(--ink);background:var(--paper)}
+body{font:20px/1.65 Georgia,"Times New Roman",serif}
+a,button{color:inherit}
+.bar{height:var(--head);position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 4.4vw;background:var(--paper);border-bottom:1px solid var(--rule);font:13px/1.2 var(--sans)}
+.brand{font-weight:700;font-size:21px;letter-spacing:-.065em;white-space:nowrap;text-decoration:none}
+.brand i{font-family:Georgia,serif;font-weight:400}
+.nav{display:flex;align-items:center;gap:clamp(16px,3vw,40px)}
+.nav a{text-decoration:none}
+.nav a:last-child{font:italic 18px Georgia,serif;text-decoration:underline;text-underline-offset:3px}
+.nav a:hover{text-decoration:underline;text-underline-offset:4px}
+#mode{font:inherit;text-decoration:underline;text-underline-offset:4px;white-space:nowrap;background:none;border:0;padding:10px 0;cursor:pointer}
+.spread{display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);align-items:start}
+.field{position:sticky;top:var(--head);height:calc(100dvh - var(--head));min-width:0;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:15px;padding:clamp(23px,4.6vh,50px) clamp(25px,4.7vw,76px) clamp(25px,4.2vh,58px);border-right:1px solid var(--rule);background:var(--paper);overflow:hidden}
+.identity{min-height:0;margin:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;align-items:start;gap:clamp(10px,2.2vh,18px);font:500 clamp(48px,5.9vw,92px)/.90 var(--sans);letter-spacing:-.077em}
+.first,.second{display:block}
+.first{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.082em}
+.second{font-size:.83em;letter-spacing:-.074em;line-height:.93}
+.art{position:relative;isolation:isolate;align-self:center;justify-self:center;display:block;width:100%;height:100%;max-height:clamp(180px,49vh,520px);min-height:0;overflow:hidden}
+.band{position:absolute;inset:3% 1%;display:block;will-change:clip-path}
+.band-a{background:var(--blue);clip-path:polygon(6% 15%,83% 15%,83% 45%,65% 45%,65% 31%,24% 31%,24% 79%,6% 79%)}
+.band-b{background:var(--yellow);mix-blend-mode:multiply;clip-path:polygon(94% 85%,17% 85%,17% 55%,35% 55%,35% 69%,76% 69%,76% 21%,94% 21%)}
+.meta{margin:0;font:500 11px/1.45 var(--sans);letter-spacing:.025em}
+.meta .author{font-size:14px;display:block;font-weight:600;margin-bottom:4px}
+.reading{min-width:0;padding:clamp(55px,10vh,112px) clamp(24px,6.7vw,110px) max(18vh,135px) clamp(24px,5.8vw,100px);font:400 clamp(19px,1.55vw,23px)/1.72 Georgia,"Times New Roman",serif;overflow-wrap:break-word}
+#author-body{max-width:60ch;margin:0 auto}
+.plain-title{display:none}
+body.only .spread{display:block}
+body.only .field{display:none}
+body.only .reading{max-width:880px;margin:auto;padding:clamp(36px,6vw,78px) clamp(23px,5vw,80px) 90px}
+body.only .plain-title{display:block;max-width:60ch;margin:0 auto 40px}
+.plain-title p{margin:10px 0 0;font:12px/1.6 var(--sans)}
+.plain-title .title{margin:0;font:400 clamp(38px,5vw,64px)/.98 Georgia,"Times New Roman",serif;letter-spacing:-.045em}
+@media(max-width:800px){
+  :root{--head:55px}
+  .bar{padding:0 4vw;gap:8px;font-size:11px}
+  .brand{font-size:17px}
+  .nav{gap:10px}
+  .nav a:last-child{font-size:14px}
+  #mode{font-size:11px}
+  .spread{display:block}
+  .field{height:calc((100dvh - var(--head)) * .30);z-index:10;padding:clamp(9px,2vh,17px) 6vw;grid-template-rows:minmax(0,1fr) auto;gap:5px;border-right:0;border-bottom:1px solid var(--rule)}
+  .identity{grid-template-columns:minmax(0,53%) minmax(0,47%);grid-template-rows:minmax(0,1fr) minmax(0,1fr);align-content:stretch;align-items:center;column-gap:3vw;row-gap:0;font-size:clamp(24px,min(7.5vw,7.2dvh),53px)}
+  .first{grid-column:1;grid-row:1;align-self:end}
+  .second{grid-column:1;grid-row:2;align-self:start;line-height:1;max-width:100%}
+  .art{grid-column:2;grid-row:1/3;width:calc(100% - 3vw);height:100%;max-height:100%;min-height:min(12vw,55px)}
+  .meta{font-size:clamp(9px,2.4vw,11px);line-height:1.3;max-width:100%;display:flex;gap:7px;flex-wrap:wrap;align-items:baseline}
+  .meta .author{font-size:11px;display:inline;margin:0}
+  .reading{padding:30px 6vw max(16vh,110px);font:19px/1.68 Georgia,"Times New Roman",serif}
+  body.only .reading{padding:30px 6vw 70px}
+}
+@media(max-width:350px){.brand{font-size:15px}.bar{gap:5px}.nav{gap:7px}.nav a:last-child{font-size:12px}#mode{font-size:10px}.field{padding:8px 5vw}.meta{gap:4px}}
+@media(min-width:801px) and (max-height:570px){.field{padding:14px 4.4vw;gap:6px}.identity{font-size:clamp(29px,8vh,50px);gap:6px}.meta{font-size:10px}.meta .author{font-size:12px;margin:0}.art{max-height:100%}}
+@media(prefers-reduced-motion:reduce){.band{will-change:auto}}
+</style>
+</head>
+<body data-dad-approved-source="1423d9183ffac7738aa817aeb655c986d0d2a178bf93b451b1e0900e30bb9987">
+<header class="bar">
+  <a class="brand" href="https://mjaoj.github.io/diasadois/home.html" target="_top">dias <i>a</i> dois</a>
+  <nav class="nav" aria-label="Navegação">
+    <a href="https://mjaoj.github.io/diasadois/?acervo=dias" target="_top">dias</a>
+    <a href="https://mjaoj.github.io/diasadois/?acervo=dois" target="_top">dois</a>
+    <a href="https://mjaoj.github.io/diasadois/?acervo=%C3%ADndice" target="_top">índice</a>
+    <a href="https://mjaoj.github.io/diasadois/" target="_top">deriva</a>
+  </nav>
+  <button id="mode" type="button" aria-pressed="false">Só conteúdo</button>
+</header>
+<main class="spread">
+  <aside class="field" id="field" data-phase="0">
+    <h1 class="identity"><span class="first">A Igreja</span> <span class="art" aria-hidden="true"><i class="band band-a" id="band-a"></i><i class="band band-b" id="band-b"></i></span><span class="second">de São Jorge</span></h1>
+    <p class="meta"><span class="author">Saavedra</span><span>8 de agosto de 2009 · Trip(e)s / Memorabília</span></p>
+  </aside>
+  <article class="reading" id="reading">
+    <header class="plain-title"><h1 class="title">A Igreja de São Jorge</h1><p>Saavedra · 8 de agosto de 2009 · Trip(e)s / Memorabília</p></header>
+    <div id="author-body" data-source-id="tag:blogger.com,1999:blog-732528594373048478.post-6064491475622953146">Quando acordei, metade do domingo já se tinha ido, e isso definitivamente me aborreceu. Ouvi um ruído distante de vozes, como numa festa que se organiza. No terraço, estavam todos reunidos, com música, mesa posta, alguma bebida e os pedaços de carne dispostos num prato para a célebre espetada madeirense. O que torna a espetada madeirense peculiar é mesmo o espeto: um pau de louro, devidamente cortado, que serve para perfumar e dar gosto à carne. Temperada unicamente com sal grosso, a carne é grelhada em fogueira sobre um toro grande em brasa. Tradicionalmente, a espetada é para ser comida em pé, ao redor da fogueira, sem garfo nem faca. Acompanha o não menos conhecido bolo de caco, também chamado em algumas zonas da ilha bolo de pedra: um tipo de pão bastante simples cozido em chapa de pedra escaldante. Pedro foi chamado para preparar a espetada, por sua fama de sempre saber o ponto certo em que a carne deve ser retirada da fogueira. Tio Genaro parecia muito contente. Tia Valentina corria de um canto a outro, o avental sempre entre as mãos: por que não comíamos nada? Que não olhassem o Sebastião, que ele tinha lá umas manias. Que comessem, por favor. <br /><br />Depois do almoço, organizaram-se para um passeio. Como eu estivesse bastante cansado, decidi ficar. Todos acharam estranho que eu, o turista, não quisesse ir ver as redondezas, mas não procurei dar mais justificativas. Na verdade, o que queria mesmo era ir à igreja, desacompanhado. Pouco depois de terem saído, um tanto desconfiados, um quanto ressabiados, fui ao jardim, descansar mais um pouco. Quando resolvi dirigir-me, afinal, à igreja, já passava das cinco da tarde. Ainda assim, é possível ver o Porto Santo, lá adiante. <br /><br />A Igreja de São Jorge é considerada um dos mais belos templos da Madeira. Situa-se no sítio da Achada Grande e é considerada o melhor exemplo de arquitectura barroca do espaço rural madeirense, patente no estilo rococó dos armários e do mesão. No seu interior sobressai um crucifixo pendurado no pescoço do corpo de Cristo que, com um metro de altura, é considerado uma das mais belas esculturas em madeira da Ilha. Entretanto, não foi por aquela razão estética que eu passei o resto da tarde sentado num daqueles bancos pesados, escutando, lá dentro, em algum lugar esconso da igreja, o ensaio de beatas, um ensaio desafinado, difícil de ir adiante.<br /><br />Em tempos que já lá vão, um rapaz muito muito jovem, ao entrar na Igreja de São Jorge, cruzou o seu olhar com os olhos de uma jovem muito muito bonita, por quem ficou imediatamente apaixonado. Na semana seguinte, os olhares voltaram a se encontrar na missa dominical. Desta vez o rapaz evidenciou que desejava a jovem rapariga. Como é uma verdade universalmente aceita que um rapariga solteira sem dotes de nenhuma espécie deve estar precisando de um marido, a jovem beata anuiu aos sentimentos do rapaz. Depois do consentimento dos respectivos familiares, ambos passaram a se encontrar com regularidade. Como estivesse profundamente apaixonado, o jovem procurava aproveitar todo o tempo disponível para estar ao lado de sua escolhida, que, por falta de opção, não se incomodava de lhe fazer companhia. Ocorre que, com o passar dos dias, a mãe do rapaz foi-se eximindo de alimentar o filho, porque julgava que este era bem servido em casa da sua amada. Com pensamento similar, a mãe da noiva também não reservava qualquer tipo de refeição para o infeliz que, de dia para dia, ia definhando. Progressivamente o seu desfalecimento aumentava sem ninguém perceber qual a verdadeira razão. Dizem que a cada primavera nasce, em sua campa, uma única camélia.<br /><br />Antes de voltarmos para o Funchal, ainda passamos muito rapidamente pelo Miradouro do Pico, pelos Miradouro e Achada da Vigia, pelo Miradouro da Boca das Voltas e pelo Miradouro das Cabanas. Já por aquela altura, eu estava mesmo cansado. Todas as coisas estão cheias de cansaço; ninguém o pode exprimir: os olhos não se fartam de ver, nem os ouvidos se enchem de ouvir. O que tem sido, isso é o que há de ser; e o que se tem feito, isso se tornará a fazer. No Funchal, recusei o convite de ir ao Monge. Fui para a cama por volta das dez e meia.</div>
+  </article>
+</main>
+<script>
+(() => {
+  'use strict';
+  const field = document.getElementById('field'), body = document.body, mode = document.getElementById('mode');
+  const bar = document.querySelector('.bar'), source = document.getElementById('author-body');
+  const bands = [document.getElementById('band-a'),document.getElementById('band-b')];
+  // Two independent folds, not sound data. The final arrangement exchanges their opening positions.
+  const shapes = [
+    [[6,15,83,15,83,45,65,45,65,31,24,31,24,79,6,79],[94,85,17,85,17,55,35,55,35,69,76,69,76,21,94,21]],
+    [[6,9,67,9,67,42,49,42,49,25,23,25,23,69,6,69],[96,90,35,90,35,62,52,62,52,75,79,75,79,27,96,27]],
+    [[5,9,92,9,92,55,75,55,75,26,22,26,22,93,5,93],[72,79,32,79,32,41,44,41,44,66,60,66,60,37,72,37]],
+    [[7,8,88,8,88,60,73,60,73,25,24,25,24,94,7,94],[83,87,36,87,36,42,51,42,51,71,68,71,68,34,83,34]],
+    [[17,18,88,18,88,50,70,50,70,35,35,35,35,86,17,86],[82,72,20,72,20,49,37,49,37,57,65,57,65,10,82,10]],
+    [[94,85,17,85,17,55,35,55,35,69,76,69,76,21,94,21],[6,15,83,15,83,45,65,45,65,31,24,31,24,79,6,79]]
+  ];
+  function rangeFor(term) {
+    const w = document.createTreeWalker(source,NodeFilter.SHOW_TEXT);
+    for (let n=w.nextNode();n;n=w.nextNode()) {
+      const i=n.data.indexOf(term);
+      if(i>-1){const r=document.createRange();r.setStart(n,i);r.setEnd(n,i+term.length);return r;}
+    }
+    throw new Error('Passagem original não localizada');
+  }
+  const cues = [
+    'Depois do almoço, organizaram-se para um passeio.',
+    'escutando, lá dentro, em algum lugar esconso da igreja',
+    'Em tempos que já lá vão',
+    'Ocorre que, com o passar dos dias',
+    'O que tem sido, isso é o que há de ser'
+  ].map(rangeFor);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  function polygon(a){return 'polygon('+a.reduce((out,x,i)=>{if(i%2===0)out.push(x.toFixed(2)+'% '+a[i+1].toFixed(2)+'%');return out;},[]).join(',')+')';}
+  function shapeAt(i,t){const a=shapes[i],b=shapes[Math.min(i+1,shapes.length-1)];const smooth=t*t*(3-2*t);for(let j=0;j<2;j++)bands[j].style.clipPath=polygon(a[j].map((v,k)=>v+(b[j][k]-v)*smooth));}
+  let queued=false;
+  function draw(){
+    queued=false;
+    if(body.classList.contains('only'))return;
+    if(reduce.matches){shapeAt(0,0);field.dataset.phase='0';return;}
+    const visibleTop = (innerWidth<=800?field:bar).getBoundingClientRect().bottom;
+    const readingLine=visibleTop+(innerHeight-visibleTop)*.53;
+    let next=0;while(next<cues.length&&cues[next].getBoundingClientRect().top<=readingLine)next++;
+    let t=0;
+    if(next<cues.length){
+      const distance=cues[next].getBoundingClientRect().top-readingLine;
+      const interval=Math.max(65,Math.min(230,(innerHeight-visibleTop)*.38));
+      t=Math.min(1,Math.max(0,1-distance/interval));
+    }
+    if(scrollY<2){next=0;t=0;}
+    if(scrollY>2&&document.documentElement.scrollHeight-innerHeight-scrollY<5&&cues[cues.length-1].getBoundingClientRect().top<innerHeight){next=5;t=0;}
+    shapeAt(next,t);field.dataset.phase=String(next);
+  }
+  function schedule(){if(!queued){queued=true;requestAnimationFrame(draw);}}
+  addEventListener('scroll',schedule,{passive:true});
+  addEventListener('resize',schedule);
+  addEventListener('pageshow',schedule);
+  if(reduce.addEventListener)reduce.addEventListener('change',schedule);
+  mode.addEventListener('click',()=>{
+    const only=body.classList.toggle('only');
+    mode.textContent=only?'Ver composição':'Só conteúdo';
+    mode.setAttribute('aria-pressed',String(only));schedule();
+  });
+  draw();
+})();
+</script>
+</body>
+</html>
