@@ -2994,7 +2994,23 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-10",
+      "archive_status": "dual_private_readback_sha256_verified",
+      "study_checkpoint": {
+        "date": "2026-12-20",
+        "variant_id": "estudo-01-azul-desmaiado",
+        "variant_name": "Estudo 01 — Azul desmaiado",
+        "html_file": "O-Paul-da-Serra-Estudo-01-Azul-desmaiado.html",
+        "html_sha256": "8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc",
+        "html_bytes": 308405,
+        "state": "pending_author_review",
+        "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados, retorno, Só conteúdo nos dois sentidos, quatro diálogos de ampliação e fechamento. Quatro JPEGs decodificados, inspeção visual dos originais e hashes idênticos aos embutidos. Zero referências HTTP externas no HTML. Library e Drive: cinco arquivos relidos e comparados byte a byte em ambos. Chromium local sem binário; não há renderização real nem inspeção visual da composição em desktop/mobile.",
+        "archives": "HTML e quatro JPEGs privados em Library e Drive, 5/5 recuperados de ambos e comparados byte a byte; não compartilhados.",
+        "contains_original_media": true,
+        "media_reconciliation": "Quatro JPEGs Takeout: 73(1).jpg, 70(1).jpg, 74.jpg, 76(1).jpg; IDs Atom e timestamp/nome/dimensões reconciliados ao inventário, inspeção visual, sem recompressão.",
+        "design": "Duas linhas em contraponto, segmentadas por incisões, regulam distância, extensão, inclinação e cor ao longo dos seis parágrafos: mesa, conversa e câmera, subida da serra, conversa desigual, lagoa fria e subida em silêncio. No fecho, linhas horizontais se aproximam num campo azul desmaiado, uma haste vertical alusiva à torre da última fotografia; não é mapa ou medição acústica. Três fotos em P&B e última foto colorida preservadas no texto e sem reprocessamento. Campo persistente à esquerda, faixa de ~30% da altura útil no móvel e modo Só conteúdo; quatro diálogos de ampliação. Direção artística relida e referência dos HTMLs aprovados Machico 03, Radar 01, Paula 01 e A Flor do Mal 01 recuperados e preservados no lote 09."
+      },
+      "integration_status": "pending_author_review"
     },
     {
       "id": "p-8515930727549371286",
@@ -9452,9 +9468,9 @@
       "id": "p-8123599039063385752",
       "title": "O Paul da Serra",
       "batch": "lote-10",
-      "state": "no_individual_review_recorded"
+      "state": "pending_author_review"
     },
-    "next_action": "Preparar O Paul da Serra, estudo 01, com fontes canônicas; não presumir aprovação.",
+    "next_action": "Aguardar decisão estética de O Paul da Serra, Estudo 01 — Azul desmaiado, SHA-256 8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc; lote 10 0/10, 120 integradas. Não presumir aprovação.",
     "audio_policy": {
       "date": "2026-12-20",
       "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
@@ -9463,6 +9479,20 @@
       "candidate_branch": "audio-local-autoplay-20261220-candidate",
       "candidate_commit": "c76a00e3924f900c8e8bb6ae1893e43558457ce4",
       "assessment": "Candidato parcial isolado: ramo audio-local-autoplay-20261220-candidate, commit c76a00e3924f900c8e8bb6ae1893e43558457ce4, base d14bccfc5b0667a2b933bb62a926b60475928766. assets/site.js, index.html, assets/musica-escuta-nav.js e audit/test-audio-local.cjs. Núcleo de reprodução genérica: resolução estrita dos caminhos locais, retomada e sequência, tentativa de início por visita nas rotas genéricas ainda não individualizadas; Matins usa o mesmo player e Música e Silêncio passa a tentar início na entrada. Removidos fallback e link para fontes sonoras na camada genérica; controles preservados. Ensaio Node com doubles: 80/80 referências do inventário resolvidas para caminhos MP3 locais, bloqueio de autoplay, pausa/retomada, troca, sequência, URL não mapeada e saída de rota. Blobs dos três arquivos confirmados pelo hash Git. Ainda não abrange todos os módulos individualizados (incluindo ports shadow/iframe e opt-ins), nem teste real de navegador; sem merge, sem implantação. Nenhum arquivo aprovado modificado."
+    },
+    "current_study": {
+      "date": "2026-12-20",
+      "variant_id": "estudo-01-azul-desmaiado",
+      "variant_name": "Estudo 01 — Azul desmaiado",
+      "html_file": "O-Paul-da-Serra-Estudo-01-Azul-desmaiado.html",
+      "html_sha256": "8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc",
+      "html_bytes": 308405,
+      "state": "pending_author_review",
+      "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados, retorno, Só conteúdo nos dois sentidos, quatro diálogos de ampliação e fechamento. Quatro JPEGs decodificados, inspeção visual dos originais e hashes idênticos aos embutidos. Zero referências HTTP externas no HTML. Library e Drive: cinco arquivos relidos e comparados byte a byte em ambos. Chromium local sem binário; não há renderização real nem inspeção visual da composição em desktop/mobile.",
+      "archives": "HTML e quatro JPEGs privados em Library e Drive, 5/5 recuperados de ambos e comparados byte a byte; não compartilhados.",
+      "contains_original_media": true,
+      "media_reconciliation": "Quatro JPEGs Takeout: 73(1).jpg, 70(1).jpg, 74.jpg, 76(1).jpg; IDs Atom e timestamp/nome/dimensões reconciliados ao inventário, inspeção visual, sem recompressão.",
+      "design": "Duas linhas em contraponto, segmentadas por incisões, regulam distância, extensão, inclinação e cor ao longo dos seis parágrafos: mesa, conversa e câmera, subida da serra, conversa desigual, lagoa fria e subida em silêncio. No fecho, linhas horizontais se aproximam num campo azul desmaiado, uma haste vertical alusiva à torre da última fotografia; não é mapa ou medição acústica. Três fotos em P&B e última foto colorida preservadas no texto e sem reprocessamento. Campo persistente à esquerda, faixa de ~30% da altura útil no móvel e modo Só conteúdo; quatro diálogos de ampliação. Direção artística relida e referência dos HTMLs aprovados Machico 03, Radar 01, Paula 01 e A Flor do Mal 01 recuperados e preservados no lote 09."
     }
   },
   "previous_checkpoint_lote09": {

@@ -2797,6 +2797,171 @@
         "legacy_hidden": true,
         "approved_source_sha256": "b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886"
       }
+    },
+    {
+      "post_id": "p-8123599039063385752",
+      "title": "O Paul da Serra",
+      "variant_id": "estudo-01-azul-desmaiado",
+      "variant_name": "Estudo 01 — Azul desmaiado",
+      "date": "2026-12-20",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "O-Paul-da-Serra-Estudo-01-Azul-desmaiado.html",
+        "sha256": "8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc",
+        "bytes": 308405,
+        "archive": [
+          {
+            "provider": "library",
+            "library_file_id": "libfile_dbd8acf65c108191a61dfbc7f753fc6e",
+            "file_id": "file_000000003720820ebcbe6e93b9d0c45d",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc",
+            "verified_bytes": 308405
+          },
+          {
+            "provider": "drive",
+            "file_id": "1bPNGbKuWeJrqXqnYnggFMRf_o-PH-LmZ",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc",
+            "verified_bytes": 308405
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "ZIP canônico SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe; entrada Atom serializada SHA-256 120eb3e95123ff404a286cd4533108bdc8a3f5fe0406a2b024293cc5f9fe99ec; corpo 6622 bytes SHA-256 e728db0ba8c4fef03064a172eba164adbbbf95ab48b87ad9d1015867ead19be8. Corpus posts-2.js blob a2f060ad3f3af6c07312354836054a2b3af0b893, comparação literal após normalização exclusivamente técnica dos quatro wrappers fotográficos e serialização br, SHA-256 d30479afd4f1789344845b5325885720bf7f22f1290124400c4faceb6cc2af5d. HTML reconstituível byte a byte retirando seis marcadores vazios e revertendo wrappers. Metadados e ausência de comentários e áudio confirmadas."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "file": "O-Paul-da-Serra-fotografia-73.jpg",
+          "sha256": "c42fd37e04207d392ae7057d81e8493dd780ef7d0ee1ffe88e54c0e8a1af5504",
+          "bytes": 49387,
+          "dimensions": [
+            500,
+            375
+          ],
+          "association": "source_verified",
+          "source": "Takeout 73(1).jpg, BLOGGER_PHOTO_ID_5369963057720200930; 73.jpg(1).json timestamp 1250291955000, inventário photo-130; fotografia inspecionada visualmente; bytes não recomprimidos.",
+          "archive": [
+            {
+              "provider": "library",
+              "library_file_id": "libfile_5472b176dadc8191ba14c047b06bc8c1",
+              "file_id": "file_000000001b60820eb015bb7b96b3a82e",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "c42fd37e04207d392ae7057d81e8493dd780ef7d0ee1ffe88e54c0e8a1af5504",
+              "verified_bytes": 49387
+            },
+            {
+              "provider": "drive",
+              "file_id": "19j6xbZtUm3HsWWrjCKI7tD2LIiA31itO",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "c42fd37e04207d392ae7057d81e8493dd780ef7d0ee1ffe88e54c0e8a1af5504",
+              "verified_bytes": 49387
+            }
+          ]
+        },
+        {
+          "file": "O-Paul-da-Serra-fotografia-70.jpg",
+          "sha256": "fd576a4b1928433935c16965852c1c22deec93e4a7460a14709ba2b185a7b8af",
+          "bytes": 61346,
+          "dimensions": [
+            500,
+            375
+          ],
+          "association": "source_verified",
+          "source": "Takeout 70(1).jpg, BLOGGER_PHOTO_ID_5369962569064698338; 70.jpg(1).json timestamp 1250291841000, inventário photo-131; fotografia inspecionada visualmente; bytes não recomprimidos.",
+          "archive": [
+            {
+              "provider": "library",
+              "library_file_id": "libfile_71951ad9927081918b3bd67a593cf76b",
+              "file_id": "file_00000000d27c820e8858fdcd6f8d40ac",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "fd576a4b1928433935c16965852c1c22deec93e4a7460a14709ba2b185a7b8af",
+              "verified_bytes": 61346
+            },
+            {
+              "provider": "drive",
+              "file_id": "1Ams1qdwlBdzHfy8FeeilwZOI9eo3l6BS",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "fd576a4b1928433935c16965852c1c22deec93e4a7460a14709ba2b185a7b8af",
+              "verified_bytes": 61346
+            }
+          ]
+        },
+        {
+          "file": "O-Paul-da-Serra-fotografia-74.jpg",
+          "sha256": "6b0cd24e0f10810993268879d5d99007e4120ef68eac45ff9b8ec0a12ab52d69",
+          "bytes": 47020,
+          "dimensions": [
+            500,
+            375
+          ],
+          "association": "source_verified",
+          "source": "Takeout 74.jpg, BLOGGER_PHOTO_ID_5369963294969163762; 74.jpg.json timestamp 1250292010000, inventário photo-017; fotografia inspecionada visualmente; bytes não recomprimidos.",
+          "archive": [
+            {
+              "provider": "library",
+              "library_file_id": "libfile_a38abb4d1dd881918e8c263ad41f1ef7",
+              "file_id": "file_00000000d55c820ea5538e74b0c0360e",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "6b0cd24e0f10810993268879d5d99007e4120ef68eac45ff9b8ec0a12ab52d69",
+              "verified_bytes": 47020
+            },
+            {
+              "provider": "drive",
+              "file_id": "1_QNDcoSPKj2cYXBdmh8_n0iSb2wTzG4t",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "6b0cd24e0f10810993268879d5d99007e4120ef68eac45ff9b8ec0a12ab52d69",
+              "verified_bytes": 47020
+            }
+          ]
+        },
+        {
+          "file": "O-Paul-da-Serra-fotografia-76.jpg",
+          "sha256": "08227969d69ee0b78e1b1d4b7297edcedea35a617a6b772c13d14e472e43dc3c",
+          "bytes": 63968,
+          "dimensions": [
+            500,
+            375
+          ],
+          "association": "source_verified",
+          "source": "Takeout 76(1).jpg, BLOGGER_PHOTO_ID_5369963530979049650; 76.jpg(1).json timestamp 1250292065000, inventário photo-132; fotografia inspecionada visualmente; bytes não recomprimidos.",
+          "archive": [
+            {
+              "provider": "library",
+              "library_file_id": "libfile_fd71f4e67954819188e582d4d4c3a957",
+              "file_id": "file_000000009e5c820ebe6315e533a85a28",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "08227969d69ee0b78e1b1d4b7297edcedea35a617a6b772c13d14e472e43dc3c",
+              "verified_bytes": 63968
+            },
+            {
+              "provider": "drive",
+              "file_id": "1rcbeQztIt2HINHFgQU_SoNeXyScxZsxP",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "08227969d69ee0b78e1b1d4b7297edcedea35a617a6b772c13d14e472e43dc3c",
+              "verified_bytes": 63968
+            }
+          ]
+        }
+      ],
+      "design": "Duas linhas em contraponto, segmentadas por incisões, regulam distância, extensão, inclinação e cor ao longo dos seis parágrafos: mesa, conversa e câmera, subida da serra, conversa desigual, lagoa fria e subida em silêncio. No fecho, linhas horizontais se aproximam num campo azul desmaiado, uma haste vertical alusiva à torre da última fotografia; não é mapa ou medição acústica. Três fotos em P&B e última foto colorida preservadas no texto e sem reprocessamento. Campo persistente à esquerda, faixa de ~30% da altura útil no móvel e modo Só conteúdo; quatro diálogos de ampliação. Direção artística relida e referência dos HTMLs aprovados Machico 03, Radar 01, Paula 01 e A Flor do Mal 01 recuperados e preservados no lote 09.",
+      "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados, retorno, Só conteúdo nos dois sentidos, quatro diálogos de ampliação e fechamento. Quatro JPEGs decodificados, inspeção visual dos originais e hashes idênticos aos embutidos. Zero referências HTTP externas no HTML. Library e Drive: cinco arquivos relidos e comparados byte a byte em ambos. Chromium local sem binário; não há renderização real nem inspeção visual da composição em desktop/mobile.",
+      "functional_homologation": "not_confirmed",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
