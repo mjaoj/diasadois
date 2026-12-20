@@ -1501,6 +1501,267 @@
       "publication": "not_authorized",
       "author_decision": "Miguel selecionou «REJEITAR» para o Estudo 02 — A distância entre nós em 20/12/2026; sem indicação de motivo. HTML preservado.",
       "rejected_on": "2026-12-20"
+    },
+    {
+      "post_id": "p-8093491598519804459",
+      "title": "O Pico Ruivo",
+      "variant_id": "estudo-03-a-pausa-e-o-passo",
+      "variant_name": "Estudo 03 — A pausa e o passo",
+      "based_on": "estudo-02-a-distancia-entre-nos",
+      "date": "2026-12-20",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "O-Pico-Ruivo-Estudo-03-A-pausa-e-o-passo.html",
+        "sha256": "0cd07d0090b12ce18be3259a96363b74ab88c8cc660f64ac2dca2ee36714bef3",
+        "bytes": 521342,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "0cd07d0090b12ce18be3259a96363b74ab88c8cc660f64ac2dca2ee36714bef3",
+            "verified_bytes": 521342
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "0cd07d0090b12ce18be3259a96363b74ab88c8cc660f64ac2dca2ee36714bef3",
+            "verified_bytes": 521342
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Conteúdo completo de #author-body preservado byte a byte frente ao Estudo 02 já literalmente cotejado com Atom: 513753 bytes, SHA-256 e91f859d73ce8ee25b7c8e34b3e3daade590d9afd69bd29634a1d9b473b0513a. Sete JPEGs recuperados do HTML, hashes coincidem na mesma ordem com as fontes canônicas reconciliadas; título, autoria, data, categorias e dez quebras preservados."
+      },
+      "media_reconciliation": "source_verified_prior_conflict_corrected_in_study",
+      "media": [
+        {
+          "file": "O-Pico-Ruivo-fotografia-31.jpg",
+          "sha256": "2500c2648548bd592c5aa6d9c952c10c04c79ed9dd45b69ccaf2ab807a3f68f2",
+          "bytes": 24688,
+          "dimensions": [
+            500,
+            229
+          ],
+          "source": "Atom BLOGGER_PHOTO_ID_5368266376843844082, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3-cDK6a-wWeyaB-fDWbEDV9onYBhSMmXh66QVyFxKhFXUWbOINar4fgUYs_AVcjt7Q6rJDnCM8D81xW2UfXrUK68FoHL-il3y-7i2C7JJc-IY23vixwDAPFTlIsrElVtTzKm3ZMqpQJoT/s200/31.jpg; rendição s200 SHA-256 47203f083d9a6509e717dbdbbadea2fbf49341d20d91f73238ab340690dcd4d1 conferida nos bytes de arquivo histórico do repositório; rendição maior s0 de mesmo identificador e raiz de URL (https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3-cDK6a-wWeyaB-fDWbEDV9onYBhSMmXh66QVyFxKhFXUWbOINar4fgUYs_AVcjt7Q6rJDnCM8D81xW2UfXrUK68FoHL-il3y-7i2C7JJc-IY23vixwDAPFTlIsrElVtTzKm3ZMqpQJoT/s0/31.jpg), HTTP 200, JPEG inspecionado visualmente e correspondente à s200. Não se afirma ser original de câmera.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "2500c2648548bd592c5aa6d9c952c10c04c79ed9dd45b69ccaf2ab807a3f68f2",
+              "verified_bytes": 24688
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "2500c2648548bd592c5aa6d9c952c10c04c79ed9dd45b69ccaf2ab807a3f68f2",
+              "verified_bytes": 24688
+            }
+          ]
+        },
+        {
+          "file": "O-Pico-Ruivo-fotografia-32.jpg",
+          "sha256": "87c9aa8dd5a04bebf7f678f2b97c50c00a3c0b61a6e2444da9ddffb8b12f0860",
+          "bytes": 107096,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Atom BLOGGER_PHOTO_ID_5368266674625729458, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXDyw_QNhI_aSTRf65uoHwyhXaG5ABCFFJ4AfNGxQEDnsvokw9z2A7xFsVivIA4Osx-7-NBnp7Bf1XIMkrji-7w_p-i81CmCMVzzobzIRhA7HIWwHrqlUngvIdo3luRYvahsdxjKQRIJRL/s200/32.jpg; rendição s200 SHA-256 8fc7d631612cf87c6598f61d9b861d4a0c47ab96cb9d364e3700875cedecf216 conferida nos bytes de arquivo histórico do repositório; rendição maior s0 de mesmo identificador e raiz de URL (https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXDyw_QNhI_aSTRf65uoHwyhXaG5ABCFFJ4AfNGxQEDnsvokw9z2A7xFsVivIA4Osx-7-NBnp7Bf1XIMkrji-7w_p-i81CmCMVzzobzIRhA7HIWwHrqlUngvIdo3luRYvahsdxjKQRIJRL/s0/32.jpg), HTTP 200, JPEG inspecionado visualmente e correspondente à s200. Não se afirma ser original de câmera.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "87c9aa8dd5a04bebf7f678f2b97c50c00a3c0b61a6e2444da9ddffb8b12f0860",
+              "verified_bytes": 107096
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "87c9aa8dd5a04bebf7f678f2b97c50c00a3c0b61a6e2444da9ddffb8b12f0860",
+              "verified_bytes": 107096
+            }
+          ]
+        },
+        {
+          "file": "O-Pico-Ruivo-fotografia-36.jpg",
+          "sha256": "f89e74be3b50e2d8928f3bb741e846964e9a8bb5cc18eae4a938432fa725e165",
+          "bytes": 48960,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Atom BLOGGER_PHOTO_ID_5368267516408884722, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf5-fNr_Omnl79MWOgd3qOxUS0RMvTNTTxQs0WPbx2bqBA3IjgSawlSP_2iUYahiyHYE9dYT9HYdcE25trWxRMkZbHlyRvSLAQWSV1ExloKKwA9awAPDTd6qqFX_4z0DAd1Of_OeyBYv5v/s200/36.jpg; rendição s200 SHA-256 3f3e0351ce34921198553043dec2287e6d96bfb21fee7c748e9131df224529b8 recuperada diretamente com HTTP 200; rendição maior s0 de mesmo identificador e raiz de URL (https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf5-fNr_Omnl79MWOgd3qOxUS0RMvTNTTxQs0WPbx2bqBA3IjgSawlSP_2iUYahiyHYE9dYT9HYdcE25trWxRMkZbHlyRvSLAQWSV1ExloKKwA9awAPDTd6qqFX_4z0DAd1Of_OeyBYv5v/s0/36.jpg), HTTP 200, JPEG inspecionado visualmente e correspondente à s200. Não se afirma ser original de câmera.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "f89e74be3b50e2d8928f3bb741e846964e9a8bb5cc18eae4a938432fa725e165",
+              "verified_bytes": 48960
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "f89e74be3b50e2d8928f3bb741e846964e9a8bb5cc18eae4a938432fa725e165",
+              "verified_bytes": 48960
+            }
+          ],
+          "prior_conflicting_association": {
+            "takeout_filename": "36.jpg",
+            "sha256": "2c4fc2d6c709280fa25d9cfda2d35817b8b4c397e4afc03dc7d682009dc737da",
+            "asset": "photo-011",
+            "status": "incorrect_for_this_post_do_not_use",
+            "evidence": "Arquivo do Takeout de outro evento, data de criação de metadados 22/09/2009, conteúdo visual discrepante do JPEG servido pelo URL do Atom."
+          }
+        },
+        {
+          "file": "O-Pico-Ruivo-fotografia-37.jpg",
+          "sha256": "3b45b9639b746fafad56c67516838bce81a18bd18696c0db17c592d871270b18",
+          "bytes": 62878,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Atom BLOGGER_PHOTO_ID_5368267916672667426, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDNotjmNZ9j0PgwNnaBy4vYcdkd07R-eeW8oOCTyOU0VinhCaQUU2gKBCWdMqJ0gAQIOI9Ja2F35f8cjqiAkzdsmongo3RnOnd1YEJhJg0sIS1V0LR6F0f08WcXI9oZhXzzHlsLVHYFivW/s200/37.jpg; rendição s200 SHA-256 b842909d3f9cf95e8a6aa8d228d450290151151b12a690ee145ef963e7b28774 recuperada diretamente com HTTP 200; rendição maior s0 de mesmo identificador e raiz de URL (https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDNotjmNZ9j0PgwNnaBy4vYcdkd07R-eeW8oOCTyOU0VinhCaQUU2gKBCWdMqJ0gAQIOI9Ja2F35f8cjqiAkzdsmongo3RnOnd1YEJhJg0sIS1V0LR6F0f08WcXI9oZhXzzHlsLVHYFivW/s0/37.jpg), HTTP 200, JPEG inspecionado visualmente e correspondente à s200. Não se afirma ser original de câmera.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "3b45b9639b746fafad56c67516838bce81a18bd18696c0db17c592d871270b18",
+              "verified_bytes": 62878
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "3b45b9639b746fafad56c67516838bce81a18bd18696c0db17c592d871270b18",
+              "verified_bytes": 62878
+            }
+          ],
+          "prior_conflicting_association": {
+            "takeout_filename": "37.jpg",
+            "sha256": "23746a5d99f5b9e8df15ac23476ce22211c354ba13ac8903e147a31a718a27ff",
+            "asset": "photo-012",
+            "status": "incorrect_for_this_post_do_not_use",
+            "evidence": "Arquivo do Takeout de outro evento, data de criação de metadados 22/09/2009, conteúdo visual discrepante do JPEG servido pelo URL do Atom."
+          }
+        },
+        {
+          "file": "O-Pico-Ruivo-fotografia-38.jpg",
+          "sha256": "94ec87f270f707ffe8d8d65686e8910dbc13cdee15f0a9fdbbc7dca928da2bed",
+          "bytes": 67525,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Atom BLOGGER_PHOTO_ID_5368268315350418866, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmb7Ii6WGPAfHC_5RgRZd3pA9BVKxun-sfWEBwEGYv5Yvh_p_CHEwlb9kG76xAPhm0nwPPTWYX6x7IYP2RcNDXJgoJcgSWbSDwpqQ_WvMB6qCKNvkquFYkcy6DNdQs5stJ8enNBcUYHCdf/s200/38.jpg; rendição s200 SHA-256 04f7d3a6cdce0f767598fcf9a1160d6393ff266c06781e57df5e2dbe9d6ebc7e recuperada diretamente com HTTP 200; rendição maior s0 de mesmo identificador e raiz de URL (https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmb7Ii6WGPAfHC_5RgRZd3pA9BVKxun-sfWEBwEGYv5Yvh_p_CHEwlb9kG76xAPhm0nwPPTWYX6x7IYP2RcNDXJgoJcgSWbSDwpqQ_WvMB6qCKNvkquFYkcy6DNdQs5stJ8enNBcUYHCdf/s0/38.jpg), HTTP 200, JPEG inspecionado visualmente e correspondente à s200. Não se afirma ser original de câmera.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "94ec87f270f707ffe8d8d65686e8910dbc13cdee15f0a9fdbbc7dca928da2bed",
+              "verified_bytes": 67525
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "94ec87f270f707ffe8d8d65686e8910dbc13cdee15f0a9fdbbc7dca928da2bed",
+              "verified_bytes": 67525
+            }
+          ],
+          "prior_conflicting_association": {
+            "takeout_filename": "38.jpg",
+            "sha256": "4ebf31d3a6721c88d4e52232b8337f457672a80fcb64ad2ebce7ada88832d056",
+            "asset": "photo-013",
+            "status": "incorrect_for_this_post_do_not_use",
+            "evidence": "Arquivo do Takeout de outro evento, data de criação de metadados 22/09/2009, conteúdo visual discrepante do JPEG servido pelo URL do Atom."
+          }
+        },
+        {
+          "file": "O-Pico-Ruivo-fotografia-39.jpg",
+          "sha256": "9579e102d05cf63e04b14fd998cec3ca697042597c2a23caf0edc993a3695cbc",
+          "bytes": 25629,
+          "dimensions": [
+            640,
+            139
+          ],
+          "source": "Atom BLOGGER_PHOTO_ID_5368269014892087410, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEis4NB6ObJWfTXBEXCytlE2c9vYOPwMpeafyMwrSqOslNHL_egdfLttmZCF-KfsUzVQnuukrDxqHzsHSUBO2Qt8EQeL8maEElNAVK5XUt-PQtYVXvyAwIlinGrGrWT0y-B8w-El7rd9QXoe/s200/39.jpg; rendição s200 SHA-256 7f9f6302bc782d836cd7e4fead3cd57db07da6b2b2237ccd2c4fdec28d673e6b recuperada diretamente com HTTP 200; rendição maior s0 de mesmo identificador e raiz de URL (https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEis4NB6ObJWfTXBEXCytlE2c9vYOPwMpeafyMwrSqOslNHL_egdfLttmZCF-KfsUzVQnuukrDxqHzsHSUBO2Qt8EQeL8maEElNAVK5XUt-PQtYVXvyAwIlinGrGrWT0y-B8w-El7rd9QXoe/s0/39.jpg), HTTP 200, JPEG inspecionado visualmente e correspondente à s200. Não se afirma ser original de câmera.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "9579e102d05cf63e04b14fd998cec3ca697042597c2a23caf0edc993a3695cbc",
+              "verified_bytes": 25629
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "9579e102d05cf63e04b14fd998cec3ca697042597c2a23caf0edc993a3695cbc",
+              "verified_bytes": 25629
+            }
+          ],
+          "prior_conflicting_association": {
+            "takeout_filename": "39.jpg",
+            "sha256": "ffdac9d0d754d8122fc9edc46d54e344f3c4c3e3e81b5dacfcc1ab9830aef047",
+            "asset": "photo-014",
+            "status": "incorrect_for_this_post_do_not_use",
+            "evidence": "Arquivo do Takeout de outro evento, data de criação de metadados 22/09/2009, conteúdo visual discrepante do JPEG servido pelo URL do Atom."
+          }
+        },
+        {
+          "file": "O-Pico-Ruivo-fotografia-43.jpg",
+          "sha256": "dfafaa9a944fd9faa0d93798494469b4ad5aed194734ff99c3bc123dcb03cfa4",
+          "bytes": 43656,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Atom BLOGGER_PHOTO_ID_5368269292460186050, https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMj35PvArz8QsBbLQc5qVxQh0bkE-8t2IrbY9ji1e9VN3HbnFqoFr9fGWeptouirQa3ycKqppVEUDDjHAv5cAEqwQqVlO3KcLrGIInNsf0ounNaFIEdsTBOZo3AnGoezTBShfYIzq4651N/s200/43.jpg; rendição s200 SHA-256 bd8cc0e52f415bbd2391408cc347630293a0c6855dc32e4031385698e02555ee conferida nos bytes de arquivo histórico do repositório; rendição maior s0 de mesmo identificador e raiz de URL (https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMj35PvArz8QsBbLQc5qVxQh0bkE-8t2IrbY9ji1e9VN3HbnFqoFr9fGWeptouirQa3ycKqppVEUDDjHAv5cAEqwQqVlO3KcLrGIInNsf0ounNaFIEdsTBOZo3AnGoezTBShfYIzq4651N/s0/43.jpg), HTTP 200, JPEG inspecionado visualmente e correspondente à s200. Não se afirma ser original de câmera.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "dfafaa9a944fd9faa0d93798494469b4ad5aed194734ff99c3bc123dcb03cfa4",
+              "verified_bytes": 43656
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "dfafaa9a944fd9faa0d93798494469b4ad5aed194734ff99c3bc123dcb03cfa4",
+              "verified_bytes": 43656
+            }
+          ]
+        }
+      ],
+      "prior_mapping_conflict": "Inventário vigente (blob 7bb15a7ced5a84f3b23b5317542447a98eb14c0d) associa apenas por nome quatro arquivos do Takeout (36/37/38/39.jpg, photo-011/012/013/014) à obra, mas os bytes/visuais são de outras cenas (incluindo placa de divisa PB–RN); metadados de criação 22/09/2009 não coincidem com IDs Atom 10/08/2009. URLs do Atom devolveram JPEGs autênticos distintos; todos os sete IDs recuperados em s0 sem recompressão. A versão em estudo corrige a associação; preservar arquivos do Takeout sem alterar nem excluir, e substituir mapeamentos incorretos exclusivamente na futura integração aprovada. Nenhum conteúdo do site foi alterado nesta etapa.",
+      "functional_homologation": "not_confirmed",
+      "tests": "Chromium 143, HTML local, 1440×900, 390×844 e 320×568: quatro estados do grafismo e retorno, sete fotos carregadas e ampliadas/fechadas em cada dimensão, Só conteúdo de ida e volta, zero erros JS, solicitações externas ou rolagem horizontal. Faixa móvel 237,89 px em 793 px úteis e 155,09 px em 517 px úteis.",
+      "design": "Fotografias sempre no fluxo do original, sem miniaturas nem díptico. Na margem verde escura, dois traços azul e amarelo avançam próximos e respondem somente a três passagens da narrativa: pedido de pausa, partida de Angelus da conversa e espera por Pedro ao pé da estrada. Retoma de A Igreja de São Jorge a ligação de uma forma abstrata a passagens literais e, de O Jardim do Mar, o tratamento das fotos sem recorte e o contraste entre campo persistente e leitura. HTMLs aprovados recuperados e conferidos por SHA-256; estética dos estudos rejeitados não replicada.",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
