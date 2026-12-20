@@ -2632,17 +2632,34 @@
       "archive_status": "sha256_remote_verified",
       "study_checkpoint": {
         "date": "2026-12-20",
-        "variant_id": "estudo-01-volta-e-fecho",
-        "variant_name": "Estudo 01 — Volta e fecho",
-        "html_file": "O-Vinho-de-Volta-Estudo-01-Volta-e-fecho.html",
-        "html_sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de",
-        "html_bytes": 96301,
+        "variant_id": "estudo-02-um-olhar-para-o-quarto",
+        "variant_name": "Estudo 02 — Um olhar para o quarto",
+        "html_file": "O-Vinho-de-Volta-Estudo-02-Um-olhar-para-o-quarto.html",
+        "html_sha256": "d279a79718cbe9684a50448889b0c52fe729f7fb63684e85efcfdc4ae59dce5a",
+        "html_bytes": 97344,
         "state": "pending_author_review",
-        "tests": "Atom e corpus literalmente iguais após normalizar exclusivamente 12 quebras e wrapper técnico da foto. Corpo Atom preservado integral, JPEG embutido SHA-256 idêntico ao s0. Sintaxe JS válida. DOM simulado Node 1440×900,390×844,320×568: rotação 360°, seis fases, fecho 88°, retorno, ampliação da foto e modo Só conteúdo. Chromium local ausente; renderização e interação real não confirmadas.",
-        "archives": "HTML e JPEG s0 privados em Library e Drive; tamanho e SHA-256 de ambos conferidos no Drive, sem compartilhamento.",
+        "tests": "Corpo #author-body integral idêntico ao Estudo 01 já confrontado ao Atom; JPEG embutido original preservado. Sintaxe JS válida. DOM simulado Node 1440×900,390×844,320×568: quatro estados, deslocamento do detalhe, retorno, três controles abrem a foto original inteira, modo Só conteúdo. Chromium local ausente; renderização e interação real não confirmadas.",
+        "archives": "HTML em Library e Drive privados, tamanho conferido nos dois, SHA-256 conferido no Drive, sem compartilhamento. Estudo 01 e JPEG original preservados.",
         "contains_original_media": true,
         "media_reconciliation": "Atom contém uma fotografia ID 5368860572255018674, 51.jpg, sem arquivo no álbum Takeout; corpus conserva referência externa. Recuperados JPEG s200 (151×200, 18227 bytes, SHA-256 05d5fdd15909a5097c616b716106b7f6076b0b680aae6c7b5e7df3209274d510) e s0 (337×446, 63178 bytes, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5); correspondência visual conferida, livros e objetos. Rendição s0 incorporada sem recompressão na posição original; conservar referência de origem; futura integração deve servir arquivo local."
-      }
+      },
+      "previous_study_checkpoints": [
+        {
+          "date": "2026-12-20",
+          "variant_id": "estudo-01-volta-e-fecho",
+          "variant_name": "Estudo 01 — Volta e fecho",
+          "html_file": "O-Vinho-de-Volta-Estudo-01-Volta-e-fecho.html",
+          "html_sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de",
+          "html_bytes": 96301,
+          "state": "superseded_after_revision_request",
+          "tests": "Atom e corpus literalmente iguais após normalizar exclusivamente 12 quebras e wrapper técnico da foto. Corpo Atom preservado integral, JPEG embutido SHA-256 idêntico ao s0. Sintaxe JS válida. DOM simulado Node 1440×900,390×844,320×568: rotação 360°, seis fases, fecho 88°, retorno, ampliação da foto e modo Só conteúdo. Chromium local ausente; renderização e interação real não confirmadas.",
+          "archives": "HTML e JPEG s0 privados em Library e Drive; tamanho e SHA-256 de ambos conferidos no Drive, sem compartilhamento.",
+          "contains_original_media": true,
+          "media_reconciliation": "Atom contém uma fotografia ID 5368860572255018674, 51.jpg, sem arquivo no álbum Takeout; corpus conserva referência externa. Recuperados JPEG s200 (151×200, 18227 bytes, SHA-256 05d5fdd15909a5097c616b716106b7f6076b0b680aae6c7b5e7df3209274d510) e s0 (337×446, 63178 bytes, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5); correspondência visual conferida, livros e objetos. Rendição s0 incorporada sem recompressão na posição original; conservar referência de origem; futura integração deve servir arquivo local.",
+          "author_decision": "Miguel, 20/12/2026: «Faça uma melhor relação com o texto e a fotografia.» — solicitação de revisão da composição, sem aprovação ou rejeição explícita.",
+          "feedback_on": "2026-12-20"
+        }
+      ]
     },
     {
       "id": "p-2246828270682064613",
@@ -9175,21 +9192,21 @@
     "next_study": {
       "id": "p-6796195907213985036",
       "title": "O Vinho de Volta",
-      "variant": "Estudo 01 — Volta e fecho",
-      "variant_id": "estudo-01-volta-e-fecho",
-      "sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de",
-      "html_file": "O-Vinho-de-Volta-Estudo-01-Volta-e-fecho.html",
+      "variant": "Estudo 02 — Um olhar para o quarto",
+      "variant_id": "estudo-02-um-olhar-para-o-quarto",
+      "sha256": "d279a79718cbe9684a50448889b0c52fe729f7fb63684e85efcfdc4ae59dce5a",
+      "html_file": "O-Vinho-de-Volta-Estudo-02-Um-olhar-para-o-quarto.html",
       "state": "awaiting_individual_review"
     },
-    "next_action": "Aguardar decisão estética individual de O Vinho de Volta — Estudo 01 — Volta e fecho; aprovação implica registro e continuação para Nume.",
+    "next_action": "Aguardar decisão estética individual de O Vinho de Volta — Estudo 02 — Um olhar para o quarto; aprovação implica registro e continuação para Nume.",
     "last_decision": {
-      "id": "p-8522849280570779717",
-      "title": "O Bailinho da Madeira",
-      "variant": "estudo-01-quatro-e-tres",
-      "sha256": "b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886",
-      "decision": "approved",
+      "id": "p-6796195907213985036",
+      "title": "O Vinho de Volta",
+      "variant": "estudo-01-volta-e-fecho",
+      "sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de",
+      "decision": "revision_requested",
       "date": "2026-12-20",
-      "evidence": "Miguel, 20/12/2026: «Aprovo O Bailinho da Madeira — Estudo 01 — Quatro e três, SHA-256 b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886. Registre e continue.»"
+      "evidence": "Miguel, 20/12/2026: «Faça uma melhor relação com o texto e a fotografia.» — solicitação de revisão da composição, sem aprovação ou rejeição explícita."
     }
   }
 }
