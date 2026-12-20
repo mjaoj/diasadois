@@ -2809,10 +2809,10 @@
       "title": "Paula",
       "author": "Saavedra",
       "publication_date": "2009-08-16",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — O passo certo",
+      "approval_evidence": "Miguel, 20/12/2026: «Aprovo Paula — Estudo 01 — O passo certo, SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c. Registre e continue.»",
+      "approved_html_sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2826,14 +2826,15 @@
         "html_file": "Paula-Estudo-01-O-passo-certo.html",
         "html_sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
         "html_bytes": 14433,
-        "state": "pending_author_review",
+        "state": "aesthetically_approved",
         "tests": "Texto Atom/corpus idêntico após normalizar apenas a serialização br; corpo autoral preservado integralmente exceto URL técnica da âncora de áudio e dez marcadores vazios. Título, autoria, data, categorias, ausência de comentários e imagens cotejados. MP3 GitHub recuperado: bytes, SHA-256, Git blob e formato MP3 (65,306 s) conferidos por ffprobe. HTML de 14433 bytes recuperado de Library e Drive, comparação byte a byte idêntica. JS validado e simulado em Node para 1440×900, 390×844, 320×568 e 844×390, dez fases, retorno, Só conteúdo, tentativa de autoplay permitida/bloqueada, alternância pela âncora e pausa ao sair. Chromium wrapper sem binário; sem renderização real, inspeção visual de layout ou reprodução efetiva confirmadas.",
         "archives": "HTML privado em Library e Drive, recuperado de ambos e bytes idênticos; sem compartilhamento.",
         "contains_original_media": true,
         "media_reconciliation": "Sem fotografia ou comentário na entrada canônica. Gravação de Felippa associada à palavra «cantava» no Atom; correspondência com mapa de recuperação DAD_RECOVERED_AUDIO.local e MP3 existente no GitHub; sem novo arquivo de mídia.",
-        "design": "Duas linhas cromáticas em azul-petróleo e ocre modulam distância, inclinação e extensão com os dez parágrafos: passos em falso, deslocamento, escuta, constrangimento, aparição discreta (ponto luminoso), dança e convergência final em proximidade. Campo claro, identidade tipográfica persistente, sem imagens adicionadas nem simulação de medições acústicas. Modos composição e Só conteúdo; controles sonoros em ambos, a palavra «cantava» ativa o mesmo player. Retoma o contraponto e a persistência de Machico 03 e Descendo 04 sem replicar maré tipográfica ou visadas fotográficas."
+        "design": "Duas linhas cromáticas em azul-petróleo e ocre modulam distância, inclinação e extensão com os dez parágrafos: passos em falso, deslocamento, escuta, constrangimento, aparição discreta (ponto luminoso), dança e convergência final em proximidade. Campo claro, identidade tipográfica persistente, sem imagens adicionadas nem simulação de medições acústicas. Modos composição e Só conteúdo; controles sonoros em ambos, a palavra «cantava» ativa o mesmo player. Retoma o contraponto e a persistência de Machico 03 e Descendo 04 sem replicar maré tipográfica ou visadas fotográficas.",
+        "approval_evidence": "Miguel, 20/12/2026: «Aprovo Paula — Estudo 01 — O passo certo, SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c. Registre e continue.»"
       },
-      "integration_status": "pending_author_review"
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-3798335440704150338",
@@ -9310,29 +9311,29 @@
   },
   "active_study_checkpoint": {
     "batch": "lote-09",
-    "approved_batch_entries": 8,
+    "approved_batch_entries": 9,
     "integrated_total": 110,
     "last_approval": {
-      "id": "p-2950888701244843335",
-      "title": "O Miradouro do Radar",
-      "variant": "estudo-01-enquadramentos",
-      "sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700"
-    },
-    "next_study": {
       "id": "p-6482840177698718276",
       "title": "Paula",
-      "batch": "lote-09",
-      "state": "pending_author_review"
+      "variant": "estudo-01-o-passo-certo",
+      "sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c"
     },
-    "next_action": "Aguardar decisão estética sobre Paula (9/10), SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c; oito aprovações do lote 09 permanecem, sem integração ou publicação individual.",
+    "next_study": {
+      "id": "p-3798335440704150338",
+      "title": "A Flor do Mal",
+      "batch": "lote-09",
+      "state": "not_started"
+    },
+    "next_action": "Prosseguir com o estudo individual de A Flor do Mal (10/10); lote 09 tem nove aprovações. Sem alteração de política, integração ou publicação individual.",
     "last_decision": {
-      "id": "p-2950888701244843335",
-      "title": "O Miradouro do Radar",
-      "variant": "estudo-01-enquadramentos",
-      "sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
+      "id": "p-6482840177698718276",
+      "title": "Paula",
+      "variant": "estudo-01-o-passo-certo",
+      "sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
       "decision": "approved",
       "date": "2026-12-20",
-      "evidence": "Miguel, 20/12/2026: «Aprovo O Miradouro do Radar — Estudo 01 — Enquadramentos, SHA-256 81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700. Registre e continue.»"
+      "evidence": "Miguel, 20/12/2026: «Aprovo Paula — Estudo 01 — O passo certo, SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c. Registre e continue.»"
     },
     "current_study": {
       "date": "2026-12-20",
@@ -9341,12 +9342,13 @@
       "html_file": "Paula-Estudo-01-O-passo-certo.html",
       "html_sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
       "html_bytes": 14433,
-      "state": "pending_author_review",
+      "state": "aesthetically_approved",
       "tests": "Texto Atom/corpus idêntico após normalizar apenas a serialização br; corpo autoral preservado integralmente exceto URL técnica da âncora de áudio e dez marcadores vazios. Título, autoria, data, categorias, ausência de comentários e imagens cotejados. MP3 GitHub recuperado: bytes, SHA-256, Git blob e formato MP3 (65,306 s) conferidos por ffprobe. HTML de 14433 bytes recuperado de Library e Drive, comparação byte a byte idêntica. JS validado e simulado em Node para 1440×900, 390×844, 320×568 e 844×390, dez fases, retorno, Só conteúdo, tentativa de autoplay permitida/bloqueada, alternância pela âncora e pausa ao sair. Chromium wrapper sem binário; sem renderização real, inspeção visual de layout ou reprodução efetiva confirmadas.",
       "archives": "HTML privado em Library e Drive, recuperado de ambos e bytes idênticos; sem compartilhamento.",
       "contains_original_media": true,
       "media_reconciliation": "Sem fotografia ou comentário na entrada canônica. Gravação de Felippa associada à palavra «cantava» no Atom; correspondência com mapa de recuperação DAD_RECOVERED_AUDIO.local e MP3 existente no GitHub; sem novo arquivo de mídia.",
-      "design": "Duas linhas cromáticas em azul-petróleo e ocre modulam distância, inclinação e extensão com os dez parágrafos: passos em falso, deslocamento, escuta, constrangimento, aparição discreta (ponto luminoso), dança e convergência final em proximidade. Campo claro, identidade tipográfica persistente, sem imagens adicionadas nem simulação de medições acústicas. Modos composição e Só conteúdo; controles sonoros em ambos, a palavra «cantava» ativa o mesmo player. Retoma o contraponto e a persistência de Machico 03 e Descendo 04 sem replicar maré tipográfica ou visadas fotográficas."
+      "design": "Duas linhas cromáticas em azul-petróleo e ocre modulam distância, inclinação e extensão com os dez parágrafos: passos em falso, deslocamento, escuta, constrangimento, aparição discreta (ponto luminoso), dança e convergência final em proximidade. Campo claro, identidade tipográfica persistente, sem imagens adicionadas nem simulação de medições acústicas. Modos composição e Só conteúdo; controles sonoros em ambos, a palavra «cantava» ativa o mesmo player. Retoma o contraponto e a persistência de Machico 03 e Descendo 04 sem replicar maré tipográfica ou visadas fotográficas.",
+      "approval_evidence": "Miguel, 20/12/2026: «Aprovo Paula — Estudo 01 — O passo certo, SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c. Registre e continue.»"
     },
     "audio_policy": {
       "date": "2026-12-20",
