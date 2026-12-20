@@ -2438,10 +2438,10 @@
       "title": "O Pico Ruivo",
       "author": "Saavedra",
       "publication_date": "2009-08-10",
-      "study_state": "awaiting_individual_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 04 — Acima das nuvens",
+      "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Pico Ruivo — Estudo 04 — Acima das nuvens, SHA-256 afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5. Registre e continue.»",
+      "approved_html_sha256": "afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2455,11 +2455,13 @@
         "html_file": "O-Pico-Ruivo-Estudo-04-Acima-das-nuvens.html",
         "html_sha256": "afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5",
         "html_bytes": 521355,
-        "state": "pending_author_review",
+        "state": "approved",
         "tests": "Corpo autoral integral idêntico em bytes ao Estudo 03 (SHA-256 e91f859d73ce8ee25b7c8e34b3e3daade590d9afd69bd29634a1d9b473b0513a); sete JPEGs na mesma ordem com hashes idênticos. JS sintaticamente válido e simulação Node de quatro estados e retorno, sete acionamentos de fotografia e modo Só conteúdo em 1440×900, 390×844 e 320×568. Chromium local sem binário executável; renderização e interação efetiva em navegador não confirmadas.",
         "archives": "Library privada: criação confirmada, tamanho 521355; Drive privado: tamanho e SHA-256 conferidos, sem compartilhamento. Estudo 03 preservado, sem sobrescrita.",
         "contains_original_media": true,
-        "media_reconciliation": "Inventário vigente (blob 7bb15a7ced5a84f3b23b5317542447a98eb14c0d) associa apenas por nome quatro arquivos do Takeout (36/37/38/39.jpg, photo-011/012/013/014) à obra, mas os bytes/visuais são de outras cenas (incluindo placa de divisa PB–RN); metadados de criação 22/09/2009 não coincidem com IDs Atom 10/08/2009. URLs do Atom devolveram JPEGs autênticos distintos; todos os sete IDs recuperados em s0 sem recompressão. A versão em estudo corrige a associação; preservar arquivos do Takeout sem alterar nem excluir, e substituir mapeamentos incorretos exclusivamente na futura integração aprovada. Nenhum conteúdo do site foi alterado nesta etapa."
+        "media_reconciliation": "Inventário vigente (blob 7bb15a7ced5a84f3b23b5317542447a98eb14c0d) associa apenas por nome quatro arquivos do Takeout (36/37/38/39.jpg, photo-011/012/013/014) à obra, mas os bytes/visuais são de outras cenas (incluindo placa de divisa PB–RN); metadados de criação 22/09/2009 não coincidem com IDs Atom 10/08/2009. URLs do Atom devolveram JPEGs autênticos distintos; todos os sete IDs recuperados em s0 sem recompressão. A versão em estudo corrige a associação; preservar arquivos do Takeout sem alterar nem excluir, e substituir mapeamentos incorretos exclusivamente na futura integração aprovada. Nenhum conteúdo do site foi alterado nesta etapa.",
+        "author_decision": "Miguel, 20/12/2026: «Aprovo O Pico Ruivo — Estudo 04 — Acima das nuvens, SHA-256 afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5. Registre e continue.»",
+        "approved_on": "2026-12-20"
       },
       "previous_study_checkpoints": [
         {
@@ -9074,23 +9076,19 @@
   },
   "active_study_checkpoint": {
     "batch": "lote-09",
-    "approved_batch_entries": 2,
+    "approved_batch_entries": 3,
     "integrated_total": 110,
     "last_approval": {
-      "id": "p-1057243028551411118",
-      "title": "O Jardim do Mar",
-      "variant": "estudo-01-intervalos",
-      "sha256": "e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a"
-    },
-    "next_study": {
       "id": "p-8093491598519804459",
       "title": "O Pico Ruivo",
-      "variant": "Estudo 04 — Acima das nuvens",
-      "variant_id": "estudo-04-acima-das-nuvens",
-      "sha256": "afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5",
-      "html_file": "O-Pico-Ruivo-Estudo-04-Acima-das-nuvens.html",
-      "state": "awaiting_individual_review"
+      "variant": "estudo-04-acima-das-nuvens",
+      "sha256": "afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5"
     },
-    "next_action": "Aguardar decisão sobre O Pico Ruivo — Estudo 04 — Acima das nuvens; aprovação implica registro e próxima obra Machico, rejeição implica nova variante, sem publicação isolada."
+    "next_study": {
+      "id": "p-7344521993868236727",
+      "title": "Machico",
+      "state": "to_prepare"
+    },
+    "next_action": "Preparar Machico — Estudo 01, fonte Atom/Takeout cotejada ao corpus; sem publicação isolada."
   }
 }
