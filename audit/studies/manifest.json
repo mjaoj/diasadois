@@ -803,8 +803,8 @@
       "variant_id": "estudo-01-intervalos",
       "variant_name": "Estudo 01 — Intervalos",
       "date": "2026-12-20",
-      "state": "pending_author_review_render_pending",
-      "approved": false,
+      "state": "aesthetically_approved",
+      "approved": true,
       "integrated": false,
       "html": {
         "file": "O-Jardim-do-Mar-Estudo-01-Intervalos.html",
@@ -972,7 +972,10 @@
       "functional_homologation": "not_confirmed",
       "tests": "Cinco JPEGs embutidos com SHA-256 idêntico às fontes reconciliadas; inspeção individual dos cinco arquivos compatível com descrições. JS executado em DOM simulado Node: cinco miniaturas, seleção única, alternância de lado, ampliação/fechamento, modo Só conteúdo e mudança de fotografia pela rolagem. Não equivale a teste em navegador; renderização visual e interação efetiva não revalidadas nesta sessão.",
       "design": "HTML autônomo recuperado, não alterado. Campo de escuta visual alterna as cinco fotografias, vinculadas à posição das suas passagens na leitura; miniaturas acessam passagem e a fotografia pode ser ampliada; modo Só conteúdo conserva as posições originais. A direção mantém o protagonismo do texto e do acervo fotográfico, sem fotografia externa ou inventada.",
-      "publication": "not_authorized"
+      "publication": "authorized_in_batch_not_integrated",
+      "author_decision": "Miguel, 20/12/2026: «Aprovo O Jardim do Mar — Estudo 01 — Intervalos, SHA-256 e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a. Registre e continue.»",
+      "approved_on": "2026-12-20",
+      "approval_scope": "Aprovação estética individual do HTML exato; inclusão autorizada no lote 09, sem publicação individual."
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
