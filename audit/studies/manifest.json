@@ -796,6 +796,183 @@
       "author_decision": "Miguel, 20/12/2026: «Aprovo A Igreja de São Jorge — Estudo 05 — A dobra do tempo, SHA-256 1423d9183ffac7738aa817aeb655c986d0d2a178bf93b451b1e0900e30bb9987. Registre e continue.»",
       "approved_on": "2026-12-20",
       "approval_scope": "Aprovação estética individual do HTML imutável; inclusão no lote 09 conforme o fluxo vigente, sem publicação individual."
+    },
+    {
+      "post_id": "p-1057243028551411118",
+      "title": "O Jardim do Mar",
+      "variant_id": "estudo-01-intervalos",
+      "variant_name": "Estudo 01 — Intervalos",
+      "date": "2026-12-20",
+      "state": "pending_author_review_render_pending",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "O-Jardim-do-Mar-Estudo-01-Intervalos.html",
+        "sha256": "e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a",
+        "bytes": 111818,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a",
+            "verified_bytes": 111818
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a",
+            "verified_bytes": 111818
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Atom de Takeout, post tag:blogger.com,1999:blog-732528594373048478.post-1057243028551411118. Comparação de 41 tokens estruturais idênticos entre corpo Atom e #author-body do HTML: 14 segmentos textuais literais, 18 quebras, 2 pares de marcação itálica e 5 posições de mídia pelo BLOGGER_PHOTO_ID; as âncoras de origem foram substituídas por controles de imagem embutida. Título, autoria, data e categorias conferidos."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "file": "O-Jardim-do-Mar-fotografia-27.jpg",
+          "sha256": "66d4faa747bd181d98bb8da3aa7f43c2dd407d1350c2003b83cc4772a726cf9f",
+          "bytes": 15977,
+          "dimensions": [
+            200,
+            150
+          ],
+          "source": "Rendição s200 histórica de 27.jpg, BLOGGER_PHOTO_ID_5367927217805729106 no Atom; URL exata confirmada pelo audit/media-local-archive.json (blob 46b5c02ae77d873de471ce2216c2ae5768ce2e11); bytes iguais ao arquivo media/local/images/66d4faa747bd181d98bb8da3aa7f43c2dd407d1350c2003b83cc4772a726cf9f.jpg. Arquivo de maior resolução não localizado no Takeout.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "66d4faa747bd181d98bb8da3aa7f43c2dd407d1350c2003b83cc4772a726cf9f",
+              "verified_bytes": 15977
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "66d4faa747bd181d98bb8da3aa7f43c2dd407d1350c2003b83cc4772a726cf9f",
+              "verified_bytes": 15977
+            }
+          ]
+        },
+        {
+          "file": "O-Jardim-do-Mar-fotografia-26.jpg",
+          "sha256": "34e1ac89a96d9e797a8f380860412adfb2b529d33160d2cca152a95a11f42a7b",
+          "bytes": 12201,
+          "dimensions": [
+            400,
+            300
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/26.jpg; metadados do álbum e associação ao BLOGGER_PHOTO_ID_5367926898967795394 no Atom; igualdade byte a byte.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "34e1ac89a96d9e797a8f380860412adfb2b529d33160d2cca152a95a11f42a7b",
+              "verified_bytes": 12201
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "34e1ac89a96d9e797a8f380860412adfb2b529d33160d2cca152a95a11f42a7b",
+              "verified_bytes": 12201
+            }
+          ]
+        },
+        {
+          "file": "O-Jardim-do-Mar-fotografia-25.jpg",
+          "sha256": "da0cf9cbdec11f509ab0a93005d0b7fb6a7b31501e5a09e2fb3c96fcca4a9526",
+          "bytes": 13014,
+          "dimensions": [
+            200,
+            150
+          ],
+          "source": "Rendição s200 histórica de 25.jpg, BLOGGER_PHOTO_ID_5367926518875060050 no Atom; URL exata confirmada pelo audit/media-local-archive.json (blob 46b5c02ae77d873de471ce2216c2ae5768ce2e11); bytes iguais ao arquivo media/local/images/da0cf9cbdec11f509ab0a93005d0b7fb6a7b31501e5a09e2fb3c96fcca4a9526.jpg. Arquivo de maior resolução não localizado no Takeout.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "da0cf9cbdec11f509ab0a93005d0b7fb6a7b31501e5a09e2fb3c96fcca4a9526",
+              "verified_bytes": 13014
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "da0cf9cbdec11f509ab0a93005d0b7fb6a7b31501e5a09e2fb3c96fcca4a9526",
+              "verified_bytes": 13014
+            }
+          ]
+        },
+        {
+          "file": "O-Jardim-do-Mar-fotografia-29.jpg",
+          "sha256": "681724038b2abf862cd1bc1998d30e2d6cd67c74f28375e4af0a525659ea1b44",
+          "bytes": 12746,
+          "dimensions": [
+            400,
+            300
+          ],
+          "source": "Takeout/Blogger/Albums/Dias a Dois/29.jpg; metadados do álbum e associação ao BLOGGER_PHOTO_ID_5367928030058096674 no Atom; igualdade byte a byte.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "681724038b2abf862cd1bc1998d30e2d6cd67c74f28375e4af0a525659ea1b44",
+              "verified_bytes": 12746
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "681724038b2abf862cd1bc1998d30e2d6cd67c74f28375e4af0a525659ea1b44",
+              "verified_bytes": 12746
+            }
+          ]
+        },
+        {
+          "file": "O-Jardim-do-Mar-fotografia-28.jpg",
+          "sha256": "e235ea3341c542db42654581103cb3157c7c07b31056f181fa4aaa777496f1f2",
+          "bytes": 17234,
+          "dimensions": [
+            200,
+            150
+          ],
+          "source": "Rendição s200 histórica de 28.jpg, BLOGGER_PHOTO_ID_5367928375358931554 no Atom; URL exata confirmada pelo audit/media-local-archive.json (blob 46b5c02ae77d873de471ce2216c2ae5768ce2e11); bytes iguais ao arquivo media/local/images/e235ea3341c542db42654581103cb3157c7c07b31056f181fa4aaa777496f1f2.jpg. Arquivo de maior resolução não localizado no Takeout.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "e235ea3341c542db42654581103cb3157c7c07b31056f181fa4aaa777496f1f2",
+              "verified_bytes": 17234
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "e235ea3341c542db42654581103cb3157c7c07b31056f181fa4aaa777496f1f2",
+              "verified_bytes": 17234
+            }
+          ]
+        }
+      ],
+      "functional_homologation": "not_confirmed",
+      "tests": "Cinco JPEGs embutidos com SHA-256 idêntico às fontes reconciliadas; inspeção individual dos cinco arquivos compatível com descrições. JS executado em DOM simulado Node: cinco miniaturas, seleção única, alternância de lado, ampliação/fechamento, modo Só conteúdo e mudança de fotografia pela rolagem. Não equivale a teste em navegador; renderização visual e interação efetiva não revalidadas nesta sessão.",
+      "design": "HTML autônomo recuperado, não alterado. Campo de escuta visual alterna as cinco fotografias, vinculadas à posição das suas passagens na leitura; miniaturas acessam passagem e a fotografia pode ser ampliada; modo Só conteúdo conserva as posições originais. A direção mantém o protagonismo do texto e do acervo fotográfico, sem fotografia externa ou inventada.",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
