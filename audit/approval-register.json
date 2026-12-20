@@ -2849,7 +2849,23 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-09",
+      "archive_status": "dual_private_readback_sha256_verified",
+      "study_checkpoint": {
+        "date": "2026-12-20",
+        "variant_id": "estudo-01-antes-de-abrir",
+        "variant_name": "Estudo 01 — Antes de abrir",
+        "html_file": "A-Flor-do-Mal-Estudo-01-Antes-de-abrir.html",
+        "html_sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
+        "html_bytes": 278507,
+        "state": "pending_author_review",
+        "tests": "Atom/corpus: equivalência literal após normalização exclusivamente técnica dos wrappers de três fotos, br, itálico span/em. Corpo Atom reconstituído byte a byte retirando cinco marcadores vazios e revertendo wrappers fotográficos. Título, autoria, data, categorias, ausência de comentários e áudio associado cotejados. Três JPEGs autênticos identificados por ID/timestamp/nome/dimensões, inspecionados visualmente, incorporados byte a byte. Library e Drive: HTML e três fotografias recuperados e comparados byte a byte (4/4 em cada). JS validado em Node; simulação DOM em 1440×900, 390×844, 320×568 e 844×390: cinco estados, progressão/retorno, modo Só conteúdo, três ampliações e fechamento. Chromium wrapper sem binário; sem renderização real ou inspeção visual de layout em navegador.",
+        "archives": "HTML e três JPEGs privados em Library e Drive, recuperados de ambos e bytes idênticos; sem compartilhamento.",
+        "contains_original_media": true,
+        "media_reconciliation": "Três fotografias vinculadas por ID, timestamp e nome no Takeout, confirmadas pelo inventário e visualmente (flores alaranjadas, ramos floridos, folhagens castanhas); 500×375, sem recompressão; não há áudio associado nem comentários.",
+        "design": "Cinco planos afilados de cor, dispostos em leque sobre um vinco vertical, abrem-se segundo os cinco parágrafos: manhã contida, jardim, lembrança dos versos, diálogo delicado entre Saavedra e Angelus (maior abertura), retorno à espera, sem floração plena. Título em contraponto abaixo do campo, serifada em duas linhas; fundos claros e tons de oliva, âmbar e sépia derivados das três fotografias do acervo. A primeira foto contém flores alaranjadas, a segunda ramos floridos e a terceira folhagens de samambaia; nenhuma é afirmada como imagem de Amorphophallus titanum. Fotografias no corpo, ordem original, distribuição alternada e ampliação. Só conteúdo, faixa persistente móvel. Dialoga com o palco persistente de Descendo 04 e Machico 03; diferencia-se das molduras de Radar e das fitas de Paula pelo leque e abertura incompleta, não simula medições."
+      },
+      "integration_status": "pending_author_review"
     },
     {
       "id": "p-8123599039063385752",
@@ -9323,9 +9339,9 @@
       "id": "p-3798335440704150338",
       "title": "A Flor do Mal",
       "batch": "lote-09",
-      "state": "not_started"
+      "state": "pending_author_review"
     },
-    "next_action": "Prosseguir com o estudo individual de A Flor do Mal (10/10); lote 09 tem nove aprovações. Sem alteração de política, integração ou publicação individual.",
+    "next_action": "Aguardar decisão estética sobre A Flor do Mal (10/10), SHA-256 e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66; nove aprovações do lote 09 permanecem. A décima aprovação disparará integração/publicação conjunta conforme política vigente.",
     "last_decision": {
       "id": "p-6482840177698718276",
       "title": "Paula",
@@ -9337,18 +9353,17 @@
     },
     "current_study": {
       "date": "2026-12-20",
-      "variant_id": "estudo-01-o-passo-certo",
-      "variant_name": "Estudo 01 — O passo certo",
-      "html_file": "Paula-Estudo-01-O-passo-certo.html",
-      "html_sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
-      "html_bytes": 14433,
-      "state": "aesthetically_approved",
-      "tests": "Texto Atom/corpus idêntico após normalizar apenas a serialização br; corpo autoral preservado integralmente exceto URL técnica da âncora de áudio e dez marcadores vazios. Título, autoria, data, categorias, ausência de comentários e imagens cotejados. MP3 GitHub recuperado: bytes, SHA-256, Git blob e formato MP3 (65,306 s) conferidos por ffprobe. HTML de 14433 bytes recuperado de Library e Drive, comparação byte a byte idêntica. JS validado e simulado em Node para 1440×900, 390×844, 320×568 e 844×390, dez fases, retorno, Só conteúdo, tentativa de autoplay permitida/bloqueada, alternância pela âncora e pausa ao sair. Chromium wrapper sem binário; sem renderização real, inspeção visual de layout ou reprodução efetiva confirmadas.",
-      "archives": "HTML privado em Library e Drive, recuperado de ambos e bytes idênticos; sem compartilhamento.",
+      "variant_id": "estudo-01-antes-de-abrir",
+      "variant_name": "Estudo 01 — Antes de abrir",
+      "html_file": "A-Flor-do-Mal-Estudo-01-Antes-de-abrir.html",
+      "html_sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
+      "html_bytes": 278507,
+      "state": "pending_author_review",
+      "tests": "Atom/corpus: equivalência literal após normalização exclusivamente técnica dos wrappers de três fotos, br, itálico span/em. Corpo Atom reconstituído byte a byte retirando cinco marcadores vazios e revertendo wrappers fotográficos. Título, autoria, data, categorias, ausência de comentários e áudio associado cotejados. Três JPEGs autênticos identificados por ID/timestamp/nome/dimensões, inspecionados visualmente, incorporados byte a byte. Library e Drive: HTML e três fotografias recuperados e comparados byte a byte (4/4 em cada). JS validado em Node; simulação DOM em 1440×900, 390×844, 320×568 e 844×390: cinco estados, progressão/retorno, modo Só conteúdo, três ampliações e fechamento. Chromium wrapper sem binário; sem renderização real ou inspeção visual de layout em navegador.",
+      "archives": "HTML e três JPEGs privados em Library e Drive, recuperados de ambos e bytes idênticos; sem compartilhamento.",
       "contains_original_media": true,
-      "media_reconciliation": "Sem fotografia ou comentário na entrada canônica. Gravação de Felippa associada à palavra «cantava» no Atom; correspondência com mapa de recuperação DAD_RECOVERED_AUDIO.local e MP3 existente no GitHub; sem novo arquivo de mídia.",
-      "design": "Duas linhas cromáticas em azul-petróleo e ocre modulam distância, inclinação e extensão com os dez parágrafos: passos em falso, deslocamento, escuta, constrangimento, aparição discreta (ponto luminoso), dança e convergência final em proximidade. Campo claro, identidade tipográfica persistente, sem imagens adicionadas nem simulação de medições acústicas. Modos composição e Só conteúdo; controles sonoros em ambos, a palavra «cantava» ativa o mesmo player. Retoma o contraponto e a persistência de Machico 03 e Descendo 04 sem replicar maré tipográfica ou visadas fotográficas.",
-      "approval_evidence": "Miguel, 20/12/2026: «Aprovo Paula — Estudo 01 — O passo certo, SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c. Registre e continue.»"
+      "media_reconciliation": "Três fotografias vinculadas por ID, timestamp e nome no Takeout, confirmadas pelo inventário e visualmente (flores alaranjadas, ramos floridos, folhagens castanhas); 500×375, sem recompressão; não há áudio associado nem comentários.",
+      "design": "Cinco planos afilados de cor, dispostos em leque sobre um vinco vertical, abrem-se segundo os cinco parágrafos: manhã contida, jardim, lembrança dos versos, diálogo delicado entre Saavedra e Angelus (maior abertura), retorno à espera, sem floração plena. Título em contraponto abaixo do campo, serifada em duas linhas; fundos claros e tons de oliva, âmbar e sépia derivados das três fotografias do acervo. A primeira foto contém flores alaranjadas, a segunda ramos floridos e a terceira folhagens de samambaia; nenhuma é afirmada como imagem de Amorphophallus titanum. Fotografias no corpo, ordem original, distribuição alternada e ampliação. Só conteúdo, faixa persistente móvel. Dialoga com o palco persistente de Descendo 04 e Machico 03; diferencia-se das molduras de Radar e das fitas de Paula pelo leque e abertura incompleta, não simula medições."
     },
     "audio_policy": {
       "date": "2026-12-20",
