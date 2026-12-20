@@ -2001,7 +2001,7 @@
       "variant_id": "estudo-01-dois-cadernos",
       "variant_name": "Estudo 01 — Dois cadernos",
       "date": "2026-12-20",
-      "state": "pending_author_review",
+      "state": "superseded_author_requested_audio_revision",
       "approved": false,
       "integrated": false,
       "html": {
@@ -2070,7 +2070,90 @@
       "design": "Duas lâminas editoriais em campo grafite, amarelo e azul, com proporções, inclinação e distância alternadas conforme o entremeado de prosa e versos. Os volumes I e II na fotografia autêntica motivam o contraponto. O título e autoria permanecem no campo persistente; os planos tornam-se estreitos em «o silêncio» e se afastam na fuga e no final. Não representa medições sonoras. Foto íntegra no início; controles do som original, ampliação e Só conteúdo. Retoma contraponto e transformação dos HTMLs aprovados Machico 03 e O Vinho de Volta 01, relidos com hashes coincidentes, sem replicar faixas tipográficas ou rotação 3D.",
       "tests": "Atom de ZIP canônico SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe, entrada Nume 6331 bytes SHA-256 2a019bc5e41dd50435e4825d882c3950c2b506bec3db21633fbdc9fe1861073f; corpus data/posts-2.js blob a2f060ad3f3af6c07312354836054a2b3af0b893 equivalente literalmente após substituir somente invólucros técnicos de duas mídias, serialização br e span itálico/em. Corpo textual Atom preservado byte a byte (4977 bytes SHA-256 890534c321025c71e50a9134b87c0befcd8cb68b527f65bea9cfe995b9b3b23b); comentário anônimo, título, autoria, data e categorias conferidos. JPEG embutido idêntico. 23 âncoras literais, IDs únicos, JS validado; simulação DOM Node 1440×900, 390×844, 320×568 e 844×390: progressão, retorno, movimento reduzido, Só conteúdo, abertura/fechamento do diálogo e retorno do foco. Chromium instalado apenas como wrapper e binário ausente; sem renderização real, zoom, testes de leitor de tela ou reprodução efetiva do áudio. Tentativas de acesso à imagem histórica e MP3 esgotaram timeout de conexão; não revoga confirmação anterior da fonte sonora.",
       "functional_homologation": "not_confirmed",
-      "publication": "not_authorized"
+      "publication": "not_authorized",
+      "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora."
+    },
+    {
+      "post_id": "p-2246828270682064613",
+      "title": "Nume",
+      "variant_id": "estudo-01-dois-cadernos-rev1-audio",
+      "variant_name": "Estudo 01 — Dois cadernos — revisão 1 (áudio)",
+      "date": "2026-12-20",
+      "state": "aesthetically_approved",
+      "approved": true,
+      "integrated": false,
+      "html": {
+        "file": "Nume-Estudo-01-Dois-cadernos-rev1-audio.html",
+        "sha256": "14dbd3cd3c987b7ac82c79a79eab9f30ae0b58adbf53b0d7950bf8e6233b733e",
+        "bytes": 88379,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "14dbd3cd3c987b7ac82c79a79eab9f30ae0b58adbf53b0d7950bf8e6233b733e",
+            "verified_bytes": 88379
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "14dbd3cd3c987b7ac82c79a79eab9f30ae0b58adbf53b0d7950bf8e6233b733e",
+            "verified_bytes": 88379
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Atom de ZIP canônico SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe, entrada Nume 6331 bytes SHA-256 2a019bc5e41dd50435e4825d882c3950c2b506bec3db21633fbdc9fe1861073f; corpus data/posts-2.js blob a2f060ad3f3af6c07312354836054a2b3af0b893 equivalente literalmente após substituir somente invólucros técnicos de duas mídias, serialização br e span itálico/em. Corpo textual Atom preservado byte a byte (4977 bytes SHA-256 890534c321025c71e50a9134b87c0befcd8cb68b527f65bea9cfe995b9b3b23b); comentário anônimo, título, autoria, data e categorias conferidos. JPEG embutido idêntico. 23 âncoras literais, IDs únicos, JS validado; simulação DOM Node 1440×900, 390×844, 320×568 e 844×390: progressão, retorno, movimento reduzido, Só conteúdo, abertura/fechamento do diálogo e retorno do foco. Chromium instalado apenas como wrapper e binário ausente; sem renderização real, zoom, testes de leitor de tela ou reprodução efetiva do áudio. Tentativas de acesso à imagem histórica e MP3 esgotaram timeout de conexão; não revoga confirmação anterior da fonte sonora. Revisão de áudio não modifica o texto autoral, comentário, fotografia ou composição; comparação reversível com HTML antecedente."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "file": "Nume-fotografia-52.jpg",
+          "sha256": "65c0c9a5e701264fe182a65efa6c553a9f5d4c9759e19b51642f88a874b056e0",
+          "bytes": 54341,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Foto Atom BLOGGER_PHOTO_ID_5369172959047504050, 52.jpg; timestamp 1250107995 coincide exatamente com metadado 52.jpg(1).json do Takeout, tamanho 54341 e associação photo-099 no inventário. JPEG 52(1).jpg original do acervo, 500×375, visualmente inspecionado: volumes de escritos I e II. Sem recompressão. MP3 histórico http://www.archive.org/download/EmGeral/Em_geral.mp3 preservado em referência e URL HTTPS normalizada, verificado anteriormente em inventory.json/media-availability.md; acesso nesta sessão expirou, não houve audição nem arquivo local inventado.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "65c0c9a5e701264fe182a65efa6c553a9f5d4c9759e19b51642f88a874b056e0",
+              "verified_bytes": 54341
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "65c0c9a5e701264fe182a65efa6c553a9f5d4c9759e19b51642f88a874b056e0",
+              "verified_bytes": 54341
+            }
+          ]
+        }
+      ],
+      "design": "Duas lâminas editoriais em campo grafite, amarelo e azul, com proporções, inclinação e distância alternadas conforme o entremeado de prosa e versos. Os volumes I e II na fotografia autêntica motivam o contraponto. O título e autoria permanecem no campo persistente; os planos tornam-se estreitos em «o silêncio» e se afastam na fuga e no final. Não representa medições sonoras. Foto íntegra no início; controles do som original, ampliação e Só conteúdo. Retoma contraponto e transformação dos HTMLs aprovados Machico 03 e O Vinho de Volta 01, relidos com hashes coincidentes, sem replicar faixas tipográficas ou rotação 3D.",
+      "tests": "Comparação byte a byte com Estudo 01: alteração exclusivamente do elemento áudio/remoção do link de fonte; corpo textual, fotografia, CSS e JS idênticos. HTML revisado 88379 bytes relido de Library e Drive e comparado exatamente. Arquivo MP3 já no GitHub, identidade binária conferida. Sem renderização real nem reprodução confirmada; autoplay declarado e sujeito à política do navegador.",
+      "functional_homologation": "not_confirmed",
+      "publication": "approved_pending_batch",
+      "based_on": "estudo-01-dois-cadernos",
+      "approved_on": "2026-12-20",
+      "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
+      "audio_delivery": {
+        "path": "media/local/audio/d9c1fdcde69a9881a6f3cda6459c15a7ea0ff725ddf49f7e8ea2cbf3b3c3ba6f.mp3",
+        "url": "https://mjaoj.github.io/diasadois/media/local/audio/d9c1fdcde69a9881a6f3cda6459c15a7ea0ff725ddf49f7e8ea2cbf3b3c3ba6f.mp3",
+        "bytes": 1339520,
+        "git_blob_sha": "39aae2f5384cba585f89f14550e99b5423bd5abe",
+        "sha256": "d9c1fdcde69a9881a6f3cda6459c15a7ea0ff725ddf49f7e8ea2cbf3b3c3ba6f",
+        "evidence": "Arquivo existente no main e mapeado em assets/site.js. Cópia Drive de Em_geral.mp3 1339520 bytes gera exatamente o mesmo Git blob SHA (sem novo arquivo no repositório).",
+        "autoplay": "native autoplay declarada; política do navegador pode bloquear; controles preservados.",
+        "functional_test": "não confirmado em navegador"
+      }
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
