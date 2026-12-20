@@ -2520,10 +2520,10 @@
       "title": "Machico",
       "author": "Saavedra",
       "publication_date": "2009-08-11",
-      "study_state": "awaiting_individual_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 03 — Maré tipográfica",
+      "approval_evidence": "Miguel, 20/12/2026: «Aprovo Machico — Estudo 03 — Maré tipográfica, SHA-256 a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288. Registre e continue.»",
+      "approved_html_sha256": "a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2537,11 +2537,14 @@
         "html_file": "Machico-Estudo-03-Mare-tipografica.html",
         "html_sha256": "a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288",
         "html_bytes": 10412,
-        "state": "pending_author_review",
+        "state": "aesthetically_approved",
         "tests": "Corpo de 3800 bytes preservado byte a byte frente à versão anterior já cotejada ao Atom, SHA-256 3ba6598374593821c729cc3460bab741cf7fa0efe14ce294cd7fd3bb65ae62fc. Sintaxe JS válida. DOM simulado Node em 1440×900, 390×844, 320×568: 24 faixas, interpolação entre seis ancoragens literais, retorno, recomposição final sem deslocamento e modo Só conteúdo. Renderização e interação efetiva em navegador não confirmadas (ausência de binário Chromium).",
         "archives": "Library privada criação confirmada 10412 bytes; Drive privado tamanho e SHA-256 confirmados, sem compartilhamento. HTMLs 01 e 02 preservados.",
         "contains_original_media": false,
-        "media_reconciliation": "Atom e inventário não apresentam foto, áudio, vídeo ou comentários associados; nenhuma mídia inventada."
+        "media_reconciliation": "Atom e inventário não apresentam foto, áudio, vídeo ou comentários associados; nenhuma mídia inventada.",
+        "approval_evidence": "Miguel, 20/12/2026: «Aprovo Machico — Estudo 03 — Maré tipográfica, SHA-256 a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288. Registre e continue.»",
+        "approved_on": "2026-12-20",
+        "approval_scope": "Aprovação estética individual do HTML exato; inclusão autorizada no lote 09, sem publicação individual."
       },
       "previous_study_checkpoints": [
         {
@@ -2574,7 +2577,9 @@
           "author_decision": "Miguel, 20/12/2026: «This is too fucking boring!» — avaliação estética negativa do Estudo 02; substituído na fila pela nova proposta, sem inferir aprovação.",
           "feedback_on": "2026-12-20"
         }
-      ]
+      ],
+      "approved_html_archive": "Library privada e Drive privado; SHA-256 e tamanho do Drive conferidos na elaboração, sem alteração do HTML.",
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-8522849280570779717",
@@ -9126,32 +9131,28 @@
   },
   "active_study_checkpoint": {
     "batch": "lote-09",
-    "approved_batch_entries": 3,
+    "approved_batch_entries": 4,
     "integrated_total": 110,
     "last_approval": {
-      "id": "p-8093491598519804459",
-      "title": "O Pico Ruivo",
-      "variant": "estudo-04-acima-das-nuvens",
-      "sha256": "afb9ec6d0989ee296c6afd3d7e6fe17a7aaacdfb4365acda5d2caafd463bddb5"
-    },
-    "next_study": {
       "id": "p-7344521993868236727",
       "title": "Machico",
-      "variant": "Estudo 03 — Maré tipográfica",
-      "variant_id": "estudo-03-mare-tipografica",
-      "sha256": "a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288",
-      "html_file": "Machico-Estudo-03-Mare-tipografica.html",
-      "state": "awaiting_individual_review"
+      "variant": "estudo-03-mare-tipografica",
+      "sha256": "a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288"
     },
-    "next_action": "Aguardar decisão estética individual sobre Machico — Estudo 03 — Maré tipográfica; aprovação implica registro e próxima obra O Bailinho da Madeira.",
+    "next_study": {
+      "id": "p-8522849280570779717",
+      "title": "O Bailinho da Madeira",
+      "state": "to_prepare"
+    },
+    "next_action": "Preparar O Bailinho da Madeira — Estudo 01, fonte Atom cotejada e foto original; sem publicação individual.",
     "last_decision": {
       "id": "p-7344521993868236727",
       "title": "Machico",
-      "variant": "estudo-02-netos-do-mar",
-      "sha256": "2c0ab771f2b67288c418c8b42044bed76b55974a7ba40b89517fc46e7c14af8b",
-      "decision": "negative_feedback",
+      "variant": "estudo-03-mare-tipografica",
+      "sha256": "a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288",
+      "decision": "approved",
       "date": "2026-12-20",
-      "evidence": "Miguel, 20/12/2026: «This is too fucking boring!» — avaliação estética negativa do Estudo 02; substituído na fila pela nova proposta, sem inferir aprovação."
+      "evidence": "Miguel, 20/12/2026: «Aprovo Machico — Estudo 03 — Maré tipográfica, SHA-256 a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288. Registre e continue.»"
     }
   }
 }
