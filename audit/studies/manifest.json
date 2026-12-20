@@ -1789,7 +1789,7 @@
       "variant_name": "Estudo 04 — Ida e retorno",
       "based_on": "estudo-03-a-dobra",
       "date": "2026-12-20",
-      "state": "pending_author_review",
+      "state": "rejected",
       "approved": false,
       "integrated": false,
       "html": {
@@ -1835,7 +1835,9 @@
       "functional_homologation": "not_confirmed",
       "tests": "Corpo completo #author-body idêntico byte a byte ao Estudo 01 (hash do HTML 014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de), previamente cotejado com Atom; JPEG original incorporado e inspecionado visualmente, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5. JS sintaticamente válido; DOM simulado em Node 1440×900, 390×844 e 320×568: seis estados, retorno, modo Só conteúdo, ampliação/fechamento, movimento reduzido. Chromium sem executável real; sem homologação visual ou funcional em navegador nesta sessão.",
       "design": "Campo persistente neutro, título e autoria; quatro polígonos azul, vinho, amarelo e laranja em seis configurações interpoladas com os trechos autorais. Ida, retorno, conversa, álbuns, quarto e fechamento. No quarto a composição dialoga com os livros inclinados e a tesoura laranja da fotografia original, no fluxo autoral e sem duplicação. Abertura e fechamento por afastamento ou aproximação de planos em 2D, não rotação tridimensional. Lidos os HTMLs efetivamente aprovados de Machico — Estudo 03, O Bailinho da Madeira — Estudo 01 e A Igreja de São Jorge — Estudo 05; retoma seu contraponto de zonas, movimento associado à leitura e economia geométrica, sem reproduzir mecanismos específicos.",
-      "publication": "not_authorized"
+      "publication": "not_authorized",
+      "author_decision": "Miguel, 20/12/2026: «Rejeito O Vinho de Volta — Estudo 04 — Ida e retorno.»",
+      "rejected_on": "2026-12-20"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
