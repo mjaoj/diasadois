@@ -1945,7 +1945,9 @@
         "bytes": 96301,
         "archive": [
           {
-            "provider": "library"
+            "provider": "library",
+            "readback_verified": false,
+            "note": "Campo de verificação indefinido herdado; em 20/12/2026 não localizado arquivo exato na busca por título e na listagem da pasta. Isto não prova perda nem revoga aprovação. A cópia Drive relida tem os 96301 bytes e SHA-256 registrados. Recuperação Library pendente."
           },
           {
             "provider": "drive",
@@ -1992,6 +1994,83 @@
           ]
         }
       ]
+    },
+    {
+      "post_id": "p-2246828270682064613",
+      "title": "Nume",
+      "variant_id": "estudo-01-dois-cadernos",
+      "variant_name": "Estudo 01 — Dois cadernos",
+      "date": "2026-12-20",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "Nume-Estudo-01-Dois-cadernos.html",
+        "sha256": "e32ada33dcc34e26d33023cd7d3fb4ad3869f229028bc2624e1a935cdf0098df",
+        "bytes": 88410,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "e32ada33dcc34e26d33023cd7d3fb4ad3869f229028bc2624e1a935cdf0098df",
+            "verified_bytes": 88410
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "e32ada33dcc34e26d33023cd7d3fb4ad3869f229028bc2624e1a935cdf0098df",
+            "verified_bytes": 88410
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Atom de ZIP canônico SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe, entrada Nume 6331 bytes SHA-256 2a019bc5e41dd50435e4825d882c3950c2b506bec3db21633fbdc9fe1861073f; corpus data/posts-2.js blob a2f060ad3f3af6c07312354836054a2b3af0b893 equivalente literalmente após substituir somente invólucros técnicos de duas mídias, serialização br e span itálico/em. Corpo textual Atom preservado byte a byte (4977 bytes SHA-256 890534c321025c71e50a9134b87c0befcd8cb68b527f65bea9cfe995b9b3b23b); comentário anônimo, título, autoria, data e categorias conferidos. JPEG embutido idêntico. 23 âncoras literais, IDs únicos, JS validado; simulação DOM Node 1440×900, 390×844, 320×568 e 844×390: progressão, retorno, movimento reduzido, Só conteúdo, abertura/fechamento do diálogo e retorno do foco. Chromium instalado apenas como wrapper e binário ausente; sem renderização real, zoom, testes de leitor de tela ou reprodução efetiva do áudio. Tentativas de acesso à imagem histórica e MP3 esgotaram timeout de conexão; não revoga confirmação anterior da fonte sonora."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "file": "Nume-fotografia-52.jpg",
+          "sha256": "65c0c9a5e701264fe182a65efa6c553a9f5d4c9759e19b51642f88a874b056e0",
+          "bytes": 54341,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Foto Atom BLOGGER_PHOTO_ID_5369172959047504050, 52.jpg; timestamp 1250107995 coincide exatamente com metadado 52.jpg(1).json do Takeout, tamanho 54341 e associação photo-099 no inventário. JPEG 52(1).jpg original do acervo, 500×375, visualmente inspecionado: volumes de escritos I e II. Sem recompressão. MP3 histórico http://www.archive.org/download/EmGeral/Em_geral.mp3 preservado em referência e URL HTTPS normalizada, verificado anteriormente em inventory.json/media-availability.md; acesso nesta sessão expirou, não houve audição nem arquivo local inventado.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "65c0c9a5e701264fe182a65efa6c553a9f5d4c9759e19b51642f88a874b056e0",
+              "verified_bytes": 54341
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "65c0c9a5e701264fe182a65efa6c553a9f5d4c9759e19b51642f88a874b056e0",
+              "verified_bytes": 54341
+            }
+          ]
+        }
+      ],
+      "external_audio": {
+        "original": "http://www.archive.org/download/EmGeral/Em_geral.mp3",
+        "playback_url": "https://archive.org/download/EmGeral/Em_geral.mp3",
+        "previous_status": "audio-confirmed",
+        "current_test": "connection_timeout",
+        "local_bytes": "not_recovered",
+        "publication_gate": "recheck_playback_before_integration"
+      },
+      "design": "Duas lâminas editoriais em campo grafite, amarelo e azul, com proporções, inclinação e distância alternadas conforme o entremeado de prosa e versos. Os volumes I e II na fotografia autêntica motivam o contraponto. O título e autoria permanecem no campo persistente; os planos tornam-se estreitos em «o silêncio» e se afastam na fuga e no final. Não representa medições sonoras. Foto íntegra no início; controles do som original, ampliação e Só conteúdo. Retoma contraponto e transformação dos HTMLs aprovados Machico 03 e O Vinho de Volta 01, relidos com hashes coincidentes, sem replicar faixas tipográficas ou rotação 3D.",
+      "tests": "Atom de ZIP canônico SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe, entrada Nume 6331 bytes SHA-256 2a019bc5e41dd50435e4825d882c3950c2b506bec3db21633fbdc9fe1861073f; corpus data/posts-2.js blob a2f060ad3f3af6c07312354836054a2b3af0b893 equivalente literalmente após substituir somente invólucros técnicos de duas mídias, serialização br e span itálico/em. Corpo textual Atom preservado byte a byte (4977 bytes SHA-256 890534c321025c71e50a9134b87c0befcd8cb68b527f65bea9cfe995b9b3b23b); comentário anônimo, título, autoria, data e categorias conferidos. JPEG embutido idêntico. 23 âncoras literais, IDs únicos, JS validado; simulação DOM Node 1440×900, 390×844, 320×568 e 844×390: progressão, retorno, movimento reduzido, Só conteúdo, abertura/fechamento do diálogo e retorno do foco. Chromium instalado apenas como wrapper e binário ausente; sem renderização real, zoom, testes de leitor de tela ou reprodução efetiva do áudio. Tentativas de acesso à imagem histórica e MP3 esgotaram timeout de conexão; não revoga confirmação anterior da fonte sonora.",
+      "functional_homologation": "not_confirmed",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
