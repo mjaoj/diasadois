@@ -2817,7 +2817,23 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-09",
+      "archive_status": "dual_private_readback_sha256_verified",
+      "study_checkpoint": {
+        "date": "2026-12-20",
+        "variant_id": "estudo-01-o-passo-certo",
+        "variant_name": "Estudo 01 — O passo certo",
+        "html_file": "Paula-Estudo-01-O-passo-certo.html",
+        "html_sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
+        "html_bytes": 14433,
+        "state": "pending_author_review",
+        "tests": "Texto Atom/corpus idêntico após normalizar apenas a serialização br; corpo autoral preservado integralmente exceto URL técnica da âncora de áudio e dez marcadores vazios. Título, autoria, data, categorias, ausência de comentários e imagens cotejados. MP3 GitHub recuperado: bytes, SHA-256, Git blob e formato MP3 (65,306 s) conferidos por ffprobe. HTML de 14433 bytes recuperado de Library e Drive, comparação byte a byte idêntica. JS validado e simulado em Node para 1440×900, 390×844, 320×568 e 844×390, dez fases, retorno, Só conteúdo, tentativa de autoplay permitida/bloqueada, alternância pela âncora e pausa ao sair. Chromium wrapper sem binário; sem renderização real, inspeção visual de layout ou reprodução efetiva confirmadas.",
+        "archives": "HTML privado em Library e Drive, recuperado de ambos e bytes idênticos; sem compartilhamento.",
+        "contains_original_media": true,
+        "media_reconciliation": "Sem fotografia ou comentário na entrada canônica. Gravação de Felippa associada à palavra «cantava» no Atom; correspondência com mapa de recuperação DAD_RECOVERED_AUDIO.local e MP3 existente no GitHub; sem novo arquivo de mídia.",
+        "design": "Duas linhas cromáticas em azul-petróleo e ocre modulam distância, inclinação e extensão com os dez parágrafos: passos em falso, deslocamento, escuta, constrangimento, aparição discreta (ponto luminoso), dança e convergência final em proximidade. Campo claro, identidade tipográfica persistente, sem imagens adicionadas nem simulação de medições acústicas. Modos composição e Só conteúdo; controles sonoros em ambos, a palavra «cantava» ativa o mesmo player. Retoma o contraponto e a persistência de Machico 03 e Descendo 04 sem replicar maré tipográfica ou visadas fotográficas."
+      },
+      "integration_status": "pending_author_review"
     },
     {
       "id": "p-3798335440704150338",
@@ -9306,9 +9322,9 @@
       "id": "p-6482840177698718276",
       "title": "Paula",
       "batch": "lote-09",
-      "state": "not_started"
+      "state": "pending_author_review"
     },
-    "next_action": "Prosseguir com o estudo individual de Paula (9/10); lote 09 tem oito aprovações. Nenhuma alteração de política, autorização de publicação individual, integração ou implantação.",
+    "next_action": "Aguardar decisão estética sobre Paula (9/10), SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c; oito aprovações do lote 09 permanecem, sem integração ou publicação individual.",
     "last_decision": {
       "id": "p-2950888701244843335",
       "title": "O Miradouro do Radar",
@@ -9320,18 +9336,17 @@
     },
     "current_study": {
       "date": "2026-12-20",
-      "variant_id": "estudo-01-enquadramentos",
-      "variant_name": "Estudo 01 — Enquadramentos",
-      "html_file": "O-Miradouro-do-Radar-Estudo-01-Enquadramentos.html",
-      "html_sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
-      "html_bytes": 243196,
-      "state": "aesthetically_approved",
-      "tests": "Equivalência literal Atom/corpus, quatro JPEGs SHA-256 idênticos; dois comentários, sem áudio associado. Library e Drive: HTML e quatro imagens recuperados de cada e comparados byte a byte (5/5 em cada). JS validado; DOM simulado Node 1440×900, 390×844, 320×568 e 844×390: quatro fases, progressão/retorno, quatro diálogos de fotografia e ida/volta em Só conteúdo. Chromium wrapper sem binário; sem renderização real ou inspeção visual de layout em navegador.",
-      "archives": "HTML e quatro fotografias privados em Library e Drive, recuperados e bytes idênticos; sem compartilhamento.",
+      "variant_id": "estudo-01-o-passo-certo",
+      "variant_name": "Estudo 01 — O passo certo",
+      "html_file": "Paula-Estudo-01-O-passo-certo.html",
+      "html_sha256": "09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c",
+      "html_bytes": 14433,
+      "state": "pending_author_review",
+      "tests": "Texto Atom/corpus idêntico após normalizar apenas a serialização br; corpo autoral preservado integralmente exceto URL técnica da âncora de áudio e dez marcadores vazios. Título, autoria, data, categorias, ausência de comentários e imagens cotejados. MP3 GitHub recuperado: bytes, SHA-256, Git blob e formato MP3 (65,306 s) conferidos por ffprobe. HTML de 14433 bytes recuperado de Library e Drive, comparação byte a byte idêntica. JS validado e simulado em Node para 1440×900, 390×844, 320×568 e 844×390, dez fases, retorno, Só conteúdo, tentativa de autoplay permitida/bloqueada, alternância pela âncora e pausa ao sair. Chromium wrapper sem binário; sem renderização real, inspeção visual de layout ou reprodução efetiva confirmadas.",
+      "archives": "HTML privado em Library e Drive, recuperado de ambos e bytes idênticos; sem compartilhamento.",
       "contains_original_media": true,
-      "media_reconciliation": "Quatro fotos do Atom, correspondência por ID/timestamp/nome e dimensões; associação visual confirmada; sem áudio. JPEGs autênticos incorporados, todos relidos de Library e Drive.",
-      "design": "Campo persistente com identidade tipográfica em contraponto à leitura; moldura de enquadramento e planos cromáticos correspondem às quatro fotos (panorama pedregoso, close no carro, mãos em preto e branco, fotógrafo e gesto diante do mar). Quatro mudanças vinculadas exclusivamente às posições autorais das fotos, sem duplicá-las no campo gráfico, mantendo os JPEGs íntegros e na ordem original. Tons de terra, rosa, cinza e azul interpretam as fotografias; modo Só conteúdo, faixa móvel persistente e ampliação. Retoma a estrutura de Descendo 04, Machico 03 e O Vinho de Volta 01, cujos HTMLs aprovados foram recuperados e hashes conferidos; varia o mecanismo por enquadramento, não rotação nem maré tipográfica.",
-      "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Miradouro do Radar — Estudo 01 — Enquadramentos, SHA-256 81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700. Registre e continue.»"
+      "media_reconciliation": "Sem fotografia ou comentário na entrada canônica. Gravação de Felippa associada à palavra «cantava» no Atom; correspondência com mapa de recuperação DAD_RECOVERED_AUDIO.local e MP3 existente no GitHub; sem novo arquivo de mídia.",
+      "design": "Duas linhas cromáticas em azul-petróleo e ocre modulam distância, inclinação e extensão com os dez parágrafos: passos em falso, deslocamento, escuta, constrangimento, aparição discreta (ponto luminoso), dança e convergência final em proximidade. Campo claro, identidade tipográfica persistente, sem imagens adicionadas nem simulação de medições acústicas. Modos composição e Só conteúdo; controles sonoros em ambos, a palavra «cantava» ativa o mesmo player. Retoma o contraponto e a persistência de Machico 03 e Descendo 04 sem replicar maré tipográfica ou visadas fotográficas."
     },
     "audio_policy": {
       "date": "2026-12-20",
