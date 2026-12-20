@@ -2776,10 +2776,10 @@
       "title": "O Miradouro do Radar",
       "author": "Saavedra",
       "publication_date": "2009-08-15",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Enquadramentos",
+      "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Miradouro do Radar — Estudo 01 — Enquadramentos, SHA-256 81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700. Registre e continue.»",
+      "approved_html_sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2793,14 +2793,16 @@
         "html_file": "O-Miradouro-do-Radar-Estudo-01-Enquadramentos.html",
         "html_sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
         "html_bytes": 243196,
-        "state": "pending_author_review",
+        "state": "aesthetically_approved",
         "tests": "Equivalência literal Atom/corpus, quatro JPEGs SHA-256 idênticos; dois comentários, sem áudio associado. Library e Drive: HTML e quatro imagens recuperados de cada e comparados byte a byte (5/5 em cada). JS validado; DOM simulado Node 1440×900, 390×844, 320×568 e 844×390: quatro fases, progressão/retorno, quatro diálogos de fotografia e ida/volta em Só conteúdo. Chromium wrapper sem binário; sem renderização real ou inspeção visual de layout em navegador.",
         "archives": "HTML e quatro fotografias privados em Library e Drive, recuperados e bytes idênticos; sem compartilhamento.",
         "contains_original_media": true,
         "media_reconciliation": "Quatro fotos do Atom, correspondência por ID/timestamp/nome e dimensões; associação visual confirmada; sem áudio. JPEGs autênticos incorporados, todos relidos de Library e Drive.",
-        "design": "Campo persistente com identidade tipográfica em contraponto à leitura; moldura de enquadramento e planos cromáticos correspondem às quatro fotos (panorama pedregoso, close no carro, mãos em preto e branco, fotógrafo e gesto diante do mar). Quatro mudanças vinculadas exclusivamente às posições autorais das fotos, sem duplicá-las no campo gráfico, mantendo os JPEGs íntegros e na ordem original. Tons de terra, rosa, cinza e azul interpretam as fotografias; modo Só conteúdo, faixa móvel persistente e ampliação. Retoma a estrutura de Descendo 04, Machico 03 e O Vinho de Volta 01, cujos HTMLs aprovados foram recuperados e hashes conferidos; varia o mecanismo por enquadramento, não rotação nem maré tipográfica."
+        "design": "Campo persistente com identidade tipográfica em contraponto à leitura; moldura de enquadramento e planos cromáticos correspondem às quatro fotos (panorama pedregoso, close no carro, mãos em preto e branco, fotógrafo e gesto diante do mar). Quatro mudanças vinculadas exclusivamente às posições autorais das fotos, sem duplicá-las no campo gráfico, mantendo os JPEGs íntegros e na ordem original. Tons de terra, rosa, cinza e azul interpretam as fotografias; modo Só conteúdo, faixa móvel persistente e ampliação. Retoma a estrutura de Descendo 04, Machico 03 e O Vinho de Volta 01, cujos HTMLs aprovados foram recuperados e hashes conferidos; varia o mecanismo por enquadramento, não rotação nem maré tipográfica.",
+        "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Miradouro do Radar — Estudo 01 — Enquadramentos, SHA-256 81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700. Registre e continue.»"
       },
-      "integration_status": "pending_author_review"
+      "integration_status": "approved_pending_batch",
+      "approved_html_archive": "HTML e quatro JPEGs: duas cópias privadas recuperadas e verificadas no checkpoint do Estudo 01."
     },
     {
       "id": "p-6482840177698718276",
@@ -9292,29 +9294,29 @@
   },
   "active_study_checkpoint": {
     "batch": "lote-09",
-    "approved_batch_entries": 7,
+    "approved_batch_entries": 8,
     "integrated_total": 110,
     "last_approval": {
-      "id": "p-2246828270682064613",
-      "title": "Nume",
-      "variant": "estudo-01-dois-cadernos-rev1-audio",
-      "sha256": "14dbd3cd3c987b7ac82c79a79eab9f30ae0b58adbf53b0d7950bf8e6233b733e"
-    },
-    "next_study": {
       "id": "p-2950888701244843335",
       "title": "O Miradouro do Radar",
-      "batch": "lote-09",
-      "state": "pending_author_review"
+      "variant": "estudo-01-enquadramentos",
+      "sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700"
     },
-    "next_action": "Receber decisão estética individual sobre O Miradouro do Radar, Estudo 01 — Enquadramentos; manter lote 09 7/10 até aprovação. Continuar em paralelo a migração sonora transversal no ramo candidato, sem promover alterações incompletas.",
+    "next_study": {
+      "id": "p-6482840177698718276",
+      "title": "Paula",
+      "batch": "lote-09",
+      "state": "not_started"
+    },
+    "next_action": "Prosseguir com o estudo individual de Paula (9/10); lote 09 tem oito aprovações. Nenhuma alteração de política, autorização de publicação individual, integração ou implantação.",
     "last_decision": {
-      "id": "p-2246828270682064613",
-      "title": "Nume",
-      "variant": "estudo-01-dois-cadernos-rev1-audio",
-      "sha256": "14dbd3cd3c987b7ac82c79a79eab9f30ae0b58adbf53b0d7950bf8e6233b733e",
+      "id": "p-2950888701244843335",
+      "title": "O Miradouro do Radar",
+      "variant": "estudo-01-enquadramentos",
+      "sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
       "decision": "approved",
       "date": "2026-12-20",
-      "evidence": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora."
+      "evidence": "Miguel, 20/12/2026: «Aprovo O Miradouro do Radar — Estudo 01 — Enquadramentos, SHA-256 81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700. Registre e continue.»"
     },
     "current_study": {
       "date": "2026-12-20",
@@ -9323,12 +9325,13 @@
       "html_file": "O-Miradouro-do-Radar-Estudo-01-Enquadramentos.html",
       "html_sha256": "81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700",
       "html_bytes": 243196,
-      "state": "pending_author_review",
+      "state": "aesthetically_approved",
       "tests": "Equivalência literal Atom/corpus, quatro JPEGs SHA-256 idênticos; dois comentários, sem áudio associado. Library e Drive: HTML e quatro imagens recuperados de cada e comparados byte a byte (5/5 em cada). JS validado; DOM simulado Node 1440×900, 390×844, 320×568 e 844×390: quatro fases, progressão/retorno, quatro diálogos de fotografia e ida/volta em Só conteúdo. Chromium wrapper sem binário; sem renderização real ou inspeção visual de layout em navegador.",
       "archives": "HTML e quatro fotografias privados em Library e Drive, recuperados e bytes idênticos; sem compartilhamento.",
       "contains_original_media": true,
       "media_reconciliation": "Quatro fotos do Atom, correspondência por ID/timestamp/nome e dimensões; associação visual confirmada; sem áudio. JPEGs autênticos incorporados, todos relidos de Library e Drive.",
-      "design": "Campo persistente com identidade tipográfica em contraponto à leitura; moldura de enquadramento e planos cromáticos correspondem às quatro fotos (panorama pedregoso, close no carro, mãos em preto e branco, fotógrafo e gesto diante do mar). Quatro mudanças vinculadas exclusivamente às posições autorais das fotos, sem duplicá-las no campo gráfico, mantendo os JPEGs íntegros e na ordem original. Tons de terra, rosa, cinza e azul interpretam as fotografias; modo Só conteúdo, faixa móvel persistente e ampliação. Retoma a estrutura de Descendo 04, Machico 03 e O Vinho de Volta 01, cujos HTMLs aprovados foram recuperados e hashes conferidos; varia o mecanismo por enquadramento, não rotação nem maré tipográfica."
+      "design": "Campo persistente com identidade tipográfica em contraponto à leitura; moldura de enquadramento e planos cromáticos correspondem às quatro fotos (panorama pedregoso, close no carro, mãos em preto e branco, fotógrafo e gesto diante do mar). Quatro mudanças vinculadas exclusivamente às posições autorais das fotos, sem duplicá-las no campo gráfico, mantendo os JPEGs íntegros e na ordem original. Tons de terra, rosa, cinza e azul interpretam as fotografias; modo Só conteúdo, faixa móvel persistente e ampliação. Retoma a estrutura de Descendo 04, Machico 03 e O Vinho de Volta 01, cujos HTMLs aprovados foram recuperados e hashes conferidos; varia o mecanismo por enquadramento, não rotação nem maré tipográfica.",
+      "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Miradouro do Radar — Estudo 01 — Enquadramentos, SHA-256 81e403b42c468f788fc5dfcc0bc4f537bd96784abeaf81220ee67409af06e700. Registre e continue.»"
     },
     "audio_policy": {
       "date": "2026-12-20",
