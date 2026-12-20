@@ -2586,10 +2586,10 @@
       "title": "O Bailinho da Madeira",
       "author": "Saavedra",
       "publication_date": "2009-08-12",
-      "study_state": "awaiting_individual_review",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — Quatro e três",
+      "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Bailinho da Madeira — Estudo 01 — Quatro e três, SHA-256 b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886. Registre e continue.»",
+      "approved_html_sha256": "b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -2603,12 +2603,17 @@
         "html_file": "O-Bailinho-da-Madeira-Estudo-01-Quatro-e-tres.html",
         "html_sha256": "b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886",
         "html_bytes": 44799,
-        "state": "pending_author_review",
+        "state": "aesthetically_approved",
         "tests": "Atom e corpus literalmente iguais após serialização das 18 quebras e descarte apenas dos invólucros técnicos da foto; 1 posição de mídia confirmada. JPEG embutido com SHA-256 da rendição s0. JS sintaticamente válido e DOM simulado 1440×900,390×844,320×568: 4+3 círculos, quatro fases, transformação contínua e retorno, modal fotográfico e Só conteúdo nos dois sentidos. Chromium local indisponível; renderização e interação efetiva não confirmadas.",
         "archives": "HTML e JPEG s0 privados arquivados em Library e Drive, tamanho e SHA-256 de ambos conferidos no Drive, sem compartilhamento.",
         "contains_original_media": true,
-        "media_reconciliation": "Divergência: inventário associa 49.jpg/ photo-015 por nome. Takeout 49.jpg 400×300 16421 bytes SHA-256 d3aac94cb732cd5676cc59ad5b95ccd3f26cab6dc1a202d8e81baa128841b980, fotografia distinta, metadata de criação 22/09/2009. Atom referencia ID 5368859484263148098, rendição histórica s200 200×82 SHA-256 5538ff7bae6a6fd345b5af5534026132ea00f53ac3e225830b9e784ff3b22157. Recuperada rendição s0 do mesmo URL 500×205, 21991 bytes SHA-256 77b660d48907730e452f1fef4c0451e32f68222eaef4df5ecba342bca36b08e2, correspondência visual confirmada com s200; incorporada sem recompressão no lugar original. Foto de pessoa de boné em veículo, sem inferir identidade. Preservar JPEG errado no acervo; ajustar mapeamento somente após aprovação e integração autorizada."
-      }
+        "media_reconciliation": "Divergência: inventário associa 49.jpg/ photo-015 por nome. Takeout 49.jpg 400×300 16421 bytes SHA-256 d3aac94cb732cd5676cc59ad5b95ccd3f26cab6dc1a202d8e81baa128841b980, fotografia distinta, metadata de criação 22/09/2009. Atom referencia ID 5368859484263148098, rendição histórica s200 200×82 SHA-256 5538ff7bae6a6fd345b5af5534026132ea00f53ac3e225830b9e784ff3b22157. Recuperada rendição s0 do mesmo URL 500×205, 21991 bytes SHA-256 77b660d48907730e452f1fef4c0451e32f68222eaef4df5ecba342bca36b08e2, correspondência visual confirmada com s200; incorporada sem recompressão no lugar original. Foto de pessoa de boné em veículo, sem inferir identidade. Preservar JPEG errado no acervo; ajustar mapeamento somente após aprovação e integração autorizada.",
+        "approval_evidence": "Miguel, 20/12/2026: «Aprovo O Bailinho da Madeira — Estudo 01 — Quatro e três, SHA-256 b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886. Registre e continue.»",
+        "approved_on": "2026-12-20",
+        "approval_scope": "Aprovação estética individual do HTML exato; inclusão autorizada no lote 09, sem publicação individual."
+      },
+      "approved_html_archive": "Library privada e Drive privado; HTML e fotografia recuperada conferidos por tamanho e SHA-256 no Drive na elaboração.",
+      "integration_status": "approved_pending_batch"
     },
     {
       "id": "p-6796195907213985036",
@@ -9145,32 +9150,28 @@
   },
   "active_study_checkpoint": {
     "batch": "lote-09",
-    "approved_batch_entries": 4,
+    "approved_batch_entries": 5,
     "integrated_total": 110,
     "last_approval": {
-      "id": "p-7344521993868236727",
-      "title": "Machico",
-      "variant": "estudo-03-mare-tipografica",
-      "sha256": "a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288"
-    },
-    "next_study": {
       "id": "p-8522849280570779717",
       "title": "O Bailinho da Madeira",
-      "variant": "Estudo 01 — Quatro e três",
-      "variant_id": "estudo-01-quatro-e-tres",
-      "sha256": "b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886",
-      "html_file": "O-Bailinho-da-Madeira-Estudo-01-Quatro-e-tres.html",
-      "state": "awaiting_individual_review"
+      "variant": "estudo-01-quatro-e-tres",
+      "sha256": "b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886"
     },
-    "next_action": "Aguardar decisão estética individual de O Bailinho da Madeira — Estudo 01 — Quatro e três; aprovação implica registro e continuação para O Vinho de Volta.",
+    "next_study": {
+      "id": "p-6796195907213985036",
+      "title": "O Vinho de Volta",
+      "state": "to_prepare"
+    },
+    "next_action": "Preparar O Vinho de Volta — Estudo 01, cotejar Atom e fotografia original; sem publicação individual.",
     "last_decision": {
-      "id": "p-7344521993868236727",
-      "title": "Machico",
-      "variant": "estudo-03-mare-tipografica",
-      "sha256": "a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288",
+      "id": "p-8522849280570779717",
+      "title": "O Bailinho da Madeira",
+      "variant": "estudo-01-quatro-e-tres",
+      "sha256": "b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886",
       "decision": "approved",
       "date": "2026-12-20",
-      "evidence": "Miguel, 20/12/2026: «Aprovo Machico — Estudo 03 — Maré tipográfica, SHA-256 a4d4b600950fdfcd23aad8a777ef4fc77120db44a5dcc6779e6bebce02d1e288. Registre e continue.»"
+      "evidence": "Miguel, 20/12/2026: «Aprovo O Bailinho da Madeira — Estudo 01 — Quatro e três, SHA-256 b7a00baa60295854379024b4a1f44ae1e79ba0a0c16e672ffb5f9776c1ffb886. Registre e continue.»"
     }
   }
 }
