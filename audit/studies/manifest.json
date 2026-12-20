@@ -1780,7 +1780,22 @@
       },
       "author_decision": "Miguel, 20/12/2026: rejeição explícita do Estudo 03; ausência de relação com a direção gráfica e os HTMLs aprovados.",
       "rejected_on": "2026-12-20",
-      "publication": "not_authorized"
+      "publication": "not_authorized",
+      "media_reconciliation": "source_verified_in_study",
+      "media": [
+        {
+          "file": "O-Vinho-de-Volta-fotografia-51.jpg",
+          "sha256": "b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5",
+          "bytes": 63178,
+          "dimensions": [
+            337,
+            446
+          ],
+          "source": "Atom 5368860572255018674, rendição s0, bytes verificados no HTML recuperado; o checkpoint do Estudo 03 já documenta o JPEG original incorporado com o mesmo SHA-256.",
+          "association": "source_verified",
+          "archive": []
+        }
+      ]
     },
     {
       "post_id": "p-6796195907213985036",
@@ -1838,6 +1853,78 @@
       "publication": "not_authorized",
       "author_decision": "Miguel, 20/12/2026: «Rejeito O Vinho de Volta — Estudo 04 — Ida e retorno.»",
       "rejected_on": "2026-12-20"
+    },
+    {
+      "post_id": "p-6796195907213985036",
+      "title": "O Vinho de Volta",
+      "variant_id": "estudo-05-dois-v",
+      "variant_name": "Estudo 05 — Dois V",
+      "based_on": "estudo-04-ida-e-retorno",
+      "date": "2026-12-20",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "O-Vinho-de-Volta-Estudo-05-Dois-V.html",
+        "sha256": "8b09a19a19f04d474a3fbb4244fe9c3c017e1f21e6b8e0e97c89bb65d7cc458c",
+        "bytes": 98674,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "8b09a19a19f04d474a3fbb4244fe9c3c017e1f21e6b8e0e97c89bb65d7cc458c",
+            "verified_bytes": 98674
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "8b09a19a19f04d474a3fbb4244fe9c3c017e1f21e6b8e0e97c89bb65d7cc458c",
+            "verified_bytes": 98674
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Corpo #author-body integral idêntico byte a byte ao Estudo 04 recuperado (SHA-256 9a34b131778c2c78fe83ffe0e83f3032b4113be0830ccf48867fecda64d75623), documentação anterior do cotejo ao Atom mantida. JPEG original preservado sem recompressão. Nove âncoras literais únicas, na ordem correta. Contraste papel/vinho 10,99:1 e amarelo/vinho 6,80:1. Sintaxe JS validada; DOM simulado em Node, 1440×900, 390×844, 320×568 e 844×390: avanço/retorno, modo Só conteúdo, movimento reduzido e handlers de diálogo. Chromium apontava para executável inexistente: sem renderização, inspeção visual do layout em navegador, zoom ou homologação funcional nesta sessão."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "file": "O-Vinho-de-Volta-fotografia-51.jpg",
+          "sha256": "b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5",
+          "bytes": 63178,
+          "dimensions": [
+            337,
+            446
+          ],
+          "source": "Atom 5368860572255018674, rendição s0, bytes verificados no HTML recuperado",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5",
+              "verified_bytes": 63178,
+              "storage": "JPEG original incorporado byte a byte no HTML imutável recuperado; segunda cópia independente do mesmo HTML."
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5",
+              "verified_bytes": 63178,
+              "storage": "JPEG original incorporado byte a byte no HTML imutável recuperado; segunda cópia independente do mesmo HTML."
+            }
+          ]
+        }
+      ],
+      "functional_homologation": "not_confirmed",
+      "tests": "Corpo #author-body integral idêntico byte a byte ao Estudo 04 recuperado (SHA-256 9a34b131778c2c78fe83ffe0e83f3032b4113be0830ccf48867fecda64d75623), documentação anterior do cotejo ao Atom mantida. JPEG original preservado sem recompressão. Nove âncoras literais únicas, na ordem correta. Contraste papel/vinho 10,99:1 e amarelo/vinho 6,80:1. Sintaxe JS validada; DOM simulado em Node, 1440×900, 390×844, 320×568 e 844×390: avanço/retorno, modo Só conteúdo, movimento reduzido e handlers de diálogo. Chromium apontava para executável inexistente: sem renderização, inspeção visual do layout em navegador, zoom ou homologação funcional nesta sessão.",
+      "design": "Título como campo gráfico persistente: dois V em serifada itálica, em contraponto à composição sem serifa do restante, sobre fundo vinho escuro com papel e amarelo. Dois grupos tipográficos percorrem o espaço em nove passagens literais: partida, retorno, nomeação, encontro, álbuns, conversa, quarto, afastamento e coda. Aproximação e alinhamento tipográfico ao quarto evocam as inscrições e volumes na fotografia autêntica, sem duplicar a imagem nem adicionar polígonos. Mantém a arquitetura de duas zonas e restaura a navegação dos HTMLs aprovados de O Medo e A Igreja de São Jorge, relidos e hash conferido, sem copiar seus mecanismos específicos. Esquema móvel condensado, Só conteúdo e movimento reduzido.",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
