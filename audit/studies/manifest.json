@@ -2359,6 +2359,129 @@
       "publication": "approved_pending_batch",
       "approved_on": "2026-12-20",
       "author_decision": "Miguel, 20/12/2026: «Aprovo Paula — Estudo 01 — O passo certo, SHA-256 09920c5dc6cd6ab1ca738875059fac6bca73e9f4a2ef4180429de261dfc0885c. Registre e continue.»"
+    },
+    {
+      "post_id": "p-3798335440704150338",
+      "title": "A Flor do Mal",
+      "variant_id": "estudo-01-antes-de-abrir",
+      "variant_name": "Estudo 01 — Antes de abrir",
+      "date": "2026-12-20",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "A-Flor-do-Mal-Estudo-01-Antes-de-abrir.html",
+        "sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
+        "bytes": 278507,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
+            "verified_bytes": 278507
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-20",
+            "verified_sha256": "e5834e743d4cd9bdc3a3635ab3b9930686a85c578c92faeb37cdac38ff042f66",
+            "verified_bytes": 278507
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "ZIP canônico SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe; entrada Atom serializada SHA-256 934b610ac9756cd095c0aba48f1110eac8ea2e88b48e817258cc2aabcb5bd646; corpo 6172 bytes SHA-256 02a0723bd148e07b8e214f4f929947caf222900a798300fd220136b0eaf71b20. Corpus posts-2.js blob a2f060ad3f3af6c07312354836054a2b3af0b893; comparação literal após wrappers técnicos de três JPEGs e serialização br e span itálico/em, SHA-256 de06b996fecd64334de0a206c53582a73483d347b6cb50a2f2cac0224d3bb8d0. HTML reconstituível byte a byte, retirando cinco marcadores e revertendo wrappers; metadados e ausência de comentários conferidos."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "file": "A-Flor-do-Mal-fotografia-65.jpg",
+          "sha256": "fc0d828e60a1e836ead35b7d2cc14696142c3a0ace15b4cf20eb77762c192048",
+          "bytes": 49301,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Takeout, 65(1).jpg; Atom BLOGGER_PHOTO_ID_5369959078336886690; timestamp 1250291028000 coincide com metadado de álbum; associação photo-112 do inventário. Original inspecionado visualmente e embutido sem recompressão.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "fc0d828e60a1e836ead35b7d2cc14696142c3a0ace15b4cf20eb77762c192048",
+              "verified_bytes": 49301
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "fc0d828e60a1e836ead35b7d2cc14696142c3a0ace15b4cf20eb77762c192048",
+              "verified_bytes": 49301
+            }
+          ]
+        },
+        {
+          "file": "A-Flor-do-Mal-fotografia-66.jpg",
+          "sha256": "219b1f91f2d073887ff19f445b51f8e58f8b7bbc4c5f86e20520bd87260b65e9",
+          "bytes": 75194,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Takeout, 66(1).jpg; Atom BLOGGER_PHOTO_ID_5369959379650875810; timestamp 1250291098000 coincide com metadado de álbum; associação photo-113 do inventário. Original inspecionado visualmente e embutido sem recompressão.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "219b1f91f2d073887ff19f445b51f8e58f8b7bbc4c5f86e20520bd87260b65e9",
+              "verified_bytes": 75194
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "219b1f91f2d073887ff19f445b51f8e58f8b7bbc4c5f86e20520bd87260b65e9",
+              "verified_bytes": 75194
+            }
+          ]
+        },
+        {
+          "file": "A-Flor-do-Mal-fotografia-67.jpg",
+          "sha256": "129ef32c6953ac64a6d847e19a02f0f4406ca8ceff25691b96b371df75bce9f0",
+          "bytes": 74355,
+          "dimensions": [
+            500,
+            375
+          ],
+          "source": "Takeout, 67(1).jpg; Atom BLOGGER_PHOTO_ID_5369959712517297426; timestamp 1250291176000 coincide com metadado de álbum; associação photo-114 do inventário. Original inspecionado visualmente e embutido sem recompressão.",
+          "association": "source_verified",
+          "archive": [
+            {
+              "provider": "library",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "129ef32c6953ac64a6d847e19a02f0f4406ca8ceff25691b96b371df75bce9f0",
+              "verified_bytes": 74355
+            },
+            {
+              "provider": "drive",
+              "readback_verified": true,
+              "verified_on": "2026-12-20",
+              "verified_sha256": "129ef32c6953ac64a6d847e19a02f0f4406ca8ceff25691b96b371df75bce9f0",
+              "verified_bytes": 74355
+            }
+          ]
+        }
+      ],
+      "design": "Cinco planos afilados de cor, dispostos em leque sobre um vinco vertical, abrem-se segundo os cinco parágrafos: manhã contida, jardim, lembrança dos versos, diálogo delicado entre Saavedra e Angelus (maior abertura), retorno à espera, sem floração plena. Título em contraponto abaixo do campo, serifada em duas linhas; fundos claros e tons de oliva, âmbar e sépia derivados das três fotografias do acervo. A primeira foto contém flores alaranjadas, a segunda ramos floridos e a terceira folhagens de samambaia; nenhuma é afirmada como imagem de Amorphophallus titanum. Fotografias no corpo, ordem original, distribuição alternada e ampliação. Só conteúdo, faixa persistente móvel. Dialoga com o palco persistente de Descendo 04 e Machico 03; diferencia-se das molduras de Radar e das fitas de Paula pelo leque e abertura incompleta, não simula medições.",
+      "tests": "Atom/corpus: equivalência literal após normalização exclusivamente técnica dos wrappers de três fotos, br, itálico span/em. Corpo Atom reconstituído byte a byte retirando cinco marcadores vazios e revertendo wrappers fotográficos. Título, autoria, data, categorias, ausência de comentários e áudio associado cotejados. Três JPEGs autênticos identificados por ID/timestamp/nome/dimensões, inspecionados visualmente, incorporados byte a byte. Library e Drive: HTML e três fotografias recuperados e comparados byte a byte (4/4 em cada). JS validado em Node; simulação DOM em 1440×900, 390×844, 320×568 e 844×390: cinco estados, progressão/retorno, modo Só conteúdo, três ampliações e fechamento. Chromium wrapper sem binário; sem renderização real ou inspeção visual de layout em navegador.",
+      "functional_homologation": "not_confirmed",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
