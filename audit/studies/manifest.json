@@ -2971,7 +2971,7 @@
       "variant_id": "estudo-01-quatro-lugares",
       "variant_name": "Estudo 01 — Quatro lugares",
       "date": "2026-12-21",
-      "state": "pending_author_review",
+      "state": "superseded_by_author_selection",
       "approved": false,
       "integrated": false,
       "html": {
@@ -3007,7 +3007,53 @@
       "design": "Campo gráfico persistente à direita, título serifado em escala ampla, grafite e verde. Quatro planos oblíquos comprimidos no primeiro parágrafo, se ordenam em quatro lugares à mesa na chegada, se sobrepõem em verde na digressão, cruzam olhares e proximidades no quarto parágrafo, se dispersam ao sair e cedem espaço ao retângulo luminoso final, alusivo ao letreiro do Hotel Belle Époque. Nenhuma associação fixa de forma a personagem, nem ilustração fotográfica nova; composição temporal ligada aos seis parágrafos. Faixa móvel persistente de cerca de 30% da altura útil e Só conteúdo. Direção artística do Drive relida; HTMLs aprovados Paul da Serra e Paula recuperados e consultados, SHA-256 coincidentes, sem repetir sua solução de duas linhas.",
       "tests": "JS validado em Node, DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados em ordem e retorno, quatro formas, Só conteúdo ida/volta; HTML sem dependência externa. Chromium local sem binário executável; renderização real e inspeções visuais desktop/mobile não confirmadas. Library e Drive recuperados, comparação byte a byte idêntica.",
       "functional_homologation": "not_confirmed",
-      "publication": "not_authorized"
+      "publication": "not_authorized",
+      "supersession_note": "Confirmação do autor da aprovação do Estudo 02; não presumir rejeição formal do Estudo 01. Arquivo e evidências preservados."
+    },
+    {
+      "post_id": "p-8515930727549371286",
+      "title": "Absinto",
+      "variant_id": "estudo-02",
+      "variant_name": "Estudo 02",
+      "date": "2026-12-21",
+      "state": "aesthetically_approved",
+      "approved": true,
+      "approved_on": "2026-12-21",
+      "author_decision": "Miguel, 21/12/2026, em correção explícita da retomada e anexando o HTML: «Não foi aí. Aprovamos a proposta em anexo.»; o anexo é Absinto-Estudo-02.html, 10193 bytes, SHA-256 9e6f85bb61caef16341e5b05fe5ba99c7240528581b8db9f3d3ad873432a676a. A data/evidência original da primeira aprovação não foi recuperada; esta confirmação do autor identifica inequivocamente a variante aprovada.",
+      "integrated": false,
+      "html": {
+        "file": "Absinto-Estudo-02.html",
+        "sha256": "9e6f85bb61caef16341e5b05fe5ba99c7240528581b8db9f3d3ad873432a676a",
+        "bytes": 10193,
+        "archive": [
+          {
+            "provider": "library",
+            "library_file_id": "libfile_54a05240b2c48191aec644872fbd49f3",
+            "readback_verified": false,
+            "note": "Anexo do autor materializado e hash calculado nesta conversa; sem releitura independente da Library."
+          },
+          {
+            "provider": "drive",
+            "file_id": "1E--8qHzEzI0ZVG9b5nJccCfU5Viv5f0Y",
+            "metadata_verified": true,
+            "verified_on": "2026-12-21",
+            "verified_sha256": "9e6f85bb61caef16341e5b05fe5ba99c7240528581b8db9f3d3ad873432a676a",
+            "verified_bytes": 10193,
+            "shared": false
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "O corpo de artigo do HTML recebido, removidos exclusivamente sete marcadores técnicos vazios, tem 3905 bytes e SHA-256 3e446e52f5c930a30befd95ad0ad4b950f62d388ed18f8a5bcba165c1f7087df, idêntico ao corpo normalizado do cotejo Atom/corpus documentado no Estudo 01. Título, autoria, data e categorias correspondem ao registro; ausência de mídias na fonte já documentada."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [],
+      "design": "Campo gráfico persistente à esquerda, título em Helvetica Neue/Arial sans-serif leve (300), corpo Georgia/serifado, metadados sans-serif, papel aquecido, grafite, verde e amarelo. Retângulo contornado, preenchimento verde progressivo, inclinação/deslocamento, desfocagem gradual do grafismo e título durante a leitura, e retângulo luminoso amarelo no fecho; modo Só conteúdo. Faixa móvel fixa em 30vh. Não se trata do Estudo 01 de quatro planos.",
+      "typography_review": "A pedido explícito de Miguel, comparação por inspeção do CSS do anexo com a direção artística v0.1 no Drive e assets/site.css, os ports publicados Machico, Descendo, Paula, O Vinho de Volta e Camelo. Coerente com protagonismo do título, contraponto sans/serifada, escala, espaço negativo e tipografia cinética; Machico e Descendo têm títulos sans; Paula, Machico, Descendo e Vinho usam Georgia no corpo. Difere da interface geral (Bricolage Grotesque e Newsreader com fallbacks) por adotar as famílias de sistema; não há exigência de uma família única. O título móvel (13vw) em coluna de 46% pode ficar apertado em telas muito estreitas; não foi possível inspecionar visualmente: wrapper Chromium existe mas binário ausente. Não foi feita alteração estética, não há afirmação de homologação em navegador.",
+      "tests": "Integridade e tipografia verificadas por inspeção conforme evidências. Tentativa de navegador indisponível (binário ausente); sem homologação funcional ou evidência de renderização.",
+      "functional_homologation": "not_confirmed",
+      "publication": "approved_pending_batch"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
