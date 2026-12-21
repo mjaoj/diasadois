@@ -3061,8 +3061,8 @@
       "variant_id": "estudo-01-a-ilha",
       "variant_name": "Estudo 01 — A ilha",
       "date": "2026-12-21",
-      "state": "pending_author_review",
-      "approved": false,
+      "state": "aesthetically_approved",
+      "approved": true,
       "integrated": false,
       "html": {
         "file": "Como-Fumo-Estudo-01-A-ilha.html",
@@ -3161,7 +3161,9 @@
       "design": "Campo gráfico persistente à direita, alternância tipográfica entre «Como» sans leve e «Fumo» serifada itálica, título legível e prosa Georgia. Quatro letras da palavra «ilha», recorte literal do texto, compõem um campo autônomo; entre névoa, encontro, despedida, convergência dos afetos, túnel com traço âmbar e desvanecimento, a palavra aproxima-se, inclina-se e dispersa-se com a leitura. Paleta papel, azul acinzentado, grafite e âmbar, derivada das duas fotos; sem nova imagem nem simulação acústica, sem duplicar imagens no grafismo. Faixa móvel ~30% da altura útil, campo direito no desktop, modo Só conteúdo; tipografia e gramática do Estudo 02 de Absinto, O Paul da Serra 01 (HTML aprovado recuperado e SHA-256 confirmado) e composições anteriores, sem repetir suas soluções.",
       "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados em ordem, interpolação nas posições, retorno, Só conteúdo ida/volta, ampliação 2/2 com fechamento. Sem referências HTTP externas. Reconstituição exata do corpo Atom e JPEGs embutidos idênticos. Library e Drive: HTML e duas fotografias recuperados e comparados byte a byte (3/3 em cada). Chromium local sem binário; tentativa de abertura do arquivo privado no Chrome remoto bloqueada pela política de URLs, sem renderização real nem evidência visual desktop/mobile da composição. Não afirmar homologação funcional.",
       "functional_homologation": "not_confirmed",
-      "publication": "not_authorized"
+      "publication": "approved_pending_batch",
+      "approved_on": "2026-12-21",
+      "author_decision": "Miguel, 21/12/2026: «Aprovo Como Fumo — Estudo 01 — A ilha, SHA-256 3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7. Registre e continue.»"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."

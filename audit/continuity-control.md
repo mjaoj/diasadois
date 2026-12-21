@@ -1125,3 +1125,10 @@ Todos os áudios associados a obras do Dias a Dois devem ser armazenados no repo
 - Como-Fumo-fotografia-79.jpg, 25927 bytes, SHA-256 c3eae5a759958acf77cf31ae8526508c7791c85bf9921e1627c0096ce706e77f, 500×375. Takeout 79.jpg, Atom BLOGGER_PHOTO_ID_5369970496748735154, 79.jpg.json timestamp 1250293687000, inventário photo-018; túnel iluminado inspecionado visualmente, embutido à direita no lugar original sem recompressão.
 - HTML imutável `Como-Fumo-Estudo-01-A-ilha.html`, 97658 bytes, SHA-256 `3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7`. JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados em ordem, interpolação nas posições, retorno, Só conteúdo ida/volta, ampliação 2/2 com fechamento. Sem referências HTTP externas. Reconstituição exata do corpo Atom e JPEGs embutidos idênticos. Library e Drive: HTML e duas fotografias recuperados e comparados byte a byte (3/3 em cada). Chromium local sem binário; tentativa de abertura do arquivo privado no Chrome remoto bloqueada pela política de URLs, sem renderização real nem evidência visual desktop/mobile da composição. Não afirmar homologação funcional.
 - Lote 10: 2/10 aprovações, 120 integrações anteriores. Aguarda decisão estética individual; nenhuma integração ou publicação deste estudo.
+
+
+### 21/12/2026 — Como Fumo: aprovação estética do Estudo 01
+
+- Miguel, 21/12/2026: «Aprovo Como Fumo — Estudo 01 — A ilha, SHA-256 3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7. Registre e continue.»
+- HTML imutável `Como-Fumo-Estudo-01-A-ilha.html`, 97658 bytes, SHA-256 `3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7`. Evidências e custódia privada do HTML e das duas fotografias preservadas, sem repetir testes nem alterar a composição.
+- Lote 10: 3/10 aprovações; 120 composições integradas anteriormente. Próxima obra elegível: Saturdays (Angelus, 22/08/2009, p-3974530358063486058). Sem integração/publicação individual.
