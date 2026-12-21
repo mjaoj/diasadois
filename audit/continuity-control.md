@@ -1090,3 +1090,10 @@ Todos os áudios associados a obras do Dias a Dois devem ser armazenados no repo
 - O-Paul-da-Serra-fotografia-76.jpg, 63968 bytes, SHA-256 08227969d69ee0b78e1b1d4b7297edcedea35a617a6b772c13d14e472e43dc3c, 500×375; Takeout 76(1).jpg, BLOGGER_PHOTO_ID_5369963530979049650; 76.jpg(1).json timestamp 1250292065000, inventário photo-132; fotografia inspecionada visualmente; bytes não recomprimidos.
 - HTML imutável `O-Paul-da-Serra-Estudo-01-Azul-desmaiado.html`, 308405 bytes, SHA-256 `8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc`. JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados, retorno, Só conteúdo nos dois sentidos, quatro diálogos de ampliação e fechamento. Quatro JPEGs decodificados, inspeção visual dos originais e hashes idênticos aos embutidos. Zero referências HTTP externas no HTML. Library e Drive: cinco arquivos relidos e comparados byte a byte em ambos. Chromium local sem binário; não há renderização real nem inspeção visual da composição em desktop/mobile.
 - Lote 10: 0/10 aprovações, 120 integradas anteriores. Aguarda exclusivamente a decisão estética individual. Nenhuma integração ou publicação deste estudo.
+
+
+### 21/12/2026 — O Paul da Serra: aprovação estética
+
+- Miguel, 21/12/2026: «Aprovo O Paul da Serra — Estudo 01 — Azul desmaiado, SHA-256 8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc. Registre e continue.»
+- HTML imutável `O-Paul-da-Serra-Estudo-01-Azul-desmaiado.html`, 308405 bytes, SHA-256 `8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc`. Preservadas as evidências de leitura de volta de Library e Drive do estudo e das quatro fotografias; nenhum teste repetido nem modificação de arquivos aprovados.
+- Lote 10: 1/10 aprovações, 120 composições integradas. Próxima obra elegível: Absinto (Saavedra, 19/08/2009, p-8515930727549371286). Sem integração/publicação individual.

@@ -2804,8 +2804,8 @@
       "variant_id": "estudo-01-azul-desmaiado",
       "variant_name": "Estudo 01 — Azul desmaiado",
       "date": "2026-12-20",
-      "state": "pending_author_review",
-      "approved": false,
+      "state": "aesthetically_approved",
+      "approved": true,
       "integrated": false,
       "html": {
         "file": "O-Paul-da-Serra-Estudo-01-Azul-desmaiado.html",
@@ -2961,7 +2961,9 @@
       "design": "Duas linhas em contraponto, segmentadas por incisões, regulam distância, extensão, inclinação e cor ao longo dos seis parágrafos: mesa, conversa e câmera, subida da serra, conversa desigual, lagoa fria e subida em silêncio. No fecho, linhas horizontais se aproximam num campo azul desmaiado, uma haste vertical alusiva à torre da última fotografia; não é mapa ou medição acústica. Três fotos em P&B e última foto colorida preservadas no texto e sem reprocessamento. Campo persistente à esquerda, faixa de ~30% da altura útil no móvel e modo Só conteúdo; quatro diálogos de ampliação. Direção artística relida e referência dos HTMLs aprovados Machico 03, Radar 01, Paula 01 e A Flor do Mal 01 recuperados e preservados no lote 09.",
       "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados, retorno, Só conteúdo nos dois sentidos, quatro diálogos de ampliação e fechamento. Quatro JPEGs decodificados, inspeção visual dos originais e hashes idênticos aos embutidos. Zero referências HTTP externas no HTML. Library e Drive: cinco arquivos relidos e comparados byte a byte em ambos. Chromium local sem binário; não há renderização real nem inspeção visual da composição em desktop/mobile.",
       "functional_homologation": "not_confirmed",
-      "publication": "not_authorized"
+      "publication": "approved_pending_batch",
+      "approved_on": "2026-12-21",
+      "author_decision": "Miguel, 21/12/2026: «Aprovo O Paul da Serra — Estudo 01 — Azul desmaiado, SHA-256 8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc. Registre e continue.»"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
