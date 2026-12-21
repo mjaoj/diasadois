@@ -3078,7 +3078,23 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-10",
+      "archive_status": "dual_private_readback_sha256_verified",
+      "study_checkpoint": {
+        "date": "2026-12-21",
+        "variant_id": "estudo-01-a-ilha",
+        "variant_name": "Estudo 01 — A ilha",
+        "html_file": "Como-Fumo-Estudo-01-A-ilha.html",
+        "html_sha256": "3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7",
+        "html_bytes": 97658,
+        "state": "pending_author_review",
+        "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados em ordem, interpolação nas posições, retorno, Só conteúdo ida/volta, ampliação 2/2 com fechamento. Sem referências HTTP externas. Reconstituição exata do corpo Atom e JPEGs embutidos idênticos. Library e Drive: HTML e duas fotografias recuperados e comparados byte a byte (3/3 em cada). Chromium local sem binário; tentativa de abertura do arquivo privado no Chrome remoto bloqueada pela política de URLs, sem renderização real nem evidência visual desktop/mobile da composição. Não afirmar homologação funcional.",
+        "archives": "HTML e duas fotografias privados em Library e Drive; 3/3 recuperados de ambos, bytes idênticos, sem compartilhamento.",
+        "contains_original_media": true,
+        "media_reconciliation": "Takeout 78(2).jpg (não 78.jpg/78(1).jpg de outra data), Atom BLOGGER_PHOTO_ID_5369970248977450530, 78.jpg(2).json timestamp 1250293629000, inventário recoveredImages photo-133; fotografia azulada inspecionada visualmente, embutida à esquerda no lugar original sem recompressão. Takeout 79.jpg, Atom BLOGGER_PHOTO_ID_5369970496748735154, 79.jpg.json timestamp 1250293687000, inventário photo-018; túnel iluminado inspecionado visualmente, embutido à direita no lugar original sem recompressão.",
+        "design": "Campo gráfico persistente à direita, alternância tipográfica entre «Como» sans leve e «Fumo» serifada itálica, título legível e prosa Georgia. Quatro letras da palavra «ilha», recorte literal do texto, compõem um campo autônomo; entre névoa, encontro, despedida, convergência dos afetos, túnel com traço âmbar e desvanecimento, a palavra aproxima-se, inclina-se e dispersa-se com a leitura. Paleta papel, azul acinzentado, grafite e âmbar, derivada das duas fotos; sem nova imagem nem simulação acústica, sem duplicar imagens no grafismo. Faixa móvel ~30% da altura útil, campo direito no desktop, modo Só conteúdo; tipografia e gramática do Estudo 02 de Absinto, O Paul da Serra 01 (HTML aprovado recuperado e SHA-256 confirmado) e composições anteriores, sem repetir suas soluções."
+      },
+      "integration_status": "pending_author_review"
     },
     {
       "id": "p-2888583947136442517",
@@ -9506,9 +9522,9 @@
       "id": "p-8609850581484203634",
       "title": "Como Fumo",
       "batch": "lote-10",
-      "state": "no_individual_review_recorded"
+      "state": "pending_author_review"
     },
-    "next_action": "Prosseguir com Como Fumo (3ª obra do lote 10). Lote 10 2/10; 120 integradas. Não reabrir variante Absinto aprovada.",
+    "next_action": "Aguardar decisão estética de Como Fumo, Estudo 01 — A ilha, SHA-256 3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7. Lote 10 2/10, 120 integradas.",
     "audio_policy": {
       "date": "2026-12-20",
       "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
@@ -9520,20 +9536,17 @@
     },
     "current_study": {
       "date": "2026-12-21",
-      "variant_id": "estudo-02",
-      "variant_name": "Estudo 02",
-      "html_file": "Absinto-Estudo-02.html",
-      "html_sha256": "9e6f85bb61caef16341e5b05fe5ba99c7240528581b8db9f3d3ad873432a676a",
-      "html_bytes": 10193,
-      "state": "aesthetically_approved",
-      "archives": "HTML anexo recebido nesta conversa (Library libfile_54a05240b2c48191aec644872fbd49f3); arquivo local com SHA-256 calculado. Cópia privada nova no Drive 1E--8qHzEzI0ZVG9b5nJccCfU5Viv5f0Y: tamanho, SHA-256 e shared=false confirmados por metadados. Não houve releitura independente da Library, nem publicação do HTML.",
-      "contains_original_media": false,
-      "media_reconciliation": "Sem imagem, áudio, vídeo ou comentários associados no Atom e inventário.",
-      "design": "Campo gráfico persistente à esquerda, título em Helvetica Neue/Arial sans-serif leve (300), corpo Georgia/serifado, metadados sans-serif, papel aquecido, grafite, verde e amarelo. Retângulo contornado, preenchimento verde progressivo, inclinação/deslocamento, desfocagem gradual do grafismo e título durante a leitura, e retângulo luminoso amarelo no fecho; modo Só conteúdo. Faixa móvel fixa em 30vh. Não se trata do Estudo 01 de quatro planos.",
-      "tests": "Integridade e tipografia verificadas por inspeção conforme evidências. Tentativa de navegador indisponível (binário ausente); sem homologação funcional ou evidência de renderização.",
-      "typography_review": "A pedido explícito de Miguel, comparação por inspeção do CSS do anexo com a direção artística v0.1 no Drive e assets/site.css, os ports publicados Machico, Descendo, Paula, O Vinho de Volta e Camelo. Coerente com protagonismo do título, contraponto sans/serifada, escala, espaço negativo e tipografia cinética; Machico e Descendo têm títulos sans; Paula, Machico, Descendo e Vinho usam Georgia no corpo. Difere da interface geral (Bricolage Grotesque e Newsreader com fallbacks) por adotar as famílias de sistema; não há exigência de uma família única. O título móvel (13vw) em coluna de 46% pode ficar apertado em telas muito estreitas; não foi possível inspecionar visualmente: wrapper Chromium existe mas binário ausente. Não foi feita alteração estética, não há afirmação de homologação em navegador.",
-      "approval_evidence": "Miguel, 21/12/2026, em correção explícita da retomada e anexando o HTML: «Não foi aí. Aprovamos a proposta em anexo.»; o anexo é Absinto-Estudo-02.html, 10193 bytes, SHA-256 9e6f85bb61caef16341e5b05fe5ba99c7240528581b8db9f3d3ad873432a676a. A data/evidência original da primeira aprovação não foi recuperada; esta confirmação do autor identifica inequivocamente a variante aprovada.",
-      "approved_on": "2026-12-21"
+      "variant_id": "estudo-01-a-ilha",
+      "variant_name": "Estudo 01 — A ilha",
+      "html_file": "Como-Fumo-Estudo-01-A-ilha.html",
+      "html_sha256": "3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7",
+      "html_bytes": 97658,
+      "state": "pending_author_review",
+      "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados em ordem, interpolação nas posições, retorno, Só conteúdo ida/volta, ampliação 2/2 com fechamento. Sem referências HTTP externas. Reconstituição exata do corpo Atom e JPEGs embutidos idênticos. Library e Drive: HTML e duas fotografias recuperados e comparados byte a byte (3/3 em cada). Chromium local sem binário; tentativa de abertura do arquivo privado no Chrome remoto bloqueada pela política de URLs, sem renderização real nem evidência visual desktop/mobile da composição. Não afirmar homologação funcional.",
+      "archives": "HTML e duas fotografias privados em Library e Drive; 3/3 recuperados de ambos, bytes idênticos, sem compartilhamento.",
+      "contains_original_media": true,
+      "media_reconciliation": "Takeout 78(2).jpg (não 78.jpg/78(1).jpg de outra data), Atom BLOGGER_PHOTO_ID_5369970248977450530, 78.jpg(2).json timestamp 1250293629000, inventário recoveredImages photo-133; fotografia azulada inspecionada visualmente, embutida à esquerda no lugar original sem recompressão. Takeout 79.jpg, Atom BLOGGER_PHOTO_ID_5369970496748735154, 79.jpg.json timestamp 1250293687000, inventário photo-018; túnel iluminado inspecionado visualmente, embutido à direita no lugar original sem recompressão.",
+      "design": "Campo gráfico persistente à direita, alternância tipográfica entre «Como» sans leve e «Fumo» serifada itálica, título legível e prosa Georgia. Quatro letras da palavra «ilha», recorte literal do texto, compõem um campo autônomo; entre névoa, encontro, despedida, convergência dos afetos, túnel com traço âmbar e desvanecimento, a palavra aproxima-se, inclina-se e dispersa-se com a leitura. Paleta papel, azul acinzentado, grafite e âmbar, derivada das duas fotos; sem nova imagem nem simulação acústica, sem duplicar imagens no grafismo. Faixa móvel ~30% da altura útil, campo direito no desktop, modo Só conteúdo; tipografia e gramática do Estudo 02 de Absinto, O Paul da Serra 01 (HTML aprovado recuperado e SHA-256 confirmado) e composições anteriores, sem repetir suas soluções."
     }
   },
   "previous_checkpoint_lote09": {

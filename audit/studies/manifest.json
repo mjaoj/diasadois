@@ -3054,6 +3054,114 @@
       "tests": "Integridade e tipografia verificadas por inspeção conforme evidências. Tentativa de navegador indisponível (binário ausente); sem homologação funcional ou evidência de renderização.",
       "functional_homologation": "not_confirmed",
       "publication": "approved_pending_batch"
+    },
+    {
+      "post_id": "p-8609850581484203634",
+      "title": "Como Fumo",
+      "variant_id": "estudo-01-a-ilha",
+      "variant_name": "Estudo 01 — A ilha",
+      "date": "2026-12-21",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "Como-Fumo-Estudo-01-A-ilha.html",
+        "sha256": "3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7",
+        "bytes": 97658,
+        "archive": [
+          {
+            "provider": "library",
+            "library_file_id": "libfile_c5315b2b16f881918a315e8081b84d13",
+            "file_id": "file_000000006704820eaa4360561455e946",
+            "readback_verified": true,
+            "verified_on": "2026-12-21",
+            "verified_sha256": "3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7",
+            "verified_bytes": 97658
+          },
+          {
+            "provider": "drive",
+            "file_id": "1PRjli2rZ0uoLp1ylu87fupAfL4c_6Yjk",
+            "readback_verified": true,
+            "verified_on": "2026-12-21",
+            "verified_sha256": "3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7",
+            "verified_bytes": 97658,
+            "shared": false
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "ZIP canônico SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe; Atom SHA-256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c; entrada Atom serializada SHA-256 c5f3d9c3552d70084da45c992a1f1f8d5409fc8da960138ce637871978b3d951; corpo Atom 4676 bytes SHA-256 5378a76d092d9eee171721be88517b40a000cc58cc0aebe6edcc952f3b975e6b. Corpus data/posts-2.js blob a2f060ad3f3af6c07312354836054a2b3af0b893: equivalência literal após normalização exclusiva de br e substituição dos invólucros técnicos fotográficos pelos mesmos marcadores, 3321 bytes SHA-256 9a3ab5bffffb3ae5a8cd1b7123a658b314a4e5370d5e747582240d408acf6c6b. Corpo Atom integral reconstituído byte a byte removendo seis marcadores vazios e revertendo os dois invólucros técnicos; JPEGs embutidos idênticos. Metadados, 0 comentários no feed e ausência de áudio confirmados. O corpus tinha marcador de referência externa para 78.jpg; recuperada a fotografia autêntica no lugar original."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "file": "Como-Fumo-fotografia-78.jpg",
+          "sha256": "6d174a4972e88cddaf262b35c67c40fd8aa3d42d2501ff8f70f83677e9c98a19",
+          "bytes": 37065,
+          "archive": [
+            {
+              "provider": "library",
+              "library_file_id": "libfile_bd9bf1e18e6c8191bc8473a13e2c46c2",
+              "file_id": "file_000000006a30820e9b046c90aec6eb83",
+              "readback_verified": true,
+              "verified_on": "2026-12-21",
+              "verified_sha256": "6d174a4972e88cddaf262b35c67c40fd8aa3d42d2501ff8f70f83677e9c98a19",
+              "verified_bytes": 37065
+            },
+            {
+              "provider": "drive",
+              "file_id": "1tbP_sHX2q-RPNjrR0GEUJho1JxuCDiF6",
+              "readback_verified": true,
+              "verified_on": "2026-12-21",
+              "verified_sha256": "6d174a4972e88cddaf262b35c67c40fd8aa3d42d2501ff8f70f83677e9c98a19",
+              "verified_bytes": 37065,
+              "shared": false
+            }
+          ],
+          "dimensions": [
+            500,
+            375
+          ],
+          "association": "source_verified",
+          "source": "Takeout 78(2).jpg (não 78.jpg/78(1).jpg de outra data), Atom BLOGGER_PHOTO_ID_5369970248977450530, 78.jpg(2).json timestamp 1250293629000, inventário recoveredImages photo-133; fotografia azulada inspecionada visualmente, embutida à esquerda no lugar original sem recompressão."
+        },
+        {
+          "file": "Como-Fumo-fotografia-79.jpg",
+          "sha256": "c3eae5a759958acf77cf31ae8526508c7791c85bf9921e1627c0096ce706e77f",
+          "bytes": 25927,
+          "archive": [
+            {
+              "provider": "library",
+              "library_file_id": "libfile_822523288b34819181847259731a5211",
+              "file_id": "file_00000000b244820e92ada53e4a9abcaf",
+              "readback_verified": true,
+              "verified_on": "2026-12-21",
+              "verified_sha256": "c3eae5a759958acf77cf31ae8526508c7791c85bf9921e1627c0096ce706e77f",
+              "verified_bytes": 25927
+            },
+            {
+              "provider": "drive",
+              "file_id": "163oF7ot2zxQixpFtGdDmWhBaVExZlqh3",
+              "readback_verified": true,
+              "verified_on": "2026-12-21",
+              "verified_sha256": "c3eae5a759958acf77cf31ae8526508c7791c85bf9921e1627c0096ce706e77f",
+              "verified_bytes": 25927,
+              "shared": false
+            }
+          ],
+          "dimensions": [
+            500,
+            375
+          ],
+          "association": "source_verified",
+          "source": "Takeout 79.jpg, Atom BLOGGER_PHOTO_ID_5369970496748735154, 79.jpg.json timestamp 1250293687000, inventário photo-018; túnel iluminado inspecionado visualmente, embutido à direita no lugar original sem recompressão."
+        }
+      ],
+      "design": "Campo gráfico persistente à direita, alternância tipográfica entre «Como» sans leve e «Fumo» serifada itálica, título legível e prosa Georgia. Quatro letras da palavra «ilha», recorte literal do texto, compõem um campo autônomo; entre névoa, encontro, despedida, convergência dos afetos, túnel com traço âmbar e desvanecimento, a palavra aproxima-se, inclina-se e dispersa-se com a leitura. Paleta papel, azul acinzentado, grafite e âmbar, derivada das duas fotos; sem nova imagem nem simulação acústica, sem duplicar imagens no grafismo. Faixa móvel ~30% da altura útil, campo direito no desktop, modo Só conteúdo; tipografia e gramática do Estudo 02 de Absinto, O Paul da Serra 01 (HTML aprovado recuperado e SHA-256 confirmado) e composições anteriores, sem repetir suas soluções.",
+      "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados em ordem, interpolação nas posições, retorno, Só conteúdo ida/volta, ampliação 2/2 com fechamento. Sem referências HTTP externas. Reconstituição exata do corpo Atom e JPEGs embutidos idênticos. Library e Drive: HTML e duas fotografias recuperados e comparados byte a byte (3/3 em cada). Chromium local sem binário; tentativa de abertura do arquivo privado no Chrome remoto bloqueada pela política de URLs, sem renderização real nem evidência visual desktop/mobile da composição. Não afirmar homologação funcional.",
+      "functional_homologation": "not_confirmed",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
