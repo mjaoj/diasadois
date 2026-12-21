@@ -3164,6 +3164,62 @@
       "publication": "approved_pending_batch",
       "approved_on": "2026-12-21",
       "author_decision": "Miguel, 21/12/2026: «Aprovo Como Fumo — Estudo 01 — A ilha, SHA-256 3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7. Registre e continue.»"
+    },
+    {
+      "post_id": "p-3974530358063486058",
+      "title": "Saturdays",
+      "variant_id": "estudo-01-another-saturday",
+      "variant_name": "Estudo 01 — Another saturday",
+      "date": "2026-12-21",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "Saturdays-Estudo-01-Another-Saturday.html",
+        "sha256": "8d9f4b36dbf5cbe063d44656c10cd1b3f3b4696c55b1fb042b9b3a800d184ec4",
+        "bytes": 10303,
+        "archive": [
+          {
+            "provider": "library",
+            "library_file_id": "libfile_c1a650b002548191b0d80e7d82a90247",
+            "file_id": "file_00000000a6e4820e913b464816765576",
+            "readback_verified": true,
+            "verified_on": "2026-12-21",
+            "verified_sha256": "8d9f4b36dbf5cbe063d44656c10cd1b3f3b4696c55b1fb042b9b3a800d184ec4",
+            "verified_bytes": 10303
+          },
+          {
+            "provider": "drive",
+            "file_id": "1ZpdE-bWid2rR_OkySO9cJbcvHxliKIfM",
+            "readback_verified": true,
+            "verified_on": "2026-12-21",
+            "verified_sha256": "8d9f4b36dbf5cbe063d44656c10cd1b3f3b4696c55b1fb042b9b3a800d184ec4",
+            "verified_bytes": 10303,
+            "shared": false
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "ZIP canônico SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe; Atom SHA-256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c; entrada Atom serializada SHA-256 0e855767ce80536c6972009a93ede244684b8ae50c1f86a427ecd3f3ec10c142; corpo Atom 1248 bytes SHA-256 b45d947f0ed2990c4431dbe14a1a43c5f213fb1a8637d779e234cce4c1412d10. Corpus data/posts-2.js blob a2f060ad3f3af6c07312354836054a2b3af0b893: equivalência literal após normalização exclusiva de br, invólucro técnico do acionador sonoro e span itálico/em da data final; 481 bytes SHA-256 97550228b511652bf08355848b6b9e5bfdb896813b49db2b04da75bc3489743b. Corpo Atom integral reconstituído byte a byte revertendo o player para o acionador histórico; versos, estrofes, data de escrita de 22 de Setembro de 2002, alinhamento à direita e itálico preservados. Metadados, 0 comentários no feed, sem fotografia autoral; listen.png no Atom é ícone técnico do acionador sonoro, representado pelo player local na mesma posição."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [],
+      "audio_delivery": {
+        "path": "media/local/audio/4e9b85472e537a90a0bc7c7050a2a1aaf05f3c56073f6910aafe7f98fe442051.mp3",
+        "url": "https://mjaoj.github.io/diasadois/media/local/audio/4e9b85472e537a90a0bc7c7050a2a1aaf05f3c56073f6910aafe7f98fe442051.mp3",
+        "bytes": 583808,
+        "git_blob_sha": "390338490e66593b5bdf429ab4bdd4a49ae02abb",
+        "sha256": "4e9b85472e537a90a0bc7c7050a2a1aaf05f3c56073f6910aafe7f98fe442051",
+        "duration_seconds": 36.370438,
+        "evidence": "Gravação de Saturdays associada ao acionador sonoro do Atom, correspondência direta com DAD_RECOVERED_AUDIO.local em assets/site.js. MP3 GitHub recuperado, SHA-256, tamanho e blob Git coincidentes; ffprobe confirma MP3 44100 Hz estéreo, 36,370438 s. Decodificação ffmpeg mono 8 kHz, 36,3625 s; 182 janelas RMS de 200 ms normalizadas pelo pico RMS medido. Envelope numérico incluído no JS do HTML para modular tipografia, sem alinhamento forçado de áudio a versos. Não duplicar MP3 no Drive/Library ou publicar arquivo novo.",
+        "autoplay": "native autoplay e tentativa inicial via JS; controles nativos preservados quando bloqueado; pausa/retomada/busca e interrupção na saída.",
+        "functional_test": "DOM simulado, autoplay permitido e bloqueado com acionamento manual, modulação por valores RMS reais, pausa, busca, fim/reinício, Só conteúdo e saída; reprodução real no GitHub Pages não confirmada"
+      },
+      "design": "Título sans leve no campo persistente esquerdo, prosa Georgia e quatro estrofes intactas na leitura; recorte literal «another saturday» em duas linhas (serifada itálica azul e sans grafite), progressão temporal marcada por traço âmbar, com espaçamento e deslocamentos modulados pela amplitude RMS medida da gravação. A repetição adiada evocada pelo verso final informa o movimento sem associar energia a verso ou estado emocional específico. Campo móvel de 30% da altura útil, modo Só conteúdo e único player na leitura, sem imagem acrescentada. Gramática das composições aprovadas de Paula e Nume consultadas no site integrado, além de Como Fumo e Absinto; diferenciação expressiva pela tipografia modulada pelo próprio áudio.",
+      "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390 com permissão/bloqueio de autoplay e acionamento manual, energia RMS real em posições amostradas, pausa, busca, fim/reinício, Só conteúdo e saída. MP3 existente verificado por bytes, hash, blob e ffprobe. HTML e corpo autoral verificados, Library e Drive recuperados com bytes idênticos. Chromium local sem binário, abertura local em navegador remoto bloqueada no estudo imediatamente anterior; não repetir tentativa inviável, renderização visual desktop/mobile e reprodução efetiva ainda não confirmadas.",
+      "functional_homologation": "not_confirmed",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."

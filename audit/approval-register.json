@@ -3126,7 +3126,23 @@
       "module": null,
       "deployment": "not_applicable",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": "lote-10",
+      "archive_status": "dual_private_readback_sha256_verified",
+      "study_checkpoint": {
+        "date": "2026-12-21",
+        "variant_id": "estudo-01-another-saturday",
+        "variant_name": "Estudo 01 — Another saturday",
+        "html_file": "Saturdays-Estudo-01-Another-Saturday.html",
+        "html_sha256": "8d9f4b36dbf5cbe063d44656c10cd1b3f3b4696c55b1fb042b9b3a800d184ec4",
+        "html_bytes": 10303,
+        "state": "pending_author_review",
+        "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390 com permissão/bloqueio de autoplay e acionamento manual, energia RMS real em posições amostradas, pausa, busca, fim/reinício, Só conteúdo e saída. MP3 existente verificado por bytes, hash, blob e ffprobe. HTML e corpo autoral verificados, Library e Drive recuperados com bytes idênticos. Chromium local sem binário, abertura local em navegador remoto bloqueada no estudo imediatamente anterior; não repetir tentativa inviável, renderização visual desktop/mobile e reprodução efetiva ainda não confirmadas.",
+        "archives": "HTML privado em Library e Drive, ambos recuperados e comparados byte a byte, sem compartilhamento",
+        "contains_original_media": true,
+        "media_reconciliation": "Gravação de Saturdays associada ao acionador sonoro do Atom, correspondência direta com DAD_RECOVERED_AUDIO.local em assets/site.js. MP3 GitHub recuperado, SHA-256, tamanho e blob Git coincidentes; ffprobe confirma MP3 44100 Hz estéreo, 36,370438 s. Decodificação ffmpeg mono 8 kHz, 36,3625 s; 182 janelas RMS de 200 ms normalizadas pelo pico RMS medido. Envelope numérico incluído no JS do HTML para modular tipografia, sem alinhamento forçado de áudio a versos. Não duplicar MP3 no Drive/Library ou publicar arquivo novo.",
+        "design": "Título sans leve no campo persistente esquerdo, prosa Georgia e quatro estrofes intactas na leitura; recorte literal «another saturday» em duas linhas (serifada itálica azul e sans grafite), progressão temporal marcada por traço âmbar, com espaçamento e deslocamentos modulados pela amplitude RMS medida da gravação. A repetição adiada evocada pelo verso final informa o movimento sem associar energia a verso ou estado emocional específico. Campo móvel de 30% da altura útil, modo Só conteúdo e único player na leitura, sem imagem acrescentada. Gramática das composições aprovadas de Paula e Nume consultadas no site integrado, além de Como Fumo e Absinto; diferenciação expressiva pela tipografia modulada pelo próprio áudio."
+      },
+      "integration_status": "pending_author_review"
     },
     {
       "id": "p-6963563483176612340",
@@ -9524,9 +9540,9 @@
       "id": "p-3974530358063486058",
       "title": "Saturdays",
       "batch": "lote-10",
-      "state": "no_individual_review_recorded"
+      "state": "pending_author_review"
     },
-    "next_action": "Prosseguir com Saturdays (4ª obra do lote 10). Lote 10 3/10, 120 integradas.",
+    "next_action": "Aguardar decisão estética de Saturdays, Estudo 01 — Another saturday, SHA-256 8d9f4b36dbf5cbe063d44656c10cd1b3f3b4696c55b1fb042b9b3a800d184ec4. Lote 10 3/10, 120 integradas.",
     "audio_policy": {
       "date": "2026-12-20",
       "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
@@ -9538,19 +9554,17 @@
     },
     "current_study": {
       "date": "2026-12-21",
-      "variant_id": "estudo-01-a-ilha",
-      "variant_name": "Estudo 01 — A ilha",
-      "html_file": "Como-Fumo-Estudo-01-A-ilha.html",
-      "html_sha256": "3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7",
-      "html_bytes": 97658,
-      "state": "aesthetically_approved",
-      "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados em ordem, interpolação nas posições, retorno, Só conteúdo ida/volta, ampliação 2/2 com fechamento. Sem referências HTTP externas. Reconstituição exata do corpo Atom e JPEGs embutidos idênticos. Library e Drive: HTML e duas fotografias recuperados e comparados byte a byte (3/3 em cada). Chromium local sem binário; tentativa de abertura do arquivo privado no Chrome remoto bloqueada pela política de URLs, sem renderização real nem evidência visual desktop/mobile da composição. Não afirmar homologação funcional.",
-      "archives": "HTML e duas fotografias privados em Library e Drive; 3/3 recuperados de ambos, bytes idênticos, sem compartilhamento.",
+      "variant_id": "estudo-01-another-saturday",
+      "variant_name": "Estudo 01 — Another saturday",
+      "html_file": "Saturdays-Estudo-01-Another-Saturday.html",
+      "html_sha256": "8d9f4b36dbf5cbe063d44656c10cd1b3f3b4696c55b1fb042b9b3a800d184ec4",
+      "html_bytes": 10303,
+      "state": "pending_author_review",
+      "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390 com permissão/bloqueio de autoplay e acionamento manual, energia RMS real em posições amostradas, pausa, busca, fim/reinício, Só conteúdo e saída. MP3 existente verificado por bytes, hash, blob e ffprobe. HTML e corpo autoral verificados, Library e Drive recuperados com bytes idênticos. Chromium local sem binário, abertura local em navegador remoto bloqueada no estudo imediatamente anterior; não repetir tentativa inviável, renderização visual desktop/mobile e reprodução efetiva ainda não confirmadas.",
+      "archives": "HTML privado em Library e Drive, ambos recuperados e comparados byte a byte, sem compartilhamento",
       "contains_original_media": true,
-      "media_reconciliation": "Takeout 78(2).jpg (não 78.jpg/78(1).jpg de outra data), Atom BLOGGER_PHOTO_ID_5369970248977450530, 78.jpg(2).json timestamp 1250293629000, inventário recoveredImages photo-133; fotografia azulada inspecionada visualmente, embutida à esquerda no lugar original sem recompressão. Takeout 79.jpg, Atom BLOGGER_PHOTO_ID_5369970496748735154, 79.jpg.json timestamp 1250293687000, inventário photo-018; túnel iluminado inspecionado visualmente, embutido à direita no lugar original sem recompressão.",
-      "design": "Campo gráfico persistente à direita, alternância tipográfica entre «Como» sans leve e «Fumo» serifada itálica, título legível e prosa Georgia. Quatro letras da palavra «ilha», recorte literal do texto, compõem um campo autônomo; entre névoa, encontro, despedida, convergência dos afetos, túnel com traço âmbar e desvanecimento, a palavra aproxima-se, inclina-se e dispersa-se com a leitura. Paleta papel, azul acinzentado, grafite e âmbar, derivada das duas fotos; sem nova imagem nem simulação acústica, sem duplicar imagens no grafismo. Faixa móvel ~30% da altura útil, campo direito no desktop, modo Só conteúdo; tipografia e gramática do Estudo 02 de Absinto, O Paul da Serra 01 (HTML aprovado recuperado e SHA-256 confirmado) e composições anteriores, sem repetir suas soluções.",
-      "approval_evidence": "Miguel, 21/12/2026: «Aprovo Como Fumo — Estudo 01 — A ilha, SHA-256 3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7. Registre e continue.»",
-      "approved_on": "2026-12-21"
+      "media_reconciliation": "Gravação de Saturdays associada ao acionador sonoro do Atom, correspondência direta com DAD_RECOVERED_AUDIO.local em assets/site.js. MP3 GitHub recuperado, SHA-256, tamanho e blob Git coincidentes; ffprobe confirma MP3 44100 Hz estéreo, 36,370438 s. Decodificação ffmpeg mono 8 kHz, 36,3625 s; 182 janelas RMS de 200 ms normalizadas pelo pico RMS medido. Envelope numérico incluído no JS do HTML para modular tipografia, sem alinhamento forçado de áudio a versos. Não duplicar MP3 no Drive/Library ou publicar arquivo novo.",
+      "design": "Título sans leve no campo persistente esquerdo, prosa Georgia e quatro estrofes intactas na leitura; recorte literal «another saturday» em duas linhas (serifada itálica azul e sans grafite), progressão temporal marcada por traço âmbar, com espaçamento e deslocamentos modulados pela amplitude RMS medida da gravação. A repetição adiada evocada pelo verso final informa o movimento sem associar energia a verso ou estado emocional específico. Campo móvel de 30% da altura útil, modo Só conteúdo e único player na leitura, sem imagem acrescentada. Gramática das composições aprovadas de Paula e Nume consultadas no site integrado, além de Como Fumo e Absinto; diferenciação expressiva pela tipografia modulada pelo próprio áudio."
     }
   },
   "previous_checkpoint_lote09": {
