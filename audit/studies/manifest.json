@@ -2964,6 +2964,50 @@
       "publication": "approved_pending_batch",
       "approved_on": "2026-12-21",
       "author_decision": "Miguel, 21/12/2026: «Aprovo O Paul da Serra — Estudo 01 — Azul desmaiado, SHA-256 8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc. Registre e continue.»"
+    },
+    {
+      "post_id": "p-8515930727549371286",
+      "title": "Absinto",
+      "variant_id": "estudo-01-quatro-lugares",
+      "variant_name": "Estudo 01 — Quatro lugares",
+      "date": "2026-12-21",
+      "state": "pending_author_review",
+      "approved": false,
+      "integrated": false,
+      "html": {
+        "file": "Absinto-Estudo-01-Quatro-lugares.html",
+        "sha256": "793028668767baedb743998cb144aeb16b57e69622746133b3b6558549ae84a9",
+        "bytes": 11975,
+        "archive": [
+          {
+            "provider": "library",
+            "library_file_id": "libfile_12a6464701808191abcb92b7bdce6969",
+            "file_id": "file_000000008730820e90b4c9fe9fd1e19b",
+            "readback_verified": true,
+            "verified_on": "2026-12-21",
+            "verified_sha256": "793028668767baedb743998cb144aeb16b57e69622746133b3b6558549ae84a9",
+            "verified_bytes": 11975
+          },
+          {
+            "provider": "drive",
+            "file_id": "16T-84lWzEnS8BGuuNSU47bkYRQ3zvIPj",
+            "readback_verified": true,
+            "verified_on": "2026-12-21",
+            "verified_sha256": "793028668767baedb743998cb144aeb16b57e69622746133b3b6558549ae84a9",
+            "verified_bytes": 11975
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "ZIP canônico SHA-256 a7ce7771a64ec73fd4390f3aebaf25df655ced754a17337318692bf11b9fe4fe; Atom SHA-256 5b3f8012b458aeaea25cf40bccf4c3b5851e6f89ad9cc8154b040622f1315a2c, entrada serializada SHA-256 7f101e5ec93823d456b0eb026398bc9f9cbc1a8b4540ab1184081cdc439ff00e, corpo 3956 bytes SHA-256 1d24a9da4cff80ba2c48b656e5eb8f16768441ff9ffdb8346749daa76fb30544; corpus posts-2.js blob a2f060ad3f3af6c07312354836054a2b3af0b893, comparação literal após normalização exclusivamente técnica de br e span itálico/em, SHA-256 3e446e52f5c930a30befd95ad0ad4b950f62d388ed18f8a5bcba165c1f7087df. Corpo do HTML reconstituível byte a byte removendo apenas seis marcadores vazios; título, autoria, publicação, categorias e ausência de comentários/mídia confirmados no Atom e inventário."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [],
+      "design": "Campo gráfico persistente à direita, título serifado em escala ampla, grafite e verde. Quatro planos oblíquos comprimidos no primeiro parágrafo, se ordenam em quatro lugares à mesa na chegada, se sobrepõem em verde na digressão, cruzam olhares e proximidades no quarto parágrafo, se dispersam ao sair e cedem espaço ao retângulo luminoso final, alusivo ao letreiro do Hotel Belle Époque. Nenhuma associação fixa de forma a personagem, nem ilustração fotográfica nova; composição temporal ligada aos seis parágrafos. Faixa móvel persistente de cerca de 30% da altura útil e Só conteúdo. Direção artística do Drive relida; HTMLs aprovados Paul da Serra e Paula recuperados e consultados, SHA-256 coincidentes, sem repetir sua solução de duas linhas.",
+      "tests": "JS validado em Node, DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados em ordem e retorno, quatro formas, Só conteúdo ida/volta; HTML sem dependência externa. Chromium local sem binário executável; renderização real e inspeções visuais desktop/mobile não confirmadas. Library e Drive recuperados, comparação byte a byte idêntica.",
+      "functional_homologation": "not_confirmed",
+      "publication": "not_authorized"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
