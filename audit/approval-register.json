@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-21",
+  "updated_on": "2026-12-22",
   "baseline": {
     "protocol_blob": "48253d7ce2d8d4b2f2687fe6616c7e4488b357ae",
     "index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
@@ -3118,10 +3118,10 @@
       "title": "Saturdays",
       "author": "Angelus",
       "publication_date": "2009-08-22",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
+      "study_state": "approved",
+      "approved_version": "Estudo 03 — Painel de partidas",
+      "approval_evidence": "Miguel, 22/12/2026, em correção explícita da retomada no Claude, confirmou que o HTML anexado Saturdays-Estudo-03-Painel-de-partidas.html era a versão aprovada. A decisão identifica inequivocamente 782753 bytes, SHA-256 5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c. Aprovação estética; sem publicação individual.",
+      "approved_html_sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
       "integrated": false,
       "module": null,
       "deployment": "not_applicable",
@@ -3129,20 +3129,39 @@
       "batch": "lote-10",
       "archive_status": "dual_private_readback_sha256_verified",
       "study_checkpoint": {
-        "date": "2026-12-21",
-        "variant_id": "estudo-01-another-saturday",
-        "variant_name": "Estudo 01 — Another saturday",
-        "html_file": "Saturdays-Estudo-01-Another-Saturday.html",
-        "html_sha256": "8d9f4b36dbf5cbe063d44656c10cd1b3f3b4696c55b1fb042b9b3a800d184ec4",
-        "html_bytes": 10303,
-        "state": "pending_author_review",
-        "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390 com permissão/bloqueio de autoplay e acionamento manual, energia RMS real em posições amostradas, pausa, busca, fim/reinício, Só conteúdo e saída. MP3 existente verificado por bytes, hash, blob e ffprobe. HTML e corpo autoral verificados, Library e Drive recuperados com bytes idênticos. Chromium local sem binário, abertura local em navegador remoto bloqueada no estudo imediatamente anterior; não repetir tentativa inviável, renderização visual desktop/mobile e reprodução efetiva ainda não confirmadas.",
-        "archives": "HTML privado em Library e Drive, ambos recuperados e comparados byte a byte, sem compartilhamento",
+        "date": "2026-12-22",
+        "variant_id": "estudo-03-painel-de-partidas",
+        "variant_name": "Estudo 03 — Painel de partidas",
+        "html_file": "Saturdays-Estudo-03-Painel-de-partidas.html",
+        "html_sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
+        "html_bytes": 782753,
+        "state": "aesthetically_approved",
+        "archives": "HTML privado no Drive e na Library, ambos recuperados e comparados com o arquivo local por SHA-256; acesso preservado. Buscar pelo nome exato e conferir hash.",
         "contains_original_media": true,
-        "media_reconciliation": "Gravação de Saturdays associada ao acionador sonoro do Atom, correspondência direta com DAD_RECOVERED_AUDIO.local em assets/site.js. MP3 GitHub recuperado, SHA-256, tamanho e blob Git coincidentes; ffprobe confirma MP3 44100 Hz estéreo, 36,370438 s. Decodificação ffmpeg mono 8 kHz, 36,3625 s; 182 janelas RMS de 200 ms normalizadas pelo pico RMS medido. Envelope numérico incluído no JS do HTML para modular tipografia, sem alinhamento forçado de áudio a versos. Não duplicar MP3 no Drive/Library ou publicar arquivo novo.",
-        "design": "Título sans leve no campo persistente esquerdo, prosa Georgia e quatro estrofes intactas na leitura; recorte literal «another saturday» em duas linhas (serifada itálica azul e sans grafite), progressão temporal marcada por traço âmbar, com espaçamento e deslocamentos modulados pela amplitude RMS medida da gravação. A repetição adiada evocada pelo verso final informa o movimento sem associar energia a verso ou estado emocional específico. Campo móvel de 30% da altura útil, modo Só conteúdo e único player na leitura, sem imagem acrescentada. Gramática das composições aprovadas de Paula e Nume consultadas no site integrado, além de Como Fumo e Absinto; diferenciação expressiva pela tipografia modulada pelo próprio áudio."
+        "media_reconciliation": "O MP3 embutido tem 583808 bytes, SHA-256 4e9b85472e537a90a0bc7c7050a2a1aaf05f3c56073f6910aafe7f98fe442051, idêntico ao arquivo canônico já existente no GitHub. Na integração técnica futura, aplicar a regra transversal de áudio no GitHub sem modificar o HTML imutável arquivado.",
+        "design": "Painel de partidas com 27 células em nove colunas e letras que alternam cinco excertos literais de versos, animação de caracteres e acionamento do painel. Campo persistente à esquerda, título Georgia, corpo Georgia, metadados Arial, papel quase branco, grafite e amarelo de contraste. Faixa gráfica de 30dvh nas telas estreitas, modo Só conteúdo e player único. Preservar esta solução autoral exata; não confundir com a variante Another saturday.",
+        "tests": "HTML anexado pelo autor, cópias privadas do Drive e da Library recuperadas e SHA-256 idêntico ao arquivo local. Cotejo das palavras, versos, estrofes e data de escrita com o corpo autoral do Estudo 01 previamente reconciliado: idênticos, com apenas quebra técnica inicial antes de Today; data alinhada à direita e em itálico. MP3 incorporado decodificado: 583808 bytes e SHA-256 idêntico ao MP3 canônico do GitHub. Sem novo teste de renderização ou reprodução por esta operação; não reabrir avaliação já aprovada.",
+        "approval_evidence": "Miguel, 22/12/2026, em correção explícita da retomada no Claude, confirmou que o HTML anexado Saturdays-Estudo-03-Painel-de-partidas.html era a versão aprovada. A decisão identifica inequivocamente 782753 bytes, SHA-256 5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c. Aprovação estética; sem publicação individual.",
+        "approved_on": "2026-12-22"
       },
-      "integration_status": "pending_author_review"
+      "integration_status": "approved_pending_batch",
+      "previous_study_checkpoints": [
+        {
+          "date": "2026-12-21",
+          "variant_id": "estudo-01-another-saturday",
+          "variant_name": "Estudo 01 — Another saturday",
+          "html_file": "Saturdays-Estudo-01-Another-Saturday.html",
+          "html_sha256": "8d9f4b36dbf5cbe063d44656c10cd1b3f3b4696c55b1fb042b9b3a800d184ec4",
+          "html_bytes": 10303,
+          "state": "superseded_by_author_selection",
+          "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390 com permissão/bloqueio de autoplay e acionamento manual, energia RMS real em posições amostradas, pausa, busca, fim/reinício, Só conteúdo e saída. MP3 existente verificado por bytes, hash, blob e ffprobe. HTML e corpo autoral verificados, Library e Drive recuperados com bytes idênticos. Chromium local sem binário, abertura local em navegador remoto bloqueada no estudo imediatamente anterior; não repetir tentativa inviável, renderização visual desktop/mobile e reprodução efetiva ainda não confirmadas.",
+          "archives": "HTML privado em Library e Drive, ambos recuperados e comparados byte a byte, sem compartilhamento",
+          "contains_original_media": true,
+          "media_reconciliation": "Gravação de Saturdays associada ao acionador sonoro do Atom, correspondência direta com DAD_RECOVERED_AUDIO.local em assets/site.js. MP3 GitHub recuperado, SHA-256, tamanho e blob Git coincidentes; ffprobe confirma MP3 44100 Hz estéreo, 36,370438 s. Decodificação ffmpeg mono 8 kHz, 36,3625 s; 182 janelas RMS de 200 ms normalizadas pelo pico RMS medido. Envelope numérico incluído no JS do HTML para modular tipografia, sem alinhamento forçado de áudio a versos. Não duplicar MP3 no Drive/Library ou publicar arquivo novo.",
+          "design": "Título sans leve no campo persistente esquerdo, prosa Georgia e quatro estrofes intactas na leitura; recorte literal «another saturday» em duas linhas (serifada itálica azul e sans grafite), progressão temporal marcada por traço âmbar, com espaçamento e deslocamentos modulados pela amplitude RMS medida da gravação. A repetição adiada evocada pelo verso final informa o movimento sem associar energia a verso ou estado emocional específico. Campo móvel de 30% da altura útil, modo Só conteúdo e único player na leitura, sem imagem acrescentada. Gramática das composições aprovadas de Paula e Nume consultadas no site integrado, além de Como Fumo e Absinto; diferenciação expressiva pela tipografia modulada pelo próprio áudio.",
+          "note": "Autor rejeitou a retomada do Estudo 01 e confirmou expressamente o Estudo 03 anexado. Arquivo anterior e evidências preservados."
+        }
+      ]
     },
     {
       "id": "p-6963563483176612340",
@@ -9519,30 +9538,30 @@
   },
   "active_study_checkpoint": {
     "batch": "lote-10",
-    "approved_batch_entries": 3,
+    "approved_batch_entries": 4,
     "integrated_total": 120,
     "last_approval": {
-      "id": "p-8609850581484203634",
-      "title": "Como Fumo",
-      "variant": "estudo-01-a-ilha",
-      "sha256": "3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7"
-    },
-    "last_decision": {
-      "id": "p-8609850581484203634",
-      "title": "Como Fumo",
-      "variant": "estudo-01-a-ilha",
-      "sha256": "3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7",
-      "decision": "approved",
-      "date": "2026-12-21",
-      "evidence": "Miguel, 21/12/2026: «Aprovo Como Fumo — Estudo 01 — A ilha, SHA-256 3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7. Registre e continue.»"
-    },
-    "next_study": {
       "id": "p-3974530358063486058",
       "title": "Saturdays",
-      "batch": "lote-10",
-      "state": "pending_author_review"
+      "variant": "estudo-03-painel-de-partidas",
+      "sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c"
     },
-    "next_action": "Aguardar decisão estética de Saturdays, Estudo 01 — Another saturday, SHA-256 8d9f4b36dbf5cbe063d44656c10cd1b3f3b4696c55b1fb042b9b3a800d184ec4. Lote 10 3/10, 120 integradas.",
+    "last_decision": {
+      "id": "p-3974530358063486058",
+      "title": "Saturdays",
+      "variant": "estudo-03-painel-de-partidas",
+      "sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
+      "decision": "approved",
+      "date": "2026-12-22",
+      "evidence": "Miguel, 22/12/2026, em correção explícita da retomada no Claude, confirmou que o HTML anexado Saturdays-Estudo-03-Painel-de-partidas.html era a versão aprovada. A decisão identifica inequivocamente 782753 bytes, SHA-256 5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c. Aprovação estética; sem publicação individual."
+    },
+    "next_study": {
+      "id": "p-189159697157993321",
+      "title": "The End",
+      "batch": "lote-10",
+      "state": "no_individual_review_recorded"
+    },
+    "next_action": "Lote 10: 4/10 aprovações, 120 composições integradas. Saturdays Estudo 03, Painel de partidas, aprovado e arquivado. The End: há uma proposta em conversa do Claude que não tem aprovação registrada; reconciliar o artefato e avaliar a coerência com a gramática aprovada antes de apresentar outra versão. Não reabrir Saturdays.",
     "audio_policy": {
       "date": "2026-12-20",
       "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
@@ -9553,18 +9572,20 @@
       "assessment": "Candidato parcial isolado: ramo audio-local-autoplay-20261220-candidate, commit c76a00e3924f900c8e8bb6ae1893e43558457ce4, base d14bccfc5b0667a2b933bb62a926b60475928766. assets/site.js, index.html, assets/musica-escuta-nav.js e audit/test-audio-local.cjs. Núcleo de reprodução genérica: resolução estrita dos caminhos locais, retomada e sequência, tentativa de início por visita nas rotas genéricas ainda não individualizadas; Matins usa o mesmo player e Música e Silêncio passa a tentar início na entrada. Removidos fallback e link para fontes sonoras na camada genérica; controles preservados. Ensaio Node com doubles: 80/80 referências do inventário resolvidas para caminhos MP3 locais, bloqueio de autoplay, pausa/retomada, troca, sequência, URL não mapeada e saída de rota. Blobs dos três arquivos confirmados pelo hash Git. Ainda não abrange todos os módulos individualizados (incluindo ports shadow/iframe e opt-ins), nem teste real de navegador; sem merge, sem implantação. Nenhum arquivo aprovado modificado."
     },
     "current_study": {
-      "date": "2026-12-21",
-      "variant_id": "estudo-01-another-saturday",
-      "variant_name": "Estudo 01 — Another saturday",
-      "html_file": "Saturdays-Estudo-01-Another-Saturday.html",
-      "html_sha256": "8d9f4b36dbf5cbe063d44656c10cd1b3f3b4696c55b1fb042b9b3a800d184ec4",
-      "html_bytes": 10303,
-      "state": "pending_author_review",
-      "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390 com permissão/bloqueio de autoplay e acionamento manual, energia RMS real em posições amostradas, pausa, busca, fim/reinício, Só conteúdo e saída. MP3 existente verificado por bytes, hash, blob e ffprobe. HTML e corpo autoral verificados, Library e Drive recuperados com bytes idênticos. Chromium local sem binário, abertura local em navegador remoto bloqueada no estudo imediatamente anterior; não repetir tentativa inviável, renderização visual desktop/mobile e reprodução efetiva ainda não confirmadas.",
-      "archives": "HTML privado em Library e Drive, ambos recuperados e comparados byte a byte, sem compartilhamento",
+      "date": "2026-12-22",
+      "variant_id": "estudo-03-painel-de-partidas",
+      "variant_name": "Estudo 03 — Painel de partidas",
+      "html_file": "Saturdays-Estudo-03-Painel-de-partidas.html",
+      "html_sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
+      "html_bytes": 782753,
+      "state": "aesthetically_approved",
+      "archives": "HTML privado no Drive e na Library, ambos recuperados e comparados com o arquivo local por SHA-256; acesso preservado. Buscar pelo nome exato e conferir hash.",
       "contains_original_media": true,
-      "media_reconciliation": "Gravação de Saturdays associada ao acionador sonoro do Atom, correspondência direta com DAD_RECOVERED_AUDIO.local em assets/site.js. MP3 GitHub recuperado, SHA-256, tamanho e blob Git coincidentes; ffprobe confirma MP3 44100 Hz estéreo, 36,370438 s. Decodificação ffmpeg mono 8 kHz, 36,3625 s; 182 janelas RMS de 200 ms normalizadas pelo pico RMS medido. Envelope numérico incluído no JS do HTML para modular tipografia, sem alinhamento forçado de áudio a versos. Não duplicar MP3 no Drive/Library ou publicar arquivo novo.",
-      "design": "Título sans leve no campo persistente esquerdo, prosa Georgia e quatro estrofes intactas na leitura; recorte literal «another saturday» em duas linhas (serifada itálica azul e sans grafite), progressão temporal marcada por traço âmbar, com espaçamento e deslocamentos modulados pela amplitude RMS medida da gravação. A repetição adiada evocada pelo verso final informa o movimento sem associar energia a verso ou estado emocional específico. Campo móvel de 30% da altura útil, modo Só conteúdo e único player na leitura, sem imagem acrescentada. Gramática das composições aprovadas de Paula e Nume consultadas no site integrado, além de Como Fumo e Absinto; diferenciação expressiva pela tipografia modulada pelo próprio áudio."
+      "media_reconciliation": "O MP3 embutido tem 583808 bytes, SHA-256 4e9b85472e537a90a0bc7c7050a2a1aaf05f3c56073f6910aafe7f98fe442051, idêntico ao arquivo canônico já existente no GitHub. Na integração técnica futura, aplicar a regra transversal de áudio no GitHub sem modificar o HTML imutável arquivado.",
+      "design": "Painel de partidas com 27 células em nove colunas e letras que alternam cinco excertos literais de versos, animação de caracteres e acionamento do painel. Campo persistente à esquerda, título Georgia, corpo Georgia, metadados Arial, papel quase branco, grafite e amarelo de contraste. Faixa gráfica de 30dvh nas telas estreitas, modo Só conteúdo e player único. Preservar esta solução autoral exata; não confundir com a variante Another saturday.",
+      "tests": "HTML anexado pelo autor, cópias privadas do Drive e da Library recuperadas e SHA-256 idêntico ao arquivo local. Cotejo das palavras, versos, estrofes e data de escrita com o corpo autoral do Estudo 01 previamente reconciliado: idênticos, com apenas quebra técnica inicial antes de Today; data alinhada à direita e em itálico. MP3 incorporado decodificado: 583808 bytes e SHA-256 idêntico ao MP3 canônico do GitHub. Sem novo teste de renderização ou reprodução por esta operação; não reabrir avaliação já aprovada.",
+      "approval_evidence": "Miguel, 22/12/2026, em correção explícita da retomada no Claude, confirmou que o HTML anexado Saturdays-Estudo-03-Painel-de-partidas.html era a versão aprovada. A decisão identifica inequivocamente 782753 bytes, SHA-256 5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c. Aprovação estética; sem publicação individual.",
+      "approved_on": "2026-12-22"
     }
   },
   "previous_checkpoint_lote09": {

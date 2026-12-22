@@ -3171,7 +3171,7 @@
       "variant_id": "estudo-01-another-saturday",
       "variant_name": "Estudo 01 — Another saturday",
       "date": "2026-12-21",
-      "state": "pending_author_review",
+      "state": "superseded_by_author_selection",
       "approved": false,
       "integrated": false,
       "html": {
@@ -3219,7 +3219,58 @@
       "design": "Título sans leve no campo persistente esquerdo, prosa Georgia e quatro estrofes intactas na leitura; recorte literal «another saturday» em duas linhas (serifada itálica azul e sans grafite), progressão temporal marcada por traço âmbar, com espaçamento e deslocamentos modulados pela amplitude RMS medida da gravação. A repetição adiada evocada pelo verso final informa o movimento sem associar energia a verso ou estado emocional específico. Campo móvel de 30% da altura útil, modo Só conteúdo e único player na leitura, sem imagem acrescentada. Gramática das composições aprovadas de Paula e Nume consultadas no site integrado, além de Como Fumo e Absinto; diferenciação expressiva pela tipografia modulada pelo próprio áudio.",
       "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390 com permissão/bloqueio de autoplay e acionamento manual, energia RMS real em posições amostradas, pausa, busca, fim/reinício, Só conteúdo e saída. MP3 existente verificado por bytes, hash, blob e ffprobe. HTML e corpo autoral verificados, Library e Drive recuperados com bytes idênticos. Chromium local sem binário, abertura local em navegador remoto bloqueada no estudo imediatamente anterior; não repetir tentativa inviável, renderização visual desktop/mobile e reprodução efetiva ainda não confirmadas.",
       "functional_homologation": "not_confirmed",
-      "publication": "not_authorized"
+      "publication": "not_authorized",
+      "note": "Estudo 01 não é a versão aprovada; substituído pela confirmação expressa do Estudo 03 em 22/12/2026."
+    },
+    {
+      "post_id": "p-3974530358063486058",
+      "title": "Saturdays",
+      "variant_id": "estudo-03-painel-de-partidas",
+      "variant_name": "Estudo 03 — Painel de partidas",
+      "date": "2026-12-22",
+      "state": "aesthetically_approved",
+      "approved": true,
+      "approved_on": "2026-12-22",
+      "author_decision": "Miguel, 22/12/2026, em correção explícita da retomada no Claude, confirmou que o HTML anexado Saturdays-Estudo-03-Painel-de-partidas.html era a versão aprovada. A decisão identifica inequivocamente 782753 bytes, SHA-256 5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c. Aprovação estética; sem publicação individual.",
+      "integrated": false,
+      "html": {
+        "file": "Saturdays-Estudo-03-Painel-de-partidas.html",
+        "sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
+        "bytes": 782753,
+        "archive": [
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-22",
+            "verified_sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
+            "verified_bytes": 782753
+          },
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-22",
+            "verified_sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
+            "verified_bytes": 782753,
+            "shared": false
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Palavras, linhas autorais, estrofes e data iguais ao texto do Estudo 01 reconciliado com Atom, descontada exclusivamente quebra técnica inicial; alinhamento e itálico da data preservados. Nenhuma normalização lexical."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [],
+      "audio_delivery": {
+        "path": "media/local/audio/4e9b85472e537a90a0bc7c7050a2a1aaf05f3c56073f6910aafe7f98fe442051.mp3",
+        "sha256": "4e9b85472e537a90a0bc7c7050a2a1aaf05f3c56073f6910aafe7f98fe442051",
+        "bytes": 583808,
+        "evidence": "Mesmo MP3 canônico, atualmente incorporado no HTML aprovado, conservar arquivo imutável e usar a URL do GitHub na integração conforme regra vigente."
+      },
+      "design": "Painel de partidas com 27 células em nove colunas e letras que alternam cinco excertos literais de versos, animação de caracteres e acionamento do painel. Campo persistente à esquerda, título Georgia, corpo Georgia, metadados Arial, papel quase branco, grafite e amarelo de contraste. Faixa gráfica de 30dvh nas telas estreitas, modo Só conteúdo e player único. Preservar esta solução autoral exata; não confundir com a variante Another saturday.",
+      "tests": "HTML anexado pelo autor, cópias privadas do Drive e da Library recuperadas e SHA-256 idêntico ao arquivo local. Cotejo das palavras, versos, estrofes e data de escrita com o corpo autoral do Estudo 01 previamente reconciliado: idênticos, com apenas quebra técnica inicial antes de Today; data alinhada à direita e em itálico. MP3 incorporado decodificado: 583808 bytes e SHA-256 idêntico ao MP3 canônico do GitHub. Sem novo teste de renderização ou reprodução por esta operação; não reabrir avaliação já aprovada.",
+      "functional_homologation": "not_confirmed",
+      "publication": "approved_pending_batch"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
