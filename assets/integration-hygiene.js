@@ -96,7 +96,7 @@ function cleanFrame(frame,id){
  }
  normalize(doc,id);
  cleanLinks(doc);
- if(!cleanedDocs.has(doc)){cleanedDocs.add(doc);doc.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a)return;try{if(historical(new URL(a.href)))e.preventDefault()}catch{}},true);}
+ if(!cleanedDocs.has(doc)){cleanedDocs.add(doc);new MutationObserver(schedule).observe(doc.body,{subtree:true,attributes:true,attributeFilter:['src']});doc.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a)return;try{if(historical(new URL(a.href)))e.preventDefault()}catch{}},true);}
 }
 function cleanPage(){
  cleanLinks(document);
@@ -114,7 +114,7 @@ function updateHeader(){
 if(outerHeader)new ResizeObserver(updateHeader).observe(outerHeader);
 let pending=false;
 function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;updateHeader();const generic=document.getElementById('generic');if(generic?.hasAttribute('data-pending-composition')&&[...generic.classList].some(c=>c.endsWith('-active')))generic.removeAttribute('data-pending-composition');cleanPage();audioCheck()})}
-new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-page','href','class','hidden','data-pending-composition']});
+new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-page','src','href','class','hidden','data-pending-composition']});
 document.addEventListener('click',e=>{const a=e.composedPath().find(x=>x?.tagName==='A'&&x.href);if(a)try{if(historical(new URL(a.href)))e.preventDefault()}catch{}},true);
 schedule();
 })();
