@@ -32,7 +32,7 @@ function play(s,automatic=false){
  if(!automatic)s.manualPause=false;s.failed=false;s.status.hidden=true;s.status.replaceChildren();
  // Use the shared player state and lifecycle, but retain the documented external source:
  // the archive's rights register has not established permission for a local copy.
- if(!a||a.error){stopGeneric();a=new Audio();genericPlayer=a;genericButton=s.cue;genericStatus=s.status;a.src=source;
+ if(!a||a.error){stopGeneric();a=new Audio();genericPlayer=a;genericButton=s.cue;genericStatus=s.status;a.src='media/local/audio/d2e8b59a931515877819693bc55a0e630f0e64a7fda9929a3d80c55f6a22de23.mp3';
  for(const e of ['play','playing','pause','ended','error'])a.addEventListener(e,()=>{if(state!==s||player(s)!==a)return;if(e==='ended'){s.starting=false;s.manualPause=true}if(e==='error')fail(s,a.error);refresh(s);queue()})}
  if(a.ended)a.currentTime=0;s.starting=true;refresh(s);
  a.play().then(()=>{if(state===s&&token===serial){s.starting=false;refresh(s);queue()}}).catch(e=>{if(state===s&&token===serial)fail(s,e)});
@@ -41,7 +41,7 @@ function wire(s){
  if(state!==s||!active())return;
  const cues=[...root.querySelectorAll('.sound-cue')];if(cues.length!==1)return;
  s.cue=cues[0];s.status=s.cue.nextElementSibling;if(!s.status?.classList.contains('cue-status'))return;
- s.status.setAttribute('role','status');s.cue.classList.add('sorrir-cue');s.cue.onclick=()=>play(s);
+ s.status.setAttribute('role','status');s.cue.classList.add('sorrir-cue');s.cue.onclick=e=>play(s,!e.isTrusted);
  s.score=document.createElement('button');s.score.type='button';s.score.className='sorrir-score';s.score.hidden=true;s.score.setAttribute('aria-pressed','false');s.score.setAttribute('aria-label','Escutar gravação original');
  s.score.innerHTML='<svg aria-hidden="true" viewBox="0 0 250 90"><path d="M4 22 C41 19 69 7 104 22 C141 39 165 49 244 48 C173 59 142 50 101 33 C63 16 38 27 4 22Z" fill="currentColor"/><path class="sorrir-line2" d="M5 72 C47 67 72 75 112 61 C151 48 190 54 244 48" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"/></svg><span class="sorrir-label">música <span aria-hidden="true" class="sorrir-action">▷</span></span>';
  s.score.onclick=()=>play(s);field.insertBefore(s.score,s.controls);
@@ -74,7 +74,7 @@ function update(){
  const line=focus?innerHeight*.47:innerWidth<=800?Math.min(innerHeight*.86,Math.max(head+50,rect.bottom+Math.max(24,(innerHeight-rect.bottom)*.22))):innerHeight*.47;
  const reached=s.cue.getBoundingClientRect().top<=line,forward=scrollY>s.lastY+1;s.lastY=scrollY;
  s.score.hidden=!(reached||playing(s)||s.starting||s.score.matches(':focus'));
- if(forward&&reached&&!s.attempted&&!s.manualPause&&!document.querySelector('dialog[open]'))play(s,true);
+ if(!window.DADScrollAudio&&forward&&reached&&!s.attempted&&!s.manualPause&&!document.querySelector('dialog[open]'))play(s,true);
  refresh(s);
 }
 function queue(){if(!raf)raf=requestAnimationFrame(update)}

@@ -57,14 +57,15 @@ function activeRoots(){
  for(const f of page.querySelectorAll('iframe'))try{if(f.getClientRects().length&&f.contentDocument?.body&&f.contentDocument.URL!=='about:blank')roots.push(f.contentDocument)}catch{}
  return roots;
 }
-function stopAudio(){for(const root of activeRoots())for(const a of root.querySelectorAll('audio'))a.pause();activeAudio=null;attempted=false;lastPage=''}
+function stopAudio(){window.DADScrollAudio?.stop();for(const root of activeRoots())for(const a of root.querySelectorAll('audio'))a.pause();activeAudio=null;attempted=false;lastPage=''}
 function audioCheck(){
  const id=document.body.dataset.page;if(id!==lastPage){lastPage=id;attempted=false;activeAudio=null}
  const page=document.querySelector('main>.page:not([hidden])');if(!page||page.hasAttribute('data-pending-composition'))return;
+ window.DADScrollAudio?.scan();
  const roots=activeRoots(),composed=roots.length>1||[...page.classList].some(c=>c.endsWith('-active'));
  const media=roots.flatMap(r=>[...r.querySelectorAll('audio')]).filter(a=>localSource(a)&&(!composed||!a.closest('#generic > .reading,#generic > .field')));
  for(const a of media)if(!hookedAudio.has(a)){hookedAudio.add(a);a.addEventListener('play',()=>{if(activeAudio&&activeAudio!==a)activeAudio.pause();for(const other of media)if(other!==a)other.pause();window.DADPlayback?.stop();activeAudio=a})}
- if(attempted)return;
+ if(attempted||window.DADScrollAudio?.isPure(id))return;
  const playing=media.find(a=>!a.paused);if(playing){attempted=true;activeAudio=playing;return}
  const a=media.find(a=>a.autoplay)||media[0];
  if(a){attempted=true;a.play().catch(()=>{if(!a.controls&&!a.ownerDocument.querySelector('button[aria-label*="udio"],button[aria-label*="som"]'))a.controls=true});return}

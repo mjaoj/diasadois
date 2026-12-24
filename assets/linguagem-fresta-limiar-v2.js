@@ -32,7 +32,7 @@ function start(v,manual){
  let a=player(v);
  if(!a||a.error){stopGeneric();a=new Audio();genericPlayer=a;genericButton=v.cue;genericStatus=v.status;
   for(const e of ['play','playing','pause','ended','error'])a.addEventListener(e,()=>{if(s!==v||!active()||player(v)!==a)return;if(e==='ended'){v.starting=false;v.manual=true}if(e==='error')feedback(v,a.error);refresh(v);queue()});
-  a.src=playable;
+  a.src='media/local/audio/74f021e6df0d83ee577650f06784b1e3301358d573c1d30d3182d341378c1915.mp3';
  }
  if(a.ended||(!manual&&a.currentTime>0&&a.paused))a.currentTime=0;
  refresh(v);a.play().then(()=>{if(s===v&&token===serial){v.starting=false;refresh(v);queue()}}).catch(e=>{if(s===v&&token===serial)feedback(v,e)});
@@ -43,7 +43,7 @@ function wire(v){
  const cues=[...root.querySelectorAll('.sound-cue')],cue=cues[0],st=cue?.nextElementSibling,txt=cue?.previousSibling;
  if(cues.length!==1||!st?.classList.contains('cue-status')||txt?.nodeType!==3||txt.data!==song){clean();return}
  v.cue=cue;v.status=st;cue.hidden=true;st.hidden=true;
- const link=document.createElement('a');link.href=original;link.className='lim-cue-link';link.textContent=txt.data;link.setAttribute('role','button');link.setAttribute('aria-pressed','false');link.setAttribute('aria-label',song);link.title='Escutar gravação';link.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();toggle(v)};link.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();if(!e.repeat)toggle(v)}});txt.replaceWith(link);v.link=link;
+ const link=document.createElement('a');link.href=original;link.className='lim-cue-link';link.textContent=txt.data;link.setAttribute('role','button');link.setAttribute('aria-pressed','false');link.setAttribute('aria-label',song);link.title='Escutar gravação';link.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();if(e.isTrusted)toggle(v);else start(v,false)};link.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();if(!e.repeat)toggle(v)}});txt.replaceWith(link);v.link=link;
  // Move only presentation controls outside the original italic span, as in the approved study.
  cue.remove();st.remove();
  v.score=document.createElement('button');v.score.type='button';v.score.className='lim-score';v.score.hidden=true;v.score.setAttribute('aria-pressed','false');v.score.setAttribute('aria-label','Escutar '+song);
@@ -77,7 +77,7 @@ function update(){
  let i=-1;v.buttons.forEach((b,j)=>{if(b.getBoundingClientRect().top<=line)i=j});
  if(!document.getElementById('viewer')?.open)phase(v,quiet?'quiet':reached?'threshold':i===1?'objects':i===0?'light':'waiting');
  if(quiet&&!v.manual&&!v.autoStopped&&(playing(v)||v.starting)){v.autoStopped=true;pause(v)}
- if(forward&&reached&&!quiet&&!v.attempted&&!document.querySelector('dialog[open]'))start(v,false);
+ if(!window.DADScrollAudio&&forward&&reached&&!quiet&&!v.attempted&&!document.querySelector('dialog[open]'))start(v,false);
  v.score.hidden=!((reached&&!quiet)||playing(v)||v.starting||v.score.matches(':focus'));
  v.fstatus.hidden=v.score.hidden||!v.failed||!v.fstatus.textContent;refresh(v);
 }

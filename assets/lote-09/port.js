@@ -28,7 +28,7 @@ function mount(){
   window.DADIntegration?.cleanFrame(frame,item.id);
   root.dataset.sourceSha=item.approved_sha256;root.hidden=false;generic.classList.add('lote09-active');
  },{once:true});
- root.hidden=false;root.style.visibility='hidden';frame.addEventListener('load',()=>{if(live?.root===root){root.style.visibility='';frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('resize'))}},{once:true});frame.src=item.render_path;generic.append(root);
+ root.hidden=false;root.style.visibility='hidden';frame.addEventListener('load',()=>{if(live?.root===root){root.style.visibility='';frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('resize'))}},{once:true});window.DADScrollAudio.mountFrame(frame,item.render_path,item.id,()=>{if(live?.root===root)generic.append(root)});
 }
 const o=new MutationObserver(mount);o.observe(document.body,{attributes:true,attributeFilter:['data-page','class']});o.observe(generic,{attributes:true,attributeFilter:['hidden']});
 addEventListener('hashchange',mount);addEventListener('resize',resize);mount();
