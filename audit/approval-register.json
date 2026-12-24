@@ -984,12 +984,12 @@
       "approved_html_sha256": "174e9787ed26f0e8051bcccd522ddb2baf35517c8606b7759663677abc2eaf17",
       "integrated": true,
       "module": "assets/lote-06-port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "candidate_verified_with_audio_stub",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_and_audio_stub_verified",
       "batch": "revisoes-anexadas-20261224",
       "approved_html_archive": "Drive pessoal privado e Library; identificação no controle privado.",
       "archive_status": "sha256_verified_drive_and_library",
-      "integration_status": "candidate_verified_pending_pages",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "1de21d6c538dee37491d82bd015c9cf73490298d",
       "integration_prepared": true,
       "port_evidence": {
@@ -1059,7 +1059,19 @@
           "integration_status": "integrated_deployed_public_verification_pending",
           "archive_status": "sha256_remote_verified"
         }
-      ]
+      ],
+      "public_verification": {
+        "commit": "3ba526e21204091a58d93995bdca996d2472973e",
+        "pages_run": 51677932110,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio": "Mocked play: one automatic attempt at embedded approved audio, manual pause/resume, zero real media requests; no playback.",
+        "states": "0, 5, 10; common six original comments"
+      }
     },
     {
       "id": "p-7023450566639187425",
@@ -10856,7 +10868,11 @@
     "version": "Versão anexada por Miguel — 24.12.2026",
     "sha256": "174e9787ed26f0e8051bcccd522ddb2baf35517c8606b7759663677abc2eaf17",
     "base_commit": "75ab4074936a8bd7eab33f16f734949cadf7be71",
-    "deployment": "pending",
-    "publication_scope": "Somente Pt2 e camada portável; preservar antigo estudo, Pt1, Pt3, Escrita, Exercícios e Home."
+    "deployment": "success",
+    "publication_scope": "Somente Pt2 e camada portável; preservar antigo estudo, Pt1, Pt3, Escrita, Exercícios e Home.",
+    "integration_commit": "3ba526e21204091a58d93995bdca996d2472973e",
+    "pages_run": 51677932110,
+    "public_verification": "verified_on_public_site",
+    "public_route_checks": 2
   }
 }

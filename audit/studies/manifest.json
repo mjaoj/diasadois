@@ -3542,8 +3542,8 @@
         "evidence": "Áudio incorporado no anexo exato autorizado, bytes idênticos ao aprovado anterior; não reproduzido."
       },
       "tests": "Candidato em 4 condições desktop e móvel, fast e slow (7,6s no part1): sourceSHA exata, coluna fixa e controle próprio, uma tentativa inicial de autoplay embutido, pausa/retoma, Aa sem controle textual, estado 0–5 e 10 com comentários, seis comentários comuns e nenhuma marca redundante ao fundo. Sem overflow/erro e sem reproduzir áudio.",
-      "functional_homologation": "candidate_verified_with_audio_stub",
-      "publication": "pending_pages_verification",
+      "functional_homologation": "public_render_and_audio_stub_verified",
+      "publication": "verified_on_public_site",
       "render_parts": [
         {
           "path": "audit/lote-06/approved/p-6594238775137908467-20261224.html.part1",
