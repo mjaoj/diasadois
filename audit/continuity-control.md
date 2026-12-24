@@ -1216,3 +1216,9 @@ Todos os áudios associados a obras do Dias a Dois devem ser armazenados no repo
 - [GitHub Pages 51536709586](https://github.com/mjaoj/diasadois/actions/runs/51536709586) concluído com sucesso para o commit. Todas as 46 rotas públicas (92 aberturas, Chromium 1280×800 e 390×844) exibiram a composição individual e ocultaram a camada genérica; zero exceções JS e zero rolagem horizontal. 46/46 SHA-256 dos HTMLs aprovados confirmados na árvore Git exata. Quatro URLs sonoras do próprio site responderam HTTP 200 por HEAD, sete elementos têm mídia incorporada; reprodução efetiva não foi ouvida neste ensaio. Preservados testes locais anteriores de interações.
 - 166 de 170 composições integradas; 120 anteriores preservadas, sem alterações em seus módulos. Lotes 10–13 completos (40); seis novas do lote 14. Algo Assim, Homem mantém Equilíbrio instável — revisão 1; Estudo 02 O abismo arquivado como alternativa aprovada sem substituir. Escrita permanece fac-símile, sem camada textual não certificada. Três obras sem aprovação individual continuam isoladas por mídia original pendente: Meshuggah, Irlanda do Norte, Arnold Antunes.
 - Correção de continuidade: versões aprovadas explicitadas no registro, estado de implantação corrigido, active_study_checkpoint atualizado (cursor anterior guardado como histórico). Nenhuma das obras já integradas deve ser reapresentada. Não iniciar novos estudos automaticamente.
+
+## 24/12/2026 — Meshuggah e Arnold Antunes aprovados e integrados
+
+- Capas recuperadas (SHA-256 a26b759b…83f3 e aec5da80…0010). Miguel aprovou o Estudo 01 de cada obra.
+- HTMLs integrados sem alteração de bytes: 0384f303…f546 (p-921942397207799434) e 41d28ab3…6226 (p-8812773331083856423).
+- 168 de 170 composições integradas. Retidas: Irlanda do Norte (Flash) e Escrita (transcrição do autor).
