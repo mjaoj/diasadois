@@ -26,8 +26,8 @@ function update(){
  const controller=new AbortController(),signal=controller.signal;generic.append(root);generic.classList.add('gentileza-active');current={root,controller};
  try{
   photo.addEventListener('load',()=>{photo.hidden=false;note.hidden=true},{signal});
-  photo.addEventListener('error',()=>{if(!photo.dataset.remote){photo.dataset.remote='1';photo.src=link.href;return}photo.hidden=true;note.hidden=false;note.textContent='Fotografia indisponível nesta sessão · consultar original'},{signal});
-  const src=window.DAD_ASSETS?.['photo-001']?.data;photo.dataset.remote=src?'':'1';photo.src=src||link.href;
+  photo.addEventListener('error',()=>{photo.hidden=true;note.hidden=false;note.textContent='Fotografia indisponível no acervo.'},{signal});
+  const src=window.DAD_ASSETS?.['photo-001']?.data;if(src)photo.src=src;else{photo.hidden=true;note.hidden=false;note.textContent='Fotografia indisponível no acervo.'}
   start(root,signal,oldFooter,footer);
  }catch(e){console.error('Gentileza fallback',e);unmount()}
 }

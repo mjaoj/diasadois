@@ -832,6 +832,61 @@
         400
       ],
       "rights": "Miguel: titularidade declarada e migração autorizada 16/12/2026"
+    },
+    "https://lh6.ggpht.com/_cfzyofDmpqY/SvfXc9K3KCI/AAAAAAAABm8/QR6eWaNhXrw/s720/2003-04-17%2011.33.5317.JPG": {
+      "status": "local",
+      "path": "media/local/images/79c5f05ca3d0d703a516e880ba0a43de4d522c31ea309be8b4015e4a4ac77b76.jpg",
+      "sha256": "79c5f05ca3d0d703a516e880ba0a43de4d522c31ea309be8b4015e4a4ac77b76",
+      "size": 627701,
+      "format": "jpg",
+      "source": "https://lh6.ggpht.com/_cfzyofDmpqY/SvfXc9K3KCI/AAAAAAAABm8/QR6eWaNhXrw/s720/2003-04-17%2011.33.5317.JPG",
+      "retrieved": "Miguel: original da Fototeca, nome exato único, EXIF e contexto visual confirmados; rendition histórica 404, não identidade de bytes com a rendition.",
+      "dimensions": [
+        1840,
+        1232
+      ],
+      "rights": "Miguel: titularidade e migração autorizadas"
+    },
+    "http://lh6.ggpht.com/_cfzyofDmpqY/SvfXc9K3KCI/AAAAAAAABm8/QR6eWaNhXrw/s720/2003-04-17%2011.33.5317.JPG": {
+      "status": "local",
+      "path": "media/local/images/79c5f05ca3d0d703a516e880ba0a43de4d522c31ea309be8b4015e4a4ac77b76.jpg",
+      "sha256": "79c5f05ca3d0d703a516e880ba0a43de4d522c31ea309be8b4015e4a4ac77b76",
+      "size": 627701,
+      "format": "jpg",
+      "source": "http://lh6.ggpht.com/_cfzyofDmpqY/SvfXc9K3KCI/AAAAAAAABm8/QR6eWaNhXrw/s720/2003-04-17%2011.33.5317.JPG",
+      "retrieved": "Miguel: original da Fototeca, nome exato único, EXIF e contexto visual confirmados; rendition histórica 404, não identidade de bytes com a rendition.",
+      "dimensions": [
+        1840,
+        1232
+      ],
+      "rights": "Miguel: titularidade e migração autorizadas"
+    },
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglrLsWrbOGhksnJGL5Sq3o7MxnEL9X1u9FX_VDxbyF1ZmqjLRa5WjmeiTSzvM9_okEbUeajC2bWLRGRTtiqRgP0-RBQHFtrcNmZAE4ocEaEUAob37krs52OB_uPzigTamQuLj7Tn0O6Ok/s1600-h/umcruzeiro.jpg": {
+      "status": "local",
+      "path": "media/local/photos/78df622bf4c2b07191177df3e877b5704b82da178bb500da3ec7ef1c8089122c.jpg",
+      "sha256": "78df622bf4c2b07191177df3e877b5704b82da178bb500da3ec7ef1c8089122c",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglrLsWrbOGhksnJGL5Sq3o7MxnEL9X1u9FX_VDxbyF1ZmqjLRa5WjmeiTSzvM9_okEbUeajC2bWLRGRTtiqRgP0-RBQHFtrcNmZAE4ocEaEUAob37krs52OB_uPzigTamQuLj7Tn0O6Ok/s1600-h/umcruzeiro.jpg",
+      "retrieved": "Rendition equivalente; mesmo identificador original da imagem comprovado no acervo local.",
+      "format": "jpg",
+      "rights": "Miguel: titularidade e migração autorizadas"
+    },
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirPsx0AoXwEOSnlJ2lWQm2-QFqtvT9yc32eIsZAsB-3SuzBvjBxDBKqbBepE5UjgiRCQesbhyphenhyphencaI4_PB5RJTOylLkm2eLdhaY5piAKr1D3o0pK4eFGC9k9IzJA9OwAqsTqkQkqUsSyozA/s1600-h/01.jpg": {
+      "status": "local",
+      "path": "media/local/photos/a50f7e44523d64e4e6d932a2b541caff48d4d2206487720aa7fba3df489080c6.jpg",
+      "sha256": "a50f7e44523d64e4e6d932a2b541caff48d4d2206487720aa7fba3df489080c6",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirPsx0AoXwEOSnlJ2lWQm2-QFqtvT9yc32eIsZAsB-3SuzBvjBxDBKqbBepE5UjgiRCQesbhyphenhyphencaI4_PB5RJTOylLkm2eLdhaY5piAKr1D3o0pK4eFGC9k9IzJA9OwAqsTqkQkqUsSyozA/s1600-h/01.jpg",
+      "retrieved": "Rendition equivalente; mesmo identificador original da imagem comprovado no acervo local.",
+      "format": "jpg",
+      "rights": "Miguel: titularidade e migração autorizadas"
+    },
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbdZRV1HaACHGeM4qNSXyle9fZOigrGXTK4kPUzbL4SnLG3jQU38RrlujJeWQyZJe3MV1ZdWibOfyONpanykNy9zZFb2W6ZmJorRGTIlLhlNPzPXIUMQy219EkPw_0SkdmDFq7KHqRycA_/s1600-h/Escrita.jpg": {
+      "status": "local",
+      "path": "media/local/images/b6e38664286553a1b73064fc8770d93d558d6f46f6fdc7251efb5330efbd7533.jpg",
+      "sha256": "b6e38664286553a1b73064fc8770d93d558d6f46f6fdc7251efb5330efbd7533",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbdZRV1HaACHGeM4qNSXyle9fZOigrGXTK4kPUzbL4SnLG3jQU38RrlujJeWQyZJe3MV1ZdWibOfyONpanykNy9zZFb2W6ZmJorRGTIlLhlNPzPXIUMQy219EkPw_0SkdmDFq7KHqRycA_/s1600-h/Escrita.jpg",
+      "retrieved": "Rendition equivalente; mesmo identificador original da imagem comprovado no acervo local.",
+      "format": "jpg",
+      "rights": "Miguel: titularidade e migração autorizadas"
     }
   },
   "audio": {

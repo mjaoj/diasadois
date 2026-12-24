@@ -601,12 +601,12 @@
       "approved_html_sha256": "e57815a2885599365e72bdb066002a51c6b9b5e2b052f4d7005a495bcd6d997b",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "pending_public_verification",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "revisoes-aprovadas-20261224",
       "approved_html_archive": "https://drive.google.com/file/d/1jnmmMAiti2hXFh1_tQiB-eNHvzBtooSn/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "candidate_verified_awaiting_pages",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "port_evidence": {
         "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
@@ -633,7 +633,18 @@
           "integration_status": "integrated_deployed_public_verification_pending"
         }
       ],
-      "render_path": "assets/aprovados/p-2912986941400061549-uns-quadrados.html"
+      "render_path": "assets/aprovados/p-2912986941400061549-uns-quadrados.html",
+      "public_verification": {
+        "commit": "61f6631c4021e03e8843bff90f4afa9f9f244b5b",
+        "pages_run": 51656722751,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "All real audio playback blocked, stub controls; unchanged embedded user-authorized file retained."
+      }
     },
     {
       "id": "p-5359564701190078618",
@@ -3947,11 +3958,11 @@
       "approved_html_sha256": "541bfd2faa8bdaf58e8f8502d9256766b51c0c94163ade5cd843900414d9907d",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "pending_public_verification",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "revisoes-aprovadas-20261224",
       "render_path": "assets/aprovados/p-9067131270631468251-estudo03-os-nomes.html",
-      "integration_status": "candidate_verified_awaiting_pages",
+      "integration_status": "integrated_release_live_verified",
       "superseded_versions": [
         {
           "approved_version": "Estudo 02 — O saco",
@@ -3976,7 +3987,18 @@
           "batch": "lote-12",
           "integration_status": "integrated_release_live_verified"
         }
-      ]
+      ],
+      "public_verification": {
+        "commit": "61f6631c4021e03e8843bff90f4afa9f9f244b5b",
+        "pages_run": 51656722751,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "All real audio playback blocked, stub controls; unchanged embedded user-authorized file retained."
+      }
     },
     {
       "id": "p-3433580782782963746",
@@ -4309,11 +4331,11 @@
       "approved_html_sha256": "446feb7332d8870858c3b265a69d666c5669fa459a31f2eb92eea30b567c894c",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "pending_public_verification",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "revisoes-aprovadas-20261224",
       "render_path": "assets/aprovados/p-2106451031212857194-estudo03-campo-de-visao.html",
-      "integration_status": "candidate_verified_awaiting_pages",
+      "integration_status": "integrated_release_live_verified",
       "superseded_versions": [
         {
           "approved_version": "Estudo 01 — Ver de perto",
@@ -4338,7 +4360,18 @@
           "batch": "lote-13",
           "integration_status": "integrated_release_live_verified"
         }
-      ]
+      ],
+      "public_verification": {
+        "commit": "61f6631c4021e03e8843bff90f4afa9f9f244b5b",
+        "pages_run": 51656722751,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "All real audio playback blocked, stub controls; unchanged embedded user-authorized file retained."
+      }
     },
     {
       "id": "p-491042961358359960",
@@ -5524,11 +5557,11 @@
       "approved_html_sha256": "f07709fe15a41f80026400bb4e9545fad50e15fcbf2150d0afc3ab4d5339bba4",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "pending_public_verification",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "revisoes-aprovadas-20261224",
       "render_path": "assets/aprovados/p-8071292766523162767-estudo03-janela-ao-lado.html",
-      "integration_status": "candidate_verified_awaiting_pages",
+      "integration_status": "integrated_release_live_verified",
       "superseded_versions": [
         {
           "approved_version": "Estudo 02 — A janela projetada",
@@ -5553,7 +5586,18 @@
           "batch": "lote-14",
           "integration_status": "integrated_release_live_verified"
         }
-      ]
+      ],
+      "public_verification": {
+        "commit": "61f6631c4021e03e8843bff90f4afa9f9f244b5b",
+        "pages_run": 51656722751,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "All real audio playback blocked, stub controls; unchanged embedded user-authorized file retained."
+      }
     },
     {
       "id": "p-3437266012289396189",
@@ -9973,10 +10017,10 @@
       "approved_html_sha256": "f27035dc811340db0898cc8b7146063240e074abcfe15521114d7862bf34b415",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "pending_public_verification",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "revisoes-aprovadas-20261224",
-      "integration_status": "candidate_verified_awaiting_pages",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
@@ -10006,7 +10050,18 @@
           "integration_status": "integrated_release_live_verified"
         }
       ],
-      "render_path": "assets/aprovados/p-8547289000665143467-folha-de-papel.html"
+      "render_path": "assets/aprovados/p-8547289000665143467-folha-de-papel.html",
+      "public_verification": {
+        "commit": "61f6631c4021e03e8843bff90f4afa9f9f244b5b",
+        "pages_run": 51656722751,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "All real audio playback blocked, stub controls; unchanged embedded user-authorized file retained."
+      }
     },
     {
       "id": "p-4579250933649195539",
@@ -10257,10 +10312,13 @@
     "integrated_total": 170,
     "published_batch_entries": 5,
     "publication_scope": "Substituições exatas, histórico preservado, Home excluída.",
-    "deployment": "pending_pages_verification",
-    "public_verification": "pending",
+    "deployment": "success",
+    "public_verification": "verified_on_public_site",
     "remaining_holds": [],
-    "next_action": "Confirmar Pages e renderização pública de cinco obras."
+    "next_action": "Conservar as cinco versões e o histórico. Manutenção técnica de mídias/rotas separada.",
+    "integration_commit": "61f6631c4021e03e8843bff90f4afa9f9f244b5b",
+    "pages_run": 51656722751,
+    "public_route_checks": 10
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",

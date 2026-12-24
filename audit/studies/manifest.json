@@ -3312,8 +3312,8 @@
       "media_reconciliation": "source_verified",
       "media": [],
       "tests": "Cotejo independente do conteúdo e mídia da variante aprovada; integração técnica preserva bytes.",
-      "functional_homologation": "pending_public_verification",
-      "publication": "pending_pages_verification",
+      "functional_homologation": "public_render_verified",
+      "publication": "verified_on_public_site",
       "render_path": "assets/aprovados/p-8071292766523162767-estudo03-janela-ao-lado.html"
     },
     {
@@ -3356,8 +3356,8 @@
       "media_reconciliation": "source_verified",
       "media": [],
       "tests": "Cotejo independente do conteúdo e mídia da variante aprovada; integração técnica preserva bytes.",
-      "functional_homologation": "pending_public_verification",
-      "publication": "pending_pages_verification",
+      "functional_homologation": "public_render_verified",
+      "publication": "verified_on_public_site",
       "render_path": "assets/aprovados/p-2106451031212857194-estudo03-campo-de-visao.html"
     },
     {
@@ -3400,8 +3400,8 @@
       "media_reconciliation": "source_verified",
       "media": [],
       "tests": "Cotejo independente do conteúdo e mídia da variante aprovada; integração técnica preserva bytes.",
-      "functional_homologation": "pending_public_verification",
-      "publication": "pending_pages_verification",
+      "functional_homologation": "public_render_verified",
+      "publication": "verified_on_public_site",
       "render_path": "assets/aprovados/p-9067131270631468251-estudo03-os-nomes.html"
     },
     {
@@ -3444,8 +3444,8 @@
       "media_reconciliation": "source_verified",
       "media": [],
       "tests": "Cotejo independente do conteúdo e mídia da variante aprovada; integração técnica preserva bytes.",
-      "functional_homologation": "pending_public_verification",
-      "publication": "pending_pages_verification",
+      "functional_homologation": "public_render_verified",
+      "publication": "verified_on_public_site",
       "render_path": "assets/aprovados/p-8547289000665143467-folha-de-papel.html"
     },
     {
@@ -3488,8 +3488,8 @@
       "media_reconciliation": "source_verified",
       "media": [],
       "tests": "Cotejo independente do conteúdo e mídia da variante aprovada; integração técnica preserva bytes.",
-      "functional_homologation": "pending_public_verification",
-      "publication": "pending_pages_verification",
+      "functional_homologation": "public_render_verified",
+      "publication": "verified_on_public_site",
       "render_path": "assets/aprovados/p-2912986941400061549-uns-quadrados.html",
       "audio_delivery": {
         "sha256": "6b7b443b7b6b198e6ea7a05e30450c4fb9b041ce3610d5062c225134fce7bdca",
