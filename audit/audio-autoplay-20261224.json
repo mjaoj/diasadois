@@ -2,7 +2,7 @@
   "date": "2026-12-24",
   "baseline": "89bf4800c16f1af0fdb0debf17c51111f5cc00db",
   "rebase": "ad4a3bde566054cae9ace61f9ebddf0e08f043fd",
-  "status": "candidate_verified_public_deploy_pending",
+  "status": "r1_public_138_verified_r2_candidate_pending_pages",
   "inventory": {
     "posts": 170,
     "potential": 71,
@@ -1903,5 +1903,28 @@
     ],
     "verified_viewports": 14,
     "outcome": "primeira tentativa rejeitada pela política simulada; acionamento do controle existente retoma; Aa e retorno não iniciam nova tentativa."
+  },
+  "public_verification": {
+    "commit": "d43683fe6a3aa195fe597ee12b453c9de3d147ce",
+    "pages_run": 51682314027,
+    "conclusion": "success",
+    "routes": 69,
+    "viewports": 138,
+    "exceptions": 0,
+    "orphan_audio": 0,
+    "expected_counts": "all_match",
+    "http_script_bytes_verified": 6
+  },
+  "r2": {
+    "scope": [
+      "p-921942397207799434",
+      "p-8812773331083856423"
+    ],
+    "observed": "O script aprovado de primeira interação tentava tocar novamente ao clicar Aa; guard anterior à execução dos scripts preserva os bytes aprovados e impede tentativa automática repetida.",
+    "candidate_blocked_manual_aa_viewports": 4,
+    "expected_attempts": 2,
+    "actual_attempts": 2,
+    "errors": 0,
+    "publication": "pending"
   }
 }

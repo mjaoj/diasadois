@@ -23,7 +23,8 @@ function install(win,fixed){if(installed.has(win.document))return;installed.add(
 }
 install(window,null);
 function mountFrame(frame,path,itemId,append){
- if(!isPure(itemId)&&!suppressSame){frame.src=path;append();return}
+ const ownFirst=['p-921942397207799434','p-8812773331083856423'].includes(itemId); // these approved frames have a page-wide first-click retry; guard it before source scripts
+ if(!isPure(itemId)&&!suppressSame&&!ownFirst){frame.src=path;append();return}
  const url=new URL(path,location.href);if(url.origin!==location.origin)return;
  fetch(url).then(r=>{if(!r.ok)throw Error('HTML '+r.status);return r.text()}).then(html=>{
   if(page()!==itemId)return;
