@@ -2,7 +2,7 @@
   "date": "2026-12-24",
   "baseline": "89bf4800c16f1af0fdb0debf17c51111f5cc00db",
   "rebase": "ad4a3bde566054cae9ace61f9ebddf0e08f043fd",
-  "status": "r1_public_138_verified_r2_candidate_pending_pages",
+  "status": "public_verified_r1_full_and_r3_scoped",
   "inventory": {
     "posts": 170,
     "potential": 71,
@@ -1925,7 +1925,9 @@
     "expected_attempts": 2,
     "actual_attempts": 2,
     "errors": 0,
-    "publication": "pending"
+    "publication": "superseded_by_r3",
+    "pages_run": 51683164243,
+    "workflow_conclusion": "cancelled_by_supersession"
   },
   "r3": {
     "scope": "Reconhece aria-label inglês play / pause dos players aprovados #pl (Meshuggah e Arnold), mantendo guarda R2",
@@ -1935,6 +1937,12 @@
     "manual_success_attempts": 1,
     "aa_additional_attempts": 0,
     "errors": 0,
-    "publication": "pending_pages"
+    "publication": "verified_public",
+    "commit": "91f20f6e0ce6267cf7cfab9681e40945543a8212",
+    "pages_run": 51683434694,
+    "pages_conclusion": "success",
+    "public_viewports": 4,
+    "public_http_sha256": "20da8872545f0f13cc424025fb6f35c434429dc21bd3dea2015182d4fbc14ecc",
+    "public_real_control": "button#pl clicado, retomada simulada, segundo clique pausa, Aa ida/volta sem nova tentativa, 2 tentativas totais, 0 exceções"
   }
 }
