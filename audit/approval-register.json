@@ -1533,10 +1533,10 @@
       "module": "assets/aprovados/port.js",
       "render_path": "assets/aprovados/p-3790341417888999502-estudo02-20261224.html",
       "archive_status": "private_drive_sha256_verified",
-      "deployment": "publication_requested_pending_live_verification",
-      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "anexos-aprovados-20261224",
-      "integration_status": "integrated_publication_pending_verification",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -1559,6 +1559,17 @@
         "source_git_blob": "c5f05d58004f26ca3bb536d1615391d828aaef1b",
         "bytes": 14043,
         "candidate_browser": "Chrome macOS 1440×900 e 390×844, fixture 4/4 baseline/candidato, 9 estados completos e Aa, texto/grafismo preservados, sem overflow/JS; gap final 398/359→64, inicial desktop 227→64, mobile 24 mantém."
+      },
+      "public_verification": {
+        "commit": "106402aeac5f86de3d98c63f7b71a7533b2c8e83",
+        "pages_run": 51681061692,
+        "date": "2026-12-24",
+        "routes": [
+          "1440x900",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "note": "HTTP 200, 14043 bytes SHA-256 45c6ba053896aa1c113eab01fc1f1845dee10a8b89f43b2fdd8b6ee835d133c5. Live 2/2: desktop first gap 227→64 px and final 398→64; mobile first 24 retained and final 359→64. All 9 states 0–8 reached; last text visible, text 2678 chars/7 paragraphs/8 markers identical, field preserved, unique Aa and comments, no overflow or exceptions. No real media."
       }
     },
     {
