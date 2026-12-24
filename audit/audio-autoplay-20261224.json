@@ -1,0 +1,1907 @@
+{
+  "date": "2026-12-24",
+  "baseline": "89bf4800c16f1af0fdb0debf17c51111f5cc00db",
+  "rebase": "ad4a3bde566054cae9ace61f9ebddf0e08f043fd",
+  "status": "candidate_verified_public_deploy_pending",
+  "inventory": {
+    "posts": 170,
+    "potential": 71,
+    "image_only": [
+      "p-8829597443547141797",
+      "p-8295708312011776020"
+    ],
+    "audio_routes": 69,
+    "ambient_only": 52,
+    "pure_gated": 13,
+    "mixed": 4,
+    "local_audio_paths_metadata_verified": 138
+  },
+  "method": "Chromium 1280×800 e 390×844, mídia acústica bloqueada, play/pause/load simulados, montagem aguardada e rolagem real até a âncora quando aplicável; rechecagens focais substituem medições intermediárias. Não foi obtida ou reproduzida nenhuma gravação; não constitui homologação em dispositivo físico nem garante política de autoplay.",
+  "baseline_findings": [
+    "Janela: âncora métrica sem disparo e fonte externa já neutralizada",
+    "Tout Les Matins: quatro aria-labels de excertos não reconhecidas",
+    "Último Romance: referência não disparava na varredura",
+    "Porque deveis vós amar o Frederico Thordendal?: fallback genérico antes da montagem seguido de player integrado",
+    "Meshuggah e Arnold: duas chamadas ao mesmo áudio em uma montagem",
+    "Nós: duas chamadas diretas durante apply",
+    "Sete outras montagens lentas levaram a fallback genérico ou player integrado pausado"
+  ],
+  "results": [
+    {
+      "id": "p-1060635184429683028",
+      "title": "História Tupiniquim de Rock Sentimental",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-5165066304768561509",
+      "title": "Volúpia Ou Virtuosidade",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-6753443650622301942",
+      "title": "Bildungsroman",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-4103520854312803644",
+      "title": "A Sorrir",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout sorrir-composition",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout sorrir-composition",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-6375781908113509666",
+      "title": "O Medo de Que Já Havia Falado",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-4500720981578299805",
+      "title": "Na Água da Retrete",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-445830969091130784",
+      "title": "Ending",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-2502563284993760051",
+      "title": "Ringing Tune",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "musica",
+      "title": "Música e Silêncio",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout extra musica ms-nav",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout extra musica ms-nav",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-5928207239501075227",
+      "title": "Silence",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout silence-estudo03-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout silence-estudo03-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-990727968734429900",
+      "title": "Janela",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout janela-port-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout janela-port-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-2246828270682064613",
+      "title": "Nume",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote09-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote09-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-6482840177698718276",
+      "title": "Paula",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote09-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote09-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-2888583947136442517",
+      "title": "Travessia da Madeira",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout madeira-composition",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout madeira-composition",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-3974530358063486058",
+      "title": "Saturdays",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-189159697157993321",
+      "title": "The End",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-7383360374793046054",
+      "title": "Luís Gaspar",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "matins",
+      "title": "Tout Les Matins",
+      "policy": "scroll-gated",
+      "references": 4,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout extra matins matins-partitura",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 4,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout extra matins matins-partitura",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 4,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-663983606375899593",
+      "title": "O Que Eu Queria Dizer, De Fato",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout intervalo-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout intervalo-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-8022878925331180324",
+      "title": "O Pavão Está Solto",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-5176382227849641691",
+      "title": "Right in Two",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-4948685963255079012",
+      "title": "Registos de Voz",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-8863332152657239514",
+      "title": "Marta Hugon, Lux, 17.10.07, 5*",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-206374035799111734",
+      "title": "Room At The Top",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-4701821413153932311",
+      "title": "Brasileiras e Macedônias",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-8954135389489649908",
+      "title": "O Cinema Gay e a Janaína",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-8977468515106068579",
+      "title": "Aniversário",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-6251190246813657406",
+      "title": "Ninguém Merece!",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote04-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-6417309694499277632",
+      "title": "The Prosody of EP Expressive Speech in SPPs to Direct Complaints - Pt1",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-4678198761672823710",
+      "title": "The Prosody of EP Expressive Speech in SPPs to Direct Complaints - Pt2",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-1174621368282982230",
+      "title": "Protect Me",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-1798082612882213234",
+      "title": "Fuga da Prisão - Prison Break, Série 3, 3*",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-2341817417597671878",
+      "title": "Madeira's Most Dangerous Levadas and Mountain Walks - Pt0",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout madeira-series-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout madeira-series-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-3311739619945567509",
+      "title": "Levada dos Balcões - Madeira's Most Dangerous Levadas and Mountain Walks Pt1",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout madeira-series-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout madeira-series-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-93384519950435280",
+      "title": "Silo Back!",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-5253543606380180816",
+      "title": "Urquhart",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-2912986941400061549",
+      "title": "Arnaldo Antunes",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-5359564701190078618",
+      "title": "The Couch",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-2135954948135863952",
+      "title": "The Prosody of EP Expressive Speech - Volume Dynamics in Direct Complaints",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-1631626455689249598",
+      "title": "Gentileza",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-7652482982894877925",
+      "title": "Mauro Ramos' Extended Drum Solo, Templários, 13.02.08, 5*",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote05-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-7386315050996339698",
+      "title": "Porque deveis vós amar o Frederico Thordendal?",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-5837030586832222434",
+      "title": "Ele Há Tantas",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-8958872205963291533",
+      "title": "There Are So Many",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-1026430077101873362",
+      "title": "Maria Dawn and the Literature Scene in Madeira",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-6594238775137908467",
+      "title": "Ele Há Tantas - Pt2",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-7023450566639187425",
+      "title": "There Are So Many - Pt2",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-921942397207799434",
+      "title": "Meshuggah, obZeno, 5*",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-5537424894513188976",
+      "title": "Uma opinião fonológica sobre o Novo Acordo",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-915344731115499141",
+      "title": "There Are So Many - Pt3",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-8374504579995487321",
+      "title": "Ele Há Tantas - Pt3",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote06-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-6448416930776145164",
+      "title": "Lies Z Truth",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-2741275478963137599",
+      "title": "In memoriam Victor Hugo Pt1 - a brief interpretation of the song 'Foi-se Embora' by Tiago Maia as played in the André Fernandes' Quartet",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-7761474665471314316",
+      "title": "Praia do Larano - Madeira's Most Dangerous Levadas and Mountain Walks Pt2",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout larano-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout larano-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-7681281464011456536",
+      "title": "In memoriam Victor Hugo Pt2 - A Ponte",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-8458747309726566818",
+      "title": "Dimitri e o Cão Raivoso",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-3657037202863761900",
+      "title": "Navegaire",
+      "policy": "mixed",
+      "references": 1,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": 2,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": 2,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-8812773331083856423",
+      "title": "Arnold Antunes, Live in the Studio: 5*",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout aprovado-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-4886652728371841982",
+      "title": "Dois no Rio",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout rio-composition",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout rio-composition",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-4048199546631747279",
+      "title": "In memoriam Victor Hugo Pt3 - Somos",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-1878197306729166741",
+      "title": "D-pression",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-6790962272696797424",
+      "title": "O Medo",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote07-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-786208632970583564",
+      "title": "Sou",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote08-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote08-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-3949423304395641811",
+      "title": "Last Romance",
+      "policy": "mixed",
+      "references": 2,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote08-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": 3,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote08-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": 3,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-5404435154875788231",
+      "title": "Último Romance",
+      "policy": "mixed",
+      "references": 1,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote08-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": 2,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote08-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": 2,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-1991973810824756521",
+      "title": "Camelo",
+      "policy": "ambient",
+      "references": 0,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote08-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote08-active",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": null,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-8493091643744715237",
+      "title": "Nós",
+      "policy": "mixed",
+      "references": 3,
+      "expected_on_entry": 1,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout nos-study",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": 4,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout nos-study",
+          "initial_play_attempts": 1,
+          "after_references_play_attempts": 4,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-6928598899108947450",
+      "title": "Felippa",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout lote08-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout lote08-active",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    },
+    {
+      "id": "p-5515196175712266752",
+      "title": "A Linguagem Esquecida",
+      "policy": "scroll-gated",
+      "references": 1,
+      "expected_on_entry": 0,
+      "viewports": [
+        {
+          "width": 1280,
+          "height": 800,
+          "mount": "page reading-layout limiar-composition",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "mount": "page reading-layout limiar-composition",
+          "initial_play_attempts": 0,
+          "after_references_play_attempts": 1,
+          "exceptions": 0,
+          "editorial_mount": true
+        }
+      ]
+    }
+  ],
+  "blocked_autoplay_aa": {
+    "routes": [
+      "p-990727968734429900",
+      "p-6482840177698718276",
+      "p-663983606375899593",
+      "p-1798082612882213234",
+      "p-6594238775137908467",
+      "p-921942397207799434",
+      "p-8812773331083856423"
+    ],
+    "verified_viewports": 14,
+    "outcome": "primeira tentativa rejeitada pela política simulada; acionamento do controle existente retoma; Aa e retorno não iniciam nova tentativa."
+  }
+}
