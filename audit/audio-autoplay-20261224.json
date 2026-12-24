@@ -1926,5 +1926,15 @@
     "actual_attempts": 2,
     "errors": 0,
     "publication": "pending"
+  },
+  "r3": {
+    "scope": "Reconhece aria-label inglês play / pause dos players aprovados #pl (Meshuggah e Arnold), mantendo guarda R2",
+    "candidate_real_control_viewports": 4,
+    "initial_rejected": 1,
+    "manual_control": "button#pl",
+    "manual_success_attempts": 1,
+    "aa_additional_attempts": 0,
+    "errors": 0,
+    "publication": "pending_pages"
   }
 }
