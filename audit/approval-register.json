@@ -7225,34 +7225,61 @@
       "author": "Angelus",
       "publication_date": "2009-11-05",
       "study_state": "approved",
-      "approved_version": "Estudo 02 — Escrita sobre a escrita, revisão 5 — variante de auditoria",
-      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após auditoria gráfica e apresentação da revisão 5. Miguel, 24/12/2026 às 10h49min24s (BRT): «Certificar e publicar Escrita»; transcrição de leitura, rasuras e pontuação certificadas, com autorização expressa de publicação do HTML rev.5.",
-      "approved_html_sha256": "d549841b190dfd23b2894ede145756a3abb3495175b886c3ab0fc19e310952fd",
+      "approved_version": "Versão anexada por Miguel — 24/12/2026",
+      "approval_evidence": "Substituição expressamente solicitada por Miguel com o HTML anexado em 24/12/2026; publicação autorizada.",
+      "approved_html_sha256": "0a12c3a5a7d863d54a93a2f31dc1c29e9c9857ec999dd4398f9b0baab909d7cd",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_and_controls_verified",
-      "batch": "lote-01",
-      "integration_status": "integrated_release_live_verified",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
-      "remaining_gate": null,
-      "render_path": "assets/aprovados/p-1663457707945711118.html",
+      "render_path": "assets/aprovados/p-1663457707945711118-20261224-anexo.html",
       "archive_status": "private_drive_sha256_verified",
-      "transcription_certification": {
-        "date": "2026-12-24",
-        "status": "author_certified",
-        "text": "Certificação expressa da transcrição de leitura rev.5; fac-símile preservado, rasuras não transcritas na camada de leitura; pontuação literal aprovada."
-      },
-      "public_verification": {
-        "commit": "84f9bb74a26ee577a50d70a0387f4a95a7ec5cce",
-        "pages_run": 51598625110,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "note": "HTML servido HTTP 200, 61.104 bytes, SHA-256 exato; fac-símile 600×1244 carregado; transcrição exibida, iframe ativo e sem overflow em página e frame; zero exceções JS; ampliação abre e fecha e modo Só conteúdo ativa e retorna. Verificação Chromium CDP headless, perfil temporário apagado. Nenhuma reprodução de áudio."
+      "deployment": "publication_requested_pending_live_verification",
+      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "batch": "anexos-aprovados-20261224",
+      "integration_status": "integrated_publication_pending_verification",
+      "integration_prepared": true,
+      "superseded_versions": [
+        {
+          "id": "p-1663457707945711118",
+          "title": "Escrita",
+          "author": "Angelus",
+          "publication_date": "2009-11-05",
+          "study_state": "approved",
+          "approved_version": "Estudo 02 — Escrita sobre a escrita, revisão 5 — variante de auditoria",
+          "approval_evidence": "Miguel, 15/12/2026: «aprovado» após auditoria gráfica e apresentação da revisão 5. Miguel, 24/12/2026 às 10h49min24s (BRT): «Certificar e publicar Escrita»; transcrição de leitura, rasuras e pontuação certificadas, com autorização expressa de publicação do HTML rev.5.",
+          "approved_html_sha256": "d549841b190dfd23b2894ede145756a3abb3495175b886c3ab0fc19e310952fd",
+          "integrated": true,
+          "module": "assets/aprovados/port.js",
+          "deployment": "verified_on_public_site",
+          "functional_homologation": "public_render_and_controls_verified",
+          "batch": "lote-01",
+          "integration_status": "integrated_release_live_verified",
+          "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+          "remaining_gate": null,
+          "render_path": "assets/aprovados/p-1663457707945711118.html",
+          "archive_status": "private_drive_sha256_verified",
+          "transcription_certification": {
+            "date": "2026-12-24",
+            "status": "author_certified",
+            "text": "Certificação expressa da transcrição de leitura rev.5; fac-símile preservado, rasuras não transcritas na camada de leitura; pontuação literal aprovada."
+          },
+          "public_verification": {
+            "commit": "84f9bb74a26ee577a50d70a0387f4a95a7ec5cce",
+            "pages_run": 51598625110,
+            "date": "2026-12-24",
+            "routes": [
+              "1280x800",
+              "390x844"
+            ],
+            "status": "render_verified",
+            "note": "HTML servido HTTP 200, 61.104 bytes, SHA-256 exato; fac-símile 600×1244 carregado; transcrição exibida, iframe ativo e sem overflow em página e frame; zero exceções JS; ampliação abre e fecha e modo Só conteúdo ativa e retorna. Verificação Chromium CDP headless, perfil temporário apagado. Nenhuma reprodução de áudio."
+          }
+        }
+      ],
+      "port_evidence": {
+        "source_git_blob": "b28db7ce862ea7d95f0dd99b4616759b3c403921",
+        "bytes": 82557,
+        "candidate_browser": "Chromium macOS 1440×900 e 390×844, dois viewports; ampliação, Aa próprio, modo conteúdo/retorno, estado inicial/final; sem overflow ou exceções; mídia real bloqueada.",
+        "note": "Fac-símile 600×1244, 6 trechos/837 caracteres, 10 SVG, estados 0–9."
       }
     },
     {
@@ -10070,31 +10097,58 @@
       "author": "Saavedra",
       "publication_date": "2009-11-21",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Ritmo interrompido",
-      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
-      "approved_html_sha256": "b63a6c1eeee60aeeb9b49f08e8f9aba4166651753ed06d9d0dc3efe96ba797b0",
+      "approved_version": "Versão anexada por Miguel — 24/12/2026",
+      "approval_evidence": "Substituição expressamente solicitada por Miguel com o HTML anexado em 24/12/2026; publicação autorizada.",
+      "approved_html_sha256": "0aa86e2dcff111009e0c316b70079a7e630803822c88aca69b4fcfc8e5830d6a",
       "integrated": true,
-      "module": "assets/exercicios-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
-      "batch": "lote-03",
-      "integration_status": "integrated_release_live_verified",
-      "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+      "module": "assets/aprovados/port.js",
+      "render_path": "assets/aprovados/p-4579250933649195539-20261224-anexo.html",
+      "archive_status": "private_drive_sha256_verified",
+      "deployment": "publication_requested_pending_live_verification",
+      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "batch": "anexos-aprovados-20261224",
+      "integration_status": "integrated_publication_pending_verification",
       "integration_prepared": true,
+      "superseded_versions": [
+        {
+          "id": "p-4579250933649195539",
+          "title": "Exercícios (Tripe i-xiii)",
+          "author": "Saavedra",
+          "publication_date": "2009-11-21",
+          "study_state": "approved",
+          "approved_version": "Estudo 01 — Ritmo interrompido",
+          "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
+          "approved_html_sha256": "b63a6c1eeee60aeeb9b49f08e8f9aba4166651753ed06d9d0dc3efe96ba797b0",
+          "integrated": true,
+          "module": "assets/exercicios-port.js",
+          "deployment": "verified_on_public_site",
+          "functional_homologation": "passed_integrated_browser",
+          "batch": "lote-03",
+          "integration_status": "integrated_release_live_verified",
+          "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
+          "integration_prepared": true,
+          "port_evidence": {
+            "module_sha256": "2d72f7a613a608924b674f070387f24024634308052ac75a2ba48857a88a3f84",
+            "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
+            "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
+          },
+          "public_verification": {
+            "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+            "pages_run": 49906468751,
+            "date": "2026-12-16",
+            "browser": "Chromium",
+            "route": "#p-4579250933649195539",
+            "composition_rendered": true,
+            "legacy_hidden": true,
+            "media_checked": true
+          }
+        }
+      ],
       "port_evidence": {
-        "module_sha256": "2d72f7a613a608924b674f070387f24024634308052ac75a2ba48857a88a3f84",
-        "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
-        "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
-      },
-      "public_verification": {
-        "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
-        "pages_run": 49906468751,
-        "date": "2026-12-16",
-        "browser": "Chromium",
-        "route": "#p-4579250933649195539",
-        "composition_rendered": true,
-        "legacy_hidden": true,
-        "media_checked": true
+        "source_git_blob": "c0b4e944ddb8f9a18a247a7c06e75ad9cf7ab84b",
+        "bytes": 79254,
+        "candidate_browser": "Chromium macOS 1440×900 e 390×844, dois viewports; ampliação, Aa próprio, modo conteúdo/retorno, estado inicial/final; sem overflow ou exceções; mídia real bloqueada.",
+        "note": "Fotografia 720×482, 7 trechos/352 caracteres, canvas estados 0–6."
       }
     },
     {

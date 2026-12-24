@@ -32,8 +32,10 @@ function normalize(root,id){
   const doc=el.ownerDocument;
   const author=doc.createElement('span');author.className='author';author.append(makeLink(doc,'author',p.author));
   const time=doc.createElement('time');time.dateTime=p.date;time.textContent=p.date.split('-').reverse().join('.');
+  const ownAa=['p-1663457707945711118','p-4579250933649195539'].includes(id)?el.querySelector('#aa'):null;
   el.replaceChildren(author,doc.createTextNode(' · '),time);
   for(const c of p.cats||[])el.append(doc.createTextNode(' · '),makeLink(doc,'category',c));
+  if(ownAa)el.append(ownAa);
   el.dataset.dadMeta=id;
  }
  for(const e of root.querySelectorAll('.original-comments,.comments,.comment-new,#comments,#generic-comments,.endnote,.end-note,.viewnav')){
@@ -46,6 +48,7 @@ function normalize(root,id){
   const t=e.textContent.trim().replace(/\s+/g,' '),label=e.getAttribute('aria-label')||'';
   if(hiddenPresentation.test(t)||/^(?:publicação|postagem) (?:anterior|próxima)$/i.test(label))hide(e);
  }
+ if(id==='p-4579250933649195539')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)')hide(e);
  if(id==='p-6863151754659286559')for(const e of root.querySelectorAll('.note'))if(/Conferência direta com o XML|Estudo gráfico independente/i.test(e.textContent))hide(e);
  if(id==='p-1991973810824756521')for(const e of root.querySelectorAll('.audio-bar > .a-label'))if(e.textContent.trim()==='Gravação original')e.remove();
  window.DADReaderUI?.apply(root,id);
