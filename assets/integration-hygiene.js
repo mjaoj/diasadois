@@ -47,6 +47,7 @@ function normalize(root,id){
   if(hiddenPresentation.test(t)||/^(?:publicação|postagem) (?:anterior|próxima)$/i.test(label))hide(e);
  }
  if(id==='p-6863151754659286559')for(const e of root.querySelectorAll('.note'))if(/Conferência direta com o XML|Estudo gráfico independente/i.test(e.textContent))hide(e);
+ if(id==='p-1991973810824756521')for(const e of root.querySelectorAll('.audio-bar > .a-label'))if(e.textContent.trim()==='Gravação original')e.remove();
  window.DADReaderUI?.apply(root,id);
  const styleRoot=root.nodeType===9?root.head:root.nodeType===11?root:null;
  if(styleRoot&&!styleRoot.querySelector('style[data-dad-shared]')&&root!==document){
