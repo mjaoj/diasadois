@@ -7107,16 +7107,23 @@
       "publication_date": "2009-11-05",
       "study_state": "approved",
       "approved_version": "Estudo 02 — Escrita sobre a escrita, revisão 5 — variante de auditoria",
-      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após auditoria gráfica e apresentação da revisão 5.",
+      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após auditoria gráfica e apresentação da revisão 5. Miguel, 24/12/2026 às 10h49min24s (BRT): «Certificar e publicar Escrita»; transcrição de leitura, rasuras e pontuação certificadas, com autorização expressa de publicação do HTML rev.5.",
       "approved_html_sha256": "d549841b190dfd23b2894ede145756a3abb3495175b886c3ab0fc19e310952fd",
-      "integrated": false,
-      "module": null,
-      "deployment": "historical_facsimile_only",
-      "functional_homologation": "not_confirmed",
+      "integrated": true,
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_push",
+      "functional_homologation": "pending_public_render_verification",
       "batch": "lote-01",
-      "integration_status": "blocked_transcription_certification",
+      "integration_status": "committed_pending_publication",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
-      "remaining_gate": "Fac-símile original confirmado; camada textual aprovada não consta no Atom e requer fonte textual autoral para certificar rasuras e pontuação."
+      "remaining_gate": null,
+      "render_path": "assets/aprovados/p-1663457707945711118.html",
+      "archive_status": "private_drive_sha256_verified",
+      "transcription_certification": {
+        "date": "2026-12-24",
+        "status": "author_certified",
+        "text": "Certificação expressa da transcrição de leitura rev.5; fac-símile preservado, rasuras não transcritas na camada de leitura; pontuação literal aprovada."
+      }
     },
     {
       "id": "p-990727968734429900",
@@ -10148,26 +10155,18 @@
     }
   ],
   "latest_checkpoint": {
-    "batches": "Publicação expressamente autorizada: Meshuggah e Arnold Antunes",
-    "integrated_total": 168,
-    "published_batch_entries": 2,
-    "publication_scope": "Dois Estudos 01 aprovados individualmente e expressamente autorizados por Miguel em 24/12/2026; preservadas 166 composições já integradas.",
-    "deployment": "success",
-    "public_verification": "verified_on_public_site",
-    "next_action": "Não reabrir obras integradas. Preservar Irlanda do Norte retida até recuperação da apresentação Flash e Escrita retida até transcrição autoral. Não substituir Algo Assim, Homem sem autorização expressa.",
-    "integration_commit": "0bf0ccd751c32904152606a1b719df514c9e030d",
-    "pages_run": 51593158917,
-    "public_route_checks": 4,
+    "batches": "Publicação expressamente autorizada: Escrita",
+    "integrated_total": 169,
+    "published_batch_entries": 1,
+    "publication_scope": "Estudo 02 — Escrita sobre a escrita, revisão 5; 168 composições anteriores preservadas",
+    "deployment": "pending_push",
+    "public_verification": "pending",
+    "next_action": "Não reabrir obras integradas. Recuperar apresentação Flash ou fotos originais de Irlanda do Norte. Não substituir Algo Assim, Homem sem autorização expressa.",
     "remaining_holds": [
       {
         "id": "p-333292607390581403",
         "title": "Irlanda do Norte",
         "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
-      },
-      {
-        "id": "p-1663457707945711118",
-        "title": "Escrita",
-        "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
       }
     ]
   },
@@ -10441,6 +10440,30 @@
         "id": "p-8812773331083856423",
         "title": "Arnold Antunes, Live in the Studio: 5*",
         "reason": "Fotografia original pendente; gravação recuperada."
+      },
+      {
+        "id": "p-1663457707945711118",
+        "title": "Escrita",
+        "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
+      }
+    ]
+  },
+  "previous_checkpoint_before_escrita_20261224": {
+    "batches": "Publicação expressamente autorizada: Meshuggah e Arnold Antunes",
+    "integrated_total": 168,
+    "published_batch_entries": 2,
+    "publication_scope": "Dois Estudos 01 aprovados individualmente e expressamente autorizados por Miguel em 24/12/2026; preservadas 166 composições já integradas.",
+    "deployment": "success",
+    "public_verification": "verified_on_public_site",
+    "next_action": "Não reabrir obras integradas. Preservar Irlanda do Norte retida até recuperação da apresentação Flash e Escrita retida até transcrição autoral. Não substituir Algo Assim, Homem sem autorização expressa.",
+    "integration_commit": "0bf0ccd751c32904152606a1b719df514c9e030d",
+    "pages_run": 51593158917,
+    "public_route_checks": 4,
+    "remaining_holds": [
+      {
+        "id": "p-333292607390581403",
+        "title": "Irlanda do Norte",
+        "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
       },
       {
         "id": "p-1663457707945711118",

@@ -1225,3 +1225,9 @@ Todos os áudios associados a obras do Dias a Dois devem ser armazenados no repo
 
 - Publicação efetiva confirmada em 24/12/2026: commit 0bf0ccd751c32904152606a1b719df514c9e030d, Pages run 51593158917 (success). Os seis arquivos preparados foram integrados pela conexão autorizada do titular; os HTMLs vieram do Drive pessoal e seus SHA-256 coincidem com os bytes servidos pelo GitHub Pages.
 - Rotas verificadas: [Meshuggah](https://mjaoj.github.io/diasadois/#p-921942397207799434) e [Arnold Antunes](https://mjaoj.github.io/diasadois/#p-8812773331083856423), Chromium desktop 1280×800 e móvel 390×844, 4/4 renderizações confirmadas, incluindo navegação entre rotas. Sem exceções JS nem overflow horizontal; capa carregada; áudio incorporado, reprodução deliberadamente desabilitada. Nenhuma aprovação estética adicional. Permanecem 168/170 integradas; retidas Irlanda do Norte e Escrita.
+
+## 24/12/2026 — Escrita: certificação autoral e autorização de publicação
+
+- Miguel certificou a transcrição de leitura (pontuação e rasuras; fac-símile integral preservado), e autorizou expressamente a publicação às 10h49min24s BRT, sem modificação do HTML esteticamente aprovado em 15/12/2026.
+- Versão: Estudo 02 — Escrita sobre a escrita, revisão 5. HTML do Drive pessoal recuperado byte a byte: 61.104 bytes, SHA-256 d549841b190dfd23b2894ede145756a3abb3495175b886c3ab0fc19e310952fd, coincidente com o arquivo registrado. Nenhum novo estudo nem alteração de bytes.
+- Integração pelo port aprovado; pendente implantação e verificação pública. Após confirmação, 169 de 170 composições integradas; somente Irlanda do Norte retida. Algo Assim, Homem e todas as demais versões preservadas.
