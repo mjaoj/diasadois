@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#f5f3ed">
+<title>Absinto</title>
+<style>
+:root{color-scheme:only light;--paper:#f5f3ed;--ink:#292a30;--green:#8baa72;--sun:#e0bf43;--hd:52px;--band:30vh}
+*{box-sizing:border-box}
+html,body{margin:0;background:#f5f3ed;color:#292a30}
+body{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;min-height:100vh;-webkit-text-size-adjust:100%}
+header{position:fixed;top:0;left:0;right:0;height:var(--hd);background:#f5f3ed;color:#292a30;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 24px;font:13px/1 "Helvetica Neue",Arial,sans-serif;border-bottom:1px solid #292a30}
+header span{letter-spacing:.02em}
+header button{font:inherit;background:#f5f3ed;color:#292a30;border:1px solid #292a30;padding:7px 12px;cursor:pointer}
+main{display:grid;grid-template-columns:42% 58%;min-height:100vh;padding-top:var(--hd);background:#f5f3ed}
+.field{position:sticky;top:var(--hd);height:calc(100vh - var(--hd));background:#f5f3ed;color:#292a30;border-right:1px solid #292a30;display:flex;flex-direction:column;justify-content:space-between;padding:28px 28px 24px;overflow:hidden}
+.id h1{font:300 clamp(54px,8.2vw,128px)/.92 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.045em;margin:0 0 22px;transition:none}
+.id dl{margin:0;font:14px/1.5 "Helvetica Neue",Arial,sans-serif}
+.id dd{margin:0}
+.gfx{flex:1;min-height:0;margin-top:12px}
+.gfx svg{width:100%;height:100%;display:block;overflow:visible}
+.reading{background:#f5f3ed;color:#292a30;padding:56px 7vw 55vh 6vw}
+#txt{max-width:36em;font-size:19px;line-height:1.72}
+.m{display:inline}
+body.plain main{display:block}
+body.plain .field{position:static;height:auto;border-right:0;border-bottom:1px solid #292a30;padding:28px 6vw}
+body.plain .gfx{display:none}
+body.plain .reading{padding-bottom:12vh}
+@media (max-width:760px){
+ main{display:block}
+ .field{position:sticky;top:var(--hd);height:var(--band);flex-direction:row;align-items:stretch;gap:12px;padding:12px 16px;border-right:0;border-bottom:1px solid #292a30;z-index:10}
+ .id{flex:0 0 46%;min-width:0;display:flex;flex-direction:column;justify-content:space-between}
+ .id h1{font-size:clamp(34px,13vw,62px);margin:0 0 8px}
+ .id dl{font-size:11.5px;line-height:1.35}
+ .gfx{flex:1;margin:0;min-width:0}
+ .reading{padding:28px 18px 50vh}
+ #txt{font-size:17.5px}
+ header{padding:0 16px}
+ body.plain .field{position:static;height:auto;display:block;padding:20px 18px}
+}
+@media (max-height:460px) and (orientation:landscape){
+ :root{--band:30vh}
+}
+</style>
+</head>
+<body>
+<header><span>Dias a Dois</span><button id="mode" type="button">Só conteúdo</button></header>
+<main>
+<section class="field" id="field">
+ <div class="id">
+  <h1 id="ttl">Absinto</h1>
+  <dl><dt style="display:none">Autoria</dt><dd>Saavedra</dd><dd>19.08.2009</dd><dd>Trip(e)s</dd><dd>Memorabília</dd></dl>
+ </div>
+ <div class="gfx" aria-hidden="true">
+  <svg viewBox="0 0 400 520" preserveAspectRatio="xMidYMid meet">
+   <defs>
+    <filter id="haze" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur id="hz" stdDeviation="0"/></filter>
+    <filter id="glow" x="-80%" y="-200%" width="260%" height="500%"><feGaussianBlur stdDeviation="7"/></filter>
+   </defs>
+   <g id="lamp" opacity="0">
+    <rect x="236" y="436" width="132" height="52" fill="#e0bf43" filter="url(#glow)"/>
+    <rect x="236" y="436" width="132" height="52" fill="#e0bf43"/>
+   </g>
+   <g id="frameG">
+    <rect id="liq" x="104" y="80" width="192" height="340" fill="#8baa72" filter="url(#haze)"/>
+    <rect id="frm" x="104" y="80" width="192" height="340" fill="none" stroke="#292a30" stroke-width="2.5"/>
+   </g>
+  </svg>
+ </div>
+</section>
+<section class="reading"><article id="txt"><span class="m" data-i="0"></span>«Como assim avançados?» Angelus parecia incrédulo, ultrajado, furioso. «Acha que não vamos pagar?» O motorista de taxi nem se deu muito ao trabalho de responder, apenas repetiu o que tinha dito, como se já tivesse acostumado com o tipo de reação: «Para ir à Câmara de Lobos são dez contos avançados.» Aquela tensão ali dentro do taxi. «Raspem-se,» ordenou Angelus, gesticulando para que saíssemos do carro o mais depressa possível. Paula tinha um sorriso desenhado nos lábios, insinuando que já esperava aquilo. Felippa fez um comentário qualquer acerca da indelicadeza dos taxistas no Funchal. Paula, com as mãos nos bolsos, o ombro encolhido, o meio-sorriso ainda na cara, queria saber como íamos fazer agora. «Então, por exemplo, podíamos tomar um autocarro.»<br><br><span class="m" data-i="1"></span>Chegamos à Câmara de Lobos por volta de onze. Havia muito pouca gente nas ruas. Como aparentemente íamos a um lugar certo, caminhávamos com a naturalidade de quem volta para casa. Felippa falava muito timidamente acerca de Oscar Niemeyer, por quem nutria grande respeito, etc. Paulinha queria saber se ela conhecia alguma outra coisa do "Oscar" que não aquele prédio no centro do Funchal. «O Angelus, por exemplo, já esteve em Brasília. Não esteve, Angelus?» Eu não sabia muito bem como fazer para sugerir que podiam falar do Taveira, se lhes apetecessem, porque eu mesmo pouco sabia a respeito do Oscar e jamais pisara em Brasília, por exemplo. Mas antes que eu pudesse dizer qualquer coisa, já estávamos sentados, pedindo quatro ponchas de absinto.<br><br><span class="m" data-i="2"></span>O absinto teria sido inventado nos idos de 1792 por um médico francês chamado Pierre Ordinaire. Era comercializado como um desses compostos que serviam para curar de um tudo, tendo, por conta disso, passado a ser conhecido como a fada verde (devido à sua tonalidade esverdeada). Destilados, seus ingredientes compõem-se de anis e de uma diversidade de ervas, em que se destaca o <em>artemisian absynthum</em>, uma substância alucinógena. Por causa disso, a bebida foi banida de toda França em 1915. A medida se estendeu a vários outros países e ainda hoje vigora na maioria deles. Sua venda na Europa está liberada apenas em Portugal e na República Checa.<br><br><span class="m" data-i="3"></span>Angelus assistia à televisão com um certo interesse no filme que a Felippa recomendara. Felippa comentava algumas das cenas, mas não queria soar convincente. Paula falava do Cronemberg. Felippa levava o copo aos lábios, sorria vagamente, tomava mais um pouco, os olhos escuros que não evidenciavam entusiasmo. Paula tomava a poncha de meu copo e perguntava se não íamos pedir mais. Angelus parecia não perceber o que quer que a Felippa estivesse sugerindo. Paula olhava ora para o meu copo vazio, ora para mim, ora para a Felippa; pedia mais uma poncha. Felippa passava o dedo na borda do copo, completamente absorta no esforço que Angelus fazia para perceber um possível sentido naquilo tudo. E uma mão na minha perna. Os olhos da Paula agora eram o dedo da Felippa na boca. Angelus queria desistir, queria outra poncha. Felippa sorria vagamente. Paula segurava o copo. Umas pernas sob a mesa, uma alegria esfumarada e a hora de o bar fechar as portas.<br><br><span class="m" data-i="4"></span>Quando saímos, Paula era evidentemente a mais cambaleante de todos. Entretanto, parecia estar absolutamente à vontade. Angelus comentava o filme, Paula dependurou-se no meu pescoço para confidenciar que detestava aquele filme, embora gostasse muito da Felippa. Felippa não parecia ter respostas para as perguntas que o Angelus sugeria.<br><br><span class="m" data-i="5"></span>"Não há taxis," anunciou Angelus ao fim de alguns minutos de espera ali na rua vazia. Paula ria como rira quando Angelus nos tinha feito sair do taxi naquela mesma noite. Os ônibus também já não circulavam. Paulinha, os ombros encolhidos, queria saber como íamos fazer agora. Logo adiante, um letreiro luminoso: Hotel Belle Époque.<span class="m" data-i="6"></span></article></section>
+</main>
+<script>
+(function(){
+var K=[[-9,-16,0,0,0,0],[-4,-6,.1,0,0,0],[0,0,.45,.5,0,0],[0,0,.7,.5,0,0],[0,0,.9,9,.4,0],[0,0,1,13,1,0],[0,6,0,0,0,1]];
+var ms=[].slice.call(document.querySelectorAll('.m'));
+var hz=document.getElementById('hz'),liq=document.getElementById('liq'),frm=document.getElementById('frm'),fg=document.getElementById('frameG'),lamp=document.getElementById('lamp'),ttl=document.getElementById('ttl'),field=document.getElementById('field');
+var Y0=80,H=340,CY=Y0+H/2,CX=200;
+function lerp(a,b,t){return a+(b-a)*t}
+function top(el){return el.getBoundingClientRect().top}
+function pos(){
+ var narrow=window.matchMedia('(max-width:760px)').matches,plain=document.body.classList.contains('plain');
+ var base=52+(narrow&&!plain?field.getBoundingClientRect().height:0);
+ var line=base+.35*(window.innerHeight-base);
+ var t0=ms.map(top),f=0;
+ if(line>=t0[6]||(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2)){f=6}
+ else if(line>t0[0]){for(var i=0;i<6;i++){if(line>=t0[i]&&line<t0[i+1]){f=i+(line-t0[i])/(t0[i+1]-t0[i]);break}}}
+ return f}
+function draw(){
+ if(document.body.classList.contains('plain'))return;
+ var f=pos(),i=Math.min(5,Math.floor(f)),t=f-i,a=K[i],b=K[i+1],v=[];
+ for(var j=0;j<6;j++)v.push(lerp(a[j],b[j],t));
+ var rot=v[0]+Math.sin(f*9)*v[4]*5,fill=v[2],h=H*fill;
+ fg.setAttribute('transform','translate('+v[1]+' 0) rotate('+rot+' '+CX+' '+CY+')');
+ liq.setAttribute('y',Y0+H-h);liq.setAttribute('height',Math.max(0,h));
+ liq.setAttribute('opacity',fill>0?1:0);
+ hz.setAttribute('stdDeviation',v[3]);
+ lamp.setAttribute('opacity',v[5]);
+ ttl.style.filter=v[3]>0.6?'blur('+(v[3]/6).toFixed(2)+'px)':'none';
+ window.__absF=f;
+}
+var q=false;function req(){if(!q){q=true;requestAnimationFrame(function(){q=false;draw()})}}
+window.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',req);
+document.getElementById('mode').addEventListener('click',function(){
+ var p=document.body.classList.toggle('plain');this.textContent=p?'Ver composição':'Só conteúdo';
+ if(p){ttl.style.filter='none'}req();
+});
+draw();
+})();
+</script>
+</body>
+</html>

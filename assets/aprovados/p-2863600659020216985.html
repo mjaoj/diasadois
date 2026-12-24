@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="only light">
+<title>No Céu, Com Diamantes · Dias a Dois</title>
+<style>
+:root{--paper:#f5f3ed;--ink:#292a30;--sky:#1d2b57;--ice:#eef3ff;--head:54px}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink)}body{font:15px/1.45 Arial,Helvetica,sans-serif}button{font:inherit;color:inherit;cursor:pointer}
+.bar{position:sticky;top:0;height:var(--head);z-index:20;background:var(--paper);border-bottom:1px solid #292a3030;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,4vw,64px)}
+.brand{font-size:22px;letter-spacing:-.065em;font-weight:650;color:inherit;text-decoration:none}.brand i{font-family:Georgia,serif;font-weight:400;margin:0 .18em}
+#mode{border:0;background:none;font-size:13px;text-decoration:underline;text-underline-offset:4px;padding:10px 0}
+main{display:grid;grid-template-columns:minmax(0,48fr) minmax(0,52fr);align-items:start}
+.field{grid-column:1;grid-row:1;position:sticky;top:var(--head);height:calc(100svh - var(--head));overflow:hidden;background:var(--sky);color:var(--ice);display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:14px;padding:clamp(22px,3.6vw,58px)}
+h1,.plain-title h2{font:italic 400 clamp(52px,6.4vw,120px)/.92 Georgia,"Times New Roman",serif;letter-spacing:-.05em;margin:0}
+h1 span:last-child{display:block}
+.head .meta{margin-top:18px}.meta{font:12px/1.55 Arial,sans-serif;letter-spacing:.035em;margin:0}
+.stage{min-height:0;min-width:0}.stage svg{display:block;width:100%;height:100%}
+.cut{font:italic 400 clamp(18px,1.8vw,28px)/1.2 Georgia,serif;margin:0;padding-top:12px;border-top:1px solid #eef3ff45;min-height:2.2em}
+.reading{grid-column:2;grid-row:1;min-width:0;padding:clamp(38px,7vh,90px) clamp(28px,5.5vw,96px) max(120px,52vh)}
+#author-body{max-width:690px;margin:auto;font:400 clamp(19px,1.52vw,23px)/1.72 Georgia,"Times New Roman",serif;overflow-wrap:break-word}
+.plain-title{display:none}body.plain main{display:block}body.plain .field{display:none}body.plain .reading{max-width:58rem;margin:auto;padding-bottom:80px}body.plain .plain-title{display:block;max-width:690px;margin:0 auto 36px}body.plain .plain-title .meta{margin-top:20px}
+@media(max-width:820px){:root{--head:52px}main{display:block}
+.field{height:calc((100svh - var(--head))*.30);z-index:8;grid-template-columns:minmax(0,48fr) minmax(0,52fr);grid-template-rows:minmax(0,1fr) auto;gap:4px 10px;padding:8px 16px}
+.head{grid-column:1;grid-row:1;align-self:center}h1 span{display:block}h1{font-size:clamp(27px,9vw,62px)}.head .meta{margin-top:8px;font-size:clamp(9px,2.5vw,11px);line-height:1.4}
+.stage{grid-column:2;grid-row:1}.cut{grid-column:1/3;grid-row:2;font-size:14px;line-height:1.25;padding-top:4px;min-height:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reading{padding:28px 20px 46vh}#author-body{font-size:18px;line-height:1.68}.plain-title h2{font-size:clamp(44px,13vw,90px)}}
+@media(max-height:480px) and (orientation:landscape){main{display:block}.reading{padding:24px 7vw 60vh}.field{z-index:8;height:calc((100svh - var(--head))*.34);grid-template-columns:minmax(0,52fr) minmax(0,48fr);grid-template-rows:minmax(0,1fr) auto;gap:0 14px;padding:3px 20px}.head{grid-column:1;grid-row:1;align-self:center}h1{font-size:clamp(17px,5.6vh,26px);line-height:1}h1 span{display:inline}.head .meta{margin-top:3px;font-size:8.5px;line-height:1.3}.stage{grid-column:2;grid-row:1}.cut{grid-column:1/3;grid-row:2;font-size:13px;padding-top:1px;min-height:0;line-height:1.2}}
+</style></head><body>
+<header class="bar"><a class="brand" href="https://mjaoj.github.io/diasadois/home.html">dias<i>a</i>dois</a><button type="button" id="mode" aria-pressed="false">Só conteúdo</button></header>
+<main><section class="field" id="field"><div class="head"><h1><span>No Céu, </span><span>Com </span><span>Diamantes</span></h1><p class="meta">Saavedra · <time datetime="2009-09-04">4 de setembro de 2009</time><br>Epíst(o)l(a)s</p></div>
+<div class="stage" aria-hidden="true"><svg id="svg" viewBox="50 0 900 1040" preserveAspectRatio="xMidYMid meet"></svg></div>
+<p class="cut" id="cut" aria-hidden="true">Querida Ana!</p></section>
+<article class="reading"><header class="plain-title"><h2>No Céu, Com Diamantes</h2><p class="meta">Saavedra · <time datetime="2009-09-04">4 de setembro de 2009</time><br>Epíst(o)l(a)s</p></header><div id="author-body">Querida Ana!<br /><br />Que bom ter falado contigo hoje ao telefone. Nunca te contei, mas aqui estão veiculando um comercial de cartões telefônicos com descontos feitos para chamadas pro Brasil. O que há de curioso nesse comercial é que a moça segurando o cartãozinho e rindo à toa é a tua cara. Portanto, toda vez que passo por uma cabine telefônica lembro da Ana Lúcia. Não é ótimo? Já agora penso que devia ter comprado o cartãozinho para ligar hoje, ao invés de usar o celular e ser tão breve. Eu nunca fui muito bom nessas coisas de dinheiro. Dinheiro para mim é coisa que se usa quando se tem. Tão óbvio quanto aquela música dos Beatles.<br /><br />Sabe que até hoje nunca tinha escutado o Sgt. Pepper's por inteiro? Pois não me pergunte a razão: escutei. Aquela da Lúcia, a Ana Lúcia no Céu Com Diamantes é um bocado engraçada. Não sei se devo aceitar a proposta/ aliás, já aceitei. Vou experimentar a Ana Lúcia, pronto. E vou fazê-lo quando/ assim quando voltar do Brasil, em outubro. O Jacques sabe como/ Mas eu já li um bocado sobre o assunto. Isso me faz lembrar o relato do Caetano naquele livro Realidade Virtual que ele escreveu sobre os vestidos púrpureos da Maria Bethânia e de como ela, se pudesse, matava o natal. Eu se pudesse matava o tempo. Quero dizer, nunca consigo fazer tudo o que preciso num dia. Mas acabo fazendo o que julgo/ Eu matava o tempo porque ele é muito curto para o que eu quero/ para o que tenho de fazer, e já as rugas e a inveja de quem nasceu em 1979.<br /><br />Hoje por exemplo acordei bastante cedo, e tinha a certeza de que ia poder trabalhar no tal artigo sobre as narrativas vicárias, mas não o fiz. Às vezes desconfio que, para falar a verdade, não quero mesmo fazê-lo. A troco de quê?<br /><br />Hoje por exemplo escutei aquela música da Moranis Arissete treze (15) vezes. Tem coisas que a gente só descobre depois de ouvir pela bucetésima vez, tal como a da Moranis, aquela que diz mais ou menos assim...<br /><br />O fato de ter escutado a mesma música treze vezes não me impediu de ouvir o Sgt. Pepper's Lonely Hearts Club Band e de, agora, ouvir o Cake. Coincidentemente, a Lorna esteve ouvindo o Cake ontem também, lá na terra do Damian. E fez bacalhau a Gomes de Sá e vai tentar fazer açorda com pão italiano. Acho a Lorna bastante corajosa. Eu já devo ter dito que ela vai começar o doutorado em semântica, não, em prosódia ainda agora em setembro, e já está lendo tratados sobre semântica formal e já achou a minha tese na biblioteca acidentalmente.<br /><br />O que eu estava dizendo é que escutar a mesma música deve ter contribuído para não pensar no tal artigo que merece ser escrito. Se eu pudesse ao menos hoje escrever mais alguma coisa para o all the lonely people já me dava por satisfeito. Mas a Helena Maria quer falar comigo, e não sei bem sobre o quê, uma vez que acabou de chegar do Algarve corada e sem base. Ah, deve ser sobre o jantar-festa com quarenta convidados depois de amanhã. Vamos combinar o seguinte, eu vou falar com a Mira Mateus e venho depois concluir a mensagem prometida hoje ao telefone sem cartão com desconto e cara da Ana Lúcia no Céu Com Diamantes, está bem?<br /><br />Pronto, voltei, e escuto pela décima quarta (16) vez a música da canadense baixo-astral. Eu sou meio obcecado por certas coisas. Lembro de quando eu era adolescente que minhas irmãs me odiavam porque eu só tocava Billie Holiday, ou Nina Simone, ou Stravisnky, ou The Smiths, sei lá. Mas não por conta deles em si: mas pela repetição. Há coisas que eu só percebo depois da décima sexta vez, ou da terceira tentativa. Acha que eu devo tentar uma terceira vez? As duas primeiras foram bastante/<br /><br />Ana Lúcia Mirian Keller, eu queria afinal ser bom, mesmo que eu não tivesse nada feito, ou que o dia fosse imperfeito, com aquele bacilo, ou com setenta e cinco quilos. Se eu ao menos passasse bem sem nem um vintém, ou fosse bom amiúde, sem cabelo nem saúde... Olha, eu estaria ótimo no papel de súdito sem rainha, o resto da vida só, na minha. Seu eu fosse amado... Mesmo quando me deparasse com a INDIFERENÇA. Que eu fosse bom com toda essa espalhafatosa crença. Se me amassem no ápice de minha mágoa, ou quando eu, enfim, quando me agarasse àquela tábua... Bom, mesmo na aparente loucura, com o sem a tua ajuda, ou a tua, ou tua...<br /><br />Beijos. Feliz aniversário.<br /><br /><div style="text-align: right;"><span style="font-style: italic;">Lisboa, 16 de Agosto de 2002, 23:09h</span></div></div></article></main>
+<script>
+(()=>{'use strict';
+/* Cada losango é uma escuta, uma lembrança ou uma tentativa contada na carta. */
+const NS='http://www.w3.org/2000/svg',$=i=>document.getElementById(i),svg=$('svg'),body=$('author-body'),field=$('field'),cut=$('cut'),mode=$('mode');
+const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);svg.appendChild(e);return e};
+const card=el('rect',{x:270,y:150,width:460,height:640,rx:36,fill:'none',stroke:'#eef3ff','stroke-width':3,'vector-effect':'non-scaling-stroke'});
+const N=16,G=Array.from({length:N},()=>el('polygon',{stroke:'#eef3ff','stroke-width':1.6,'stroke-linejoin':'miter','vector-effect':'non-scaling-stroke'}));
+const num=el('text',{x:500,y:975,'text-anchor':'middle','font-family':'Georgia,serif','font-style':'italic','font-size':170,'letter-spacing':-6,fill:'#eef3ff'});
+/* cada losango: [x,y,meia altura,preenchimento,contorno] */
+const SKY=[[500,380,120],[130,160,46],[330,90,30],[640,120,52],[870,220,34],[220,400,28],[800,440,48],[90,620,36],[370,610,44],[620,590,30],[900,660,40],[240,800,50],[500,760,26],[730,810,44],[420,230,22],[740,300,24]];
+const hid=()=>SKY.map(p=>[p[0],p[1],p[2]*.5,0,0]);
+const sky=()=>SKY.map(p=>[p[0],p[1],p[2],1,1]);
+const place=list=>{const a=hid();list.forEach((d,i)=>a[i]=d);return a};
+const grid=(full,open,dim=1)=>SKY.map((p,i)=>{const x=170+220*(i%4),y=110+205*Math.floor(i/4);return[x,y,82,i<full?dim:0,i<full+open?dim:0]});
+const squash=()=>SKY.map((p,i)=>[60+i*(880/15),500,34,1,1]);
+const S=[
+['Querida Ana','Querida Ana!',place([[500,450,170,1,1]]),'',0],
+['é a tua cara','é a tua cara',place([[500,470,150,1,1]]),'',1],
+['Aquela da Lúcia','a Ana Lúcia no Céu Com Diamantes',sky(),'',0],
+['Eu se pudesse matava','ele é muito curto',squash(),'',0],
+['escutei aquela música','treze (15) vezes',grid(13,2),'13 (15)',0],
+['Vamos combinar','venho depois concluir a mensagem',grid(13,2,.28),'',0],
+['Pronto, voltei','pela décima quarta (16) vez',grid(14,2),'14 (16)',0],
+['Há coisas que eu só percebo','depois da décima sexta vez',grid(16,0),'16',0],
+['Acha que eu devo','uma terceira vez?',place([[220,470,130,1,1],[500,470,130,1,1],[780,470,130,0,1]]),'',0],
+['Ana Lúcia Mirian Keller','eu queria afinal ser bom',place([[500,450,230,1,1]]),'',0],
+['o resto da vida só','o resto da vida só, na minha',place([[500,780,60,1,1]]),'',0],
+['Seu eu fosse amado','Seu eu fosse amado...',place([[370,460,150,1,1],[630,460,150,1,1]]),'',0],
+['com o sem a tua ajuda','ou a tua, ou tua...',place([[210,470,150,1,1],[500,470,115,.45,.6],[760,470,80,.15,.35]]),'',0],
+['Feliz aniversário','Feliz aniversário.',sky(),'',0]
+].map(([a,c,d,n,k])=>({a,c,d,n,k}));
+const find=n=>{const w=document.createTreeWalker(body,NodeFilter.SHOW_TEXT);for(let t=w.nextNode();t;t=w.nextNode()){const i=t.data.indexOf(n);if(i>=0){const r=document.createRange();r.setStart(t,i);r.setEnd(t,i+n.length);return r}}throw new Error('trecho ausente: '+n)};
+const R=S.map(s=>find(s.a));
+const clamp=v=>Math.max(0,Math.min(1,v)),mix=(a,b,t)=>a+(b-a)*t;
+const narrow=()=>innerWidth<=820||innerHeight<=480;
+function draw(a,b,t){
+G.forEach((g,i)=>{const p=a.d[i],q=b.d[i],x=mix(p[0],q[0],t),y=mix(p[1],q[1],t),r=mix(p[2],q[2],t),f=mix(p[3],q[3],t),s=mix(p[4],q[4],t),w=r*.68;
+g.setAttribute('points',x+','+(y-r)+' '+(x+w)+','+y+' '+x+','+(y+r)+' '+(x-w)+','+y);
+g.setAttribute('fill',i===0?'#f3c94f':'#eef3ff');g.setAttribute('stroke',i===0?'#f3c94f':'#eef3ff');
+g.setAttribute('fill-opacity',f.toFixed(2));g.setAttribute('stroke-opacity',s.toFixed(2))});
+card.setAttribute('opacity',mix(a.k,b.k,t).toFixed(2));
+const later=t>.5,n=later?b.n:a.n;num.textContent=n;num.setAttribute('opacity',(a.n===b.n?1:Math.abs(1-2*t)).toFixed(2));
+num.setAttribute('font-size',narrow()?190:150);
+if(cut.textContent!==a.c)cut.textContent=a.c}
+function update(){if(document.body.classList.contains('plain'))return;
+const small=narrow(),top=small?field.getBoundingClientRect().bottom:54,y=top+(innerHeight-top)*Math.min(.55,.2+scrollY/(2*innerHeight)),pos=R.map(r=>r.getClientRects()[0].top);
+let i=0;while(i<S.length-1&&pos[i+1]<=y)i++;
+if(scrollY<2)i=0;
+if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)i=S.length-1;
+const a=S[i],b=S[Math.min(i+1,S.length-1)];let t=a===b||scrollY<2?0:clamp((y-pos[i])/Math.max(1,pos[i+1]-pos[i]));t=clamp((t-.6)/.4);t=t*t*(3-2*t);
+draw(a,b,t)}
+addEventListener('scroll',update,{passive:true});addEventListener('resize',update);
+mode.addEventListener('click',()=>{const on=document.body.classList.toggle('plain');mode.textContent=on?'Voltar ao estudo':'Só conteúdo';mode.setAttribute('aria-pressed',String(on));update()});
+update();
+})();
+</script></body></html>

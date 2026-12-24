@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="only light"><title>The End · Dias a Dois</title>
+<style>
+:root{color-scheme:only light;--paper:#f7f5ee;--ink:#1d1d21;--blue:#305b8c;--head:52px}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink)}
+header{position:sticky;top:0;height:var(--head);z-index:30;background:var(--paper);border-bottom:1px solid #1d1d2126;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+.brand{font:700 21px Arial,Helvetica,sans-serif;letter-spacing:-.06em}#mode{border:0;background:none;color:inherit;font:14px Arial,Helvetica,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:10px 0}
+main{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr)}
+.field{position:sticky;top:var(--head);height:calc(100vh - var(--head));height:calc(100svh - var(--head));background:var(--ink);color:var(--paper);display:flex;flex-direction:column;padding:5vh 4vw;overflow:hidden;min-width:0}
+h1{margin:0;font:400 clamp(44px,6.4vw,100px)/.95 Georgia,"Times New Roman",serif;letter-spacing:-.045em}
+.meta{margin:0;font:13px/1.5 Arial,Helvetica,sans-serif}.meta span{display:block}
+#iris{flex:1;min-height:0;width:100%;display:block;margin:2vh 0}
+#iris text{font-family:Georgia,"Times New Roman",serif;font-size:150px;fill:var(--ink)}#iris .turn{fill:var(--blue)}
+.reading{padding:clamp(40px,14vh,150px) clamp(24px,7vw,120px) 16vh;min-width:0}
+article{font:400 clamp(19px,1.7vw,25px)/1.7 Georgia,"Times New Roman",serif}
+audio{display:block;width:100%;max-width:340px;height:44px;margin-bottom:36px}
+.plain{display:none;margin-bottom:32px}.plain h1{margin-bottom:12px}
+.only main{display:block}.only .field{display:none}.only .plain{display:block}.only .reading{max-width:720px;margin:auto;padding-top:6vh}
+@media(max-width:700px),(max-height:480px){main{display:block}.field{z-index:12;height:calc((100vh - var(--head))*.32);height:calc((100svh - var(--head))*.32);display:grid;grid-template-columns:minmax(0,40fr) minmax(0,60fr);grid-template-rows:1fr auto;padding:14px 18px}h1{font-size:clamp(32px,10vw,54px);grid-area:1/1}.meta{grid-area:2/1;font-size:11px}#iris{grid-area:1/2/3/3;height:100%;margin:0}.reading{padding:26px 22px 60px}}
+@media(max-height:480px){.field{padding:8px 24px}h1{font-size:40px}.meta span{display:inline}.meta span+span:before{content:" · "}}
+</style></head><body>
+<header><span class="brand">dias <i>a</i> dois</span><button id="mode" type="button">Só conteúdo</button></header>
+<main><section class="field"><h1 lang="en">The End</h1>
+<svg id="iris" viewBox="0 0 400 320" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+<defs><clipPath id="hole"><circle id="ap"/></clipPath><clipPath id="gate"><rect x="-400" y="85" width="1200" height="150"/></clipPath></defs>
+<g clip-path="url(#hole)"><rect x="-400" y="-400" width="1200" height="1200" fill="#f7f5ee"/>
+<g id="word"><text id="as" y="205" text-anchor="end">as</text><g clip-path="url(#gate)"><g id="reel"></g></g><text id="im" x="0" y="205">im</text></g></g>
+</svg>
+<p class="meta"><span>Saavedra</span><span>29.08.2009</span><span>Literatur(a)</span></p></section>
+<section class="reading"><div class="plain"><h1 lang="en">The End</h1><p class="meta"><span>Saavedra</span><span>29.08.2009</span><span>Literatur(a)</span></p></div><article id="author-body"><audio id="recording" src="https://mjaoj.github.io/diasadois/media/local/audio/7f56966d0b289b3d293653bf7c5d2815bc6302262b50d69101e4bd618887af28.mp3" controls autoplay preload="auto" aria-label="Ouvir The End"></audio>vou te lembrar assim<br />de perto <br />peito aberto<br />em vôo <br />ao longe<br />um mito <br />um monge<br />um anjo<br /><br />assim como você é<br /><br />sem mim<br /><br />vou me esquecer<br />e por fim<br />esse <br />não<br />quem sabe <br />sim<br />melhor pra você<br />será <br />pra mim<br />assim</article></section></main>
+<script>
+(()=>{'use strict';
+// Envoltória RMS da gravação (janelas de 100 ms): a voz abre e fecha levemente a íris.
+const RMS=[.02,.02,.26,.23,.99,.63,.68,.45,.28,.17,.05,.02,.02,.02,.01,.01,.01,.20,.90,.21,.64,.52,1,.75,.49,.09,.19,.39,.24,.07,.22,.09,.48,.84,.38,.05,.06,.02,.02,.49,.27,.37,.29,.75,.53,.06,.03,.03,.02,.01,.01,.15,.39,.18,.59,.65,.41,.14,.03,.01,.01,.37,.43,.48,.42,.29,.19,.13,.07,.01,.01,.01,.01,.05,.42,.42,.42,.26,.03,.06,.16,.21,.36,.50,.47,.40,.25,.12,.06,.02,.10,.38,.35,.31,.15,.08,.04,.02,.02,.02,.01,.01,.02,.02,.47,.09,.44,.33,.35,.35,.27,.27,.06,.38,.47,.26,.03,.02,.02,.01,.02,.04,.20,.53,.36,.29,.18,.08,.01,.01,.01,.01,.01,.01,.01,.02,.82,.98,.41,.23,.41,.11,.08,.51,.53,.26,.08,.16,.07,.08,.26,.22,.11,.02,.01,.17,.19,.12,.33,.37,.29,.16,.04,.02,.01,.27,.28,.06,.41,.32,.07,.07,.08,.23,.21,.11,.05,.02,.02,.02,.02,.16,.47,.43,.35,.16,.38,.23,.07,.07,.26,.13,.03,.05,.47,.27,.19,.18,.22,.20,.18,.11,.02,.01,.17,.09,.08,.16,.11,.06,.01];
+// As rimas do poema, na ordem do texto. Tempos estimados pelas pausas da gravação.
+// t, letra, "as" visível, raio, distância da palavra (1 = perto)
+const CUES=[[0,'s',1,0],[1.7,'s',1,60],[2.5,'s',1,158],[5.2,'s',1,96,.61],[6.2,'s',1,40,.253],[7.4,'s',1,19,.12],[10.2,'s',1,158],[12.05,'m',0,132],[14.7,'f',0,112],[15.5,'f',0,0],[16.9,'s',0,104],[19.2,'m',0,132],[20.25,'s',1,158]];
+const LEN=21.185,$=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',audio=$('recording'),mode=$('mode');
+const reel={};for(const c of ['s','m','f']){const g=document.createElementNS(NS,'g'),t=document.createElementNS(NS,'text');t.textContent=c;t.setAttribute('text-anchor','end');t.setAttribute('class','turn');t.setAttribute('x',0);t.setAttribute('y',205);g.append(t);$('reel').append(g);reel[c]={g,t,w:0,y:c==='s'?0:160}}
+let wa=0,wi=0,scale=1;
+function measure(){if(!$('im').getComputedTextLength())return;wi=$('im').getComputedTextLength();wa=$('as').getComputedTextLength();for(const c in reel)reel[c].w=reel[c].t.getComputedTextLength();$('as').setAttribute('x',-reel.s.w);scale=272/(wa+reel.s.w+wi)}
+let clock=0,prev=0,level=0,r=0,cx=0,z=1,as=1,letter='s',played=false,hold=0;
+function frame(now){
+ const dt=Math.min(.05,prev?(now-prev)/1000:0);prev=now;
+ if(!wi)measure();
+ if(played)clock=audio.ended?LEN:audio.currentTime;
+ else{clock+=dt;if(clock>LEN+3){clock=0}}
+ const on=played&&!audio.paused&&!audio.ended;let e=0;
+ if(on){const k=Math.min(clock*10,RMS.length-1),i=Math.floor(k);e=RMS[i]+(RMS[Math.min(i+1,RMS.length-1)]-RMS[i])*(k-i)}
+ level+=(e-level)*Math.min(1,dt*14);
+ let q=CUES[0];for(const c of CUES)if(clock>=c[0])q=c;
+ const w=reel[q[1]].w,left=q[2]?-(wa+reel.s.w):-w,centre=(left+wi)/2*scale;
+ const move=1-Math.exp(-dt*(q[3]===0?9:5));
+ r+=(q[3]-r)*move;if(q[3]===0&&r<.8)r=0;z+=((q[4]||1)-z)*move;cx+=(centre-cx)*(1-Math.exp(-dt*6));as+=((q[2]?1:0)-as)*(1-Math.exp(-dt*9));
+ for(const c in reel){const o=reel[c];const goal=c===q[1]?0:(o.y>0?160:-160);if(c===q[1]&&c!==letter&&Math.abs(o.y)>150)o.y=160;if(c===letter&&c!==q[1])o.y=Math.min(o.y,-.01);o.y+=((c===q[1]?0:(o.y>0?160:-160))-o.y)*(1-Math.exp(-dt*9));o.g.setAttribute('transform',`translate(0 ${o.y.toFixed(2)})`)}
+ letter=q[1];
+ // a palavra fica fixa; quem se move é a abertura, sempre centrada no campo
+ $('word').setAttribute('transform',`translate(${(200-cx*z).toFixed(2)} ${(160-172*scale*z).toFixed(2)}) scale(${(scale*z).toFixed(4)})`);
+ $('as').setAttribute('opacity',as.toFixed(3));
+ const a=$('ap');a.setAttribute('cx',200);a.setAttribute('cy',160);a.setAttribute('r',Math.max(0,r*(1+level*.07-.035*(on?1:0))).toFixed(2));
+ requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+mode.addEventListener('click',()=>{mode.textContent=document.body.classList.toggle('only')?'Ver composição':'Só conteúdo'});
+const events=['pointerdown','keydown','touchend'],done=()=>events.forEach(n=>removeEventListener(n,first,true));
+function first(e){if(e.target===audio){done();return}audio.play().then(done,()=>{})}
+audio.addEventListener('playing',()=>{played=true;done()});audio.addEventListener('seeking',()=>{played=true});
+events.forEach(n=>addEventListener(n,first,true));addEventListener('pagehide',()=>audio.pause());
+audio.play().catch(()=>{});
+})();
+</script></body></html>

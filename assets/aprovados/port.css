@@ -1,0 +1,3 @@
+#generic.aprovado-active:not([hidden]){display:block}
+#generic.aprovado-active>.field,#generic.aprovado-active>.reading{display:none!important}
+.aprovado-shell>iframe{display:block;width:100%;height:calc(100vh - var(--aprovado-head,64px));height:calc(100dvh - var(--aprovado-head,64px));border:0}

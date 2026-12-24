@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="only light"><title>Arroz Chao-Chao — dias a dois</title>
+<style>
+:root{--paper:#f5f3ed;--ink:#292a30;--head:52px}
+*{box-sizing:border-box}html,body{margin:0;min-width:0;background:var(--paper);color:var(--ink)}body{font:15px/1.45 Arial,Helvetica,sans-serif}button{font:inherit;color:inherit;cursor:pointer}
+.bar{height:var(--head);position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 clamp(16px,4vw,60px);background:var(--paper);border-bottom:1px solid #292a3030}
+.brand{font-size:21px;letter-spacing:-.07em;font-weight:750;white-space:nowrap;color:inherit;text-decoration:none}
+#mode{border:0;background:transparent;text-decoration:underline;text-underline-offset:4px;padding:10px 0;font-size:13px;white-space:nowrap}
+main{display:grid;grid-template-columns:minmax(0,54fr) minmax(0,46fr);align-items:start}
+.field{grid-column:2;grid-row:1;position:sticky;top:var(--head);height:calc(100svh - var(--head));min-width:0;overflow:hidden;display:flex;flex-direction:column;padding:clamp(24px,5vh,64px) clamp(22px,3.4vw,56px) clamp(16px,3vh,40px);z-index:8;background:#a5382a;color:#f5f0e1;transition:background-color 1.2s}
+.field[data-s="6"]{background:#4a221e}
+h1{margin:0;font:400 clamp(50px,6.6vw,112px)/.88 Georgia,"Times New Roman",serif;letter-spacing:-.065em}h1 span{display:block;white-space:nowrap}h1 span+span{font-style:italic;padding-left:.35em}
+.meta{font:12px/1.55 Arial,sans-serif;margin:14px 0 0}
+.stage{position:relative;flex:1;min-height:0;min-width:0;margin-top:clamp(10px,2vh,28px)}
+.stage svg{display:block;width:100%;height:100%;overflow:visible}
+.w{font-family:Georgia,"Times New Roman",serif;text-anchor:middle;dominant-baseline:middle;opacity:0}
+.drop{stroke-width:5;stroke-linecap:round;animation:rain 1.1s linear infinite}
+#rain{transition:opacity .8s}.field:not([data-s="0"]) #rain{opacity:0}
+@keyframes rain{from{transform:translateY(-60px);opacity:0}25%{opacity:1}to{transform:translateY(150px);opacity:0}}
+#pan{transform-origin:380px 306px}
+.reading{grid-column:1;grid-row:1;min-width:0;padding:clamp(35px,7vh,80px) clamp(25px,5vw,85px) max(90px,62vh)}
+.reader-title{display:none}
+.prose{font:clamp(19px,1.65vw,24px)/1.72 Georgia,"Times New Roman",serif;overflow-wrap:break-word;max-width:710px;margin-left:auto}
+.ing{box-shadow:inset 0 0 0 transparent;transition:box-shadow .5s}.ing.on{box-shadow:inset 0 -.32em 0 var(--c)}
+.cue{display:inline-block;width:0;height:0;vertical-align:baseline}
+body.only main{display:block}body.only .field{display:none}body.only .reading{max-width:830px;margin:auto;padding-bottom:90px}body.only .prose{margin:0}body.only .reader-title{display:block;margin:0 0 34px;font:400 clamp(44px,8vw,88px)/1 Georgia,serif;letter-spacing:-.055em}body.only .reader-title+p{margin:-24px 0 34px;font-size:12px}body:not(.only) .reader-title+p{display:none}body.only .ing.on{box-shadow:none}
+@media(max-width:800px){main{display:block}.field{height:calc((100svh - var(--head)) * .30);display:grid;grid-template-columns:minmax(0,43%) minmax(0,57%);grid-template-rows:minmax(0,1fr);align-items:center;gap:6px;padding:8px 14px}h1{font-size:clamp(34px,10.4vw,76px)}.meta{font-size:10px;margin-top:8px}.stage{height:100%;margin:0}.reading{padding:30px clamp(20px,5.2vw,45px) max(65px,52vh)}}
+@media(max-width:800px) and (max-height:570px){.field{padding:4px 12px}h1{font-size:clamp(28px,7vw,40px)}.meta{margin-top:4px;font-size:9px;line-height:1.25}}
+@media(min-width:801px) and (max-height:530px){.field{display:grid;grid-template-columns:minmax(0,45%) minmax(0,55%);grid-template-rows:minmax(0,1fr);align-items:center;gap:12px;padding:12px 20px}h1{font-size:clamp(38px,5.4vw,64px)}.meta{margin-top:8px}.stage{height:100%;margin:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style></head>
+<body><header class="bar"><a class="brand" href="https://mjaoj.github.io/diasadois/home.html">dias a dois</a><button id="mode" type="button" aria-pressed="false">Só conteúdo</button></header>
+<main>
+<aside class="field" data-s="0"><div><h1><span>Arroz </span><span>Chao-Chao</span></h1><p class="meta"><strong>Saavedra</strong><br>12 de setembro de 2009<br>Epíst(o)l(a)s</p></div>
+<div class="stage" aria-hidden="true"><svg viewBox="0 0 410 470" preserveAspectRatio="xMidYMid meet">
+<g id="rain"></g><g id="rice"></g>
+<g id="pan"><path d="M20 306H360A170 156 0 0 1 20 306Z" fill="#201d1c"/><rect x="356" y="299" width="62" height="13" rx="6" fill="#201d1c"/></g>
+<g id="words"></g></svg></div></aside>
+<section class="reading"><p class="reader-title">Arroz Chao-Chao</p><p>Saavedra · 12 de setembro de 2009 · Epíst(o)l(a)s</p>
+<article class="prose" id="author-body"><span class="cue" data-s="0"></span>Querido Frank Henno,<br><br><span class="cue" data-s="0"></span>Ontem fui ver um filme absolutamente fantástico com as senhoras do apartamento ao lado. Chama-se Casamento Debaixo da Chuva. No Brasil acho que o título é Casamento À Indiana. Originalmente: Monsoon Wedding. Talvez tenha sido um dos melhores filmes que já vi esse ano. Mas o de Almodóvar também é muito bom. Esse, no entanto, fez-me ficar inquieto na cadeira, e acho que se um filme consegue fazer com que alguém quase grite aquando dos créditos: "<span class="ing" data-w="0">excelente</span>", é porque de fato é muito bom. Tem um rítimo, umas <span class="ing" data-w="1">cores</span>, uma fotografia, umas atuações, umas caras, uma <span class="ing" data-w="2">alegria</span>, uma dramaticidade apaixonantes. Se ainda não estreou em Amsterdam, keep your eyes wide open!<br><br><span class="cue" data-s="1"></span>Mas falando em <span class="ing" data-w="3">Amsterdam</span>, a <span class="ing" data-w="4">Gorette</span> sempre me convida para lá ir ter com ela. Eu preciso arrumar um pretexto para visitá-la, afinal não o fiz enquanto morava em Odense. É claro, eu podia ir para a tua casa, mas é que a Gorette insiste tanto que eu seja o seu (dela) hóspede... Amsterdam deve ser uma cidade tão bonita! O Gabriel trabalhou lá quatro anos, num lugar chamado Cock's Ring. Não é o máximo? Onde você trabalha, Gabriel? No Anel do Caralho. Parece até um insulto. O fato é que a Gorette estuda uma <span class="ing" data-w="5">língua</span> indígena qualquer lá do sul de não sei onde no Brasil, cujo único falante já está quase sem memória e sem dentes. Agora se quer saber porque foi estudar a língua de um índio banguela lá no país da Rainha Perua, não sei responder. Aliás, eu sei, mas também não interessa.<br><br><span class="cue" data-s="2"></span>Depois do filme, fomos jantar num restaurante chinês aqui perto de casa onde servem tudo em pouquíssimo tempo. Como é que conseguem ser tão rápidos? Queríamos ser ludibriados todos juntos, de sorte que pedimos sopa de barbatana de tubarão. E veio também um <span class="ing" data-w="6">arroz chao-chao</span> (que, em chinês, deve corresponder àquilo que no Brasil a gente chama comeu-morreu), frango com molho de <span class="ing" data-w="7">abacaxi</span> e camarões empanados com molho agri-doce. Os chineses são tão parecidos em qualquer parte do mundo. Só muda mesmo o cardápio. Aqui, por exemplo, não tem frango xadrez. E grafam Sopa <span class="ing" data-w="8">Vam-Tam</span>. Eu achei o máximo!<br><br><span class="cue" data-s="3"></span>Todavia, o curioso mesmo da noite foi a conversa que tivemos sobre o tal famoso professor da Universidade de Lisboa, de como ele se apaixonou perdidamente por uma aluna, de como fez - de acordo com alguns - papel de idiota, etc. etc. O assunto aprazia-me de fato. Então a tal aluna, vinte anos mais nova, era conhecida por ser do tipo que seduz e depois avilta, essas do gênero. O mundo deve estar cheio de gente assim... As <span class="ing" data-w="9">vítimas</span> e os <span class="ing" data-w="10">algozes</span>, como diz a minha grande amiga Maria de Fátima. Lembram-se também da conferência em <span class="ing" data-w="11">Cambridge</span>, algo sobre semântica formal, e do barulho da cama no quarto ao lado. Lembram-se também de terem ido todos juntos ver o Último Tango em Paris, porque na época o filme estava proibido em Portugal. Estavam antes daquele tal Julho de 1969. Tipo assim: fui participar de uma conferência em semântica formal lá em Cambridge e aproveitei para ver o Último Tango em Paris. Não é ótimo?<br><br><span class="cue" data-s="4"></span>Ontem ainda teve o desejo de comer <span class="ing" data-w="12">pastel de nata</span>, mas não encontrei <span class="ing" data-w="13">nenhumzinho</span> na padaria aqui do prédio. Era tipo final de sábado, e o dono brasileiro gordo e suado, com aquela cara de padeiro, estava atendendo uma senhora com cabelo pizza-hut. A imigrante ucraniana com chapeuzinho amarelo limpava o balcão, toda empenhada, na frente do gordo careca. Levantou os olhos languidamente e perguntou se eu queria de fato alguma coisa. Pois quero, <span class="ing" data-w="14">sim, quero</span>. Ela sorriu quase com prazer ao revelar que, afinal, não tinham mais pastéis de nata. O prazer da tal aluna ruiva ao dizer foda-se para lá.<br><br><span class="cue" data-s="5"></span>Tem ainda essa viagem que estamos planejando o Jack e eu nas férias de final de ano. Uma viagem a carro. Acho que vamos para <span class="ing" data-w="15">Istambul</span>, não sei ainda ao certo. Se conseguirmos convencer a <span class="ing" data-w="16">Paulinha</span> e a <span class="ing" data-w="17">Felippa</span>, elas vêm conosco também. Se não, olha, paciência.<br><br><span class="cue" data-s="6"></span>Então é assim. Agora já estou de volta, o dia foi ótimo, a companhia foi bastante agradável, mas agora apetece-me parar de escrever e preparar o <span class="ing" data-w="18">jantar</span>.<br><br><span class="cue" data-s="6"></span>Muitos <span class="ing" data-w="19">beijos</span> e até logo.<br><br><span class="cue" data-s="6"></span><div><em>Lisboa, 25 de Agosto de 2002, 17:34h</em></div></article></section>
+</main>
+<script>
+(()=>{'use strict';
+/* Arroz chao-chao: tudo vai para a mesma frigideira. A chuva do filme vira arroz; cada assunto entra com três palavras
+   da carta, que são salteadas (chao, chao) e se misturam às anteriores, até a hora de preparar o jantar. */
+const ITEMS=[["excelente", 0], ["cores", 0], ["alegria", 0], ["Amsterdam", 1], ["Gorette", 1], ["língua", 1], ["arroz chao-chao", 2], ["abacaxi", 2], ["Vam-Tam", 2], ["vítimas", 3], ["algozes", 3], ["Cambridge", 3], ["pastel de nata", 4], ["nenhumzinho", 4], ["sim, quero", 4], ["Istambul", 5], ["Paulinha", 5], ["Felippa", 5], ["jantar", 6], ["beijos", 6]],$=s=>document.querySelector(s),field=$('.field'),mode=$('#mode'),cues=[...document.querySelectorAll('.cue')];
+const NS='http://www.w3.org/2000/svg',el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const COL=['#f2c94c','#b5dc8f','#ffbfae','#a9d3ee','#ffd98a','#d9c2ff','#f5f0e1'];
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+for(let i=0;i<34;i++){const x=40+rnd()*330,y=40+rnd()*130;const d=el('line',{class:'drop',x1:x,y1:y,x2:x-6,y2:y+26,stroke:COL[i%5]});d.style.animationDelay=(-rnd()*1.1)+'s';$('#rain').appendChild(d)}
+const grains=[];
+for(let s=0;s<7;s++)for(let i=0;i<34;i++){const g=el('rect',{x:-6,y:-2.6,width:i<24?12:9,height:i<24?5.2:9,rx:i<24?2.6:2,fill:i<24?'#f5f0e1':COL[s]});g.style.opacity=0;$('#rice').appendChild(g);grains.push({g,s,p:''})}
+function heap(){const u=rnd()*2-1;const x=190+u*158,h=58*(1-u*u);return `translate(${x.toFixed(1)}px,${(302-rnd()*h).toFixed(1)}px) rotate(${(rnd()*180).toFixed(0)}deg)`}
+const words=ITEMS.map(([w,s])=>{const t=el('text',{class:'w'});t.textContent=w;t.setAttribute('fill',COL[s]);$('#words').appendChild(t);return {t,s,p:'',big:null}});
+const marks=[...document.querySelectorAll('.ing')];marks.forEach(m=>{const i=+m.dataset.w;m.style.setProperty('--c',['#e8b92f','#8cc05c','#f39a82','#78b4da','#efb545','#b394ea','#d9a08f'][ITEMS[i][1]])});
+/* posições das palavras já misturadas dentro da frigideira */
+function packed(n){const rows=[[328,314],[350,304],[372,284],[394,254],[415,214],[434,166],[451,96]],order=[...words.keys()].slice(0,n);
+ let k=3;const mix=[];while(order.length){k=(k*7+3)%order.length;mix.push(order.splice(k,1)[0])}
+ const out={};let r=0,line=[],used=0;
+ const flush=()=>{let x=190-used/2;for(const [i,w] of line){out[i]=[x+w/2,rows[Math.min(r,6)][0],((i*37)%13)-6];x+=w+8}r++;line=[];used=0};
+ for(const i of mix){words[i].t.style.fontSize='17px';const w=words[i].t.getComputedTextLength();if(line.length&&used+w+8>rows[Math.min(r,6)][1])flush();line.push([i,w]);used+=w+(line.length>1?8:0)}
+ if(line.length)flush();return out}
+function move(node,obj,to,delay){const from=obj.p;obj.p=to;node.style.transform=to;if(still||!from||!node.animate)return;
+ const m=/translate\(([-\d.]+)px,\s*([-\d.]+)px\)/,a=from.match(m),b=to.match(m);if(!a||!b)return;
+ node.animate([{transform:from},{transform:`translate(${(+a[1]+ +b[1])/2}px,${Math.min(+a[2],+b[2])-70-rnd()*60}px) rotate(${rnd()<.5?-160:160}deg)`,offset:.5},{transform:to}],{duration:820,delay,easing:'cubic-bezier(.3,.1,.3,1)',fill:'backwards'})}
+let cur=-1;
+function show(s){if(s===cur)return;const first=cur<0;cur=s;field.dataset.s=s;
+ const old=words.filter(w=>w.s<s).length,pos=packed(old),now=words.map((w,i)=>i).filter(i=>words[i].s===s);
+ words.forEach((w,i)=>{const t=w.t;t.style.transition='opacity .4s';
+  if(w.s>s){t.style.opacity=0;w.p='';return}
+  t.style.opacity=1;
+  if(w.s<s){t.style.fontSize='17px';const [x,y,a]=pos[i];move(t,w,`translate(${x}px,${y}px) rotate(${a}deg)`,i*12)}
+  else{const k=now.indexOf(i),n=now.length,y=n===1?150:58+k*(150/(n-1)),x=190+(n===1?0:[-22,28,-6][k%3]);t.style.fontSize='42px';if(!w.p)w.p=`translate(${x}px,-60px) rotate(0deg)`;move(t,w,`translate(${x}px,${y}px) rotate(${[-6,4,-3][k%3]}deg)`,120+k*110)}});
+ grains.forEach(o=>{const on=o.s<=s&&!(s===0);o.g.style.transition='opacity .6s';o.g.style.opacity=on?1:0;if(on)move(o.g,o,o.p&&o.s===s?o.p:(o.s===s?`translate(${190+rnd()*120-60}px,-20px) rotate(0deg)`:heap()),rnd()*160);if(on&&o.s===s)move(o.g,o,heap(),rnd()*260);if(!on)o.p=''});
+ marks.forEach(m=>m.classList.toggle('on',ITEMS[+m.dataset.w][1]<=s));
+ if(!first&&!still){const k=[{transform:'rotate(0deg)'},{transform:'rotate(7deg)'},{transform:'rotate(-2deg)'},{transform:'rotate(6deg)'},{transform:'rotate(0deg)'}];$('#pan').animate(k,{duration:760,easing:'ease-in-out'})}}
+function read(){if(document.body.classList.contains('only'))return;
+ const narrow=matchMedia('(max-width:800px)').matches,top=narrow?field.getBoundingClientRect().bottom:52,h=innerHeight-top,line=top+h*Math.min(.62,.2+scrollY/(1.2*h));
+ let c=0;for(const e of cues)if(e.getBoundingClientRect().top<=line)c=+e.dataset.s;
+ if(scrollY+innerHeight>=document.documentElement.scrollHeight-4)c=6;show(c)}
+addEventListener('scroll',read,{passive:true});addEventListener('resize',()=>{cur=-1;words.forEach(w=>w.p='');grains.forEach(g=>g.p='');read()});
+mode.addEventListener('click',()=>{const on=document.body.classList.toggle('only');mode.textContent=on?'Voltar ao estudo':'Só conteúdo';mode.setAttribute('aria-pressed',String(on));scrollTo(0,0);cur=-1;read()});
+show(0);read();
+})();
+</script></body></html>

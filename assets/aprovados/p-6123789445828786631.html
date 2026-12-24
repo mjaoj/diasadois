@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="only light"><title>O Amor Conjugal e a Fé · dias a dois</title>
+<style>
+:root{color-scheme:only light;--paper:#f6f3ec;--ink:#26262b;--head:52px}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink)}
+header{position:sticky;top:0;height:var(--head);z-index:20;background:var(--paper);border-bottom:1px solid #26262b30;display:flex;justify-content:space-between;align-items:center;padding:0 clamp(16px,4vw,60px);font:15px Arial,Helvetica,sans-serif}
+.brand{font-weight:750;font-size:21px;letter-spacing:-.07em}
+#mode{border:0;background:none;color:inherit;font:13px Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:10px 0}
+main{display:grid;grid-template-columns:minmax(0,54fr) minmax(0,46fr);align-items:start}
+.field{grid-column:2;grid-row:1;position:sticky;top:var(--head);height:calc(100svh - var(--head));overflow:hidden;background:#e9e4d8;color:var(--ink);display:flex;flex-direction:column;padding:clamp(24px,5vh,64px) clamp(22px,4vw,60px);gap:clamp(16px,4vh,48px);transition:background .8s,color .8s}
+h1{margin:0;font:400 clamp(40px,5.6vw,92px)/.92 Georgia,"Times New Roman",serif;letter-spacing:-.06em}
+.meta{font:12px/1.55 Arial,sans-serif;margin:16px 0 0}
+.stage{flex:1;min-height:0;position:relative;container-type:size}
+.q{position:absolute;inset:0}
+.q i{position:absolute;display:block;left:var(--x);top:var(--y);width:var(--w);height:var(--h);background:var(--c);opacity:var(--o,1);transition:left 1s,top 1s,width 1s,height 1s,background 1s,opacity 1s}
+/* duas presenças: p (Florestan, ocre) e l (Leonora, vermelho); g1-g5: barras */
+#p{--x:52%;--y:30%;--w:20%;--h:56%;--c:#c99432;--o:0}#l{--x:14%;--y:6%;--w:72%;--h:88%;--c:#8e2430}
+[id^=g]{--y:0%;--h:100%;--w:2.4%;--c:#26262b;--o:0}#g1{--x:8%}#g2{--x:28%}#g3{--x:48%}#g4{--x:68%}#g5{--x:88%}
+/* 1 — três atos passam a dois */
+[data-s="1"] #l{--x:8%;--w:38%}[data-s="1"] #p{--x:54%;--y:6%;--w:38%;--h:88%;--o:1}
+/* 2 — o preso atrás das grades; ela, vestida de homem, do lado de fora */
+[data-s="2"].field{background:#cfc9bc}
+[data-s="2"] #p{--x:56%;--y:36%;--w:18%;--h:58%;--o:1}[data-s="2"] #l{--x:14%;--y:36%;--w:18%;--h:58%;--c:#4b4a50}[data-s="2"] [id^=g]{--o:1}[data-s="2"] #g1,[data-s="2"] #g2{--x:42%}[data-s="2"] #g2{--x:50%}[data-s="2"] #g3{--x:64%}[data-s="2"] #g4{--x:78%}[data-s="2"] #g5{--x:90%}
+/* 3 — sai das sombras; as grades abrem */
+[data-s="3"].field{background:#26252a;color:#f0eadc}
+[data-s="3"] #l{--x:36%;--y:30%;--w:20%;--h:64%}[data-s="3"] #p{--x:60%;--y:36%;--w:18%;--h:58%;--o:1}[data-s="3"] [id^=g]{--o:1;--c:#77727a}[data-s="3"] #g1{--x:3%}[data-s="3"] #g2{--x:10%}[data-s="3"] #g3{--x:17%}[data-s="3"] #g4{--x:88%}[data-s="3"] #g5{--x:95%}
+/* 4 — hino: a cidade inteira */
+[data-s="4"].field{background:#ecd9a4}
+[data-s="4"] #l{--x:30%;--y:24%;--w:20%;--h:70%}[data-s="4"] #p{--x:50%;--y:24%;--w:20%;--h:70%;--o:1}[data-s="4"] [id^=g]{--y:70%;--h:24%;--w:6%;--o:.8;--c:#a9762a}[data-s="4"] #g1{--x:4%}[data-s="4"] #g2{--x:17%}[data-s="4"] #g3{--x:72%}[data-s="4"] #g4{--x:81%}[data-s="4"] #g5{--x:90%}
+/* 5 — tédio: tudo oco */
+[data-s="5"].field{background:#c9c9c6}
+[data-s="5"] #l{--x:30%;--y:24%;--w:40%;--h:52%;--c:#bdbdba}[data-s="5"] #p{--x:36%;--y:31%;--w:28%;--h:38%;--c:#c9c9c6;--o:1}
+/* 6 — Costa da Caparica: mar, areia, vinho branco */
+[data-s="6"].field{background:#dbe5e4}
+[data-s="6"] #l{--x:0%;--y:46%;--w:100%;--h:30%;--c:#2f5d73}[data-s="6"] #p{--x:0%;--y:76%;--w:100%;--h:24%;--o:1;--c:#d9c58f}[data-s="6"] #g5{--x:72%;--y:14%;--w:11%;--h:18%;--c:#e3d27c;--o:1}
+/* 7 — Cais, o assunto que fica por falar */
+[data-s="7"] #l{--x:0%;--y:68%;--w:58%;--h:5%;--c:#26262b}[data-s="7"] #p{--x:0%;--y:84%;--w:100%;--h:1%;--o:.5;--c:#2f5d73}[data-s="7"] #g3{--x:54%;--y:68%;--h:26%;--o:1}
+.reading{grid-column:1;grid-row:1;min-width:0;padding:clamp(35px,7vh,80px) clamp(22px,5vw,85px) 52vh}
+.prose{font:clamp(19px,1.6vw,23px)/1.72 Georgia,"Times New Roman",serif;max-width:700px;overflow-wrap:break-word}
+.reader-title{display:none}
+body.only main{display:block}body.only .field{display:none}body.only .reading{max-width:790px;margin:auto}body.only .reader-title{display:block;margin-bottom:32px}
+@media(max-width:800px),(max-height:480px) and (orientation:landscape){main{display:block}.field{z-index:8;height:calc((100svh - var(--head))*.30);flex-direction:row;padding:10px 16px;gap:12px;align-items:stretch;border-bottom:1px solid #26262b26}.id{width:48%;align-self:center}h1{font-size:clamp(25px,8.4vw,46px)}.meta{font-size:10px;line-height:1.35;margin-top:7px}.reading{padding:28px 20px 55vh}.prose{font-size:18px}}
+@media(max-height:480px) and (orientation:landscape){.field{padding:6px 18px}h1{font-size:clamp(17px,6vh,26px);line-height:1}.meta{font-size:9px;line-height:1.2;margin-top:3px}}
+</style></head>
+<body><header><span class="brand">dias a dois</span><button id="mode" type="button">Só conteúdo</button></header>
+<main><aside class="field" data-s="0"><div class="id"><h1>O Amor Conjugal e a Fé</h1><p class="meta"><strong>Saavedra</strong><br>16 de setembro de 2009<br>Epíst(o)l(a)s</p></div>
+<div class="stage" aria-hidden="true"><div class="q"><i id="l"></i><i id="p"></i><i id="g1"></i><i id="g2"></i><i id="g3"></i><i id="g4"></i><i id="g5"></i></div></div></aside>
+<section class="reading"><div class="reader-title"><h1>O Amor Conjugal e a Fé</h1><p class="meta"><strong>Saavedra</strong><br>16 de setembro de 2009<br>Epíst(o)l(a)s</p></div><article class="prose">Querida Kyoung-Sook!<br><br><span class="cue" data-s="1"></span>Eu tenho tanta pena do Beethoven... Um campo de beterrabas, como uma vez insinuou o meu amigo Manuel, descendo no Planalto Central: aquela vermelhidão cor de sangue e Sevilha. Hoje eu fui à praia e agora, enquanto tomo vinho branco do Alentejo, escuto a única ópera que Beethoven compôs. Sabe que ele mesmo regeu o Fidélio em 23 de maio de 1814, no Teatro Kärtnertor, em Viena? Sim, depois de ter de alterar radicalmente a composição original, apresentada ao público pela primeira vez em 1805. A reação dos oficiais de Napoleão não foi nada boa, de sorte que Beethoven foi convidado a reformular vários aspectos da ópera, sendo um deles o tamanho. Originalmente, a ópera era composta de três atos. Quando foi apresentada pela segunda vez em 1806, tinha apenas dois.<br><br><span class="cue" data-s="2"></span>A ópera nunca chegou a ter o reconhecimento merecido, o que provocou em Beethoven um desapontamento profundo. Beethoven é para mim o maior compositor de todos os tempos, eu já devo ter dito isso antes. E eu acho os diálogos em Fidelio simplesmente geniais. Aquelas palavras todas sussurradas como que por detrás de uma porta... É a história de Florestan, preso injustamente por seu oponente político Pizarro. Sendo informada da morte do marido, Leonora não quer acreditar no que ouve e resolve salvá-lo. Veste-se de homem, diz ser Fidélio e pede ao cárcere da cadeia de Sevilha, onde está Florestan, para empregá-la. Ocorre que a filha do cárcere, Marzelline, se apaixona por Fidélio, o que obviamente complica ainda mais a história. Entretanto, é o amor de Marzelinne que vai fazer com que Leonora reencontre o marido. O cárcere, Rocco, aprova o amor da filha e passa a ter grande afeto pelo possível genro. <br><br><span class="cue" data-s="3"></span>Sabendo que o ministro do rei, Don Fernando, está por visitar a cadeia pública para verificar se os boatos de que há ali pessoas encarceradas indevidamente, Pizarro procura convencer Rocco a matar Florestan. Percebendo o desespero de Fidélio, Rocco nega-se a fazê-lo. Então Pizarro resolve agir por conta própria. Tudo acontece rapidamente: quando Pizarro chega à cela com o propósito de matar Florestan, já lá estão Rocco e Fidélio. Pizarro revela a sua vil estratégia. Fidélio sai das sombras e revela-se Leonora. Ameaça Pizarro de morte, mas é finalmente escusada de levar adiante aquele projeto pouco nobre por conta da chegada de Don Fernando. Quando este descobre o amigo Florestan ali, indevidamente encarcerado, exige que tudo se esclareça. Tudo esclarecido, Leonora e Florestan são deixados a sós para que possam trocar juras de amor renovado e eterno.<br><br><span class="cue" data-s="4"></span>A última cena da ópera é mesmo muito tocante: lá estão todos, a cidade inteira, a cantar quase que um hino em louvor ao amor conjugal e à fé.<br><br><span class="cue" data-s="5"></span>Mas não era sobre o Fidélio que eu queria falar. Hoje acordei muito muito cedo, num repente embrulhado, e ergui-me logo da cama, sob o estrangulamento de um tédio incompreensível. Nenhum sono o havia causado; nenhuma realidade o poderia ter feito. Era um tédio absoluto e completo, mas fundado em qualquer coisa. Uma náusea física da vida inteira nasceu com o meu despertar. Um horror a ter que viver ergueu-se comigo da cama. Tudo me pareceu oco e tive a impressão fria de que não há solução para problema algum. Tive receio de endoidecer, não de loucura, mas de ali mesmo. Que manhã esta mágoa!<br><br><span class="cue" data-s="6"></span>Terá sido essa a razão que me fez tomar o ônibus na Praça de Espanha em direção à Costa da Caparica. Hoje estive a manhã na Costa da Caparica, e agora tomo vinho branco fesco do Alentejo. À noite vai ter salmão, que eu mesmo fiz, na casa da Rita e da Inês Mateus.<br><br><span class="cue" data-s="7"></span>Vejamos, eu tinha me proposto a falar sobre Cais, uma música do Ronaldo Bastos que é cantada tão comovidamente pela Elis Regina. Mas agora já não é sobre isso que vale a pena falar.<br><br>Um beijo.<br><br>Lisboa, 30 de Agosto de 2002, 18:52h</article></section></main>
+<script>
+(()=>{const f=document.querySelector('.field'),m=document.getElementById('mode'),c=[...document.querySelectorAll('.cue')];let q=0;
+function u(){q=0;const y=Math.max(f.getBoundingClientRect().width>innerWidth*.9?f.getBoundingClientRect().bottom+50:0,innerHeight*.5);let s=0;if(scrollY>2)for(const e of c)if(e.getBoundingClientRect().top<=y)s=+e.dataset.s;if(scrollY>2&&scrollY+innerHeight>=document.documentElement.scrollHeight-2)s=7;f.dataset.s=s}
+const k=()=>{if(!q)q=requestAnimationFrame(u)};addEventListener('scroll',k,{passive:true});addEventListener('resize',k);
+m.onclick=()=>{m.textContent=document.body.classList.toggle('only')?'Ver composição':'Só conteúdo';k()};u()})();
+</script></body></html>

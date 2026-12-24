@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="only light"><title>Um Sétimo Segredo — dias a dois</title>
+<style>
+:root{--paper:#f5f3ed;--ink:#292a30;--head:52px;--wall:#a4602a}
+*{box-sizing:border-box}html,body{margin:0;min-width:0;background:var(--paper);color:var(--ink)}body{font:15px/1.45 Arial,Helvetica,sans-serif}button{font:inherit;color:inherit;cursor:pointer}
+.bar{height:var(--head);position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 clamp(16px,4vw,60px);background:var(--paper);border-bottom:1px solid #292a3030}
+.brand{font-size:21px;letter-spacing:-.07em;font-weight:750;white-space:nowrap;color:inherit;text-decoration:none}
+#mode{border:0;background:transparent;text-decoration:underline;text-underline-offset:4px;padding:10px 0;font-size:13px;white-space:nowrap}
+main{display:grid;grid-template-columns:minmax(0,52fr) minmax(0,48fr);align-items:start}
+.field{grid-column:1;grid-row:1;position:sticky;top:var(--head);height:calc(100svh - var(--head));min-width:0;overflow:hidden;display:flex;flex-direction:column;padding:clamp(24px,5vh,60px) clamp(22px,3.4vw,56px) clamp(16px,3vh,36px);z-index:8;background:var(--wall);color:#fbf6e8;transition:background-color 1.2s}
+h1{margin:0;font:400 clamp(48px,6vw,96px)/.9 Georgia,"Times New Roman",serif;letter-spacing:-.06em}h1 span{white-space:nowrap}h1 span:last-child{display:block;font-style:italic;padding-left:.3em}
+.meta{font:12px/1.55 Arial,sans-serif;margin:14px 0 0}
+.stage{position:relative;flex:1;min-height:0;min-width:0;margin-top:clamp(10px,2.4vh,30px)}
+.stage svg{display:block;width:100%;height:100%;overflow:visible}
+.win{cursor:pointer;outline:none}
+.sh{transition:transform .9s cubic-bezier(.6,0,.2,1)}.sh.l{transform-origin:0 0}.sh.r{transform-origin:116px 0}
+.open .sh{transform:scaleX(.13)}
+.ring{fill:none;stroke:#fbf6e8;stroke-width:2.5;opacity:0;transition:opacity .4s}.now .ring,.win:focus-visible .ring{opacity:1}
+.word{font:italic 21px Georgia,"Times New Roman",serif;text-anchor:middle;fill:#2b2620}
+.a{opacity:0;transition:opacity .5s,transform 1.1s cubic-bezier(.3,.1,.3,1)}.open .a{opacity:1;transition-delay:.35s}
+.door-l,.door-r{transition:transform 1.1s .5s}.open .door-l{transform:translateX(-13px)}.open .door-r{transform:translateX(13px)}
+.load{transform:translateY(-22px)}.open .load{transform:none}
+.apart-l,.apart-r{transform:none}.open .apart-l{transform:translateX(-20px)}.open .apart-r{transform:translateX(20px)}
+.disc{transform-origin:82px 36px;animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.late{opacity:0;transition:opacity 1.4s}.field[data-s="8"] .late{opacity:1}
+.reading{grid-column:2;grid-row:1;min-width:0;padding:clamp(35px,7vh,80px) clamp(25px,5vw,80px) max(90px,62vh)}
+.reader-title{display:none}
+.prose{font:clamp(19px,1.65vw,24px)/1.72 Georgia,"Times New Roman",serif;overflow-wrap:break-word;max-width:700px}
+.key{transition:box-shadow .5s;box-shadow:inset 0 0 0 transparent}.key.on{box-shadow:inset 0 -.32em 0 #efc063}
+.cue{display:inline-block;width:0;height:0;vertical-align:baseline}
+body.only main{display:block}body.only .field{display:none}body.only .reading{max-width:830px;margin:auto;padding-bottom:90px}body.only .prose{margin:0}body.only .reader-title{display:block;margin:0 0 34px;font:400 clamp(44px,8vw,88px)/1 Georgia,serif;letter-spacing:-.055em}body.only .reader-title+p{margin:-24px 0 34px;font-size:12px}body:not(.only) .reader-title+p{display:none}body.only .key.on{box-shadow:none}
+@media(max-width:800px){main{display:block}.field{height:calc((100svh - var(--head)) * .32);display:grid;grid-template-columns:minmax(0,40%) minmax(0,60%);grid-template-rows:minmax(0,1fr);align-items:center;gap:6px;padding:8px 12px}h1{font-size:clamp(34px,10.2vw,76px)}h1 span{display:block}h1 span:last-child{padding-left:0}.meta{font-size:10px;margin-top:8px}.stage{height:100%;margin:0}.reading{padding:30px clamp(20px,5.2vw,45px) max(65px,52vh)}}
+@media(max-width:800px) and (max-height:600px){.field{padding:4px 10px}h1{font-size:clamp(27px,8vw,38px)}.meta{margin-top:4px;font-size:9px;line-height:1.25}}
+@media(min-width:801px) and (max-height:530px){.field{display:grid;grid-template-columns:minmax(0,42%) minmax(0,58%);grid-template-rows:minmax(0,1fr);align-items:center;gap:12px;padding:12px 20px}h1{font-size:clamp(34px,5vw,60px)}h1 span{display:block}.meta{margin-top:8px}.stage{height:100%;margin:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style></head>
+<body><header class="bar"><a class="brand" href="https://mjaoj.github.io/diasadois/home.html">dias a dois</a><button id="mode" type="button" aria-pressed="false">Só conteúdo</button></header>
+<main>
+<aside class="field" data-s="0"><div><h1><span>Um </span><span>Sétimo </span><span>Segredo</span></h1><p class="meta"><strong>Saavedra</strong><br>13 de setembro de 2009<br>Epíst(o)l(a)s</p></div>
+<div class="stage"><svg viewBox="0 0 396 470" preserveAspectRatio="xMidYMid meet" aria-label="Sete janelas, uma para cada parágrafo da carta; a sétima fica fechada"></svg></div></aside>
+<section class="reading"><p class="reader-title">Um Sétimo Segredo</p><p>Saavedra · 13 de setembro de 2009 · Epíst(o)l(a)s</p>
+<article class="prose" id="author-body"><span class="cue" data-s="0"></span>Ilka Querida,<br><br><span class="cue" data-s="1"></span>Hoje eu descobri que a Alcilene, afinal, tem uma filha. Ia chegando ao ILTEC, e lá estavam as duas, repimpadas, nos banquinhos de cimento bem à frente da farmácia. Subi o <span class="key" data-n="1">elevador</span> pensando se ela teria se recuperado da morte tão trágica do marido. Já imaginou o que é ver alguém estourar os miolos bem na sua cara? O desespero de correr para a porta do quarto, para a filha de cinco anos, ainda sonolenta, esfregando os olhos, quase assustada com o barulho; de correr para a filha e impedir que ela veja o espetáculo de sangue respingado por todo o canto, de tentar disfarçar o sangue na mão, no rosto, o sangue nos olhos da filha e o pânico, o grito, e a lágrima? Ainda bem que não me viu. Tenho medo agora do elevador.<br><br><span class="cue" data-s="2"></span>O dia não foi nada de especial. Mas também, o que esperar de uma terça-feira de agosto em Lisboa? Está toda a gente na praia. Alguns ficam, e morrem. Hoje, voltando do trabalho, vi dois homens saindo de um carro com paredes de vidro, carregando um caixão todo ornamentado para dentro de um prédio. Olhei as <span class="key" data-n="2">janelas</span>, mas não havia nenhum sinal de morte. Há sinal de morte nas janelas de um prédio? Eu julguei que sim. Mais adiante, dois homens dentro de um carro estacionado. O clima não parecia dos melhores. Um era gordo, e ocupava a cadeira do motorista. O magrinho, coitado, com cara de trabalhador de construção civil, olhava para o chão e parecia triste.<br><br><span class="cue" data-s="3"></span>Há dois vinhos brancos de que gosto muito. Um é o Prova Régia, tão suave, e o outro é o <span class="key" data-n="3">João Pires</span>, com um sabor acentuado à pera, mas também muito bom. Hoje resolvi que valia a pena abrir a única garrafa de João Pires que eu tenho na geladeira. Talvez tenha sido o Chet Baker, não sei. Eu gosto tanto do Chet Baker cantando The Thrill Is Gone, com aquela voz tão suave, tão gay. Depois vem o Caetano e escangalha tudo com Black &amp; White.<br><br><span class="cue" data-s="4"></span>Agora me diga: eu tenho culpa se não deu nada certo com a Virgínia? Tudo bem, eu entendo que ela me odeie, mas isso é um bocado infantil, não acha? Quer dizer, podia até ter rolado alguma coisa, mas não rolou, pronto. Ou, por outra: rolou, mas não com ela. Paciência! Agora vem com essa conversa de professor de história e não-sei-mais-o-quê. Olha, foda-se. Aquela borrachina? Pronto. Bye-bye, so-long, <span class="key" data-n="4">farewell</span>.<br><br><span class="cue" data-s="5"></span>Era uma música do Guilhermo. Guilhermo... Miguel... Frako-o-Forte! Miguel agora corta o cabelo e <span class="key" data-n="5">espera que/</span> Vai levar o filho para casa, Miguel, mas volta tarde demais. É a Eva. Mãezinha de todas as maçãs, impostora dos desejos de sangue. Sangue, Pinkhassov! Sangue na mão de Alcilene, no rostinho de Renata e no chão do metrô.<br><br><span class="cue" data-s="6"></span>E o que tem se me amam? O que tem é o <span class="key" data-n="6">fardo</span>, como o de Bernardo Soares. Embora eu tivesse prometido/ Aliás, essa foi a razão pela qual não escrevi ontem, como era esperado. Mas precisava contar a revelação: a filha de Alcilene, o caixão no prédio vazio de verão lisboeta. Amanhã, quero dizer, depois de amanhã, nas primeiras horas da terra do fado, quero ligar para o Jim com o cartãozinho de telefone público e dizer que desejo de um tudo, o melhor, etc. Dez anos depois é quando o poema/ ele foi morto. Públio Siro tinha razão.<br><br><span class="cue" data-s="7"></span>O que resta acontecer hoje que valha a pena esperar? Não decidi ainda se aceito a proposta de Jack, preciso pensar no assunto. E, francamente, não estou a fim de sair. Portanto eu acabo por aqui. E se acontecer/ de fato acontecer alguma coisa até amanhã, eu conto. Ou será um <span class="key" data-n="7">sétimo segredo</span>.<br><br><span class="cue" data-s="8"></span>Muitos beijos.<br><br><span class="cue" data-s="8"></span><div>Lisboa, 27 de Agosto de 2002, 20:58h</div></article></section>
+</main>
+<script>
+(()=>{'use strict';
+/* A carta tem sete parágrafos e acaba em «um sétimo segredo». Cada parágrafo abre uma janela de Lisboa em agosto;
+   a sétima guarda o que ainda não aconteceu e não se abre. A parede vai da tarde à hora da carta, 20:58. */
+const $=s=>document.querySelector(s),field=$('.field'),svg=$('.stage svg'),mode=$('#mode'),cues=[...document.querySelectorAll('.cue')],keys=[...document.querySelectorAll('.key')];
+const WALL=['#a4602a','#a05a2c','#97542f','#8c4e34','#7e4839','#6d4340','#5c3d46','#4a374a','#2f2c46'];
+const word=(t,y=90)=>`<text class="word a" x="58" y="${y}" style="font-size:${t.length>10?18:21}px">${t}</text>`;
+/* cenas: geometria chapada dentro da janela de 116 × 104 */
+const SCENE=[
+ /* elevador */ `<rect x="34" y="14" width="48" height="56" fill="#3b3630"/><rect class="door-l" x="36" y="16" width="22" height="54" fill="#9aa3a1"/><rect class="door-r" x="58" y="16" width="22" height="54" fill="#9aa3a1"/><path d="M52 11L58 4L64 11Z" fill="#3b3630"/>${word('elevador')}`,
+ /* janelas */ `<rect x="30" y="8" width="56" height="62" fill="#c9bda2"/>`+[0,1,2].map(r=>[0,1,2].map(c=>`<rect class="a" x="${36+c*17}" y="${14+r*19}" width="10" height="13" fill="#3f4a55"/>`).join('')).join('')+word('janelas'),
+ /* vinho e disco */ `<g class="a"><path d="M22 16H50A14 22 0 0 1 22 16Z" fill="none" stroke="#3b3630" stroke-width="2.5"/><path d="M23 24H49Q46 37 36 38Q26 37 23 24Z" fill="#e3c95a"/><path d="M36 38V56M26 57H46" stroke="#3b3630" stroke-width="2.5"/></g><g class="a"><g class="disc"><circle cx="82" cy="36" r="22" fill="#2b2620"/><circle cx="82" cy="36" r="7" fill="#d9783f"/><path d="M82 19A17 17 0 0 1 99 36" fill="none" stroke="#f5f0e1" stroke-width="1.5"/></g></g>${word('João Pires')}`,
+ /* despedida */ `<rect class="a apart-l" x="36" y="22" width="22" height="38" fill="#3f6f86"/><rect class="a apart-r" x="58" y="22" width="22" height="38" fill="#c2593f"/>${word('farewell')}`,
+ /* música interrompida */ [16,34,24,46,30,40].map((h,i)=>`<rect class="a" x="${18+i*11}" y="${40-h/2}" width="7" height="${h}" fill="#3b3630"/>`).join('')+`<path class="a" d="M98 10L84 70" stroke="#c2593f" stroke-width="5"/>${word('espera que/')}`,
+ /* fardo */ `<path class="a" d="M14 62Q58 76 102 62" fill="none" stroke="#3b3630" stroke-width="2.5"/><g class="a load"><rect x="30" y="24" width="56" height="44" fill="#3b3630"/></g>${word('fardo')}`,
+ ''];
+const POS=[[0,0],[138,0],[276,0],[0,122],[138,122],[276,122],[138,244]];
+let h='';
+POS.forEach(([X,Y],i)=>{const n=i+1,x=X/414*396,y=Y;
+ const shutter=(side,sx)=>`<g class="sh ${side}"><rect x="${sx}" y="0" width="58" height="104" fill="#2f5c4c"/>`+[...Array(9)].map((_,k)=>`<rect x="${sx+6}" y="${8+k*10.5}" width="46" height="3.5" fill="#1f4236"/>`).join('')+'</g>';
+ h+=`<g class="win" data-n="${n}" role="button" tabindex="0" aria-label="Ir ao ${n}.º parágrafo" transform="translate(${x.toFixed(1)} ${y})">
+ <rect x="-5" y="-5" width="126" height="114" fill="#efe6d2"/><rect width="116" height="104" fill="${n<7?'#f4e7bf':'#1d1b24'}"/>
+ <clipPath id="c${n}"><rect width="116" height="104"/></clipPath><g clip-path="url(#c${n})">${SCENE[i]}${shutter('l',0)}${shutter('r',58)}</g>
+ <rect class="ring" x="-8" y="-8" width="132" height="120"/><rect x="-10" y="109" width="136" height="6" fill="#d8ccb0"/></g>`});
+/* sob a sétima, uma fresta de luz e a hora da carta */
+const x7=(138/414*396);
+h+=`<g class="late"><rect x="${x7}" y="${244+99}" width="116" height="5" fill="#ffd77a"/><text x="${x7+58}" y="394" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#fbf6e8">20:58</text></g>`;
+svg.innerHTML=h;
+/* enquadra as três filas */
+svg.setAttribute('viewBox','-12 -10 402 414');
+const wins=[...svg.querySelectorAll('.win')];
+const narrow=()=>matchMedia('(max-width:800px)').matches;
+function go(n){const c=cues.find(e=>+e.dataset.s===n);const top=narrow()?field.getBoundingClientRect().height+52:52;scrollTo({top:c.getBoundingClientRect().top+scrollY-top-40,behavior:'smooth'})}
+wins.forEach(w=>{w.addEventListener('click',()=>go(+w.dataset.n));w.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(+w.dataset.n)}})});
+let cur=-1;
+function show(s){if(s===cur)return;cur=s;field.dataset.s=s;document.documentElement.style.setProperty('--wall',WALL[s]);
+ wins.forEach((w,i)=>{const n=i+1;w.classList.toggle('open',n<7&&n<=s);w.classList.toggle('now',n===s)});
+ keys.forEach(k=>k.classList.toggle('on',+k.dataset.n<=s))}
+function read(){if(document.body.classList.contains('only'))return;
+ const top=narrow()?field.getBoundingClientRect().bottom:52,H=innerHeight-top,line=top+H*Math.min(.6,.2+scrollY/(1.2*H));
+ let c=0;for(const e of cues)if(e.getBoundingClientRect().top<=line)c=+e.dataset.s;
+ if(scrollY+innerHeight>=document.documentElement.scrollHeight-4)c=8;show(c)}
+addEventListener('scroll',read,{passive:true});addEventListener('resize',()=>{cur=-1;read()});
+mode.addEventListener('click',()=>{const on=document.body.classList.toggle('only');mode.textContent=on?'Voltar ao estudo':'Só conteúdo';mode.setAttribute('aria-pressed',String(on));scrollTo(0,0);cur=-1;read()});
+read();
+})();
+</script></body></html>

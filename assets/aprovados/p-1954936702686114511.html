@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="only light"><title>O Que Tem de Mais? · dias a dois</title>
+<style>
+:root{color-scheme:only light;--paper:#f6f3ec;--ink:#26262b;--head:52px}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink)}
+header{position:sticky;top:0;height:var(--head);z-index:20;background:var(--paper);border-bottom:1px solid #26262b30;display:flex;justify-content:space-between;align-items:center;padding:0 clamp(16px,4vw,60px);font:15px Arial,Helvetica,sans-serif}
+.brand{font-weight:750;font-size:21px;letter-spacing:-.07em}
+#mode{border:0;background:none;color:inherit;font:13px Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:10px 0}
+main{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:start}
+.field{position:sticky;top:var(--head);height:calc(100svh - var(--head));overflow:hidden;background:#e9e4d8;color:var(--ink);display:flex;flex-direction:column;padding:clamp(24px,5vh,64px) clamp(22px,4vw,60px);gap:clamp(16px,4vh,48px);transition:background .8s,color .8s}
+h1{margin:0;font:400 clamp(40px,5.6vw,92px)/.92 Georgia,"Times New Roman",serif;letter-spacing:-.06em}
+.meta{font:12px/1.55 Arial,sans-serif;margin:16px 0 0}
+.stage{flex:1;min-height:0;position:relative;container-type:size}
+.q{position:absolute;left:50%;top:50%;width:min(100cqw,100cqh);height:min(100cqw,100cqh);transform:translate(-50%,-50%)}
+.q i{position:absolute;display:block;left:var(--x);top:var(--y);width:var(--w);height:var(--h);background:var(--c);opacity:var(--o,1);transform:rotate(var(--r,0deg));clip-path:polygon(0 0,100% 0,calc(100% - var(--cut,0px)) 100%,0 100%);transition:left .9s,top .9s,width .9s,height .9s,background .9s,opacity .9s,transform .9s,clip-path .9s}
+[data-s="3"] #c{z-index:0}[data-s="3"] #d{z-index:1}[data-s="3"] #b{z-index:2}[data-s="3"] #a{z-index:3}
+.q b{position:absolute;font:italic 400 clamp(11px,4.6cqmin,28px) Georgia,serif;opacity:0;transition:opacity .7s;white-space:nowrap}
+/* 0 — a carta por abrir: quatro peças juntas */
+#a{--x:30%;--y:30%;--w:19%;--h:19%;--c:#2f5d73}#b{--x:51%;--y:30%;--w:19%;--h:19%;--c:#b4562b}#c{--x:30%;--y:51%;--w:19%;--h:19%;--c:#7b2233}#d{--x:51%;--y:51%;--w:19%;--h:19%;--c:#d2a13d}
+/* 1 — penumbra: candeeiro fraco, lenço por cima */
+[data-s="1"].field{background:#232227;color:#eee8da}
+[data-s="1"] #d{--x:44%;--y:40%;--w:17%;--h:17%;--o:.9}[data-s="1"] #c{--x:36%;--y:27%;--w:36%;--h:28%;--r:13deg;--o:.72}[data-s="1"] #a{--x:12%;--y:78%;--w:76%;--h:2%;--o:.5}[data-s="1"] #b{--x:40%;--y:30%;--w:26%;--h:6%;--r:-24deg;--o:.55}
+/* 2 — mensagens telegráficas, frases cortadas */
+[data-s="2"] #a{--x:6%;--y:14%;--w:74%;--h:9%;--cut:9cqmin}[data-s="2"] #b{--x:6%;--y:36%;--w:43%;--h:9%;--cut:9cqmin}[data-s="2"] #c{--x:6%;--y:58%;--w:58%;--h:9%;--cut:9cqmin}[data-s="2"] #d{--x:6%;--y:80%;--w:21%;--h:9%;--cut:9cqmin}
+/* 3 — a cor do vinho da Madeira, em camadas */
+[data-s="3"].field{background:#efe3d0}
+[data-s="3"] #c{--x:12%;--y:12%;--w:76%;--h:76%}[data-s="3"] #d{--x:24%;--y:36%;--w:52%;--h:52%}[data-s="3"] #b{--x:35%;--y:58%;--w:30%;--h:30%;--c:#8f3a24}[data-s="3"] #a{--x:44%;--y:76%;--w:12%;--h:12%;--c:#4a1520}
+/* 4 — o sertão vira mar */
+[data-s="4"] #b{--x:0%;--y:8%;--w:100%;--h:46%}[data-s="4"] #d{--x:60%;--y:18%;--w:22%;--h:22%}[data-s="4"] #a{--x:0%;--y:42%;--w:100%;--h:50%}[data-s="4"] #c{--x:0%;--y:92%;--w:100%;--h:3%}
+/* 5 — a viagem */
+[data-s="5"] #a{--x:4%;--y:74%;--w:30%;--h:6%}[data-s="5"] #b{--x:34%;--y:47%;--w:34%;--h:6%}[data-s="5"] #d{--x:68%;--y:20%;--w:30%;--h:6%}[data-s="5"] #c{--x:88%;--y:8%;--w:10%;--h:10%}
+[data-s="5"] b{opacity:1}
+/* 6 — mais */
+[data-s="6"].field{background:#d2a13d}
+[data-s="6"] #a{--x:40%;--y:6%;--w:20%;--h:34%;--c:#26262b}[data-s="6"] #b{--x:40%;--y:60%;--w:20%;--h:34%;--c:#26262b}[data-s="6"] #c{--x:6%;--y:40%;--w:54%;--h:20%;--c:#26262b}[data-s="6"] #d{--x:40%;--y:40%;--w:54%;--h:20%;--c:#26262b}
+.reading{min-width:0;padding:clamp(35px,7vh,80px) clamp(22px,5vw,85px) 52vh}
+.prose{font:clamp(19px,1.6vw,23px)/1.72 Georgia,"Times New Roman",serif;max-width:700px;overflow-wrap:break-word}
+.reader-title{display:none}
+body.only main{display:block}body.only .field{display:none}body.only .reading{max-width:790px;margin:auto}body.only .reader-title{display:block;margin-bottom:32px}
+@media(max-width:800px),(max-height:480px) and (orientation:landscape){main{display:block}.field{z-index:8;height:calc((100svh - var(--head))*.30);flex-direction:row;padding:10px 16px;gap:12px;align-items:stretch;border-bottom:1px solid #26262b26}.id{width:48%;align-self:center}h1{font-size:clamp(25px,8.4vw,46px)}.meta{font-size:10px;line-height:1.35;margin-top:7px}.reading{padding:28px 20px 55vh}.prose{font-size:18px}}
+@media(max-height:480px) and (orientation:landscape){.field{padding:6px 18px}h1{font-size:clamp(17px,6vh,26px);line-height:1}.meta{font-size:9px;line-height:1.2;margin-top:3px}}
+</style></head>
+<body><header><span class="brand">dias a dois</span><button id="mode" type="button">Só conteúdo</button></header>
+<main><aside class="field" data-s="0"><div class="id"><h1>O Que Tem de Mais?</h1><p class="meta"><strong>Saavedra</strong><br>15 de setembro de 2009<br>Epíst(o)l(a)s</p></div>
+<div class="stage" aria-hidden="true"><div class="q"><i id="a"></i><i id="b"></i><i id="c"></i><i id="d"></i><b style="left:4%;top:82%">Lisboa</b><b style="left:34%;top:55%">Amsterdam</b><b style="left:68%;top:28%">Instambul</b></div></div></aside>
+<section class="reading"><div class="reader-title"><h1>O Que Tem de Mais?</h1><p class="meta"><strong>Saavedra</strong><br>15 de setembro de 2009<br>Epíst(o)l(a)s</p></div><article class="prose">Caríssimo Júlio César Vilanova!<br><br><span class="cue" data-s="1"></span>Como tinha prometido, acabei mesmo indo ter com a Cândida. Ela estava mal, muito, muito mal. Como é que/ Eu não sei dizer um fusca de uma kombi quando o assunto é toxicodependência. Nem sei se a palavra tem hífen. Tem? A mãe dela é sempre bastante gentil, pergunta se eu quero um cafezinho de dois em dois minutos. Esfrega as mãos gordas e secas uma na outra, estala a língua, como se não tivesse uma filha na penumbra, e pergunta se eu quero um cafezinho. Cândida fica aflita quando abrem a porta do quarto e a luz artificial do corredor/ Há um candeeiro de luz muito fraquinha, ainda por cima ofuscada por um lenço colorido, tipo imitação dos antigos Pierre Cardin. Ela faz um gesto de sofrimento e insinua que está feliz ainda assim porque eu/ Entrego a caixinha de Baci e ela avidamente abre um, ignorando os bilhetinhos de sorte chinesa. Aquele bairro onde mora a Cândida é tão deprimente, é tão vazio, é tão cheio de lixo na rua e tão parecido com aquele filme do Antonioni em que nada acontece...<br><br><span class="cue" data-s="2"></span>Eu voltei para casa com a esperança de ter um bilhetinho da Mafalda no celular, tipo assim: o que acha de sairmos amanhã à noite? A Mafalda não escreve tanto, é mais telegráfica. Nunca me escreveu uma mensagem de e-mail. Aliás, somente o Tiago curte essa história de comunicação eletrônica aqui. Esquina amanhã onze? É o tipo de sms que a Mafalda costuma/ Eu não consigo me acostumar com a idéia de ter um telefone no meu bolso, e isso deixa a Mafalda muitíssimo angustiada, porque ela é a mulher do telefone. Ela vive em função/ Outro dia comprou um modelo tão recente que até tira fotografias, mas fica irritadíssima porque não pode enviar imagens para os amigos pré-históricos que usam uns modelinhos de tela verde e letra em san-qualquer-coisa.<br><br><span class="cue" data-s="3"></span>Enquanto escrevo, vou saboreando uma tacinha de vinho madeira da safra especialíssima que Tiago me ofertou. Ah! A cor, o cheiro... O vinho madeira é realmente uma experiência! Quero dizer, se morremos sem tomar uma tacinha sequer de vinho madeira, a nossa existência não terá sido válida. E não há aqui nenhum exagero!<br><br><span class="cue" data-s="4"></span>Muito a propósito, sabe se já lançaram Deus e o Diabo na Terra do Sol em DVD? Queria poder trazer uma cópia para dar de presente ao Jack quando voltasse do Brasil. Tenho a certeza de que ele adorar o filme! Aquela cena final fez com que Lucas chorasse por quase dez minutos. Tão querido! E depois, enxugando as lágimas, quis saber porque estava chorando... Quero dizer: plantei uma árvore que dá frutos saborosíssimos, fui premiado pela União Brasileira de Escritores por um livrinho de contos há quase dez anos, e ainda por cima tenho um filho que chora quando vê o sertão virando mar! O que mais eu posso pedir?<br><br><span class="cue" data-s="5"></span>Está tudo combinado: no final de outubro deverei estar indo passar uns cinco dias em Amsterdam com o Jack. Ainda não sei se vão a Paula e a Felippa. Se forem, ótimo. O que importa mesmo é que em dezembro os planos da viagem para Instambul dêem certo. Estou louco paga pegar a estrada; vai ser divertido. Todo mundo arma o circo quando eu falo a respeito dessa viagem, mas isso não me assusta nem um pouco. <span class="cue" data-s="6"></span>O que tem de mais?<br><br>Um grande abraço.<br><br><div>Lisboa, Quinta-Feira, 29 de Agosto de 2002, 23:37h</div></article></section></main>
+<script>
+(()=>{const f=document.querySelector('.field'),m=document.getElementById('mode'),c=[...document.querySelectorAll('.cue')];let q=0;
+function u(){q=0;const y=Math.max(f.getBoundingClientRect().width>innerWidth*.9?f.getBoundingClientRect().bottom+50:0,innerHeight*.5);let s=0;if(scrollY>2)for(const e of c)if(e.getBoundingClientRect().top<=y)s=+e.dataset.s;if(scrollY>2&&scrollY+innerHeight>=document.documentElement.scrollHeight-2)s=6;f.dataset.s=s}
+const k=()=>{if(!q)q=requestAnimationFrame(u)};addEventListener('scroll',k,{passive:true});addEventListener('resize',k);
+m.onclick=()=>{m.textContent=document.body.classList.toggle('only')?'Ver composição':'Só conteúdo';k()};u()})();
+</script></body></html>

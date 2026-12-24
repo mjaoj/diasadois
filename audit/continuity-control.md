@@ -1149,3 +1149,62 @@ Todos os áudios associados a obras do Dias a Dois devem ser armazenados no repo
 - HTML anexado pelo autor, cópias privadas do Drive e da Library recuperadas e SHA-256 idêntico ao arquivo local. Cotejo das palavras, versos, estrofes e data de escrita com o corpo autoral do Estudo 01 previamente reconciliado: idênticos, com apenas quebra técnica inicial antes de Today; data alinhada à direita e em itálico. MP3 incorporado decodificado: 583808 bytes e SHA-256 idêntico ao MP3 canônico do GitHub. Sem novo teste de renderização ou reprodução por esta operação; não reabrir avaliação já aprovada.
 - Painel de partidas com 27 células em nove colunas e letras que alternam cinco excertos literais de versos, animação de caracteres e acionamento do painel. Campo persistente à esquerda, título Georgia, corpo Georgia, metadados Arial, papel quase branco, grafite e amarelo de contraste. Faixa gráfica de 30dvh nas telas estreitas, modo Só conteúdo e player único. Preservar esta solução autoral exata; não confundir com a variante Another saturday.
 - Lote 10: 4/10 aprovações; 120 integrações anteriores preservadas. The End ainda sem aprovação registrada: reconciliar a proposta do Claude e comparar com a direção artística e composições efetivamente aprovadas. Nenhuma integração/publicação de Saturdays ou The End nesta operação.
+
+
+### 23/12/2026 — Integração conjunta: lotes 10 a 14 (46 composições)
+
+- Miguel, 23/12/2026, 20:51 (America/Maceio): autorização para publicar tudo o que foi aprovado.
+- Aprovações individuais de 22 e 23/12 mantidas no registro privado de decisões; o SHA-256 de cada arquivo foi conferido contra ele.
+- Cada HTML está em `assets/aprovados/<id>.html`, byte a byte igual ao aprovado, exibido por `assets/aprovados/port.js` abaixo do cabeçalho do site (ajuste de destino das ligações só em tempo de execução).
+- Teste local em Chromium, 1280×800 e 390×844: as 46 rotas carregaram sem erros de script nem rolagem horizontal; `audit/check.mjs` passou. Áudios apontados por endereço do GitHub Pages: os arquivos existem no repositório; a reprodução pública ainda não foi verificada.
+- Algo Assim, Homem: já havia versão aprovada e publicada («Equilíbrio instável — revisão 1»), que permanece; o estudo de 23/12 não foi integrado.
+- Total integrado: 166. Publicação e verificação das rotas públicas: pendentes do push.
+
+| Lote | Obra | SHA-256 aprovado |
+| --- | --- | --- |
+| 10 | The End | `d95ad95f636d0a76168a0bbce3ad3a8f723ad639f501116d3fcb3c7b11c61f74` |
+| 10 | O Kerouaquiano | `70960f0bd38ba68dbf8adae061c4d559e3c36723c4adf2a53ca9e701be7dc32c` |
+| 10 | Luís Gaspar | `f095934c651ff9e7a097179bfebd9966ea1f3fd5f9a4874973106f212bbdeb74` |
+| 10 | Calaf | `ba5328c1fc27b8a363deef3a97de8014a0fa61da9e7c687392e1fac233627a96` |
+| 10 | No Céu, Com Diamantes | `b37440947daffe6c09ec4b37cf626cfb795be6949087aa5f50470a8c1219404b` |
+| 10 | Não Matarás | `119a8163711f703faebac3effb92178bd57a811b654db163dc3d586a9b6fe2de` |
+| 10 | Como Fumo | `3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7` |
+| 10 | Saturdays | `5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c` |
+| 10 | Absinto | `9e6f85bb61caef16341e5b05fe5ba99c7240528581b8db9f3d3ad873432a676a` |
+| 10 | O Paul da Serra | `8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc` |
+| 11 | Roupa A Secar | `812c833e8a38d89020d1f101577a69a7ed6fbde9545c744b1243391074a2aae4` |
+| 11 | O Pavão Está Solto | `5afd0675deb5d75746d4f110ca71e25c3be4ea86bb0b51ce9c50c09e399ba07e` |
+| 11 | Do Despropósito | `dea342be6020002b94b826ebf82fc7f0f2669a881de69cb078fb3b7b8bd327d2` |
+| 11 | Le Cordon Bleu | `5f2eb5c024a2e76c40c6b16083688393f1152d6edda548dc5db381766ac7c3a2` |
+| 11 | Mar de Cabelos Laqueados | `5eaa3b0801becf484dcbf3784ea3bfed8755949a4c20901d42e0cf094ba18438` |
+| 11 | Arroz Chao-Chao | `6a641d62fea6ea216ebcf619413354cd64ddf1ea637f4519e46fb8bdf95ba0e2` |
+| 11 | Um Sétimo Segredo | `d1aa387da0cc06679d5f6700568e3bed134f3bd9f27de1f2a1397ec9f2700981` |
+| 11 | O Que Tem de Mais? | `46abb0837eea82b28fe6f4787d8eaecb1a06406e8a66556df5be10c4c23dfd6a` |
+| 11 | O Amor Conjugal e a Fé | `7fa90b154d88853dc33aff74497dfa7507f56f827c8c31843c3f33092dabb641` |
+| 11 | Nada Terá Acontecido | `f1d3559c59e9cf82e46146170d5a70e7bdbfa9f5840b2134d2231643f519868d` |
+| 12 | Por Trás da Tinta Branca | `ea09079ec43a1986013f6447d0d78762ee4d55cb3041bc6969c08578d50ba7ea` |
+| 12 | Piada de Mãe Judia | `c4fb17ebc2769213a62ddf0cfb1e20fd37b73bb487cbb2ea3c851b979ea591f6` |
+| 12 | Esal Alc In Chel Che 'O Disin | `eadaad12d994462b44a68944f381b8b26945ceb0cc171e0b02a70f0acea3cd68` |
+| 12 | Num Mundo Em Que Habitam Sidclays | `955f6283360678edefe684372c376e17a2a1b7e8bed8c4e932db6b890e4f4e18` |
+| 12 | Um Vigésimo Saco de Cajá | `37b9940d5796b6d7e92946d817a2317a5baf078ab997fb5ae703117ad2482da1` |
+| 12 | O Segundo Disco | `4b9bca6d970dc47c3c90c21529e234fe91822238593363d2e8e58c3bcaed782b` |
+| 12 | História Tupiniquim de Rock Sentimental | `12ea4bad3478d9c8c2de989ce34bb7dd8b5a381dd6a4c2c847f1397de2e3e951` |
+| 12 | Está Combinado | `137194a5578ec712d95e9dda8579081ba45ee103defc8c76c1e21561d46b7e56` |
+| 12 | Boutique de Salada | `6e33dad4be979201e9fdc3c6e53b840573aae9292a1add791ea6d7ad83db891c` |
+| 12 | O Que Havia Ficado Para Trás | `d28fc52feec4d1e62b969802ac4b53fee198642498bc39c2301a1188c8cbbfa0` |
+| 13 | Os Grilos Já Não Cantam | `af0903e00fd7e890359e5d4be9b3613ddb055a7811de46bf64921bbe64fcd4f1` |
+| 13 | É Assim | `9070f441998c4ce58a150e4ee6f1f202153e7f247e0399e09cabddf36e0ecf20` |
+| 13 | Volúpia Ou Virtuosidade | `52373451ad94e3503d361171415456511910e5d74f2a19ffd519e29bc16390a4` |
+| 13 | Bildungsroman | `8ad373a307dcf9f240431820e0ce6dd9650d81a47b51a15e33df7cbca9483c55` |
+| 13 | Ele & Ela | `225e34c70b38d187f5a198d4506d65da53c7f995fd20771ac9ddc7a655a759e5` |
+| 13 | Castanhas, Pitangas, Araçás e Cocos | `ef11596cc6204a3250769cc8592b661516a4fffcb89e4ae73e5e854e93fe2869` |
+| 13 | A Chegada de Um Rei Persa | `95e07e97ce535706380f8ab1555da91eea8e001c2bbb65f6a8d4da78931f4dbd` |
+| 13 | O Que De Fato As Pessoas Querem | `cbc5dd558f509b3fbc7067c0e61dccd5d3fc0eb590520de3da351c8a2cb0a0a2` |
+| 13 | A Mais Cândida Demonstração de Afeto | `d0bbcc865f97b8fb9d9a6d7054add1aa7e4a6280bba788498ebb9d8d14282b33` |
+| 13 | O Medo de Que Já Havia Falado | `ed00f69f31f00a00099fbfba95d578b7c8cd07445e7f67c0a094449a74bec886` |
+| 14 | Na Água da Retrete | `c46b4fafe98946f901363956d54b3f1a678db7f19a5a45ff630946beaee026b7` |
+| 14 | There Are So Many Things | `c8a063dd4c42ca04dc3e8015dd3cdfe96b9ce5e2aa4b9125f3f0140da248247a` |
+| 14 | Ending | `7e86a24e0e53e2bedc9bbc8f73c514d80170eb9cda0615f6dfcc8a4a04832053` |
+| 14 | Ringing Tune | `76bc2f6f0bfe29be868334d6b6a2c517c594b5d711b9db6db8dde13e984b0ebc` |
+| 14 | Ian Hamilton | `e67a6b9c8e2709bd7fc389ecdee99a7b610b282ec3956a1a4221f859588010ad` |
+| 14 | Ricardo Reis: As Rosas | `4edf600b5edaa2d3482147726437dababd1d20a4269c3845fa7f17c8423d3b56` |
