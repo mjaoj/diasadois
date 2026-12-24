@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-24",
+  "base": "f8b7caa02ff9c9f16d1eceeb6c20d5ad4866af33",
+  "status": "candidate_verified_deploy_pending",
+  "method": "Chromium nativo com política document-user-activation-required; HTMLMediaElement.play original não substituído, apenas observada a Promise. Todas requisições sonoras bloqueadas; sem obtenção ou reprodução. A rejeição NotSupportedError pós-interação é provocada exclusivamente pelo bloqueio de rede do ensaio, não indica fonte real inválida.",
+  "media_head": [
+    {
+      "id": "p-1631626455689249598",
+      "http": 200,
+      "bytes": 7083930,
+      "mime": "audio/mp3",
+      "range": true
+    },
+    {
+      "id": "p-1798082612882213234",
+      "http": 200,
+      "bytes": 1268133,
+      "mime": "audio/mp3",
+      "range": true
+    }
+  ],
+  "baseline": {
+    "direct_cold_viewports": 4,
+    "native_result": "Política passa; NotSupportedError por bloqueio de rede",
+    "index_click_viewports": 4,
+    "fallback_bug": {
+      "id": "p-1798082612882213234",
+      "viewports": 2,
+      "hit": "big",
+      "trusted": true,
+      "activation": true,
+      "native_play_reached": false
+    },
+    "gentileza_manual_viewports": 2,
+    "native_play_reached": true
+  },
+  "timing": {
+    "normal_until_play_ms": {
+      "gentileza": [
+        76,
+        76
+      ],
+      "fuga": [
+        108,
+        109
+      ]
+    },
+    "artificial_delay_ms": 7600,
+    "delayed_until_play_ms": {
+      "gentileza": [
+        7746,
+        7748
+      ],
+      "fuga": [
+        7945,
+        7945
+      ]
+    },
+    "delayed_activation": "transient false, sticky true; política passa",
+    "audible_timing_measured": false
+  },
+  "fix": "Limpa flag manual de evento isTrusted via setTimeout 0 (fim da tarefa do evento); eventos sintéticos seguem queueMicrotask. Evita perda da autorização entre capture e handler de evento confiável, sem desativar política do navegador.",
+  "candidate": {
+    "main_cases": 8,
+    "real_fallback_gentileza": 2,
+    "real_fallback_fuga": 2,
+    "negative_cold_preserved": true,
+    "manual_native_play_reached": true,
+    "regressions": [
+      {
+        "ids": [
+          "p-921942397207799434",
+          "p-8812773331083856423"
+        ],
+        "viewports": 4,
+        "method": "Neutralização de src embutido apenas em fixture local, substituição por caminho local bloqueado; clique confiável #pl, Aa ida/volta",
+        "result": "Uma inicial rejeitada, uma manual com política permitida; nenhuma em Aa."
+      },
+      {
+        "id": "p-990727968734429900",
+        "viewports": 2,
+        "result": "Zero antes de referência, clique no título não toca, âncora métrica alcançada por rolagem chega a native play."
+      }
+    ],
+    "exceptions": 0
+  },
+  "references": [
+    "https://developer.chrome.com/blog/autoplay/",
+    "https://support.apple.com/en-ca/guide/safari/ibrw29c6ecf8/mac"
+  ]
+}
