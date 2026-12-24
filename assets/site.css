@@ -153,3 +153,8 @@ header .minimal-nav #drift{font:400 22px/1.2 var(--ui);text-decoration:none}
  body[data-page="joana"]:not(.focus)>header{background:var(--paper);color:var(--ink)}
  body[data-page="joana"]:not(.focus)>header .brand{color:var(--ink)}
 }
+
+/* Outer header is measured after fonts and viewport layout. Keep the entire frame below it. */
+#generic.aprovado-active:not([hidden]),#generic.lote08-active:not([hidden]),#generic.lote09-active:not([hidden]){
+ padding-top:var(--dad-integrated-header,var(--head))!important;
+}

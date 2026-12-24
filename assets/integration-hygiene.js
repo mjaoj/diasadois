@@ -42,8 +42,16 @@ function cleanPage(){
  for(const f of document.querySelectorAll('iframe')){try{if(!observedFrames.has(f)){observedFrames.add(f);f.addEventListener('load',()=>cleanFrame(f,document.body.dataset.page))}if(f.contentDocument?.body)cleanFrame(f,document.body.dataset.page)}catch{}}
 }
 window.DADIntegration={cleanFrame};
+const outerHeader=document.querySelector('body>header');
+function updateHeader(){
+ if(!outerHeader)return;
+ const h=outerHeader.getBoundingClientRect().height+'px';
+ document.documentElement.style.setProperty('--dad-integrated-header',h);
+ for(const [selector,variable] of [['.aprovado-shell','--aprovado-head'],['.lote08-shell','--lote08-head'],['.lote09-shell','--lote09-head']])for(const root of document.querySelectorAll(selector))root.style.setProperty(variable,h);
+}
+if(outerHeader)new ResizeObserver(updateHeader).observe(outerHeader);
 let pending=false;
-function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;cleanPage()})}
+function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;updateHeader();cleanPage()})}
 new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-page','href']});
 document.addEventListener('click',e=>{const a=e.composedPath().find(x=>x?.tagName==='A'&&x.href);if(a)try{if(historical(new URL(a.href)))e.preventDefault()}catch{}},true);
 schedule();
