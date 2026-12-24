@@ -15,10 +15,14 @@ const css=`
 .dad-reader-player .dad-status:empty{display:none}
 .dad-reader-player.dad-player-reading{margin:0 0 16px;max-width:320px}
 .dad-reader-player.dad-player-title{margin:8px 0 0;max-width:320px}
+.dad-reader-player.dad-player-fixed{width:100%;max-width:340px;margin:12px 0 0;min-height:28px}
+@media(max-width:700px){.dad-reader-player.dad-player-fixed{grid-template-columns:24px minmax(18px,1fr) auto;column-gap:4px;margin:8px 0 0;min-height:26px}.dad-reader-player.dad-player-fixed button{min-width:24px;height:24px}.dad-reader-player.dad-player-fixed output{font-size:10px}}
 .dad-reading-toggle{display:inline-block!important;vertical-align:baseline;font:400 10px/1 system-ui,sans-serif!important;letter-spacing:0;color:inherit;background:transparent!important;border:0!important;padding:2px!important;margin:0 0 0 4px!important;min-width:16px;white-space:nowrap;cursor:pointer;opacity:.76;text-decoration:none}
 .dad-reading-toggle:hover,.dad-reading-toggle[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:2px}
 .dad-aa-pair{display:inline-flex;align-items:baseline;white-space:nowrap;gap:4px}.dad-aa-pair .dad-reading-toggle{margin-left:0!important}
 .dad-reading-toggle.dad-toggle-fallback{position:fixed;right:var(--gutter,4vw);top:calc(var(--head,64px) + 3px);z-index:19;background:#f5f3ed!important;color:#292a30!important}
+
+body.focus[data-page="p-5837030586832222434"] #generic-audio,body.focus[data-page="p-6594238775137908467"] #generic-audio,body.focus[data-page="p-8374504579995487321"] #generic-audio{display:none!important}
 a[data-dad-black],a[data-dad-black]:link,a[data-dad-black]:visited,a[data-dad-black]:hover,a[data-dad-black]:active{color:#111!important}
 `;
 function style(root){const target=root.nodeType===9?root.head:root.nodeType===11?root:document.head;if(!target||target.querySelector('style[data-dad-reader-ui]'))return;const s=(root.ownerDocument||root).createElement('style');s.setAttribute('data-dad-reader-ui','');s.textContent=css;target.append(s)}
@@ -30,7 +34,8 @@ function player(root,a,id){if(installed.has(a)){if(a.controls)a.controls=false;r
  const p=el(root,'div','dad-reader-player'),b=el(root,'button'),range=el(root,'input'),time=el(root,'output'),status=el(root,'span','dad-status');
  p.setAttribute('role','group');p.setAttribute('aria-label',a.getAttribute('aria-label')||'Reprodução de áudio');b.type='button';b.textContent='▷';b.setAttribute('aria-label','Tocar');range.type='range';range.min='0';range.max='1';range.step='0.2';range.value='0';range.disabled=true;range.setAttribute('aria-label','Posição do áudio');status.setAttribute('role','status');p.append(b,range,time,status);
  const parent=a.parentElement;a.after(p);let target;
- if(id==='p-3974530358063486058'&&a.id==='a'){const title=root.querySelector('.field h1'),meta=root.querySelector('.field .meta');if(meta||title){const br=p.nextElementSibling;p.classList.add('dad-player-title');(meta||title).after(p);if(br?.tagName==='BR')br.style.setProperty('display','none','important')}}
+ if((id==='p-5837030586832222434'||id==='p-6594238775137908467'||id==='p-8374504579995487321')&&root.nodeType===11&&a.id==='player'){const field=root.querySelector('.field'),heading=field?.querySelector(':scope > div');if(heading){p.classList.add('dad-player-fixed');heading.append(p)}}
+ else if(id==='p-3974530358063486058'&&a.id==='a'){const title=root.querySelector('.field h1'),meta=root.querySelector('.field .meta');if(meta||title){const br=p.nextElementSibling;p.classList.add('dad-player-title');(meta||title).after(p);if(br?.tagName==='BR')br.style.setProperty('display','none','important')}}
  else if(id==='p-6790962272696797424'&&a.closest('.field')){target=root.querySelector('.reading');if(target){p.classList.add('dad-player-reading');const article=target.querySelector('article');if(article)article.before(p);else target.prepend(p);if(parent.matches('.player'))parent.style.setProperty('display','none','important')}}
  else if(parent){for(const n of parent.querySelectorAll(':scope > label,:scope > span'))if(/^(ouvir!?|escutar|áudio|reproduzir|gravação original)$/i.test(n.textContent.trim())&&!n.querySelector('a,button,audio'))n.style.setProperty('display','none','important')}
  a.controls=false;a.style.setProperty('display','none','important');a.scrollIntoView=(...args)=>p.scrollIntoView(...args);
