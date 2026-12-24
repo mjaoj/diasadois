@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "base": "f8b7caa02ff9c9f16d1eceeb6c20d5ad4866af33",
-  "status": "candidate_verified_deploy_pending",
+  "status": "public_verified",
   "method": "Chromium nativo com política document-user-activation-required; HTMLMediaElement.play original não substituído, apenas observada a Promise. Todas requisições sonoras bloqueadas; sem obtenção ou reprodução. A rejeição NotSupportedError pós-interação é provocada exclusivamente pelo bloqueio de rede do ensaio, não indica fonte real inválida.",
   "media_head": [
     {
@@ -87,5 +87,17 @@
   "references": [
     "https://developer.chrome.com/blog/autoplay/",
     "https://support.apple.com/en-ca/guide/safari/ibrw29c6ecf8/mac"
-  ]
+  ],
+  "public_verification": {
+    "commit": "e831c6e61460022560ed7652f15fb9693b0f020e",
+    "workflow_run": 51685667117,
+    "conclusion": "success",
+    "http_js_sha256": "577336b3769420fae5f2b550787aad8186bf54524c40f09bdfaeb863677cd533",
+    "native_viewports": 8,
+    "cold_negative": 4,
+    "real_fallback_after_block": 4,
+    "index_nav_policy_pass": 4,
+    "exceptions": 0,
+    "notes": "Both real native fallback control clicks reached second native play with isActive=true; media requests intentionally blocked; no sound reproduced."
+  }
 }
