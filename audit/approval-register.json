@@ -756,10 +756,10 @@
       "module": "assets/aprovados/port.js",
       "render_path": "gentileza-estudo02-20261224.html",
       "archive_status": "private_drive_zip_sha256_verified",
-      "deployment": "publication_requested_pending_live_verification",
-      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile_stub_audio",
       "batch": "anexos-aprovados-20261224",
-      "integration_status": "integrated_publication_pending_verification",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -784,6 +784,17 @@
         "audio_git_blob": "ec09281c29901e92112b1d3b086efc6eb139c46f",
         "audio_bytes": 7083930,
         "candidate_browser": "Chrome macOS 1440×900 e390×844, 2/2; stub player e MP3 bloqueado na rede; controles, seek, Aa, comentário, foto e canvas validados."
+      },
+      "public_verification": {
+        "commit": "3dac9335a71741636af985efe16d423f8079b105",
+        "pages_run": 51680035977,
+        "date": "2026-12-24",
+        "routes": [
+          "1440x900",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "note": "HTTP 200 HTML 121740 bytes, SHA-256 exact 36fd4983565a235dd04ed7f2be802f38bc128be21ceb4f4de0ef0915a8c74ebd. MP3 HEAD only 200, 7083930 bytes, audio/mp3; Git tree existing audio blob ec09281c29901e92112b1d3b086efc6eb139c46f. Media requests intercepted before download; no real playback. Both viewport: photo 500×500, 674 spans, 3893 chars, initial one blocked autoplay attempt, native player fallback, stub play/pause/seek, word highlight, zoom, Aa mode/return; single comment verified in common, zero duplicate player, overflow or exceptions."
       }
     },
     {
