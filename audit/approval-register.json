@@ -8177,10 +8177,10 @@
       "module": "assets/aprovados/port.js",
       "render_path": "assets/aprovados/p-8829597443547141797-estudo02-20261224.html",
       "archive_status": "private_drive_sha256_verified",
-      "deployment": "publication_requested_pending_live_verification",
-      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "anexos-aprovados-20261224-flores",
-      "integration_status": "integrated_publication_pending_verification",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -8672,6 +8672,17 @@
         "bytes": 47369,
         "candidate_browser": "Chromium macOS 1440×900 e 390×844 após rebase sobre Pt2; 2/2, controles Aa e zoom, estados gráficos, sem overflow ou exceções, mídia real bloqueada.",
         "note": "Fotografia 246×322, seis trechos, 341 caracteres, estados 0–5; ampliação via âncora autoral e canvas final, inclusive modo conteúdo."
+      },
+      "public_verification": {
+        "commit": "b94ccc979e364fc1c9d26a75250075688dc9bbfc",
+        "pages_run": 51678580454,
+        "date": "2026-12-24",
+        "routes": [
+          "1440x900",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "note": "HTTP 200, bytes 47369, SHA-256 exato 2a86d37dfdbfe020ae8e8e8b7f85e9de4d366f8920555d0ceba4cee81b1b6463; Fotografia 246×322, seis trechos, 341 caracteres, estados 0–5; ampliação via âncora autoral e canvas final, inclusive modo conteúdo. Aa único, ampliações, estado inicial/final e detalhes comprovados em browser sem interceptação; cabeçalho interno e comentários duplicados não visíveis, zero overflow/exceções, mídia real bloqueada."
       }
     },
     {
@@ -10296,10 +10307,10 @@
       "module": "assets/aprovados/port.js",
       "render_path": "assets/aprovados/p-839215230816808744-20261224-anexo.html",
       "archive_status": "private_drive_sha256_verified",
-      "deployment": "publication_requested_pending_live_verification",
-      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "anexos-aprovados-20261224-flores",
-      "integration_status": "integrated_publication_pending_verification",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -10347,6 +10358,17 @@
         "bytes": 84220,
         "candidate_browser": "Chromium macOS 1440×900 e 390×844 após rebase sobre Pt2; 2/2, controles Aa e zoom, estados gráficos, sem overflow ou exceções, mídia real bloqueada.",
         "note": "3 fotografias 400×300, 2824 caracteres, 3 marcas; estados 0–3 e retorno final 0; três ampliaçōes, modo conteúdo com 3 fotografias inline."
+      },
+      "public_verification": {
+        "commit": "b94ccc979e364fc1c9d26a75250075688dc9bbfc",
+        "pages_run": 51678580454,
+        "date": "2026-12-24",
+        "routes": [
+          "1440x900",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "note": "HTTP 200, bytes 84220, SHA-256 exato 3e91c9233c2c086f0edab1459ab39ebbf018fcf1c044d862bb986eab4d7897d2; 3 fotografias 400×300, 2824 caracteres, 3 marcas; estados 0–3 e retorno final 0; três ampliaçōes, modo conteúdo com 3 fotografias inline. Aa único, ampliações, estado inicial/final e detalhes comprovados em browser sem interceptação; cabeçalho interno e comentários duplicados não visíveis, zero overflow/exceções, mídia real bloqueada."
       }
     },
     {
