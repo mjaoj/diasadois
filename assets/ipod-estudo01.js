@@ -2,7 +2,7 @@
 const ID='p-3790341417888999502',generic=document.getElementById('generic'),mode=new URLSearchParams(location.search).get('estudo');if(!generic)return;let current=null;
 function fnv(t){let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619);return(h>>>0).toString(16)}
 function unmount(){if(!current)return;current.observer.disconnect();current.root.remove();current=null;generic.classList.remove('ipod-active')}
-function update(){if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||(mode&&mode!=='ipod-estudo-01')){unmount();return}if(current)return;
+function update(){if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||mode!=='ipod-estudo-01'){unmount();return}if(current)return;
 const post=window.DAD_POSTS?.find(p=>p.id===ID),oldFooter=generic.querySelector(':scope > .reading .endnote');if(!post||post.body.length!==2845||fnv(post.body)!=='6a88b9b4'||!oldFooter)return;
 const blocks=post.body.split('<br><br>');if(blocks.length!==7||post.pics?.length||post.media?.length||post.comments?.length)return;
 const root=document.createElement('section');root.id='dad-ipod';root.setAttribute('aria-label',post.title);

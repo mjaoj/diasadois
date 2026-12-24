@@ -1526,14 +1526,40 @@
       "author": "Saavedra",
       "publication_date": "2008-04-23",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — O objeto à mostra",
-      "approval_evidence": "audit/README.md",
-      "approved_html_sha256": null,
+      "approved_version": "Estudo 02 — versão anexada aprovada em 24/12/2026",
+      "approval_evidence": "Miguel autorizou publicação do Estudo 02 com HTML anexado e solicitou expressamente compactação dos espaços vazios desnecessários.",
+      "approved_html_sha256": "45c6ba053896aa1c113eab01fc1f1845dee10a8b89f43b2fdd8b6ee835d133c5",
       "integrated": true,
-      "module": "assets/ipod-estudo01.js",
-      "deployment": "pages_confirmed",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "module": "assets/aprovados/port.js",
+      "render_path": "assets/aprovados/p-3790341417888999502-estudo02-20261224.html",
+      "archive_status": "private_drive_sha256_verified",
+      "deployment": "publication_requested_pending_live_verification",
+      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "batch": "anexos-aprovados-20261224",
+      "integration_status": "integrated_publication_pending_verification",
+      "integration_prepared": true,
+      "superseded_versions": [
+        {
+          "id": "p-3790341417888999502",
+          "title": "iPod",
+          "author": "Saavedra",
+          "publication_date": "2008-04-23",
+          "study_state": "approved",
+          "approved_version": "Estudo 01 — O objeto à mostra",
+          "approval_evidence": "audit/README.md",
+          "approved_html_sha256": null,
+          "integrated": true,
+          "module": "assets/ipod-estudo01.js",
+          "deployment": "pages_confirmed",
+          "functional_homologation": "not_confirmed",
+          "batch": null
+        }
+      ],
+      "port_evidence": {
+        "source_git_blob": "c5f05d58004f26ca3bb536d1615391d828aaef1b",
+        "bytes": 14043,
+        "candidate_browser": "Chrome macOS 1440×900 e 390×844, fixture 4/4 baseline/candidato, 9 estados completos e Aa, texto/grafismo preservados, sem overflow/JS; gap final 398/359→64, inicial desktop 227→64, mobile 24 mantém."
+      }
     },
     {
       "id": "academias",

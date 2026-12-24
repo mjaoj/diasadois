@@ -32,7 +32,7 @@ function normalize(root,id){
   const doc=el.ownerDocument;
   const author=doc.createElement('span');author.className='author';author.append(makeLink(doc,'author',p.author));
   const time=doc.createElement('time');time.dateTime=p.date;time.textContent=p.date.split('-').reverse().join('.');
-  const ownAa=['p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598'].includes(id)?el.querySelector('#aa'):null;
+  const ownAa=['p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598','p-3790341417888999502'].includes(id)?el.querySelector('#aa'):null;
   el.replaceChildren(author,doc.createTextNode(' · '),time);
   for(const c of p.cats||[])el.append(doc.createTextNode(' · '),makeLink(doc,'category',c));
   if(ownAa)el.append(ownAa);
@@ -48,12 +48,14 @@ function normalize(root,id){
   const t=e.textContent.trim().replace(/\s+/g,' '),label=e.getAttribute('aria-label')||'';
   if(hiddenPresentation.test(t)||/^(?:publicação|postagem) (?:anterior|próxima)$/i.test(label))hide(e);
  }
+ if(id==='p-3790341417888999502')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)')hide(e);
  if(id==='p-1631626455689249598')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (1)')hide(e);
  if(id==='p-8829597443547141797')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)'){e.style.setProperty('visibility','hidden','important');e.style.setProperty('border','0','important')}
  if(id==='p-839215230816808744')for(const e of root.querySelectorAll('details#end'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)'){e.style.setProperty('visibility','hidden','important');e.style.setProperty('border','0','important')}
  if(id==='p-4579250933649195539')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)')hide(e);
  if(id==='p-6863151754659286559')for(const e of root.querySelectorAll('.note'))if(/Conferência direta com o XML|Estudo gráfico independente/i.test(e.textContent))hide(e);
  if(id==='p-1991973810824756521')for(const e of root.querySelectorAll('.audio-bar > .a-label'))if(e.textContent.trim()==='Gravação original')e.remove();
+ if(id==='p-3790341417888999502'&&root.nodeType===9&&!root.head.querySelector('style[data-ipod-compact]')){const style=root.createElement('style');style.setAttribute('data-ipod-compact','');style.textContent='body:not(.only) main{padding-top:64px;padding-bottom:64px}body:not(.only) #text p{margin-bottom:32px}body:not(.only) #text p:last-child{margin-bottom:0}@media(max-width:700px){body:not(.only) main{padding-top:calc(max(300px,44svh) + 24px)}body:not(.only) #text p{margin-bottom:24px}body:not(.only) #text p:last-child{margin-bottom:0}}';root.head.append(style)}
  window.DADReaderUI?.apply(root,id);
  const styleRoot=root.nodeType===9?root.head:root.nodeType===11?root:null;
  if(styleRoot&&!styleRoot.querySelector('style[data-dad-shared]')&&root!==document){
