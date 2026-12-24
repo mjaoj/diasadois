@@ -7232,10 +7232,10 @@
       "module": "assets/aprovados/port.js",
       "render_path": "assets/aprovados/p-1663457707945711118-20261224-anexo.html",
       "archive_status": "private_drive_sha256_verified",
-      "deployment": "publication_requested_pending_live_verification",
-      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "anexos-aprovados-20261224",
-      "integration_status": "integrated_publication_pending_verification",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -7280,6 +7280,17 @@
         "bytes": 82557,
         "candidate_browser": "Chromium macOS 1440×900 e 390×844, dois viewports; ampliação, Aa próprio, modo conteúdo/retorno, estado inicial/final; sem overflow ou exceções; mídia real bloqueada.",
         "note": "Fac-símile 600×1244, 6 trechos/837 caracteres, 10 SVG, estados 0–9."
+      },
+      "public_verification": {
+        "commit": "1871e5f05ed90c96c61eaf51f07732298e67a9a4",
+        "pages_run": 51677372086,
+        "date": "2026-12-24",
+        "routes": [
+          "1440x900",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "note": "HTTP 200, bytes 82557, SHA-256 exato 0a12c3a5a7d863d54a93a2f31dc1c29e9c9857ec999dd4398f9b0baab909d7cd; Fac-símile 600×1244, 6 trechos/837 caracteres, 10 SVG, estados 0–9. Zoom abre/fecha, único Aa, alternância/retorno preservam imagem/texto, estado inicial/final. Header interno e comentários duplicados não visíveis, sem overflow ou exceções JS. Áudio/mídia remotos bloqueados."
       }
     },
     {
@@ -10104,10 +10115,10 @@
       "module": "assets/aprovados/port.js",
       "render_path": "assets/aprovados/p-4579250933649195539-20261224-anexo.html",
       "archive_status": "private_drive_sha256_verified",
-      "deployment": "publication_requested_pending_live_verification",
-      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "anexos-aprovados-20261224",
-      "integration_status": "integrated_publication_pending_verification",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -10149,6 +10160,17 @@
         "bytes": 79254,
         "candidate_browser": "Chromium macOS 1440×900 e 390×844, dois viewports; ampliação, Aa próprio, modo conteúdo/retorno, estado inicial/final; sem overflow ou exceções; mídia real bloqueada.",
         "note": "Fotografia 720×482, 7 trechos/352 caracteres, canvas estados 0–6."
+      },
+      "public_verification": {
+        "commit": "1871e5f05ed90c96c61eaf51f07732298e67a9a4",
+        "pages_run": 51677372086,
+        "date": "2026-12-24",
+        "routes": [
+          "1440x900",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "note": "HTTP 200, bytes 79254, SHA-256 exato 0aa86e2dcff111009e0c316b70079a7e630803822c88aca69b4fcfc8e5830d6a; Fotografia 720×482, 7 trechos/352 caracteres, canvas estados 0–6. Zoom abre/fecha, único Aa, alternância/retorno preservam imagem/texto, estado inicial/final. Header interno e comentários duplicados não visíveis, sem overflow ou exceções JS. Áudio/mídia remotos bloqueados."
       }
     },
     {
