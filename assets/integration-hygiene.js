@@ -74,6 +74,7 @@ function stopAudio(){window.DADScrollAudio?.stop();for(const root of activeRoots
 function audioCheck(){
  const id=document.body.dataset.page;if(id!==lastPage){lastPage=id;attempted=false;activeAudio=null}
  const page=document.querySelector('main>.page:not([hidden])');if(!page||page.hasAttribute('data-pending-composition'))return;
+ if(id==='p-6594238775137908467'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote06-active'))return; // await verified multipart composition; prevent generic autoplay before mount
  window.DADScrollAudio?.scan();
  const roots=activeRoots(),composed=roots.length>1||[...page.classList].some(c=>c.endsWith('-active'));
  const media=roots.flatMap(r=>[...r.querySelectorAll('audio')]).filter(a=>localSource(a)&&(!composed||!a.closest('#generic > .reading,#generic > .field')));

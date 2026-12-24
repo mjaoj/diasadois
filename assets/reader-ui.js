@@ -23,6 +23,7 @@ const css=`
 .dad-reading-toggle.dad-toggle-fallback{position:fixed;right:var(--gutter,4vw);top:calc(var(--head,64px) + 3px);z-index:19;background:#f5f3ed!important;color:#292a30!important}
 
 body.focus[data-page="p-5837030586832222434"] #generic-audio,body.focus[data-page="p-6594238775137908467"] #generic-audio,body.focus[data-page="p-8374504579995487321"] #generic-audio{display:none!important}
+@media(min-width:701px){body[data-page="p-6594238775137908467"]:not(.focus) #common-comments{margin-left:52vw;margin-right:5vw;max-width:36em;width:auto;position:relative;z-index:2}}
 a[data-dad-black],a[data-dad-black]:link,a[data-dad-black]:visited,a[data-dad-black]:hover,a[data-dad-black]:active{color:#111!important}
 `;
 function style(root){const target=root.nodeType===9?root.head:root.nodeType===11?root:document.head;if(!target||target.querySelector('style[data-dad-reader-ui]'))return;const s=(root.ownerDocument||root).createElement('style');s.setAttribute('data-dad-reader-ui','');s.textContent=css;target.append(s)}

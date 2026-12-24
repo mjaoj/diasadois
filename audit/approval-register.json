@@ -54,7 +54,8 @@
     "18/12/2026 — Madeira Estudo 01 rejeitado por Miguel. Variante «Duas janelas» preservada e sem aprovação (SHA-256 36a45d15f1ae489d7c1938aa752ac59f0eb73aece9c166cb1d5392d6e8e68f7e). Criar «Madeira Estudo 02» fundamentado na narrativa integral, fotografia original e gramática visual; sem links históricos. Lote 08 continua 5/10.",
     "18/12/2026 — Madeira Estudo 02 rejeitado pelo autor em «NO!!!!! NO!!!!!!! THIS IS NOT GOOD!!!!! GO BACK TO THE STUDY WE DID AND THE REFERENCES AND PREVIOUS APPROVED STUDIES!!». Estudo 01 e Estudo 02 preservados como rejeitados; nenhuma aprovação nova para Madeira. Revisão de fundamentos solicitada antes de qualquer variante seguinte: direção artística v0.1, gramática visual e composições aprovadas, especialmente Camelo, Last Romance, Travessia da Madeira (Estudo 03), Praia do Larano (Pt2), A Linguagem Esquecida e Rútila Vermelhidão. Lote 08 segue 5/10. Não gerar novas composições por tentativa e erro.",
     "24/12/2026: 46 composições exatas dos lotes 10–14 publicadas; 166/170 integradas. O cursor obsoleto 4/10 de lote 10 foi preservado como histórico e substituído. Não reapresentar obras aprovadas; verificar os estados e as quatro retenções.",
-    "24/12/2026 — Pages 51657418372 success, commit 1d2d992…; 170/170 obras e 340/340 viewports efetivas após reteste, 136/136 alvos atuais, 5/5 SHA dos estudos HTTP e sourceSha 10/10, sem duplicatas mapeadas visíveis. Nova auditoria de links encontrou seis href históricos exclusivamente transitórios antes da normalização, zero requisição histórica. Correção residual isola a camada de montagem e observação de links, conserva autorias/rotas e fallback de imagem local; nenhum HTML aprovado alterado."
+    "24/12/2026 — Pages 51657418372 success, commit 1d2d992…; 170/170 obras e 340/340 viewports efetivas após reteste, 136/136 alvos atuais, 5/5 SHA dos estudos HTTP e sourceSha 10/10, sem duplicatas mapeadas visíveis. Nova auditoria de links encontrou seis href históricos exclusivamente transitórios antes da normalização, zero requisição histórica. Correção residual isola a camada de montagem e observação de links, conserva autorias/rotas e fallback de imagem local; nenhum HTML aprovado alterado.",
+    "24/12/2026: Ele Há Tantas - Pt2 substituído por variante anexada com autorização expressa; conteúdo e áudio incorporado idênticos, fonte exata em quatro partes Git versionadas. Corrida de autoplay genérico antes da montagem neutralizada apenas neste ID. A confirmação pública ocorre após Pages."
   ],
   "entries": [
     {
@@ -978,50 +979,87 @@
       "author": "Angelus",
       "publication_date": "2008-03-05",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — A última fala",
-      "approval_evidence": "Miguel, 17/12/2026: «Aprovo Ele Há Tantas - Pt2 — Estudo 01, A última fala, SHA-256 c4c5be3bae5b661f1536e78bb3f6d8cb69f9c6dbe7e899649c5a4ebddb270668. Registre e apresente a próxima composição do lote 06.»",
-      "approved_html_sha256": "c4c5be3bae5b661f1536e78bb3f6d8cb69f9c6dbe7e899649c5a4ebddb270668",
+      "approved_version": "Versão anexada por Miguel — 24.12.2026",
+      "approval_evidence": "Miguel solicitou expressamente substituição pelo HTML anexado Ele Há Tantas - Pt2 — Dias a Dois.html, com áudio iniciando automaticamente e retirada de marca no rodapé, 24/12/2026.",
+      "approved_html_sha256": "174e9787ed26f0e8051bcccd522ddb2baf35517c8606b7759663677abc2eaf17",
       "integrated": true,
       "module": "assets/lote-06-port.js",
-      "deployment": "pages_deployment_success_public_browser_pending",
-      "functional_homologation": "passed_isolated_integration_harness_public_pending",
-      "batch": "lote-06",
-      "approved_html_archive": "https://drive.google.com/file/d/1gRwPk87xjvUc_tGS13ppQem8txKPqTSZ/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_deployed_public_verification_pending",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "candidate_verified_with_audio_stub",
+      "batch": "revisoes-anexadas-20261224",
+      "approved_html_archive": "Drive pessoal privado e Library; identificação no controle privado.",
+      "archive_status": "sha256_verified_drive_and_library",
+      "integration_status": "candidate_verified_pending_pages",
       "work_record_commit": "1de21d6c538dee37491d82bd015c9cf73490298d",
       "integration_prepared": true,
       "port_evidence": {
-        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
         "source_git_parts": [
           {
-            "path": "audit/lote-06/approved/p-6594238775137908467.html.part1",
-            "git_blob": "d31e8b3b07fb5c032c48836b798dcdfd89c16e10"
+            "path": "audit/lote-06/approved/p-6594238775137908467-20261224.html.part1",
+            "git_blob": "091625e8f6e01380450ccbc4b2e6b7f2b79fc51f"
           },
           {
-            "path": "audit/lote-06/approved/p-6594238775137908467.html.part2",
-            "git_blob": "06a491c2f65788a122da93f64c1b3794ab6884ad"
+            "path": "audit/lote-06/approved/p-6594238775137908467-20261224.html.part2",
+            "git_blob": "366d421f49074d8b7ad59237ee08c85c833f5201"
           },
           {
-            "path": "audit/lote-06/approved/p-6594238775137908467.html.part3",
-            "git_blob": "b8471b634f6382d4c157bb60bf96fef55df6d72d"
+            "path": "audit/lote-06/approved/p-6594238775137908467-20261224.html.part3",
+            "git_blob": "aa8123030d9b061442b54cc510eb21ea6fea87d4"
           },
           {
-            "path": "audit/lote-06/approved/p-6594238775137908467.html.part4",
-            "git_blob": "37f977d07ef1216b7164a1d170ac2570d849f273"
+            "path": "audit/lote-06/approved/p-6594238775137908467-20261224.html.part4",
+            "git_blob": "0b59417d013e5e6421855d6291720e273bea2695"
           }
         ],
-        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
-        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
-        "source_manifest": "audit/lote-06/manifest.json"
+        "source_bytes": 6729762,
+        "source_sha256": "174e9787ed26f0e8051bcccd522ddb2baf35517c8606b7759663677abc2eaf17",
+        "text_integrity": "1743 caracteres do HTML autoral idênticos ao estudo anterior; seis corpos de comentários iguais, áudio incorporado 5039796 bytes SHA-256 d8c79ef27fe179bffac728c7d4ddfb92c5d8048bc46be596e20b3905e6599516 idêntico; nenhum arquivo sonoro novo.",
+        "browser": "Candidato em 4 condições desktop e móvel, fast e slow (7,6s no part1): sourceSHA exata, coluna fixa e controle próprio, uma tentativa inicial de autoplay embutido, pausa/retoma, Aa sem controle textual, estado 0–5 e 10 com comentários, seis comentários comuns e nenhuma marca redundante ao fundo. Sem overflow/erro e sem reproduzir áudio."
       },
-      "deployment_evidence": {
-        "date": "2026-12-17",
-        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
-        "pages_run": 50021962988,
-        "conclusion": "success",
-        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
-      }
+      "superseded_versions": [
+        {
+          "approved_version": "Estudo 01 — A última fala",
+          "approved_html_sha256": "c4c5be3bae5b661f1536e78bb3f6d8cb69f9c6dbe7e899649c5a4ebddb270668",
+          "approval_evidence": "Miguel, 17/12/2026: «Aprovo Ele Há Tantas - Pt2 — Estudo 01, A última fala, SHA-256 c4c5be3bae5b661f1536e78bb3f6d8cb69f9c6dbe7e899649c5a4ebddb270668. Registre e apresente a próxima composição do lote 06.»",
+          "module": "assets/lote-06-port.js",
+          "port_evidence": {
+            "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+            "source_git_parts": [
+              {
+                "path": "audit/lote-06/approved/p-6594238775137908467.html.part1",
+                "git_blob": "d31e8b3b07fb5c032c48836b798dcdfd89c16e10"
+              },
+              {
+                "path": "audit/lote-06/approved/p-6594238775137908467.html.part2",
+                "git_blob": "06a491c2f65788a122da93f64c1b3794ab6884ad"
+              },
+              {
+                "path": "audit/lote-06/approved/p-6594238775137908467.html.part3",
+                "git_blob": "b8471b634f6382d4c157bb60bf96fef55df6d72d"
+              },
+              {
+                "path": "audit/lote-06/approved/p-6594238775137908467.html.part4",
+                "git_blob": "37f977d07ef1216b7164a1d170ac2570d849f273"
+              }
+            ],
+            "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+            "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+            "source_manifest": "audit/lote-06/manifest.json"
+          },
+          "deployment_evidence": {
+            "date": "2026-12-17",
+            "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+            "pages_run": 50021962988,
+            "conclusion": "success",
+            "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+          },
+          "deployment": "pages_deployment_success_public_browser_pending",
+          "functional_homologation": "passed_isolated_integration_harness_public_pending",
+          "batch": "lote-06",
+          "integration_status": "integrated_deployed_public_verification_pending",
+          "archive_status": "sha256_remote_verified"
+        }
+      ]
     },
     {
       "id": "p-7023450566639187425",
@@ -10812,5 +10850,13 @@
     "integration_commit": "f74bc6548cc4b4c4557bf42f1a6d494e9362679a",
     "pages_run": 51605233384,
     "public_route_checks": 2
+  },
+  "latest_pt2_replacement": {
+    "id": "p-6594238775137908467",
+    "version": "Versão anexada por Miguel — 24.12.2026",
+    "sha256": "174e9787ed26f0e8051bcccd522ddb2baf35517c8606b7759663677abc2eaf17",
+    "base_commit": "75ab4074936a8bd7eab33f16f734949cadf7be71",
+    "deployment": "pending",
+    "publication_scope": "Somente Pt2 e camada portável; preservar antigo estudo, Pt1, Pt3, Escrita, Exercícios e Home."
   }
 }
