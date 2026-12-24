@@ -9,7 +9,7 @@ const notes={
  'p-3703402877385437828':/^01\s*\/\s*ESTUDO GRÁFICO$/i,
  'p-3637295212473149874':/^Estudo 01 · A travessia$/i
 };
-const hiddenPresentation=/^(?:fim da publicação|fim da postagem|publicação anterior|próxima publicação|postagem anterior|próxima postagem|só texto|só conteúdo|somente texto|somente conteúdo)$/i;
+const hiddenPresentation=/^(?:fim da publicação|fim da postagem|publicação anterior|próxima publicação|postagem anterior|próxima postagem|só texto|só conteúdo|somente texto|somente conteúdo|ver composição|mostrar composição|voltar ao estudo|voltar à composição)$/i;
 function hide(el){if(!el.hasAttribute('data-dad-hidden')){el.setAttribute('data-dad-hidden','');el.style.setProperty('display','none','important')}}
 function makeLink(doc,kind,value){
  const a=doc.createElement('a');a.textContent=value;const q=new URLSearchParams({acervo:kind==='author'?'dois':'categoria',[kind==='author'?'autor':'categoria']:value});
@@ -109,7 +109,7 @@ window.DADIntegration={cleanFrame,stopAudio,schedule};
 const outerHeader=document.querySelector('body>header');
 function updateHeader(){
  if(!outerHeader)return;
- const h=outerHeader.getBoundingClientRect().height+'px';
+ const nav=outerHeader.getBoundingClientRect().height;document.documentElement.style.setProperty('--dad-nav-measured',nav+'px');const h=(nav+(document.getElementById('reading-tools')?.getBoundingClientRect().height||0))+'px';
  document.documentElement.style.setProperty('--dad-integrated-header',h);
  for(const [selector,variable] of [['.aprovado-shell','--aprovado-head'],['.lote08-shell','--lote08-head'],['.lote09-shell','--lote09-head']])for(const root of document.querySelectorAll(selector))root.style.setProperty(variable,h);
 }
