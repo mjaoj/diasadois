@@ -7111,10 +7111,10 @@
       "approved_html_sha256": "d549841b190dfd23b2894ede145756a3abb3495175b886c3ab0fc19e310952fd",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_push",
-      "functional_homologation": "pending_public_render_verification",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_and_controls_verified",
       "batch": "lote-01",
-      "integration_status": "committed_pending_publication",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "remaining_gate": null,
       "render_path": "assets/aprovados/p-1663457707945711118.html",
@@ -7123,6 +7123,17 @@
         "date": "2026-12-24",
         "status": "author_certified",
         "text": "Certificação expressa da transcrição de leitura rev.5; fac-símile preservado, rasuras não transcritas na camada de leitura; pontuação literal aprovada."
+      },
+      "public_verification": {
+        "commit": "84f9bb74a26ee577a50d70a0387f4a95a7ec5cce",
+        "pages_run": 51598625110,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "note": "HTML servido HTTP 200, 61.104 bytes, SHA-256 exato; fac-símile 600×1244 carregado; transcrição exibida, iframe ativo e sem overflow em página e frame; zero exceções JS; ampliação abre e fecha e modo Só conteúdo ativa e retorna. Verificação Chromium CDP headless, perfil temporário apagado. Nenhuma reprodução de áudio."
       }
     },
     {
@@ -10159,8 +10170,8 @@
     "integrated_total": 169,
     "published_batch_entries": 1,
     "publication_scope": "Estudo 02 — Escrita sobre a escrita, revisão 5; 168 composições anteriores preservadas",
-    "deployment": "pending_push",
-    "public_verification": "pending",
+    "deployment": "success",
+    "public_verification": "verified_on_public_site",
     "next_action": "Não reabrir obras integradas. Recuperar apresentação Flash ou fotos originais de Irlanda do Norte. Não substituir Algo Assim, Homem sem autorização expressa.",
     "remaining_holds": [
       {
@@ -10168,7 +10179,10 @@
         "title": "Irlanda do Norte",
         "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
       }
-    ]
+    ],
+    "integration_commit": "84f9bb74a26ee577a50d70a0387f4a95a7ec5cce",
+    "pages_run": 51598625110,
+    "public_route_checks": 2
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
@@ -10218,40 +10232,23 @@
     ]
   },
   "active_study_checkpoint": {
-    "batch": "lote-14",
-    "approved_new_compositions_published": 6,
-    "approved_alternative_not_promoted": 1,
-    "integrated_total": 166,
+    "batch": "certificação textual e publicação de Escrita",
+    "integrated_total": 169,
     "last_approval": {
-      "id": "p-3437266012289396189",
-      "title": "Ricardo Reis: As Rosas",
-      "variant": "Estudo 01 — Um só dia",
-      "sha256": "4edf600b5edaa2d3482147726437dababd1d20a4269c3845fa7f17c8423d3b56"
+      "id": "p-1663457707945711118",
+      "title": "Escrita",
+      "variant": "Estudo 02 — Escrita sobre a escrita, revisão 5 — variante de auditoria",
+      "sha256": "d549841b190dfd23b2894ede145756a3abb3495175b886c3ab0fc19e310952fd"
     },
     "next_study": null,
     "remaining_holds": [
       {
-        "id": "p-921942397207799434",
-        "title": "Meshuggah, obZeno, 5*",
-        "reason": "Imagem original meshuggah_obzeno_29k.jpg pendente; áudio recuperado."
-      },
-      {
         "id": "p-333292607390581403",
         "title": "Irlanda do Norte",
         "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
-      },
-      {
-        "id": "p-8812773331083856423",
-        "title": "Arnold Antunes, Live in the Studio: 5*",
-        "reason": "Fotografia original pendente; gravação recuperada."
-      },
-      {
-        "id": "p-1663457707945711118",
-        "title": "Escrita",
-        "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
       }
     ],
-    "next_action": "Não reabrir obras integradas. Recuperar mídias das três obras sem estudo aprovado e manter Escrita retida até certificação autoral. Preservar Algo Assim, Homem na versão publicada; alternativa aprovada arquivada, sem substituição explícita.",
+    "next_action": "Não reabrir obras integradas. Recuperar apresentação Flash ou fotos originais de Irlanda do Norte. Não substituir Algo Assim, Homem sem autorização expressa.",
     "audio_policy": {
       "date": "2026-12-20",
       "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
@@ -10262,38 +10259,23 @@
       "assessment": "Candidato parcial isolado: ramo audio-local-autoplay-20261220-candidate, commit c76a00e3924f900c8e8bb6ae1893e43558457ce4, base d14bccfc5b0667a2b933bb62a926b60475928766. assets/site.js, index.html, assets/musica-escuta-nav.js e audit/test-audio-local.cjs. Núcleo de reprodução genérica: resolução estrita dos caminhos locais, retomada e sequência, tentativa de início por visita nas rotas genéricas ainda não individualizadas; Matins usa o mesmo player e Música e Silêncio passa a tentar início na entrada. Removidos fallback e link para fontes sonoras na camada genérica; controles preservados. Ensaio Node com doubles: 80/80 referências do inventário resolvidas para caminhos MP3 locais, bloqueio de autoplay, pausa/retomada, troca, sequência, URL não mapeada e saída de rota. Blobs dos três arquivos confirmados pelo hash Git. Ainda não abrange todos os módulos individualizados (incluindo ports shadow/iframe e opt-ins), nem teste real de navegador; sem merge, sem implantação. Nenhum arquivo aprovado modificado."
     },
     "publication": {
-      "batches": "lote-10 a lote-14",
-      "integrated_total": 166,
-      "published_batch_entries": 46,
-      "publication_scope": "46 composições aprovadas (lotes 10–13 completos; 6 do lote 14)",
+      "batches": "Publicação expressamente autorizada: Escrita",
+      "integrated_total": 169,
+      "published_batch_entries": 1,
+      "publication_scope": "Estudo 02 — Escrita sobre a escrita, revisão 5; 168 composições anteriores preservadas",
       "deployment": "success",
       "public_verification": "verified_on_public_site",
-      "next_action": "Não reabrir obras integradas. Recuperar mídias das três obras sem estudo aprovado e manter Escrita retida até certificação autoral. Preservar Algo Assim, Homem na versão publicada; alternativa aprovada arquivada, sem substituição explícita.",
-      "integration_commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-      "pages_run": 51536709586,
-      "public_route_checks": 92,
+      "next_action": "Não reabrir obras integradas. Recuperar apresentação Flash ou fotos originais de Irlanda do Norte. Não substituir Algo Assim, Homem sem autorização expressa.",
       "remaining_holds": [
-        {
-          "id": "p-921942397207799434",
-          "title": "Meshuggah, obZeno, 5*",
-          "reason": "Imagem original meshuggah_obzeno_29k.jpg pendente; áudio recuperado."
-        },
         {
           "id": "p-333292607390581403",
           "title": "Irlanda do Norte",
           "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
-        },
-        {
-          "id": "p-8812773331083856423",
-          "title": "Arnold Antunes, Live in the Studio: 5*",
-          "reason": "Fotografia original pendente; gravação recuperada."
-        },
-        {
-          "id": "p-1663457707945711118",
-          "title": "Escrita",
-          "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
         }
-      ]
+      ],
+      "integration_commit": "84f9bb74a26ee577a50d70a0387f4a95a7ec5cce",
+      "pages_run": 51598625110,
+      "public_route_checks": 2
     }
   },
   "previous_checkpoint_lote09": {
@@ -10471,5 +10453,84 @@
         "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
       }
     ]
+  },
+  "previous_active_study_checkpoint_before_escrita_20261224": {
+    "batch": "lote-14",
+    "approved_new_compositions_published": 6,
+    "approved_alternative_not_promoted": 1,
+    "integrated_total": 166,
+    "last_approval": {
+      "id": "p-3437266012289396189",
+      "title": "Ricardo Reis: As Rosas",
+      "variant": "Estudo 01 — Um só dia",
+      "sha256": "4edf600b5edaa2d3482147726437dababd1d20a4269c3845fa7f17c8423d3b56"
+    },
+    "next_study": null,
+    "remaining_holds": [
+      {
+        "id": "p-921942397207799434",
+        "title": "Meshuggah, obZeno, 5*",
+        "reason": "Imagem original meshuggah_obzeno_29k.jpg pendente; áudio recuperado."
+      },
+      {
+        "id": "p-333292607390581403",
+        "title": "Irlanda do Norte",
+        "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
+      },
+      {
+        "id": "p-8812773331083856423",
+        "title": "Arnold Antunes, Live in the Studio: 5*",
+        "reason": "Fotografia original pendente; gravação recuperada."
+      },
+      {
+        "id": "p-1663457707945711118",
+        "title": "Escrita",
+        "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
+      }
+    ],
+    "next_action": "Não reabrir obras integradas. Recuperar mídias das três obras sem estudo aprovado e manter Escrita retida até certificação autoral. Preservar Algo Assim, Homem na versão publicada; alternativa aprovada arquivada, sem substituição explícita.",
+    "audio_policy": {
+      "date": "2026-12-20",
+      "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
+      "inventory_status": "80/80 referências nas obras com originalAudio encontram mapeamento para arquivos existentes no GitHub; 138 MP3 no diretório local; ainda não verifica comportamento público.",
+      "status": "partial_candidate_not_deployed",
+      "candidate_branch": "audio-local-autoplay-20261220-candidate",
+      "candidate_commit": "c76a00e3924f900c8e8bb6ae1893e43558457ce4",
+      "assessment": "Candidato parcial isolado: ramo audio-local-autoplay-20261220-candidate, commit c76a00e3924f900c8e8bb6ae1893e43558457ce4, base d14bccfc5b0667a2b933bb62a926b60475928766. assets/site.js, index.html, assets/musica-escuta-nav.js e audit/test-audio-local.cjs. Núcleo de reprodução genérica: resolução estrita dos caminhos locais, retomada e sequência, tentativa de início por visita nas rotas genéricas ainda não individualizadas; Matins usa o mesmo player e Música e Silêncio passa a tentar início na entrada. Removidos fallback e link para fontes sonoras na camada genérica; controles preservados. Ensaio Node com doubles: 80/80 referências do inventário resolvidas para caminhos MP3 locais, bloqueio de autoplay, pausa/retomada, troca, sequência, URL não mapeada e saída de rota. Blobs dos três arquivos confirmados pelo hash Git. Ainda não abrange todos os módulos individualizados (incluindo ports shadow/iframe e opt-ins), nem teste real de navegador; sem merge, sem implantação. Nenhum arquivo aprovado modificado."
+    },
+    "publication": {
+      "batches": "lote-10 a lote-14",
+      "integrated_total": 166,
+      "published_batch_entries": 46,
+      "publication_scope": "46 composições aprovadas (lotes 10–13 completos; 6 do lote 14)",
+      "deployment": "success",
+      "public_verification": "verified_on_public_site",
+      "next_action": "Não reabrir obras integradas. Recuperar mídias das três obras sem estudo aprovado e manter Escrita retida até certificação autoral. Preservar Algo Assim, Homem na versão publicada; alternativa aprovada arquivada, sem substituição explícita.",
+      "integration_commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+      "pages_run": 51536709586,
+      "public_route_checks": 92,
+      "remaining_holds": [
+        {
+          "id": "p-921942397207799434",
+          "title": "Meshuggah, obZeno, 5*",
+          "reason": "Imagem original meshuggah_obzeno_29k.jpg pendente; áudio recuperado."
+        },
+        {
+          "id": "p-333292607390581403",
+          "title": "Irlanda do Norte",
+          "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
+        },
+        {
+          "id": "p-8812773331083856423",
+          "title": "Arnold Antunes, Live in the Studio: 5*",
+          "reason": "Fotografia original pendente; gravação recuperada."
+        },
+        {
+          "id": "p-1663457707945711118",
+          "title": "Escrita",
+          "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
+        }
+      ]
+    }
   }
 }
