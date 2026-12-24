@@ -4,7 +4,7 @@ const data=window.DAD_INDEX; const archiveData=data; const inlinePlayer=new Audi
 const $=id=>document.getElementById(id);let current=0,mode='índice',scope='all',photoIndex=0,photoSet=[];const pages=document.querySelectorAll('.page');
 
 const customIds=new Set(['letter','joana','chambre','polidez','academias','musica','matins']),postById=new Map(window.DAD_POSTS.map(x=>[x.id,x])),photoMap=window.DAD_PHOTOS,sourceRoutes=window.DAD_ROUTES;
-for(const im of document.querySelectorAll('img[data-asset]'))im.src=window.DAD_ASSETS[im.dataset.asset].data;
+for(const im of document.querySelectorAll('img[data-asset]')){im.loading='lazy';im.src=window.DAD_ASSETS[im.dataset.asset].data;}
 function imgSource(name){return window.DAD_ASSETS[photoMap[name]]?.data||''}
 function htmlEscape(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 let genericPlayer=null,genericButton=null,genericStatus=null;

@@ -4,7 +4,7 @@
 const historical=u=>/(^|\.)(blogspot\.[a-z.]+|blogger\.com|blogger\.googleusercontent\.com|ggpht\.com)$/i.test(u.hostname);
 const observedFrames=new WeakSet(), cleanedDocs=new WeakSet();
 const notes={
- 'p-5404435154875788231':/^Estudo\s*0?1\b|^ESTUDO GRÁFICO\b/i,
+ 'p-5404435154875788231':/^(?:dias\s*a\s*dois\s*\/\s*)?Estudo\s*0?1\b|^ESTUDO GRÁFICO\b/i,
  'p-3703402877385437828':/^01\s*\/\s*ESTUDO GRÁFICO$/i,
  'p-3637295212473149874':/^Estudo 01 · A travessia$/i
 };
