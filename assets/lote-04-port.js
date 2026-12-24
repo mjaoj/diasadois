@@ -72,7 +72,7 @@ const cssScope=s=>s.replace(/(^|[{}])([^{}]+)\{/g,(m,b,sel)=>b+(/^\s*@/.test(sel
 function release(c){if(!c)return;c.abort.abort();for(const k of c.frames)cancelAnimationFrame(k);for(const a of c.shadow?.querySelectorAll('audio,video')||[])a.pause();for(const d of c.shadow?.querySelectorAll('dialog[open]')||[])d.close();c.root?.remove();}
 function unmount(){if(pending){pending.abort.abort();pending=null}if(current){release(current);current=null}generic.classList.remove('lote04-active')}
 const nativeHeader=()=>document.querySelector('body>header')?.getBoundingClientRect().height||52;
-function eligible(){const id=document.body.dataset.page;return !generic.hidden&&!document.body.classList.contains('focus')&&!variant&&sourceMap.has(id)?id:null}
+function eligible(){const id=document.body.dataset.page;return !generic.hidden&&!document.body.classList.contains('focus')&&(id==='p-839215230816808744'?variant==='flor-de-lis-estudo':!variant)&&sourceMap.has(id)?id:null}
 const mobile='@media(max-width:820px),(max-width:1000px) and (max-height:500px) and (orientation:landscape)';
 const oldFields={
 'p-5176382227849641691':'.field',

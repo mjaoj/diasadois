@@ -8170,481 +8170,508 @@
       "author": "Angelus",
       "publication_date": "2009-11-08",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Arranjo",
-      "approval_evidence": "Miguel, 15/12/2026: «Aprovado. Registre e avance imediatamente.»",
-      "approved_html_sha256": "bd521de44a1fc275847cc39f226a7b90c15d2c40f97399416b1d639ed848f030",
+      "approved_version": "Estudo 02 — versão anexada aprovada em 24/12/2026",
+      "approval_evidence": "Miguel autorizou expressamente a substituição pelo HTML anexado e publicação em 24/12/2026.",
+      "approved_html_sha256": "2a86d37dfdbfe020ae8e8e8b7f85e9de4d366f8920555d0ceba4cee81b1b6463",
       "integrated": true,
-      "module": "assets/flowers-for-me-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_with_explicit_orca_waiver",
-      "batch": "lote-02",
-      "candidate": {
-        "version": "Estudo 01 — Arranjo",
-        "preview": "flowers-for-me-estudo-01.html",
-        "sha256": "bd521de44a1fc275847cc39f226a7b90c15d2c40f97399416b1d639ed848f030",
-        "source": "data/posts-3.js; audit/inventory.json; audit/media-local-archive.json; direção artística v0.1",
-        "validation": "Chromium 11/11 dimensions: layout without overflow, initial and gathered graphic states, keyboard focus and Enter/Escape, fallback on unavailable external image, only-content and reduced motion, no JS exceptions. Original external image not fetched; third-party rights/provenance unresolved. No local image copy. Text and original writing date retained, source link attached to original words."
-      },
-      "integration_status": "integrated_release_verified_candidate",
-      "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1jjQBpSskbpvgDMm_xWjQzPUMUtnOAI9h/view",
-      "reconciliation_2026_12_16": {
-        "archive_individual_sha256": "matched",
-        "source_check": "Exact archive SHA, corpus text, title, author/date and comment verified; media URL matched reconciliation registry; no remote photo loading in new module",
-        "integrated_browser": "not_executed",
-        "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
-        "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
-        "archive_access": "HTML successfully retrieved in this session",
-        "archive_bytes_sha256": "bd521de44a1fc275847cc39f226a7b90c15d2c40f97399416b1d639ed848f030",
-        "literal_paragraphs": 2,
-        "local_photo_asset": null,
-        "port": "assets/flowers-for-me-port.js",
-        "port_sha256": "ec12b868d85ea632e72371668ddd918622bd944eda12288854c927e431f3806a",
-        "port_validation": "syntax only, no activation or functional homologation",
-        "candidate_acceptance": {
-          "run": 49893279650,
-          "job": 153759712938,
-          "head": "df497e81a20eb00257c825788692837864970985",
-          "focus": {
-            "id": "p-8829597443547141797",
-            "root": "dad-flowers-for-me-port",
-            "focusMode": true,
-            "presentation": "generic",
-            "reading": true,
-            "individualVisible": false,
-            "bodyReadable": true,
-            "focusOff": true,
-            "restored": true
-          },
-          "native_zoom_ax": {
-            "id": "p-8829597443547141797",
-            "root": "dad-flowers-for-me-port",
-            "zoom": [
-              {
-                "factor": 1,
-                "actual": 1,
-                "viewport": 1440,
-                "height": 761,
-                "dpr": 1,
-                "overflow": 0,
-                "rootOverflow": 0,
-                "titleVisible": true,
-                "scrollHeight": 1359,
-                "skip": true,
-                "nextVisible": true
-              },
-              {
-                "factor": 2,
-                "actual": 2,
-                "viewport": 720,
-                "height": 380,
-                "dpr": 2,
-                "overflow": 0,
-                "rootOverflow": 0,
-                "titleVisible": true,
-                "scrollHeight": 1383,
-                "skip": true,
-                "nextVisible": true
-              },
-              {
-                "factor": 4,
-                "actual": 3.9999999999999996,
-                "viewport": 360,
-                "height": 190,
-                "dpr": 4,
-                "overflow": 0,
-                "rootOverflow": 0,
-                "titleVisible": true,
-                "scrollHeight": 1502,
-                "skip": true,
-                "nextVisible": true
-              }
-            ],
-            "errors": [],
-            "accessibility": {
-              "heading": [
-                "Flowers For Me",
-                "Comentários 00",
-                "Deixar um comentário"
-              ],
-              "title": true,
-              "previous": true,
-              "next": true,
-              "images": [],
-              "buttonNames": [
-                "dias",
-                "dois",
-                "índice",
-                "deriva",
-                "Publicação anterior",
-                "Próxima publicação",
-                "só conteúdo",
-                "Publicar comentário"
-              ]
-            }
-          },
-          "flowers_photo": {
-            "id": "p-8829597443547141797",
-            "title": "Flowers For Me",
-            "viewports": [
-              {
-                "width": 1440,
-                "height": 900,
-                "overflow": 0
-              },
-              {
-                "width": 1024,
-                "height": 768,
-                "overflow": 0
-              },
-              {
-                "width": 390,
-                "height": 844,
-                "overflow": 0
-              },
-              {
-                "width": 320,
-                "height": 568,
-                "overflow": 0
-              },
-              {
-                "width": 844,
-                "height": 390,
-                "overflow": 0
-              }
-            ],
-            "errors": [],
-            "requests": [],
-            "titleExact": true,
-            "genericHidden": true,
-            "asset": {
-              "same": true,
-              "local": true,
-              "dimensions": [
-                246,
-                322
-              ]
-            },
-            "modalDecoded": true,
-            "focusReturned": true,
-            "reduced": true,
-            "skip": true,
-            "noExternalImageRequests": true
-          },
-          "flowers_accessibility": [
-            {
-              "engine": "chromium",
-              "id": "p-8829597443547141797",
-              "root": "dad-flowers-for-me-port",
-              "errors": [],
-              "mountMs": 406,
-              "violations": [],
-              "incomplete": [
-                {
-                  "id": "color-contrast",
-                  "nodes": [
-                    {
-                      "target": [
-                        "#dad-flowers-for-me-port > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
-                      ],
-                      "html": "<button aria-label=\"Publicação anterior\" data-step=\"-1\" title=\"\">←</button>",
-                      "summary": "Fix any of the following:\n  Element content contains only non-text characters",
-                      "checks": [
-                        {
-                          "id": "color-contrast",
-                          "data": {
-                            "messageKey": "nonBmp"
-                          },
-                          "message": "Element content contains only non-text characters"
-                        }
-                      ]
-                    },
-                    {
-                      "target": [
-                        "#dad-flowers-for-me-port > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
-                      ],
-                      "html": "<button aria-label=\"Próxima publicação\" data-step=\"1\" title=\"\">→</button>",
-                      "summary": "Fix any of the following:\n  Element content contains only non-text characters",
-                      "checks": [
-                        {
-                          "id": "color-contrast",
-                          "data": {
-                            "messageKey": "nonBmp"
-                          },
-                          "message": "Element content contains only non-text characters"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "skip": {
-                "active": "reading",
-                "within": true
-              },
-              "computed": [
-                {
-                  "tag": "H1",
-                  "cls": "",
-                  "label": "Flowers\nFor Me",
-                  "color": "rgb(41, 42, 48)",
-                  "fontSize": "93.6px",
-                  "fontWeight": "400",
-                  "backgrounds": [
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    },
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    }
-                  ]
-                },
-                {
-                  "tag": "DIV",
-                  "cls": "meta",
-                  "label": "Angelus\n08.11.2009 · Epíst(o)l(a)s · Memorabília",
-                  "color": "rgb(41, 42, 48)",
-                  "fontSize": "12px",
-                  "fontWeight": "400",
-                  "backgrounds": [
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    },
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    }
-                  ]
-                },
-                {
-                  "tag": "BUTTON",
-                  "cls": "plain",
-                  "label": "só conteúdo",
-                  "color": "rgb(41, 42, 48)",
-                  "fontSize": "12px",
-                  "fontWeight": "400",
-                  "backgrounds": [
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    },
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    }
-                  ]
-                },
-                {
-                  "tag": "H2",
-                  "cls": "",
-                  "label": "Comentários\n00",
-                  "color": "rgb(41, 42, 48)",
-                  "fontSize": "15px",
-                  "fontWeight": "700",
-                  "backgrounds": [
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    },
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    }
-                  ]
-                },
-                {
-                  "tag": "BUTTON",
-                  "cls": "",
-                  "label": "Publicar comentário",
-                  "color": "rgb(80, 81, 87)",
-                  "fontSize": "14px",
-                  "fontWeight": "400",
-                  "backgrounds": [
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    },
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    }
-                  ]
-                }
-              ],
-              "reflow720": 0,
-              "reflow320": 0,
-              "rootOverflow": 0,
-              "headings": [
-                "Flowers For Me"
-              ],
-              "mediaReduced": true
-            },
-            {
-              "engine": "webkit",
-              "id": "p-8829597443547141797",
-              "root": "dad-flowers-for-me-port",
-              "errors": [],
-              "mountMs": 474,
-              "violations": [],
-              "incomplete": [
-                {
-                  "id": "color-contrast",
-                  "nodes": [
-                    {
-                      "target": [
-                        "#dad-flowers-for-me-port > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
-                      ],
-                      "html": "<button aria-label=\"Publicação anterior\" data-step=\"-1\" title=\"\">←</button>",
-                      "summary": "Fix any of the following:\n  Element content contains only non-text characters",
-                      "checks": [
-                        {
-                          "id": "color-contrast",
-                          "data": {
-                            "messageKey": "nonBmp"
-                          },
-                          "message": "Element content contains only non-text characters"
-                        }
-                      ]
-                    },
-                    {
-                      "target": [
-                        "#dad-flowers-for-me-port > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
-                      ],
-                      "html": "<button aria-label=\"Próxima publicação\" data-step=\"1\" title=\"\">→</button>",
-                      "summary": "Fix any of the following:\n  Element content contains only non-text characters",
-                      "checks": [
-                        {
-                          "id": "color-contrast",
-                          "data": {
-                            "messageKey": "nonBmp"
-                          },
-                          "message": "Element content contains only non-text characters"
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "skip": {
-                "active": "reading",
-                "within": true
-              },
-              "computed": [
-                {
-                  "tag": "H1",
-                  "cls": "",
-                  "label": "Flowers\nFor Me\n",
-                  "color": "rgb(41, 42, 48)",
-                  "fontSize": "93.599998px",
-                  "fontWeight": "400",
-                  "backgrounds": [
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    },
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    }
-                  ]
-                },
-                {
-                  "tag": "DIV",
-                  "cls": "meta",
-                  "label": "Angelus\n08.11.2009 · Epíst(o)l(a)s · Memorabília",
-                  "color": "rgb(41, 42, 48)",
-                  "fontSize": "12px",
-                  "fontWeight": "400",
-                  "backgrounds": [
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    },
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    }
-                  ]
-                },
-                {
-                  "tag": "BUTTON",
-                  "cls": "plain",
-                  "label": "só conteúdo",
-                  "color": "rgb(41, 42, 48)",
-                  "fontSize": "12px",
-                  "fontWeight": "400",
-                  "backgrounds": [
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    },
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    }
-                  ]
-                },
-                {
-                  "tag": "H2",
-                  "cls": "",
-                  "label": "Comentários\n00\n",
-                  "color": "rgb(41, 42, 48)",
-                  "fontSize": "15px",
-                  "fontWeight": "700",
-                  "backgrounds": [
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    },
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    }
-                  ]
-                },
-                {
-                  "tag": "BUTTON",
-                  "cls": "",
-                  "label": "Publicar comentário",
-                  "color": "rgb(80, 81, 87)",
-                  "fontSize": "14px",
-                  "fontWeight": "400",
-                  "backgrounds": [
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    },
-                    {
-                      "color": "rgb(245, 243, 237)",
-                      "image": "none"
-                    }
-                  ]
-                }
-              ],
-              "reflow720": 0,
-              "reflow320": 0,
-              "rootOverflow": 0,
-              "headings": [
-                "Flowers For Me"
-              ],
-              "mediaReduced": true
-            }
-          ],
-          "orca": "waived_not_passed"
-        }
-      },
+      "module": "assets/aprovados/port.js",
+      "render_path": "assets/aprovados/p-8829597443547141797-estudo02-20261224.html",
+      "archive_status": "private_drive_sha256_verified",
+      "deployment": "publication_requested_pending_live_verification",
+      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "batch": "anexos-aprovados-20261224-flores",
+      "integration_status": "integrated_publication_pending_verification",
       "integration_prepared": true,
-      "module_blob": "f1838a79375541b4839e246ffaeb23a12a6a3e30",
-      "public_verification": {
-        "source_commit": "2c499d73411f40a9313b1cf2e29d7980983f516e",
-        "pages_run": 49903183235,
-        "date": "2026-12-16",
-        "browser": "Chrome (macOS)",
-        "route": "#p-8829597443547141797",
-        "composition_rendered": true
+      "superseded_versions": [
+        {
+          "id": "p-8829597443547141797",
+          "title": "Flowers For Me",
+          "author": "Angelus",
+          "publication_date": "2009-11-08",
+          "study_state": "approved",
+          "approved_version": "Estudo 01 — Arranjo",
+          "approval_evidence": "Miguel, 15/12/2026: «Aprovado. Registre e avance imediatamente.»",
+          "approved_html_sha256": "bd521de44a1fc275847cc39f226a7b90c15d2c40f97399416b1d639ed848f030",
+          "integrated": true,
+          "module": "assets/flowers-for-me-port.js",
+          "deployment": "verified_on_public_site",
+          "functional_homologation": "passed_with_explicit_orca_waiver",
+          "batch": "lote-02",
+          "candidate": {
+            "version": "Estudo 01 — Arranjo",
+            "preview": "flowers-for-me-estudo-01.html",
+            "sha256": "bd521de44a1fc275847cc39f226a7b90c15d2c40f97399416b1d639ed848f030",
+            "source": "data/posts-3.js; audit/inventory.json; audit/media-local-archive.json; direção artística v0.1",
+            "validation": "Chromium 11/11 dimensions: layout without overflow, initial and gathered graphic states, keyboard focus and Enter/Escape, fallback on unavailable external image, only-content and reduced motion, no JS exceptions. Original external image not fetched; third-party rights/provenance unresolved. No local image copy. Text and original writing date retained, source link attached to original words."
+          },
+          "integration_status": "integrated_release_verified_candidate",
+          "archive_status": "sha256_remote_verified",
+          "approved_html_archive": "https://drive.google.com/file/d/1jjQBpSskbpvgDMm_xWjQzPUMUtnOAI9h/view",
+          "reconciliation_2026_12_16": {
+            "archive_individual_sha256": "matched",
+            "source_check": "Exact archive SHA, corpus text, title, author/date and comment verified; media URL matched reconciliation registry; no remote photo loading in new module",
+            "integrated_browser": "not_executed",
+            "scope": "archive_recovery_and_partial_source_audit_no_port_or_publication",
+            "archive_drive_metadata_sha256": "matched_rechecked_2026_12_16",
+            "archive_access": "HTML successfully retrieved in this session",
+            "archive_bytes_sha256": "bd521de44a1fc275847cc39f226a7b90c15d2c40f97399416b1d639ed848f030",
+            "literal_paragraphs": 2,
+            "local_photo_asset": null,
+            "port": "assets/flowers-for-me-port.js",
+            "port_sha256": "ec12b868d85ea632e72371668ddd918622bd944eda12288854c927e431f3806a",
+            "port_validation": "syntax only, no activation or functional homologation",
+            "candidate_acceptance": {
+              "run": 49893279650,
+              "job": 153759712938,
+              "head": "df497e81a20eb00257c825788692837864970985",
+              "focus": {
+                "id": "p-8829597443547141797",
+                "root": "dad-flowers-for-me-port",
+                "focusMode": true,
+                "presentation": "generic",
+                "reading": true,
+                "individualVisible": false,
+                "bodyReadable": true,
+                "focusOff": true,
+                "restored": true
+              },
+              "native_zoom_ax": {
+                "id": "p-8829597443547141797",
+                "root": "dad-flowers-for-me-port",
+                "zoom": [
+                  {
+                    "factor": 1,
+                    "actual": 1,
+                    "viewport": 1440,
+                    "height": 761,
+                    "dpr": 1,
+                    "overflow": 0,
+                    "rootOverflow": 0,
+                    "titleVisible": true,
+                    "scrollHeight": 1359,
+                    "skip": true,
+                    "nextVisible": true
+                  },
+                  {
+                    "factor": 2,
+                    "actual": 2,
+                    "viewport": 720,
+                    "height": 380,
+                    "dpr": 2,
+                    "overflow": 0,
+                    "rootOverflow": 0,
+                    "titleVisible": true,
+                    "scrollHeight": 1383,
+                    "skip": true,
+                    "nextVisible": true
+                  },
+                  {
+                    "factor": 4,
+                    "actual": 3.9999999999999996,
+                    "viewport": 360,
+                    "height": 190,
+                    "dpr": 4,
+                    "overflow": 0,
+                    "rootOverflow": 0,
+                    "titleVisible": true,
+                    "scrollHeight": 1502,
+                    "skip": true,
+                    "nextVisible": true
+                  }
+                ],
+                "errors": [],
+                "accessibility": {
+                  "heading": [
+                    "Flowers For Me",
+                    "Comentários 00",
+                    "Deixar um comentário"
+                  ],
+                  "title": true,
+                  "previous": true,
+                  "next": true,
+                  "images": [],
+                  "buttonNames": [
+                    "dias",
+                    "dois",
+                    "índice",
+                    "deriva",
+                    "Publicação anterior",
+                    "Próxima publicação",
+                    "só conteúdo",
+                    "Publicar comentário"
+                  ]
+                }
+              },
+              "flowers_photo": {
+                "id": "p-8829597443547141797",
+                "title": "Flowers For Me",
+                "viewports": [
+                  {
+                    "width": 1440,
+                    "height": 900,
+                    "overflow": 0
+                  },
+                  {
+                    "width": 1024,
+                    "height": 768,
+                    "overflow": 0
+                  },
+                  {
+                    "width": 390,
+                    "height": 844,
+                    "overflow": 0
+                  },
+                  {
+                    "width": 320,
+                    "height": 568,
+                    "overflow": 0
+                  },
+                  {
+                    "width": 844,
+                    "height": 390,
+                    "overflow": 0
+                  }
+                ],
+                "errors": [],
+                "requests": [],
+                "titleExact": true,
+                "genericHidden": true,
+                "asset": {
+                  "same": true,
+                  "local": true,
+                  "dimensions": [
+                    246,
+                    322
+                  ]
+                },
+                "modalDecoded": true,
+                "focusReturned": true,
+                "reduced": true,
+                "skip": true,
+                "noExternalImageRequests": true
+              },
+              "flowers_accessibility": [
+                {
+                  "engine": "chromium",
+                  "id": "p-8829597443547141797",
+                  "root": "dad-flowers-for-me-port",
+                  "errors": [],
+                  "mountMs": 406,
+                  "violations": [],
+                  "incomplete": [
+                    {
+                      "id": "color-contrast",
+                      "nodes": [
+                        {
+                          "target": [
+                            "#dad-flowers-for-me-port > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                          ],
+                          "html": "<button aria-label=\"Publicação anterior\" data-step=\"-1\" title=\"\">←</button>",
+                          "summary": "Fix any of the following:\n  Element content contains only non-text characters",
+                          "checks": [
+                            {
+                              "id": "color-contrast",
+                              "data": {
+                                "messageKey": "nonBmp"
+                              },
+                              "message": "Element content contains only non-text characters"
+                            }
+                          ]
+                        },
+                        {
+                          "target": [
+                            "#dad-flowers-for-me-port > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                          ],
+                          "html": "<button aria-label=\"Próxima publicação\" data-step=\"1\" title=\"\">→</button>",
+                          "summary": "Fix any of the following:\n  Element content contains only non-text characters",
+                          "checks": [
+                            {
+                              "id": "color-contrast",
+                              "data": {
+                                "messageKey": "nonBmp"
+                              },
+                              "message": "Element content contains only non-text characters"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "skip": {
+                    "active": "reading",
+                    "within": true
+                  },
+                  "computed": [
+                    {
+                      "tag": "H1",
+                      "cls": "",
+                      "label": "Flowers\nFor Me",
+                      "color": "rgb(41, 42, 48)",
+                      "fontSize": "93.6px",
+                      "fontWeight": "400",
+                      "backgrounds": [
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        },
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "DIV",
+                      "cls": "meta",
+                      "label": "Angelus\n08.11.2009 · Epíst(o)l(a)s · Memorabília",
+                      "color": "rgb(41, 42, 48)",
+                      "fontSize": "12px",
+                      "fontWeight": "400",
+                      "backgrounds": [
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        },
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "BUTTON",
+                      "cls": "plain",
+                      "label": "só conteúdo",
+                      "color": "rgb(41, 42, 48)",
+                      "fontSize": "12px",
+                      "fontWeight": "400",
+                      "backgrounds": [
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        },
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "H2",
+                      "cls": "",
+                      "label": "Comentários\n00",
+                      "color": "rgb(41, 42, 48)",
+                      "fontSize": "15px",
+                      "fontWeight": "700",
+                      "backgrounds": [
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        },
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "BUTTON",
+                      "cls": "",
+                      "label": "Publicar comentário",
+                      "color": "rgb(80, 81, 87)",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "backgrounds": [
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        },
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        }
+                      ]
+                    }
+                  ],
+                  "reflow720": 0,
+                  "reflow320": 0,
+                  "rootOverflow": 0,
+                  "headings": [
+                    "Flowers For Me"
+                  ],
+                  "mediaReduced": true
+                },
+                {
+                  "engine": "webkit",
+                  "id": "p-8829597443547141797",
+                  "root": "dad-flowers-for-me-port",
+                  "errors": [],
+                  "mountMs": 474,
+                  "violations": [],
+                  "incomplete": [
+                    {
+                      "id": "color-contrast",
+                      "nodes": [
+                        {
+                          "target": [
+                            "#dad-flowers-for-me-port > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
+                          ],
+                          "html": "<button aria-label=\"Publicação anterior\" data-step=\"-1\" title=\"\">←</button>",
+                          "summary": "Fix any of the following:\n  Element content contains only non-text characters",
+                          "checks": [
+                            {
+                              "id": "color-contrast",
+                              "data": {
+                                "messageKey": "nonBmp"
+                              },
+                              "message": "Element content contains only non-text characters"
+                            }
+                          ]
+                        },
+                        {
+                          "target": [
+                            "#dad-flowers-for-me-port > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
+                          ],
+                          "html": "<button aria-label=\"Próxima publicação\" data-step=\"1\" title=\"\">→</button>",
+                          "summary": "Fix any of the following:\n  Element content contains only non-text characters",
+                          "checks": [
+                            {
+                              "id": "color-contrast",
+                              "data": {
+                                "messageKey": "nonBmp"
+                              },
+                              "message": "Element content contains only non-text characters"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "skip": {
+                    "active": "reading",
+                    "within": true
+                  },
+                  "computed": [
+                    {
+                      "tag": "H1",
+                      "cls": "",
+                      "label": "Flowers\nFor Me\n",
+                      "color": "rgb(41, 42, 48)",
+                      "fontSize": "93.599998px",
+                      "fontWeight": "400",
+                      "backgrounds": [
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        },
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "DIV",
+                      "cls": "meta",
+                      "label": "Angelus\n08.11.2009 · Epíst(o)l(a)s · Memorabília",
+                      "color": "rgb(41, 42, 48)",
+                      "fontSize": "12px",
+                      "fontWeight": "400",
+                      "backgrounds": [
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        },
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "BUTTON",
+                      "cls": "plain",
+                      "label": "só conteúdo",
+                      "color": "rgb(41, 42, 48)",
+                      "fontSize": "12px",
+                      "fontWeight": "400",
+                      "backgrounds": [
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        },
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "H2",
+                      "cls": "",
+                      "label": "Comentários\n00\n",
+                      "color": "rgb(41, 42, 48)",
+                      "fontSize": "15px",
+                      "fontWeight": "700",
+                      "backgrounds": [
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        },
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "BUTTON",
+                      "cls": "",
+                      "label": "Publicar comentário",
+                      "color": "rgb(80, 81, 87)",
+                      "fontSize": "14px",
+                      "fontWeight": "400",
+                      "backgrounds": [
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        },
+                        {
+                          "color": "rgb(245, 243, 237)",
+                          "image": "none"
+                        }
+                      ]
+                    }
+                  ],
+                  "reflow720": 0,
+                  "reflow320": 0,
+                  "rootOverflow": 0,
+                  "headings": [
+                    "Flowers For Me"
+                  ],
+                  "mediaReduced": true
+                }
+              ],
+              "orca": "waived_not_passed"
+            }
+          },
+          "integration_prepared": true,
+          "module_blob": "f1838a79375541b4839e246ffaeb23a12a6a3e30",
+          "public_verification": {
+            "source_commit": "2c499d73411f40a9313b1cf2e29d7980983f516e",
+            "pages_run": 49903183235,
+            "date": "2026-12-16",
+            "browser": "Chrome (macOS)",
+            "route": "#p-8829597443547141797",
+            "composition_rendered": true
+          }
+        }
+      ],
+      "port_evidence": {
+        "source_git_blob": "3f63dffbd369fad3bf9a0b923f30387d6f4a7327",
+        "bytes": 47369,
+        "candidate_browser": "Chromium macOS 1440×900 e 390×844 após rebase sobre Pt2; 2/2, controles Aa e zoom, estados gráficos, sem overflow ou exceções, mídia real bloqueada.",
+        "note": "Fotografia 246×322, seis trechos, 341 caracteres, estados 0–5; ampliação via âncora autoral e canvas final, inclusive modo conteúdo."
       }
     },
     {
@@ -10262,37 +10289,64 @@
       "author": "Saavedra",
       "publication_date": "2009-11-23",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Simetria interrompida",
-      "approval_evidence": "Miguel, 16/12/2026: aprovação estética explícita do arquivo flor-de-lis-estudo-01.html e respectivo SHA-256; conferência documental exigida antes da publicação.",
-      "approved_html_sha256": "476fb791d947714389515e7e238b590e309845a760969d64132af015f3508314",
+      "approved_version": "Versão anexada por Miguel — 24/12/2026",
+      "approval_evidence": "Miguel autorizou expressamente a substituição pelo HTML anexado e publicação em 24/12/2026.",
+      "approved_html_sha256": "3e91c9233c2c086f0edab1459ab39ebbf018fcf1c044d862bb986eab4d7897d2",
       "integrated": true,
-      "module": "assets/lote-04-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
-      "batch": "lote-04",
-      "approved_html_archive": "https://drive.google.com/file/d/1FasSq8SmogZHmLPA_qQv7sD2TgFAbXt5/view?usp=drivesdk",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_live_verified",
+      "module": "assets/aprovados/port.js",
+      "render_path": "assets/aprovados/p-839215230816808744-20261224-anexo.html",
+      "archive_status": "private_drive_sha256_verified",
+      "deployment": "publication_requested_pending_live_verification",
+      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "batch": "anexos-aprovados-20261224-flores",
+      "integration_status": "integrated_publication_pending_verification",
       "integration_prepared": true,
+      "superseded_versions": [
+        {
+          "id": "p-839215230816808744",
+          "title": "Flor-de-Lis",
+          "author": "Saavedra",
+          "publication_date": "2009-11-23",
+          "study_state": "approved",
+          "approved_version": "Estudo 01 — Simetria interrompida",
+          "approval_evidence": "Miguel, 16/12/2026: aprovação estética explícita do arquivo flor-de-lis-estudo-01.html e respectivo SHA-256; conferência documental exigida antes da publicação.",
+          "approved_html_sha256": "476fb791d947714389515e7e238b590e309845a760969d64132af015f3508314",
+          "integrated": true,
+          "module": "assets/lote-04-port.js",
+          "deployment": "verified_on_public_site",
+          "functional_homologation": "passed_integrated_browser",
+          "batch": "lote-04",
+          "approved_html_archive": "https://drive.google.com/file/d/1FasSq8SmogZHmLPA_qQv7sD2TgFAbXt5/view?usp=drivesdk",
+          "archive_status": "sha256_remote_verified",
+          "integration_status": "integrated_release_live_verified",
+          "integration_prepared": true,
+          "port_evidence": {
+            "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a",
+            "source_git_blob": "80f106c363b0e78a533d809a3b29b8f70945e37e",
+            "browser": "Chrome macOS; desktop 1440×900 e celular 390×844, 20/20 montagens; campo persistente 234–238 px em 390×844, sem excesso lateral ou exceções."
+          },
+          "public_verification": {
+            "date": "2026-12-17",
+            "source_commit": "05198f8f4e04507624d43427ab37695baa19f776",
+            "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
+            "pages_run": 49979341458,
+            "route": "#p-839215230816808744",
+            "browser": "Chrome (macOS)",
+            "viewports": [
+              "390×844",
+              "1440×900"
+            ],
+            "composition_rendered": true,
+            "content_only_mode": true,
+            "interactive_media": "Fotografias carregadas; ampliação abre e fecha."
+          }
+        }
+      ],
       "port_evidence": {
-        "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a",
-        "source_git_blob": "80f106c363b0e78a533d809a3b29b8f70945e37e",
-        "browser": "Chrome macOS; desktop 1440×900 e celular 390×844, 20/20 montagens; campo persistente 234–238 px em 390×844, sem excesso lateral ou exceções."
-      },
-      "public_verification": {
-        "date": "2026-12-17",
-        "source_commit": "05198f8f4e04507624d43427ab37695baa19f776",
-        "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
-        "pages_run": 49979341458,
-        "route": "#p-839215230816808744",
-        "browser": "Chrome (macOS)",
-        "viewports": [
-          "390×844",
-          "1440×900"
-        ],
-        "composition_rendered": true,
-        "content_only_mode": true,
-        "interactive_media": "Fotografias carregadas; ampliação abre e fecha."
+        "source_git_blob": "91c8e39e3f00a1a78bd0ab59983fcc4dc1299744",
+        "bytes": 84220,
+        "candidate_browser": "Chromium macOS 1440×900 e 390×844 após rebase sobre Pt2; 2/2, controles Aa e zoom, estados gráficos, sem overflow ou exceções, mídia real bloqueada.",
+        "note": "3 fotografias 400×300, 2824 caracteres, 3 marcas; estados 0–3 e retorno final 0; três ampliaçōes, modo conteúdo com 3 fotografias inline."
       }
     },
     {
