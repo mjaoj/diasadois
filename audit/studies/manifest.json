@@ -3607,9 +3607,16 @@
         }
       ],
       "tests": "Candidato Chromium 1280×800 e 390×844 com atraso 7,6s: SHA fonte exato, texto corpus idêntico (2813 caracteres normalizados), 491 palavras, 0 comentários históricos e widget comum único, uma tentativa automática de áudio simulado, pausa/retomada, Aa e retorno sem reinício, 0 overflow/exceções; requisições sonoras bloqueadas.",
-      "functional_homologation": "candidate_browser_stub_passed",
-      "publication": "pending_pages",
-      "render_path": "audit/lote-05/approved/p-1798082612882213234-estudo06.html"
+      "functional_homologation": "public_render_and_audio_stub_verified",
+      "publication": "verified_on_public_site",
+      "render_path": "audit/lote-05/approved/p-1798082612882213234-estudo06.html",
+      "deployment_evidence": {
+        "date": "2026-12-24",
+        "source_commit": "f6b7d6d491a07ae61636be128717b30c8db64132",
+        "pages_run": 51679469659,
+        "conclusion": "success",
+        "public_browser": "Pages 51679469659 completed/success; navegador público 2/2 desktop/mobile, SHA fonte HTTP e DOM exata, áudio local HEAD HTTP200 audio/mp3 1268133 B, um autoplay simulado, pausa/retomada, Aa sem reiniciar e seek teclado End 180,56s; sem overflow/exceções, requisições sonoras bloqueadas."
+      }
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."

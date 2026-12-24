@@ -477,12 +477,12 @@
       "approved_html_sha256": "4da6aeafde15a95212f6614c196b8ed72f8a7ca2448539214c0a96bdf52e66d7",
       "integrated": true,
       "module": "assets/lote-05-port.js",
-      "deployment": "pending_pages",
-      "functional_homologation": "candidate_browser_stub_passed",
+      "deployment": "pages_deployment_success_public_verified",
+      "functional_homologation": "public_render_and_audio_stub_verified",
       "batch": "lote-05",
       "approved_html_archive": "audit/lote-05/approved/p-1798082612882213234-estudo06.html",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_candidate_public_verification_pending",
+      "integration_status": "integrated_deployed_public_verified",
       "integration_prepared": true,
       "port_evidence": {
         "source_git_blob": "ebd15aad7d7b4caef5f00e51a4c2dd9d9f228c76",
@@ -523,7 +523,10 @@
       },
       "deployment_evidence": {
         "date": "2026-12-24",
-        "conclusion": "pending"
+        "source_commit": "f6b7d6d491a07ae61636be128717b30c8db64132",
+        "pages_run": 51679469659,
+        "conclusion": "success",
+        "public_browser": "Pages 51679469659 completed/success; navegador público 2/2 desktop/mobile, SHA fonte HTTP e DOM exata, áudio local HEAD HTTP200 audio/mp3 1268133 B, um autoplay simulado, pausa/retomada, Aa sem reiniciar e seek teclado End 180,56s; sem overflow/exceções, requisições sonoras bloqueadas."
       }
     },
     {
