@@ -26,13 +26,14 @@ function makeLink(doc,kind,value){
 function normalize(root,id){
  window.DADSpacing?.apply(root,id);
  const p=window.DAD_POSTS?.find(x=>x.id===id);if(!p)return;
+ if(id==='p-990727968734429900'&&root.nodeType===9){const meta=root.querySelector('#field .head>p');if(meta&&!meta.classList.contains('meta'))meta.classList.add('meta')}
  for(const el of root.querySelectorAll('.meta,.metadata,.byline,.field-meta,.reading-meta')){
   if(el.closest('.comment,.original-comments,.dad-common-comments')||el.dataset.dadMeta===id)continue;
   const t=el.textContent.trim();if(!t.toLocaleLowerCase('pt-BR').includes(p.author.toLocaleLowerCase('pt-BR')))continue;
   const doc=el.ownerDocument;
   const author=doc.createElement('span');author.className='author';author.append(makeLink(doc,'author',p.author));
   const time=doc.createElement('time');time.dateTime=p.date;time.textContent=p.date.split('-').reverse().join('.');
-  const ownAa=['p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598','p-3790341417888999502'].includes(id)?el.querySelector('#aa'):null;
+  const ownAa=['p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598','p-3790341417888999502','p-990727968734429900'].includes(id)?el.querySelector('#aa'):null;
   el.replaceChildren(author,doc.createTextNode(' · '),time);
   for(const c of p.cats||[])el.append(doc.createTextNode(' · '),makeLink(doc,'category',c));
   if(ownAa)el.append(ownAa);
@@ -50,6 +51,7 @@ function normalize(root,id){
  }
  if(id==='p-3790341417888999502')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)')hide(e);
  if(id==='p-1631626455689249598')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (1)')hide(e);
+ if(id==='p-990727968734429900')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)')hide(e);
  if(id==='p-8829597443547141797')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)'){e.style.setProperty('visibility','hidden','important');e.style.setProperty('border','0','important')}
  if(id==='p-839215230816808744')for(const e of root.querySelectorAll('details#end'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)'){e.style.setProperty('visibility','hidden','important');e.style.setProperty('border','0','important')}
  if(id==='p-4579250933649195539')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)')hide(e);
@@ -82,6 +84,7 @@ function audioCheck(){
  if(id==='p-6594238775137908467'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote06-active'))return; // await verified multipart composition; prevent generic autoplay before mount
  if(id==='p-1798082612882213234'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote05-active'))return;
  if(id==='p-1631626455689249598'&&!document.body.classList.contains('focus')&&!page.classList.contains('aprovado-active'))return;
+ if(id==='p-990727968734429900'&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&!page.classList.contains('aprovado-active'))return;
  window.DADScrollAudio?.scan();
  const roots=activeRoots(),composed=roots.length>1||[...page.classList].some(c=>c.endsWith('-active'));const editorialReady=composed||[...page.classList].some(c=>c.endsWith('-composition')||c==='nos-study');
  if(!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&typeof asyncCompositions!=='undefined'&&asyncCompositions.has(id)&&!editorialReady)return; // fallbacks remain manually usable; await intended composition
