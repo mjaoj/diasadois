@@ -472,30 +472,58 @@
       "author": "Angelus",
       "publication_date": "2007-11-29",
       "study_state": "approved",
-      "approved_version": "Estudo 05",
-      "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 05 e SHA-256 765e69d33a036fbacbd5000f62e0a75132b7ed859b73cebe26f2a81db06ffd2e.",
-      "approved_html_sha256": "765e69d33a036fbacbd5000f62e0a75132b7ed859b73cebe26f2a81db06ffd2e",
+      "approved_version": "Estudo 06",
+      "approval_evidence": "Miguel, 24/12/2026: autorização expressa para substituir pelo ZIP anexado Estudo 06, HTML SHA-256 4da6aeafde15a95212f6614c196b8ed72f8a7ca2448539214c0a96bdf52e66d7.",
+      "approved_html_sha256": "4da6aeafde15a95212f6614c196b8ed72f8a7ca2448539214c0a96bdf52e66d7",
       "integrated": true,
       "module": "assets/lote-05-port.js",
-      "deployment": "pages_deployment_success_public_browser_pending",
-      "functional_homologation": "passed_archived_site_browser_public_pending",
+      "deployment": "pending_pages",
+      "functional_homologation": "candidate_browser_stub_passed",
       "batch": "lote-05",
-      "approved_html_archive": "https://drive.google.com/file/d/1bxqA1TZ2iMg-HO3HfhNKrCOKkaN9gTDC/view",
+      "approved_html_archive": "audit/lote-05/approved/p-1798082612882213234-estudo06.html",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_status": "integrated_candidate_public_verification_pending",
       "integration_prepared": true,
       "port_evidence": {
-        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-        "source_git_blob": "48d0914ac718b0022d22dfa15d9b6f27e95a6d13",
-        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
-        "source_manifest": "audit/lote-05/manifest.json"
+        "source_git_blob": "ebd15aad7d7b4caef5f00e51a4c2dd9d9f228c76",
+        "audio_git_blob": "763f1faae08566d196d40356028a90afe9a15011",
+        "browser": "Candidato Chromium 1280×800 e 390×844 com atraso 7,6s: SHA fonte exato, texto corpus idêntico (2813 caracteres normalizados), 491 palavras, 0 comentários históricos e widget comum único, uma tentativa automática de áudio simulado, pausa/retomada, Aa e retorno sem reinício, 0 overflow/exceções; requisições sonoras bloqueadas.",
+        "previous_approved": {
+          "id": "p-1798082612882213234",
+          "title": "Fuga da Prisão - Prison Break, Série 3, 3*",
+          "author": "Angelus",
+          "publication_date": "2007-11-29",
+          "study_state": "approved",
+          "approved_version": "Estudo 05",
+          "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 05 e SHA-256 765e69d33a036fbacbd5000f62e0a75132b7ed859b73cebe26f2a81db06ffd2e.",
+          "approved_html_sha256": "765e69d33a036fbacbd5000f62e0a75132b7ed859b73cebe26f2a81db06ffd2e",
+          "integrated": true,
+          "module": "assets/lote-05-port.js",
+          "deployment": "pages_deployment_success_public_browser_pending",
+          "functional_homologation": "passed_archived_site_browser_public_pending",
+          "batch": "lote-05",
+          "approved_html_archive": "https://drive.google.com/file/d/1bxqA1TZ2iMg-HO3HfhNKrCOKkaN9gTDC/view",
+          "archive_status": "sha256_remote_verified",
+          "integration_status": "integrated_deployed_public_verification_pending",
+          "integration_prepared": true,
+          "port_evidence": {
+            "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+            "source_git_blob": "48d0914ac718b0022d22dfa15d9b6f27e95a6d13",
+            "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+            "source_manifest": "audit/lote-05/manifest.json"
+          },
+          "deployment_evidence": {
+            "date": "2026-12-17",
+            "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+            "pages_run": 49999661434,
+            "conclusion": "success",
+            "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+          }
+        }
       },
       "deployment_evidence": {
-        "date": "2026-12-17",
-        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-        "pages_run": 49999661434,
-        "conclusion": "success",
-        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+        "date": "2026-12-24",
+        "conclusion": "pending"
       }
     },
     {

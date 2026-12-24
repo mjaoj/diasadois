@@ -3562,6 +3562,54 @@
           "git_blob": "0b59417d013e5e6421855d6291720e273bea2695"
         }
       ]
+    },
+    {
+      "post_id": "p-1798082612882213234",
+      "title": "Fuga da Prisão - Prison Break, Série 3, 3*",
+      "variant_id": "estudo-06",
+      "variant_name": "Estudo 06 — ZIP anexado por Miguel",
+      "date": "2026-12-24",
+      "state": "integrated",
+      "approved": true,
+      "approved_on": "2026-12-24",
+      "author_decision": "Substituição expressa por Miguel, ZIP original anexado",
+      "integrated": true,
+      "html": {
+        "file": "index.html",
+        "sha256": "4da6aeafde15a95212f6614c196b8ed72f8a7ca2448539214c0a96bdf52e66d7",
+        "bytes": 44693,
+        "archive": [
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "shared": false,
+            "verified_on": "2026-12-24"
+          },
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-24"
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Texto normalizado 2813 caracteres exatamente igual ao corpus; sem comentário histórico."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "path": "media/local/audio/46a182332cb9689c2f881e66d4e7cec926155b954d6354a570fe89719ee82838.mp3",
+          "sha256": "46a182332cb9689c2f881e66d4e7cec926155b954d6354a570fe89719ee82838",
+          "bytes": 1268133,
+          "git_blob": "763f1faae08566d196d40356028a90afe9a15011",
+          "evidence": "Arquivo incluído no ZIP entregue por Miguel e blob idêntico já existente no Git. Não foi reproduzido."
+        }
+      ],
+      "tests": "Candidato Chromium 1280×800 e 390×844 com atraso 7,6s: SHA fonte exato, texto corpus idêntico (2813 caracteres normalizados), 491 palavras, 0 comentários históricos e widget comum único, uma tentativa automática de áudio simulado, pausa/retomada, Aa e retorno sem reinício, 0 overflow/exceções; requisições sonoras bloqueadas.",
+      "functional_homologation": "candidate_browser_stub_passed",
+      "publication": "pending_pages",
+      "render_path": "audit/lote-05/approved/p-1798082612882213234-estudo06.html"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."

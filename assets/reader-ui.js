@@ -24,6 +24,7 @@ const css=`
 
 body.focus[data-page="p-5837030586832222434"] #generic-audio,body.focus[data-page="p-6594238775137908467"] #generic-audio,body.focus[data-page="p-8374504579995487321"] #generic-audio{display:none!important}
 @media(min-width:701px){body[data-page="p-6594238775137908467"]:not(.focus) #common-comments{margin-left:52vw;margin-right:5vw;max-width:36em;width:auto;position:relative;z-index:2}}
+@media(min-width:701px){body[data-page="p-1798082612882213234"]:not(.focus) #common-comments{margin-left:62vw;margin-right:3vw;max-width:36em;width:auto;position:relative;z-index:2}body[data-page="p-1798082612882213234"]:has(#generic:not(.lote05-active)) #common-comments{margin-left:auto;margin-right:auto}}
 a[data-dad-black],a[data-dad-black]:link,a[data-dad-black]:visited,a[data-dad-black]:hover,a[data-dad-black]:active{color:#111!important}
 `;
 function style(root){const target=root.nodeType===9?root.head:root.nodeType===11?root:document.head;if(!target||target.querySelector('style[data-dad-reader-ui]'))return;const s=(root.ownerDocument||root).createElement('style');s.setAttribute('data-dad-reader-ui','');s.textContent=css;target.append(s)}
@@ -83,7 +84,7 @@ function apply(root,id){if(!root?.querySelector||document.body.dataset.page!==id
 let mirror=null,host=null,pair=null,paired=null;
 function removeToggle(){mirror?.remove();if(pair?.isConnected&&paired?.parentNode===pair){pair.before(paired);pair.remove()}mirror=null;host=null;pair=null;paired=null}
 function toggle(roots,id){
- if(['p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797'].includes(id)&&roots.some(root=>root.querySelector('#aa'))){removeToggle();return}
+ if(['p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234'].includes(id)&&roots.some(root=>root.querySelector('#aa'))){removeToggle();return}
  const focus=document.body.classList.contains('focus'),post=window.DAD_POSTS?.find(x=>x.id===id);const active=document.querySelector('main>.page:not([hidden])');if(!post||active?.hasAttribute('data-pending-composition')){removeToggle();return}
  let target=null,fallback=false;
  const ordered=[...roots].reverse();
