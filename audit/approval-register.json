@@ -1060,11 +1060,24 @@
       "approved_html_sha256": "0384f3034a82c78f7b98b652978ffa7034895ac3727f5ff6aa89203b6b07f546",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_push",
-      "functional_homologation": "local_render_verified",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_audio_not_played",
       "batch": null,
       "render_path": "assets/aprovados/p-921942397207799434.html",
-      "integration_status": "committed_pending_publication"
+      "integration_status": "integrated_release_live_verified",
+      "archive_status": "dual_private_drive_md5_and_approved_sha256_verified",
+      "public_verification": {
+        "commit": "0bf0ccd751c32904152606a1b719df514c9e030d",
+        "pages_run": 51593158917,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "Áudio incorporado; nenhuma reprodução durante a verificação pública (paused=true, played.length=0).",
+        "note": "SHA-256 exato do HTML servido e do aprovado no Drive; capa carregada, texto e iframe visíveis, sem exceder largura nem exceções JS; camada genérica ocultada. A verificação não acrescenta aprovação estética."
+      }
     },
     {
       "id": "p-5537424894513188976",
@@ -1483,11 +1496,24 @@
       "approved_html_sha256": "41d28ab315f6b0e33a011d3dc356209fa4bf70745bc00bc36b3a400bd5916226",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_push",
-      "functional_homologation": "local_render_verified",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_audio_not_played",
       "batch": null,
       "render_path": "assets/aprovados/p-8812773331083856423.html",
-      "integration_status": "committed_pending_publication"
+      "integration_status": "integrated_release_live_verified",
+      "archive_status": "dual_private_drive_md5_and_approved_sha256_verified",
+      "public_verification": {
+        "commit": "0bf0ccd751c32904152606a1b719df514c9e030d",
+        "pages_run": 51593158917,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "Áudio incorporado; nenhuma reprodução durante a verificação pública (paused=true, played.length=0).",
+        "note": "SHA-256 exato do HTML servido e do aprovado no Drive; capa carregada, texto e iframe visíveis, sem exceder largura nem exceções JS; camada genérica ocultada. A verificação não acrescenta aprovação estética."
+      }
     },
     {
       "id": "p-4886652728371841982",
@@ -10122,31 +10148,21 @@
     }
   ],
   "latest_checkpoint": {
-    "batches": "lote-10 a lote-14",
-    "integrated_total": 166,
-    "published_batch_entries": 46,
-    "publication_scope": "46 composições aprovadas (lotes 10–13 completos; 6 do lote 14)",
+    "batches": "Publicação expressamente autorizada: Meshuggah e Arnold Antunes",
+    "integrated_total": 168,
+    "published_batch_entries": 2,
+    "publication_scope": "Dois Estudos 01 aprovados individualmente e expressamente autorizados por Miguel em 24/12/2026; preservadas 166 composições já integradas.",
     "deployment": "success",
     "public_verification": "verified_on_public_site",
-    "next_action": "Não reabrir obras integradas. Recuperar mídias das três obras sem estudo aprovado e manter Escrita retida até certificação autoral. Preservar Algo Assim, Homem na versão publicada; alternativa aprovada arquivada, sem substituição explícita.",
-    "integration_commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-    "pages_run": 51536709586,
-    "public_route_checks": 92,
+    "next_action": "Não reabrir obras integradas. Preservar Irlanda do Norte retida até recuperação da apresentação Flash e Escrita retida até transcrição autoral. Não substituir Algo Assim, Homem sem autorização expressa.",
+    "integration_commit": "0bf0ccd751c32904152606a1b719df514c9e030d",
+    "pages_run": 51593158917,
+    "public_route_checks": 4,
     "remaining_holds": [
-      {
-        "id": "p-921942397207799434",
-        "title": "Meshuggah, obZeno, 5*",
-        "reason": "Imagem original meshuggah_obzeno_29k.jpg pendente; áudio recuperado."
-      },
       {
         "id": "p-333292607390581403",
         "title": "Irlanda do Norte",
         "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
-      },
-      {
-        "id": "p-8812773331083856423",
-        "title": "Arnold Antunes, Live in the Studio: 5*",
-        "reason": "Fotografia original pendente; gravação recuperada."
       },
       {
         "id": "p-1663457707945711118",
@@ -10398,5 +10414,39 @@
       "approval_evidence": "Miguel, 22/12/2026, em correção explícita da retomada no Claude, confirmou que o HTML anexado Saturdays-Estudo-03-Painel-de-partidas.html era a versão aprovada. A decisão identifica inequivocamente 782753 bytes, SHA-256 5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c. Aprovação estética; sem publicação individual.",
       "approved_on": "2026-12-22"
     }
+  },
+  "previous_checkpoint_before_meshuggah_arnold_20261224": {
+    "batches": "lote-10 a lote-14",
+    "integrated_total": 166,
+    "published_batch_entries": 46,
+    "publication_scope": "46 composições aprovadas (lotes 10–13 completos; 6 do lote 14)",
+    "deployment": "success",
+    "public_verification": "verified_on_public_site",
+    "next_action": "Não reabrir obras integradas. Recuperar mídias das três obras sem estudo aprovado e manter Escrita retida até certificação autoral. Preservar Algo Assim, Homem na versão publicada; alternativa aprovada arquivada, sem substituição explícita.",
+    "integration_commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+    "pages_run": 51536709586,
+    "public_route_checks": 92,
+    "remaining_holds": [
+      {
+        "id": "p-921942397207799434",
+        "title": "Meshuggah, obZeno, 5*",
+        "reason": "Imagem original meshuggah_obzeno_29k.jpg pendente; áudio recuperado."
+      },
+      {
+        "id": "p-333292607390581403",
+        "title": "Irlanda do Norte",
+        "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
+      },
+      {
+        "id": "p-8812773331083856423",
+        "title": "Arnold Antunes, Live in the Studio: 5*",
+        "reason": "Fotografia original pendente; gravação recuperada."
+      },
+      {
+        "id": "p-1663457707945711118",
+        "title": "Escrita",
+        "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
+      }
+    ]
   }
 }

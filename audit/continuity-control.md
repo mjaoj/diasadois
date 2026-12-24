@@ -1222,3 +1222,6 @@ Todos os áudios associados a obras do Dias a Dois devem ser armazenados no repo
 - Capas recuperadas (SHA-256 a26b759b…83f3 e aec5da80…0010). Miguel aprovou o Estudo 01 de cada obra.
 - HTMLs integrados sem alteração de bytes: 0384f303…f546 (p-921942397207799434) e 41d28ab3…6226 (p-8812773331083856423).
 - 168 de 170 composições integradas. Retidas: Irlanda do Norte (Flash) e Escrita (transcrição do autor).
+
+- Publicação efetiva confirmada em 24/12/2026: commit 0bf0ccd751c32904152606a1b719df514c9e030d, Pages run 51593158917 (success). Os seis arquivos preparados foram integrados pela conexão autorizada do titular; os HTMLs vieram do Drive pessoal e seus SHA-256 coincidem com os bytes servidos pelo GitHub Pages.
+- Rotas verificadas: [Meshuggah](https://mjaoj.github.io/diasadois/#p-921942397207799434) e [Arnold Antunes](https://mjaoj.github.io/diasadois/#p-8812773331083856423), Chromium desktop 1280×800 e móvel 390×844, 4/4 renderizações confirmadas, incluindo navegação entre rotas. Sem exceções JS nem overflow horizontal; capa carregada; áudio incorporado, reprodução deliberadamente desabilitada. Nenhuma aprovação estética adicional. Permanecem 168/170 integradas; retidas Irlanda do Norte e Escrita.
