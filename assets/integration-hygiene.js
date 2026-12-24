@@ -2,6 +2,7 @@
 (()=>{
 'use strict';
 const historical=u=>/(^|\.)(blogspot\.[a-z.]+|blogger\.com|blogger\.googleusercontent\.com|ggpht\.com)$/i.test(u.hostname);
+const observedFrames=new WeakSet(), cleanedDocs=new WeakSet();
 const notes={
  'p-5404435154875788231':/^Estudo\s*0?1\b|^ESTUDO GRÁFICO\b/i,
  'p-3703402877385437828':/^01\s*\/\s*ESTUDO GRÁFICO$/i,
@@ -33,12 +34,12 @@ function cleanFrame(frame,id){
   if(!el.children.length&&rule.test(el.textContent.trim()))el.style.setProperty('display','none','important');
  }
  cleanLinks(doc);
- doc.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a)return;try{if(historical(new URL(a.href)))e.preventDefault()}catch{}},true);
+ if(!cleanedDocs.has(doc)){cleanedDocs.add(doc);doc.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a)return;try{if(historical(new URL(a.href)))e.preventDefault()}catch{}},true);}
 }
 function cleanPage(){
  cleanLinks(document);
  for(const host of document.querySelectorAll('*'))if(host.shadowRoot)cleanLinks(host.shadowRoot);
- for(const f of document.querySelectorAll('iframe')){try{if(f.contentDocument?.body)cleanFrame(f,document.body.dataset.page)}catch{}}
+ for(const f of document.querySelectorAll('iframe')){try{if(!observedFrames.has(f)){observedFrames.add(f);f.addEventListener('load',()=>cleanFrame(f,document.body.dataset.page))}if(f.contentDocument?.body)cleanFrame(f,document.body.dataset.page)}catch{}}
 }
 window.DADIntegration={cleanFrame};
 let pending=false;
