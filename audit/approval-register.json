@@ -1211,12 +1211,12 @@
       "approved_html_sha256": "f4f9cf22ad40325af4be4b972990ef33c26d529efe0e338f86ac2c57d6769e5d",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_push",
-      "functional_homologation": "pending_public_render_verification",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_and_controls_verified",
       "batch": null,
       "render_path": "assets/aprovados/p-333292607390581403.html",
-      "integration_status": "committed_pending_publication",
-      "archive_status": "private_drive_sha256_verified",
+      "integration_status": "integrated_release_live_verified",
+      "archive_status": "dual_private_drive_md5_and_approved_sha256_verified",
       "source_reconciliation": {
         "authorial_text": "5897 caracteres de markup do corpo fonte coincidentes literalmente, preservadas quebras e pontuação; removidos apenas marcadores de mídia Flash indisponíveis e wrappers vazios de sincronização",
         "photographs": "25 originais da viagem, derivados JPEG embutidos, selecionados e ordenados editorialmente com autorização; não são recuperação da sequência do slideshow Flash",
@@ -1224,6 +1224,17 @@
         "source_flash_status": "unrecoverable_original_sequence",
         "checks": "25 imagens distintas, 30 cenários/âncoras, sequência 0–24; sem referências externas de mídia",
         "html_bytes": 5922162
+      },
+      "public_verification": {
+        "commit": "f74bc6548cc4b4c4557bf42f1a6d494e9362679a",
+        "pages_run": 51605233384,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "note": "HTML público HTTP com sucesso, 5.922.162 bytes, SHA-256 idêntico à versão aprovada. Rota/iframe ativos, canvas inicial renderizado, 30 âncoras, texto exibido, ampliação abre/fecha, Só conteúdo disponibiliza e decodifica 25/25 imagens JPEG distintas e permite retornar. Sem overflow horizontal na página/frame/modo leitura nem exceções JS. Chromium CDP headless, perfil temporário apagado."
       }
     },
     {
@@ -10181,10 +10192,13 @@
     "integrated_total": 170,
     "published_batch_entries": 1,
     "publication_scope": "Estudo 01, versão aprovada sem nota final; 169 integrações anteriores preservadas.",
-    "deployment": "pending_push",
-    "public_verification": "pending",
+    "deployment": "success",
+    "public_verification": "verified_on_public_site",
     "next_action": "Não reabrir obras integradas. Conservar histórico, arquivos aprovados e acervo. Nenhuma alteração de Algo Assim, Homem sem autorização expressa.",
-    "remaining_holds": []
+    "remaining_holds": [],
+    "integration_commit": "f74bc6548cc4b4c4557bf42f1a6d494e9362679a",
+    "pages_run": 51605233384,
+    "public_route_checks": 2
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
@@ -10259,10 +10273,13 @@
       "integrated_total": 170,
       "published_batch_entries": 1,
       "publication_scope": "Estudo 01, versão aprovada sem nota final; 169 integrações anteriores preservadas.",
-      "deployment": "pending_push",
-      "public_verification": "pending",
+      "deployment": "success",
+      "public_verification": "verified_on_public_site",
       "next_action": "Não reabrir obras integradas. Conservar histórico, arquivos aprovados e acervo. Nenhuma alteração de Algo Assim, Homem sem autorização expressa.",
-      "remaining_holds": []
+      "remaining_holds": [],
+      "integration_commit": "f74bc6548cc4b4c4557bf42f1a6d494e9362679a",
+      "pages_run": 51605233384,
+      "public_route_checks": 2
     }
   },
   "previous_checkpoint_lote09": {
