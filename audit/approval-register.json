@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-23",
+  "updated_on": "2026-12-24",
   "baseline": {
     "protocol_blob": "48253d7ce2d8d4b2f2687fe6616c7e4488b357ae",
     "index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
@@ -52,7 +52,8 @@
     "18/12/2026 — Camelo — Estudo 01 — O muro atravessado aprovado (SHA-256 4d1509c2eb3ad862f90c6fa6d2be02cfc9c751e180cba21e7730399c52a49ab5), HTML preservado e sem links navegáveis para Blogger histórico, lote 08: 4/10. Próxima obra elegível: It Came So Slow (p-3703402877385437828), após Nós (já aprovado/integrado).",
     "18/12/2026 — It Came So Slow Estudo 01 aprovado com SHA-256 0504fd23a8599a1efd7878e264d54fea569c575fe54a8633a8e467efd6a3f308; HTML preservado Library privada. Lote 08: 5/10. Próxima Madeira, sem links a publicações históricas.",
     "18/12/2026 — Madeira Estudo 01 rejeitado por Miguel. Variante «Duas janelas» preservada e sem aprovação (SHA-256 36a45d15f1ae489d7c1938aa752ac59f0eb73aece9c166cb1d5392d6e8e68f7e). Criar «Madeira Estudo 02» fundamentado na narrativa integral, fotografia original e gramática visual; sem links históricos. Lote 08 continua 5/10.",
-    "18/12/2026 — Madeira Estudo 02 rejeitado pelo autor em «NO!!!!! NO!!!!!!! THIS IS NOT GOOD!!!!! GO BACK TO THE STUDY WE DID AND THE REFERENCES AND PREVIOUS APPROVED STUDIES!!». Estudo 01 e Estudo 02 preservados como rejeitados; nenhuma aprovação nova para Madeira. Revisão de fundamentos solicitada antes de qualquer variante seguinte: direção artística v0.1, gramática visual e composições aprovadas, especialmente Camelo, Last Romance, Travessia da Madeira (Estudo 03), Praia do Larano (Pt2), A Linguagem Esquecida e Rútila Vermelhidão. Lote 08 segue 5/10. Não gerar novas composições por tentativa e erro."
+    "18/12/2026 — Madeira Estudo 02 rejeitado pelo autor em «NO!!!!! NO!!!!!!! THIS IS NOT GOOD!!!!! GO BACK TO THE STUDY WE DID AND THE REFERENCES AND PREVIOUS APPROVED STUDIES!!». Estudo 01 e Estudo 02 preservados como rejeitados; nenhuma aprovação nova para Madeira. Revisão de fundamentos solicitada antes de qualquer variante seguinte: direção artística v0.1, gramática visual e composições aprovadas, especialmente Camelo, Last Romance, Travessia da Madeira (Estudo 03), Praia do Larano (Pt2), A Linguagem Esquecida e Rútila Vermelhidão. Lote 08 segue 5/10. Não gerar novas composições por tentativa e erro.",
+    "24/12/2026: 46 composições exatas dos lotes 10–14 publicadas; 166/170 integradas. O cursor obsoleto 4/10 de lote 10 foi preservado como histórico e substituído. Não reapresentar obras aprovadas; verificar os estados e as quatro retenções."
   ],
   "entries": [
     {
@@ -2992,8 +2993,8 @@
       "approved_html_sha256": "8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-10",
       "archive_status": "dual_private_readback_sha256_verified",
       "study_checkpoint": {
@@ -3012,8 +3013,20 @@
         "approval_evidence": "Miguel, 21/12/2026: «Aprovo O Paul da Serra — Estudo 01 — Azul desmaiado, SHA-256 8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc. Registre e continue.»",
         "approved_on": "2026-12-21"
       },
-      "integration_status": "approved_pending_batch",
-      "render_path": "assets/aprovados/p-8123599039063385752.html"
+      "integration_status": "integrated_release_live_verified",
+      "render_path": "assets/aprovados/p-8123599039063385752.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      }
     },
     {
       "id": "p-8515930727549371286",
@@ -3026,8 +3039,8 @@
       "approved_html_sha256": "9e6f85bb61caef16341e5b05fe5ba99c7240528581b8db9f3d3ad873432a676a",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-10",
       "archive_status": "user_attachment_library_drive_sha256_metadata_verified",
       "study_checkpoint": {
@@ -3047,7 +3060,7 @@
         "approval_evidence": "Miguel, 21/12/2026, em correção explícita da retomada e anexando o HTML: «Não foi aí. Aprovamos a proposta em anexo.»; o anexo é Absinto-Estudo-02.html, 10193 bytes, SHA-256 9e6f85bb61caef16341e5b05fe5ba99c7240528581b8db9f3d3ad873432a676a. A data/evidência original da primeira aprovação não foi recuperada; esta confirmação do autor identifica inequivocamente a variante aprovada.",
         "approved_on": "2026-12-21"
       },
-      "integration_status": "approved_pending_batch",
+      "integration_status": "integrated_release_live_verified",
       "previous_study_checkpoints": [
         {
           "date": "2026-12-21",
@@ -3065,7 +3078,19 @@
           "note": "Autor confirmou aprovação do Estudo 02; não presumir rejeição expressa do 01. Arquivo e evidências preservados."
         }
       ],
-      "render_path": "assets/aprovados/p-8515930727549371286.html"
+      "render_path": "assets/aprovados/p-8515930727549371286.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      }
     },
     {
       "id": "p-8609850581484203634",
@@ -3078,8 +3103,8 @@
       "approved_html_sha256": "3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-10",
       "archive_status": "dual_private_readback_sha256_verified",
       "study_checkpoint": {
@@ -3098,8 +3123,20 @@
         "approval_evidence": "Miguel, 21/12/2026: «Aprovo Como Fumo — Estudo 01 — A ilha, SHA-256 3a8073653380d491bd649c36a24735a1b85909efd5dd619cd6b0c3292180fff7. Registre e continue.»",
         "approved_on": "2026-12-21"
       },
-      "integration_status": "approved_pending_batch",
-      "render_path": "assets/aprovados/p-8609850581484203634.html"
+      "integration_status": "integrated_release_live_verified",
+      "render_path": "assets/aprovados/p-8609850581484203634.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      }
     },
     {
       "id": "p-2888583947136442517",
@@ -3127,8 +3164,8 @@
       "approved_html_sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-10",
       "archive_status": "dual_private_readback_sha256_verified",
       "study_checkpoint": {
@@ -3147,7 +3184,7 @@
         "approval_evidence": "Miguel, 22/12/2026, em correção explícita da retomada no Claude, confirmou que o HTML anexado Saturdays-Estudo-03-Painel-de-partidas.html era a versão aprovada. A decisão identifica inequivocamente 782753 bytes, SHA-256 5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c. Aprovação estética; sem publicação individual.",
         "approved_on": "2026-12-22"
       },
-      "integration_status": "approved_pending_batch",
+      "integration_status": "integrated_release_live_verified",
       "previous_study_checkpoints": [
         {
           "date": "2026-12-21",
@@ -3165,7 +3202,19 @@
           "note": "Autor rejeitou a retomada do Estudo 01 e confirmou expressamente o Estudo 03 anexado. Arquivo anterior e evidências preservados."
         }
       ],
-      "render_path": "assets/aprovados/p-3974530358063486058.html"
+      "render_path": "assets/aprovados/p-3974530358063486058.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      }
     },
     {
       "id": "p-6963563483176612340",
@@ -3188,15 +3237,28 @@
       "author": "Saavedra",
       "publication_date": "2009-08-29",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Íris",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "d95ad95f636d0a76168a0bbce3ad3a8f723ad639f501116d3fcb3c7b11c61f74",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-10",
-      "render_path": "assets/aprovados/p-189159697157993321.html"
+      "render_path": "assets/aprovados/p-189159697157993321.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-7028942992145070642",
@@ -3204,15 +3266,28 @@
       "author": "Angelus",
       "publication_date": "2009-08-30",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Emenda",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "70960f0bd38ba68dbf8adae061c4d559e3c36723c4adf2a53ca9e701be7dc32c",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-10",
-      "render_path": "assets/aprovados/p-7028942992145070642.html"
+      "render_path": "assets/aprovados/p-7028942992145070642.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-7383360374793046054",
@@ -3220,15 +3295,28 @@
       "author": "Angelus",
       "publication_date": "2009-08-31",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Harmónicos",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "f095934c651ff9e7a097179bfebd9966ea1f3fd5f9a4874973106f212bbdeb74",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-10",
-      "render_path": "assets/aprovados/p-7383360374793046054.html"
+      "render_path": "assets/aprovados/p-7383360374793046054.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "matins",
@@ -3251,15 +3339,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-02",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Uma só nota",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "ba5328c1fc27b8a363deef3a97de8014a0fa61da9e7c687392e1fac233627a96",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-10",
-      "render_path": "assets/aprovados/p-2402865880312139907.html"
+      "render_path": "assets/aprovados/p-2402865880312139907.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-663983606375899593",
@@ -3282,15 +3383,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-04",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Contagem",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "b37440947daffe6c09ec4b37cf626cfb795be6949087aa5f50470a8c1219404b",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-10",
-      "render_path": "assets/aprovados/p-2863600659020216985.html"
+      "render_path": "assets/aprovados/p-2863600659020216985.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-8939976724289444201",
@@ -3298,15 +3412,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-05",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Pálpebras",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "119a8163711f703faebac3effb92178bd57a811b654db163dc3d586a9b6fe2de",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-10",
-      "render_path": "assets/aprovados/p-8939976724289444201.html"
+      "render_path": "assets/aprovados/p-8939976724289444201.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-4784869097622189607",
@@ -3314,15 +3441,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-06",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 03 — A torre e a borda",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "812c833e8a38d89020d1f101577a69a7ed6fbde9545c744b1243391074a2aae4",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-11",
-      "render_path": "assets/aprovados/p-4784869097622189607.html"
+      "render_path": "assets/aprovados/p-4784869097622189607.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-8022878925331180324",
@@ -3330,15 +3470,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-07",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Mil olhos",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "5afd0675deb5d75746d4f110ca71e25c3be4ea86bb0b51ce9c50c09e399ba07e",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-11",
-      "render_path": "assets/aprovados/p-8022878925331180324.html"
+      "render_path": "assets/aprovados/p-8022878925331180324.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-7672555069053103527",
@@ -3346,15 +3499,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-08",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Fora de lugar",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "dea342be6020002b94b826ebf82fc7f0f2669a881de69cb078fb3b7b8bd327d2",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-11",
-      "render_path": "assets/aprovados/p-7672555069053103527.html"
+      "render_path": "assets/aprovados/p-7672555069053103527.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-7861941582973148686",
@@ -3362,15 +3528,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-09",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 02 — Mise en place",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "5f2eb5c024a2e76c40c6b16083688393f1152d6edda548dc5db381766ac7c3a2",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-11",
-      "render_path": "assets/aprovados/p-7861941582973148686.html"
+      "render_path": "assets/aprovados/p-7861941582973148686.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-5451953712680592700",
@@ -3378,15 +3557,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-10",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 02 — Não vou por aí",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "5eaa3b0801becf484dcbf3784ea3bfed8755949a4c20901d42e0cf094ba18438",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-11",
-      "render_path": "assets/aprovados/p-5451953712680592700.html"
+      "render_path": "assets/aprovados/p-5451953712680592700.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "letter",
@@ -3409,15 +3601,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-12",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Tudo na frigideira",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "6a641d62fea6ea216ebcf619413354cd64ddf1ea637f4519e46fb8bdf95ba0e2",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-11",
-      "render_path": "assets/aprovados/p-7295595690373996794.html"
+      "render_path": "assets/aprovados/p-7295595690373996794.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-7648847833354488938",
@@ -3425,15 +3630,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-13",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Sete janelas",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "d1aa387da0cc06679d5f6700568e3bed134f3bd9f27de1f2a1397ec9f2700981",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-11",
-      "render_path": "assets/aprovados/p-7648847833354488938.html"
+      "render_path": "assets/aprovados/p-7648847833354488938.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-2456047673509223861",
@@ -3456,15 +3674,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-15",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Quatro peças",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "46abb0837eea82b28fe6f4787d8eaecb1a06406e8a66556df5be10c4c23dfd6a",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-11",
-      "render_path": "assets/aprovados/p-1954936702686114511.html"
+      "render_path": "assets/aprovados/p-1954936702686114511.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-6123789445828786631",
@@ -3472,15 +3703,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-16",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Duas presenças",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "7fa90b154d88853dc33aff74497dfa7507f56f827c8c31843c3f33092dabb641",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-11",
-      "render_path": "assets/aprovados/p-6123789445828786631.html"
+      "render_path": "assets/aprovados/p-6123789445828786631.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-3248182212529454633",
@@ -3488,15 +3732,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-17",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Vinte e três velinhas",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "f1d3559c59e9cf82e46146170d5a70e7bdbfa9f5840b2134d2231643f519868d",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-11",
-      "render_path": "assets/aprovados/p-3248182212529454633.html"
+      "render_path": "assets/aprovados/p-3248182212529454633.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-421265135769930307",
@@ -3504,15 +3761,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-18",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — O leque",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "ea09079ec43a1986013f6447d0d78762ee4d55cb3041bc6969c08578d50ba7ea",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-12",
-      "render_path": "assets/aprovados/p-421265135769930307.html"
+      "render_path": "assets/aprovados/p-421265135769930307.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-3391736186415326856",
@@ -3520,15 +3790,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-19",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Sete fotografias",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "c4fb17ebc2769213a62ddf0cfb1e20fd37b73bb487cbb2ea3c851b979ea591f6",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-12",
-      "render_path": "assets/aprovados/p-3391736186415326856.html"
+      "render_path": "assets/aprovados/p-3391736186415326856.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-203838150353194173",
@@ -3536,15 +3819,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-20",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — A mesma pergunta",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "eadaad12d994462b44a68944f381b8b26945ceb0cc171e0b02a70f0acea3cd68",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-12",
-      "render_path": "assets/aprovados/p-203838150353194173.html"
+      "render_path": "assets/aprovados/p-203838150353194173.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-6731862729138381981",
@@ -3552,15 +3848,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-21",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Maré",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "955f6283360678edefe684372c376e17a2a1b7e8bed8c4e932db6b890e4f4e18",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-12",
-      "render_path": "assets/aprovados/p-6731862729138381981.html"
+      "render_path": "assets/aprovados/p-6731862729138381981.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-9067131270631468251",
@@ -3568,15 +3877,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-22",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 02 — O saco",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "37b9940d5796b6d7e92946d817a2317a5baf078ab997fb5ae703117ad2482da1",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-12",
-      "render_path": "assets/aprovados/p-9067131270631468251.html"
+      "render_path": "assets/aprovados/p-9067131270631468251.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-3433580782782963746",
@@ -3599,15 +3921,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-24",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 02 — Toca-discos",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "4b9bca6d970dc47c3c90c21529e234fe91822238593363d2e8e58c3bcaed782b",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-12",
-      "render_path": "assets/aprovados/p-1631294835053839642.html"
+      "render_path": "assets/aprovados/p-1631294835053839642.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-1060635184429683028",
@@ -3615,15 +3950,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-25",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 02 — Maré elétrica",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "12ea4bad3478d9c8c2de989ce34bb7dd8b5a381dd6a4c2c847f1397de2e3e951",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-12",
-      "render_path": "assets/aprovados/p-1060635184429683028.html"
+      "render_path": "assets/aprovados/p-1060635184429683028.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-5996484249575087725",
@@ -3631,15 +3979,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-26",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Rastro de buggy",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "137194a5578ec712d95e9dda8579081ba45ee103defc8c76c1e21561d46b7e56",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-12",
-      "render_path": "assets/aprovados/p-5996484249575087725.html"
+      "render_path": "assets/aprovados/p-5996484249575087725.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-2779825568117419349",
@@ -3647,15 +4008,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-27",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 02 — Maré e vitrine",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "6e33dad4be979201e9fdc3c6e53b840573aae9292a1add791ea6d7ad83db891c",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-12",
-      "render_path": "assets/aprovados/p-2779825568117419349.html"
+      "render_path": "assets/aprovados/p-2779825568117419349.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-2841322636385273053",
@@ -3663,15 +4037,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-28",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 02 — Quadros não tirados",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "d28fc52feec4d1e62b969802ac4b53fee198642498bc39c2301a1188c8cbbfa0",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-12",
-      "render_path": "assets/aprovados/p-2841322636385273053.html"
+      "render_path": "assets/aprovados/p-2841322636385273053.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-8040130154531157438",
@@ -3679,15 +4066,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-29",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — A mesa",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "af0903e00fd7e890359e5d4be9b3613ddb055a7811de46bf64921bbe64fcd4f1",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-13",
-      "render_path": "assets/aprovados/p-8040130154531157438.html"
+      "render_path": "assets/aprovados/p-8040130154531157438.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-6871936968174198358",
@@ -3695,15 +4095,28 @@
       "author": "Saavedra",
       "publication_date": "2009-09-30",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — A fila",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "9070f441998c4ce58a150e4ee6f1f202153e7f247e0399e09cabddf36e0ecf20",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-13",
-      "render_path": "assets/aprovados/p-6871936968174198358.html"
+      "render_path": "assets/aprovados/p-6871936968174198358.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-5165066304768561509",
@@ -3711,15 +4124,28 @@
       "author": "Saavedra",
       "publication_date": "2009-10-01",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — A cortina",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "52373451ad94e3503d361171415456511910e5d74f2a19ffd519e29bc16390a4",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-13",
-      "render_path": "assets/aprovados/p-5165066304768561509.html"
+      "render_path": "assets/aprovados/p-5165066304768561509.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-6753443650622301942",
@@ -3727,15 +4153,28 @@
       "author": "Saavedra",
       "publication_date": "2009-10-02",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — O grupo",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "8ad373a307dcf9f240431820e0ce6dd9650d81a47b51a15e33df7cbca9483c55",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-13",
-      "render_path": "assets/aprovados/p-6753443650622301942.html"
+      "render_path": "assets/aprovados/p-6753443650622301942.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-4103520854312803644",
@@ -3758,15 +4197,28 @@
       "author": "Saavedra",
       "publication_date": "2009-10-04",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — A casa e a venda",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "225e34c70b38d187f5a198d4506d65da53c7f995fd20771ac9ddc7a655a759e5",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-13",
-      "render_path": "assets/aprovados/p-6378064402504987838.html"
+      "render_path": "assets/aprovados/p-6378064402504987838.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-2106451031212857194",
@@ -3774,15 +4226,28 @@
       "author": "Saavedra",
       "publication_date": "2009-10-05",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Ver de perto",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "ef11596cc6204a3250769cc8592b661516a4fffcb89e4ae73e5e854e93fe2869",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-13",
-      "render_path": "assets/aprovados/p-2106451031212857194.html"
+      "render_path": "assets/aprovados/p-2106451031212857194.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-491042961358359960",
@@ -3790,15 +4255,28 @@
       "author": "Saavedra",
       "publication_date": "2009-10-06",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Máscaras",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "95e07e97ce535706380f8ab1555da91eea8e001c2bbb65f6a8d4da78931f4dbd",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-13",
-      "render_path": "assets/aprovados/p-491042961358359960.html"
+      "render_path": "assets/aprovados/p-491042961358359960.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-8753943792164162085",
@@ -4121,15 +4599,28 @@
       "author": "Saavedra",
       "publication_date": "2009-10-10",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Um pouco de atenção",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "cbc5dd558f509b3fbc7067c0e61dccd5d3fc0eb590520de3da351c8a2cb0a0a2",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-13",
-      "render_path": "assets/aprovados/p-5290679311490583841.html"
+      "render_path": "assets/aprovados/p-5290679311490583841.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-2262134756778442412",
@@ -4137,15 +4628,28 @@
       "author": "Saavedra",
       "publication_date": "2009-10-11",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Perfis partidos",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "d0bbcc865f97b8fb9d9a6d7054add1aa7e4a6280bba788498ebb9d8d14282b33",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-13",
-      "render_path": "assets/aprovados/p-2262134756778442412.html"
+      "render_path": "assets/aprovados/p-2262134756778442412.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-6375781908113509666",
@@ -4153,15 +4657,28 @@
       "author": "Saavedra",
       "publication_date": "2009-10-12",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Fast forward",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "ed00f69f31f00a00099fbfba95d578b7c8cd07445e7f67c0a094449a74bec886",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-13",
-      "render_path": "assets/aprovados/p-6375781908113509666.html"
+      "render_path": "assets/aprovados/p-6375781908113509666.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-4500720981578299805",
@@ -4169,15 +4686,28 @@
       "author": "Saavedra",
       "publication_date": "2009-10-13",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Espelho d'água",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "c46b4fafe98946f901363956d54b3f1a678db7f19a5a45ff630946beaee026b7",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-14",
-      "render_path": "assets/aprovados/p-4500720981578299805.html"
+      "render_path": "assets/aprovados/p-4500720981578299805.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-4087398884562101385",
@@ -4185,15 +4715,28 @@
       "author": "Saavedra",
       "publication_date": "2009-10-14",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 02 — Sete cortes",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "c8a063dd4c42ca04dc3e8015dd3cdfe96b9ce5e2aa4b9125f3f0140da248247a",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-14",
-      "render_path": "assets/aprovados/p-4087398884562101385.html"
+      "render_path": "assets/aprovados/p-4087398884562101385.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-8192549122197207186",
@@ -4827,15 +5370,28 @@
       "author": "Angelus",
       "publication_date": "2009-10-20",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 02",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "7e86a24e0e53e2bedc9bbc8f73c514d80170eb9cda0615f6dfcc8a4a04832053",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-14",
-      "render_path": "assets/aprovados/p-445830969091130784.html"
+      "render_path": "assets/aprovados/p-445830969091130784.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-2502563284993760051",
@@ -4843,15 +5399,28 @@
       "author": "Angelus",
       "publication_date": "2009-10-21",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Anéis",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "76bc2f6f0bfe29be868334d6b6a2c517c594b5d711b9db6db8dde13e984b0ebc",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-14",
-      "render_path": "assets/aprovados/p-2502563284993760051.html"
+      "render_path": "assets/aprovados/p-2502563284993760051.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-8071292766523162767",
@@ -4859,15 +5428,28 @@
       "author": "Angelus",
       "publication_date": "2009-10-22",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 02 — A janela projetada",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "e67a6b9c8e2709bd7fc389ecdee99a7b610b282ec3956a1a4221f859588010ad",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-14",
-      "render_path": "assets/aprovados/p-8071292766523162767.html"
+      "render_path": "assets/aprovados/p-8071292766523162767.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-3437266012289396189",
@@ -4875,15 +5457,28 @@
       "author": "Angelus",
       "publication_date": "2009-10-23",
       "study_state": "approved",
-      "approved_version": null,
+      "approved_version": "Estudo 01 — Um só dia",
       "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
       "approved_html_sha256": "4edf600b5edaa2d3482147726437dababd1d20a4269c3845fa7f17c8423d3b56",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "awaiting_push_and_public_verification",
-      "functional_homologation": "not_confirmed",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
       "batch": "lote-14",
-      "render_path": "assets/aprovados/p-3437266012289396189.html"
+      "render_path": "assets/aprovados/p-3437266012289396189.html",
+      "public_verification": {
+        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+        "pages_run": 51536709586,
+        "date": "2026-12-24",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      },
+      "integration_status": "integrated_release_live_verified"
     },
     {
       "id": "p-4050297181759723321",
@@ -4898,7 +5493,14 @@
       "module": "assets/algo-homem-estudo01.js",
       "deployment": "pages_confirmed",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": null,
+      "pending_alternative_approval": {
+        "approved_version": "Estudo 02 — O abismo",
+        "approved_html_sha256": "ca445969a19aaf060f9c67a2d18ae72c70a90f31fc99d62d317a327add33f5e3",
+        "date": "2026-12-23",
+        "status": "approved_alternative_not_promoted",
+        "reason": "Equilíbrio instável — revisão 1 already published; explicit replacement not given; preserve existing presentation and exact alternative."
+      }
     },
     {
       "id": "p-1628240590330104156",
@@ -9520,9 +10122,34 @@
     "integrated_total": 166,
     "published_batch_entries": 46,
     "publication_scope": "46 composições aprovadas (lotes 10–13 completos; 6 do lote 14)",
-    "deployment": "awaiting_push",
-    "public_verification": "pending",
-    "next_action": "Verificar GitHub Pages e cada rota pública; continuar o lote 14 (6 integrados; Algo Assim, Homem mantém a versão já publicada)."
+    "deployment": "success",
+    "public_verification": "verified_on_public_site",
+    "next_action": "Não reabrir obras integradas. Recuperar mídias das três obras sem estudo aprovado e manter Escrita retida até certificação autoral. Preservar Algo Assim, Homem na versão publicada; alternativa aprovada arquivada, sem substituição explícita.",
+    "integration_commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+    "pages_run": 51536709586,
+    "public_route_checks": 92,
+    "remaining_holds": [
+      {
+        "id": "p-921942397207799434",
+        "title": "Meshuggah, obZeno, 5*",
+        "reason": "Imagem original meshuggah_obzeno_29k.jpg pendente; áudio recuperado."
+      },
+      {
+        "id": "p-333292607390581403",
+        "title": "Irlanda do Norte",
+        "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
+      },
+      {
+        "id": "p-8812773331083856423",
+        "title": "Arnold Antunes, Live in the Studio: 5*",
+        "reason": "Fotografia original pendente; gravação recuperada."
+      },
+      {
+        "id": "p-1663457707945711118",
+        "title": "Escrita",
+        "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
+      }
+    ]
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
@@ -9572,31 +10199,40 @@
     ]
   },
   "active_study_checkpoint": {
-    "batch": "lote-10",
-    "approved_batch_entries": 4,
-    "integrated_total": 120,
+    "batch": "lote-14",
+    "approved_new_compositions_published": 6,
+    "approved_alternative_not_promoted": 1,
+    "integrated_total": 166,
     "last_approval": {
-      "id": "p-3974530358063486058",
-      "title": "Saturdays",
-      "variant": "estudo-03-painel-de-partidas",
-      "sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c"
+      "id": "p-3437266012289396189",
+      "title": "Ricardo Reis: As Rosas",
+      "variant": "Estudo 01 — Um só dia",
+      "sha256": "4edf600b5edaa2d3482147726437dababd1d20a4269c3845fa7f17c8423d3b56"
     },
-    "last_decision": {
-      "id": "p-3974530358063486058",
-      "title": "Saturdays",
-      "variant": "estudo-03-painel-de-partidas",
-      "sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
-      "decision": "approved",
-      "date": "2026-12-22",
-      "evidence": "Miguel, 22/12/2026, em correção explícita da retomada no Claude, confirmou que o HTML anexado Saturdays-Estudo-03-Painel-de-partidas.html era a versão aprovada. A decisão identifica inequivocamente 782753 bytes, SHA-256 5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c. Aprovação estética; sem publicação individual."
-    },
-    "next_study": {
-      "id": "p-189159697157993321",
-      "title": "The End",
-      "batch": "lote-10",
-      "state": "no_individual_review_recorded"
-    },
-    "next_action": "Lote 10: 4/10 aprovações, 120 composições integradas. Saturdays Estudo 03, Painel de partidas, aprovado e arquivado. The End: há uma proposta em conversa do Claude que não tem aprovação registrada; reconciliar o artefato e avaliar a coerência com a gramática aprovada antes de apresentar outra versão. Não reabrir Saturdays.",
+    "next_study": null,
+    "remaining_holds": [
+      {
+        "id": "p-921942397207799434",
+        "title": "Meshuggah, obZeno, 5*",
+        "reason": "Imagem original meshuggah_obzeno_29k.jpg pendente; áudio recuperado."
+      },
+      {
+        "id": "p-333292607390581403",
+        "title": "Irlanda do Norte",
+        "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
+      },
+      {
+        "id": "p-8812773331083856423",
+        "title": "Arnold Antunes, Live in the Studio: 5*",
+        "reason": "Fotografia original pendente; gravação recuperada."
+      },
+      {
+        "id": "p-1663457707945711118",
+        "title": "Escrita",
+        "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
+      }
+    ],
+    "next_action": "Não reabrir obras integradas. Recuperar mídias das três obras sem estudo aprovado e manter Escrita retida até certificação autoral. Preservar Algo Assim, Homem na versão publicada; alternativa aprovada arquivada, sem substituição explícita.",
     "audio_policy": {
       "date": "2026-12-20",
       "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
@@ -9606,21 +10242,39 @@
       "candidate_commit": "c76a00e3924f900c8e8bb6ae1893e43558457ce4",
       "assessment": "Candidato parcial isolado: ramo audio-local-autoplay-20261220-candidate, commit c76a00e3924f900c8e8bb6ae1893e43558457ce4, base d14bccfc5b0667a2b933bb62a926b60475928766. assets/site.js, index.html, assets/musica-escuta-nav.js e audit/test-audio-local.cjs. Núcleo de reprodução genérica: resolução estrita dos caminhos locais, retomada e sequência, tentativa de início por visita nas rotas genéricas ainda não individualizadas; Matins usa o mesmo player e Música e Silêncio passa a tentar início na entrada. Removidos fallback e link para fontes sonoras na camada genérica; controles preservados. Ensaio Node com doubles: 80/80 referências do inventário resolvidas para caminhos MP3 locais, bloqueio de autoplay, pausa/retomada, troca, sequência, URL não mapeada e saída de rota. Blobs dos três arquivos confirmados pelo hash Git. Ainda não abrange todos os módulos individualizados (incluindo ports shadow/iframe e opt-ins), nem teste real de navegador; sem merge, sem implantação. Nenhum arquivo aprovado modificado."
     },
-    "current_study": {
-      "date": "2026-12-22",
-      "variant_id": "estudo-03-painel-de-partidas",
-      "variant_name": "Estudo 03 — Painel de partidas",
-      "html_file": "Saturdays-Estudo-03-Painel-de-partidas.html",
-      "html_sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
-      "html_bytes": 782753,
-      "state": "aesthetically_approved",
-      "archives": "HTML privado no Drive e na Library, ambos recuperados e comparados com o arquivo local por SHA-256; acesso preservado. Buscar pelo nome exato e conferir hash.",
-      "contains_original_media": true,
-      "media_reconciliation": "O MP3 embutido tem 583808 bytes, SHA-256 4e9b85472e537a90a0bc7c7050a2a1aaf05f3c56073f6910aafe7f98fe442051, idêntico ao arquivo canônico já existente no GitHub. Na integração técnica futura, aplicar a regra transversal de áudio no GitHub sem modificar o HTML imutável arquivado.",
-      "design": "Painel de partidas com 27 células em nove colunas e letras que alternam cinco excertos literais de versos, animação de caracteres e acionamento do painel. Campo persistente à esquerda, título Georgia, corpo Georgia, metadados Arial, papel quase branco, grafite e amarelo de contraste. Faixa gráfica de 30dvh nas telas estreitas, modo Só conteúdo e player único. Preservar esta solução autoral exata; não confundir com a variante Another saturday.",
-      "tests": "HTML anexado pelo autor, cópias privadas do Drive e da Library recuperadas e SHA-256 idêntico ao arquivo local. Cotejo das palavras, versos, estrofes e data de escrita com o corpo autoral do Estudo 01 previamente reconciliado: idênticos, com apenas quebra técnica inicial antes de Today; data alinhada à direita e em itálico. MP3 incorporado decodificado: 583808 bytes e SHA-256 idêntico ao MP3 canônico do GitHub. Sem novo teste de renderização ou reprodução por esta operação; não reabrir avaliação já aprovada.",
-      "approval_evidence": "Miguel, 22/12/2026, em correção explícita da retomada no Claude, confirmou que o HTML anexado Saturdays-Estudo-03-Painel-de-partidas.html era a versão aprovada. A decisão identifica inequivocamente 782753 bytes, SHA-256 5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c. Aprovação estética; sem publicação individual.",
-      "approved_on": "2026-12-22"
+    "publication": {
+      "batches": "lote-10 a lote-14",
+      "integrated_total": 166,
+      "published_batch_entries": 46,
+      "publication_scope": "46 composições aprovadas (lotes 10–13 completos; 6 do lote 14)",
+      "deployment": "success",
+      "public_verification": "verified_on_public_site",
+      "next_action": "Não reabrir obras integradas. Recuperar mídias das três obras sem estudo aprovado e manter Escrita retida até certificação autoral. Preservar Algo Assim, Homem na versão publicada; alternativa aprovada arquivada, sem substituição explícita.",
+      "integration_commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+      "pages_run": 51536709586,
+      "public_route_checks": 92,
+      "remaining_holds": [
+        {
+          "id": "p-921942397207799434",
+          "title": "Meshuggah, obZeno, 5*",
+          "reason": "Imagem original meshuggah_obzeno_29k.jpg pendente; áudio recuperado."
+        },
+        {
+          "id": "p-333292607390581403",
+          "title": "Irlanda do Norte",
+          "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
+        },
+        {
+          "id": "p-8812773331083856423",
+          "title": "Arnold Antunes, Live in the Studio: 5*",
+          "reason": "Fotografia original pendente; gravação recuperada."
+        },
+        {
+          "id": "p-1663457707945711118",
+          "title": "Escrita",
+          "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
+        }
+      ]
     }
   },
   "previous_checkpoint_lote09": {
@@ -9687,6 +10341,58 @@
         "state": "no_individual_review_recorded"
       },
       "next_action": "Iniciar lote 10 com O Paul da Serra; retomar regra sonora transversal em candidato separado."
+    }
+  },
+  "previous_checkpoint_lote10": {
+    "batch": "lote-10",
+    "approved_batch_entries": 4,
+    "integrated_total": 120,
+    "last_approval": {
+      "id": "p-3974530358063486058",
+      "title": "Saturdays",
+      "variant": "estudo-03-painel-de-partidas",
+      "sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c"
+    },
+    "last_decision": {
+      "id": "p-3974530358063486058",
+      "title": "Saturdays",
+      "variant": "estudo-03-painel-de-partidas",
+      "sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
+      "decision": "approved",
+      "date": "2026-12-22",
+      "evidence": "Miguel, 22/12/2026, em correção explícita da retomada no Claude, confirmou que o HTML anexado Saturdays-Estudo-03-Painel-de-partidas.html era a versão aprovada. A decisão identifica inequivocamente 782753 bytes, SHA-256 5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c. Aprovação estética; sem publicação individual."
+    },
+    "next_study": {
+      "id": "p-189159697157993321",
+      "title": "The End",
+      "batch": "lote-10",
+      "state": "no_individual_review_recorded"
+    },
+    "next_action": "Lote 10: 4/10 aprovações, 120 composições integradas. Saturdays Estudo 03, Painel de partidas, aprovado e arquivado. The End: há uma proposta em conversa do Claude que não tem aprovação registrada; reconciliar o artefato e avaliar a coerência com a gramática aprovada antes de apresentar outra versão. Não reabrir Saturdays.",
+    "audio_policy": {
+      "date": "2026-12-20",
+      "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
+      "inventory_status": "80/80 referências nas obras com originalAudio encontram mapeamento para arquivos existentes no GitHub; 138 MP3 no diretório local; ainda não verifica comportamento público.",
+      "status": "partial_candidate_not_deployed",
+      "candidate_branch": "audio-local-autoplay-20261220-candidate",
+      "candidate_commit": "c76a00e3924f900c8e8bb6ae1893e43558457ce4",
+      "assessment": "Candidato parcial isolado: ramo audio-local-autoplay-20261220-candidate, commit c76a00e3924f900c8e8bb6ae1893e43558457ce4, base d14bccfc5b0667a2b933bb62a926b60475928766. assets/site.js, index.html, assets/musica-escuta-nav.js e audit/test-audio-local.cjs. Núcleo de reprodução genérica: resolução estrita dos caminhos locais, retomada e sequência, tentativa de início por visita nas rotas genéricas ainda não individualizadas; Matins usa o mesmo player e Música e Silêncio passa a tentar início na entrada. Removidos fallback e link para fontes sonoras na camada genérica; controles preservados. Ensaio Node com doubles: 80/80 referências do inventário resolvidas para caminhos MP3 locais, bloqueio de autoplay, pausa/retomada, troca, sequência, URL não mapeada e saída de rota. Blobs dos três arquivos confirmados pelo hash Git. Ainda não abrange todos os módulos individualizados (incluindo ports shadow/iframe e opt-ins), nem teste real de navegador; sem merge, sem implantação. Nenhum arquivo aprovado modificado."
+    },
+    "current_study": {
+      "date": "2026-12-22",
+      "variant_id": "estudo-03-painel-de-partidas",
+      "variant_name": "Estudo 03 — Painel de partidas",
+      "html_file": "Saturdays-Estudo-03-Painel-de-partidas.html",
+      "html_sha256": "5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c",
+      "html_bytes": 782753,
+      "state": "aesthetically_approved",
+      "archives": "HTML privado no Drive e na Library, ambos recuperados e comparados com o arquivo local por SHA-256; acesso preservado. Buscar pelo nome exato e conferir hash.",
+      "contains_original_media": true,
+      "media_reconciliation": "O MP3 embutido tem 583808 bytes, SHA-256 4e9b85472e537a90a0bc7c7050a2a1aaf05f3c56073f6910aafe7f98fe442051, idêntico ao arquivo canônico já existente no GitHub. Na integração técnica futura, aplicar a regra transversal de áudio no GitHub sem modificar o HTML imutável arquivado.",
+      "design": "Painel de partidas com 27 células em nove colunas e letras que alternam cinco excertos literais de versos, animação de caracteres e acionamento do painel. Campo persistente à esquerda, título Georgia, corpo Georgia, metadados Arial, papel quase branco, grafite e amarelo de contraste. Faixa gráfica de 30dvh nas telas estreitas, modo Só conteúdo e player único. Preservar esta solução autoral exata; não confundir com a variante Another saturday.",
+      "tests": "HTML anexado pelo autor, cópias privadas do Drive e da Library recuperadas e SHA-256 idêntico ao arquivo local. Cotejo das palavras, versos, estrofes e data de escrita com o corpo autoral do Estudo 01 previamente reconciliado: idênticos, com apenas quebra técnica inicial antes de Today; data alinhada à direita e em itálico. MP3 incorporado decodificado: 583808 bytes e SHA-256 idêntico ao MP3 canônico do GitHub. Sem novo teste de renderização ou reprodução por esta operação; não reabrir avaliação já aprovada.",
+      "approval_evidence": "Miguel, 22/12/2026, em correção explícita da retomada no Claude, confirmou que o HTML anexado Saturdays-Estudo-03-Painel-de-partidas.html era a versão aprovada. A decisão identifica inequivocamente 782753 bytes, SHA-256 5f2c2789b1f798040d25a9335bc672ccdc52e7c9b7f2a71b7917ceb0a3e0ac2c. Aprovação estética; sem publicação individual.",
+      "approved_on": "2026-12-22"
     }
   }
 }

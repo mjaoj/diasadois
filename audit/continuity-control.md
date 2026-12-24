@@ -1208,3 +1208,11 @@ Todos os áudios associados a obras do Dias a Dois devem ser armazenados no repo
 | 14 | Ringing Tune | `76bc2f6f0bfe29be868334d6b6a2c517c594b5d711b9db6db8dde13e984b0ebc` |
 | 14 | Ian Hamilton | `e67a6b9c8e2709bd7fc389ecdee99a7b610b282ec3956a1a4221f859588010ad` |
 | 14 | Ricardo Reis: As Rosas | `4edf600b5edaa2d3482147726437dababd1d20a4269c3845fa7f17c8423d3b56` |
+
+
+## 24/12/2026 — publicação efetiva dos lotes 10–14 e encerramento do passivo
+
+- O push local de 33b336f foi recusado (HTTP 403; conta fonUFAL, sem escrita no repositório mjaoj). A conexão autorizada do titular mjaoj permitiu transferir os 51 arquivos em objeto Git com árvore rigorosamente idêntica a 33b336f (8d112614abb521e724f5060d05c594cb546fd987); main avançou sem força para [5ac3e4e](https://github.com/mjaoj/diasadois/commit/5ac3e4e35c31c774a36a017fd9a8a0661ce05973). Cópia local reconciliada, commit anterior preservado localmente. Nenhuma permissão alterada.
+- [GitHub Pages 51536709586](https://github.com/mjaoj/diasadois/actions/runs/51536709586) concluído com sucesso para o commit. Todas as 46 rotas públicas (92 aberturas, Chromium 1280×800 e 390×844) exibiram a composição individual e ocultaram a camada genérica; zero exceções JS e zero rolagem horizontal. 46/46 SHA-256 dos HTMLs aprovados confirmados na árvore Git exata. Quatro URLs sonoras do próprio site responderam HTTP 200 por HEAD, sete elementos têm mídia incorporada; reprodução efetiva não foi ouvida neste ensaio. Preservados testes locais anteriores de interações.
+- 166 de 170 composições integradas; 120 anteriores preservadas, sem alterações em seus módulos. Lotes 10–13 completos (40); seis novas do lote 14. Algo Assim, Homem mantém Equilíbrio instável — revisão 1; Estudo 02 O abismo arquivado como alternativa aprovada sem substituir. Escrita permanece fac-símile, sem camada textual não certificada. Três obras sem aprovação individual continuam isoladas por mídia original pendente: Meshuggah, Irlanda do Norte, Arnold Antunes.
+- Correção de continuidade: versões aprovadas explicitadas no registro, estado de implantação corrigido, active_study_checkpoint atualizado (cursor anterior guardado como histórico). Nenhuma das obras já integradas deve ser reapresentada. Não iniciar novos estudos automaticamente.
