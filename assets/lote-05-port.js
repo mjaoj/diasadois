@@ -36,7 +36,7 @@ function draw(){let idx=Math.floor(player.currentTime/.08);bars.forEach((el,i)=>
 const generic=document.getElementById('generic');if(!generic)return;
 const sources=new Map(entries.map(e=>[e.id,e]));let current=null,pending=null;
 const nativeHeader=()=>document.querySelector('body>header')?.getBoundingClientRect().height||64;
-const eligible=()=>{const id=document.body.dataset.page;return !generic.hidden&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&sources.has(id)?id:null};
+const eligible=()=>{const id=document.body.dataset.page;return !generic.hidden&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&id!=='p-2912986941400061549'&&sources.has(id)?id:null};
 function release(c){if(!c)return;c.abort.abort();for(const k of c.frames)cancelAnimationFrame(k);for(const a of c.shadow?.querySelectorAll('audio,video')||[]){a.pause();a.removeAttribute('src');a.load()}for(const d of c.shadow?.querySelectorAll('dialog[open]')||[])d.close();c.root?.remove()}
 function unmount(){if(pending){release(pending);pending=null}if(current){release(current);current=null}generic.classList.remove('lote05-active')}
 const scopeCss=s=>s.replace(/(^|[{}])([^{}]+)\{/g,(m,b,sel)=>b+(/^\s*@/.test(sel)?sel:sel.replace(/:root\b|(?<![.\w-])(?:html|body)(?![\w-])/g,'.port-body'))+'{').replace(/(top:)52px(?=[;}])/g,'$1var(--native-head)').replace(/(100d?vh\s*-\s*)52px/g,'$1var(--native-head)');

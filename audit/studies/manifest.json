@@ -3271,6 +3271,231 @@
       "tests": "HTML anexado pelo autor, cópias privadas do Drive e da Library recuperadas e SHA-256 idêntico ao arquivo local. Cotejo das palavras, versos, estrofes e data de escrita com o corpo autoral do Estudo 01 previamente reconciliado: idênticos, com apenas quebra técnica inicial antes de Today; data alinhada à direita e em itálico. MP3 incorporado decodificado: 583808 bytes e SHA-256 idêntico ao MP3 canônico do GitHub. Sem novo teste de renderização ou reprodução por esta operação; não reabrir avaliação já aprovada.",
       "functional_homologation": "not_confirmed",
       "publication": "approved_pending_batch"
+    },
+    {
+      "post_id": "p-8071292766523162767",
+      "title": "Ian Hamilton",
+      "variant_id": "estudo03-janela-ao-lado",
+      "variant_name": "Estudo 03 — Janela ao lado",
+      "date": "2026-12-24",
+      "state": "integrated",
+      "approved": true,
+      "approved_on": "2026-12-24",
+      "author_decision": "Miguel: «Os demais pode aprovar, mas remova espaços brancos antes e depois dos textos»; publicação autorizada na retomada de 24/12/2026. Home não aprovada.",
+      "integrated": true,
+      "html": {
+        "file": "Ian-Hamilton-Estudo-03-Janela-ao-lado.html",
+        "sha256": "f07709fe15a41f80026400bb4e9545fad50e15fcbf2150d0afc3ab4d5339bba4",
+        "bytes": 50511,
+        "archive": [
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-24",
+            "verified_sha256": "f07709fe15a41f80026400bb4e9545fad50e15fcbf2150d0afc3ab4d5339bba4",
+            "verified_bytes": 50511,
+            "shared": false
+          },
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-24",
+            "verified_sha256": "f07709fe15a41f80026400bb4e9545fad50e15fcbf2150d0afc3ab4d5339bba4",
+            "verified_bytes": 50511
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "433 caracteres, foto autoral idêntica."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [],
+      "tests": "Cotejo independente do conteúdo e mídia da variante aprovada; integração técnica preserva bytes.",
+      "functional_homologation": "pending_public_verification",
+      "publication": "pending_pages_verification",
+      "render_path": "assets/aprovados/p-8071292766523162767-estudo03-janela-ao-lado.html"
+    },
+    {
+      "post_id": "p-2106451031212857194",
+      "title": "Castanhas, Pitangas, Araçás e Cocos",
+      "variant_id": "estudo03-campo-de-visao",
+      "variant_name": "Estudo 03 — Campo de visão",
+      "date": "2026-12-24",
+      "state": "integrated",
+      "approved": true,
+      "approved_on": "2026-12-24",
+      "author_decision": "Miguel: «Os demais pode aprovar, mas remova espaços brancos antes e depois dos textos»; publicação autorizada na retomada de 24/12/2026. Home não aprovada.",
+      "integrated": true,
+      "html": {
+        "file": "Castanhas-Estudo-03-Campo-de-visao.html",
+        "sha256": "446feb7332d8870858c3b265a69d666c5669fa459a31f2eb92eea30b567c894c",
+        "bytes": 185672,
+        "archive": [
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-24",
+            "verified_sha256": "446feb7332d8870858c3b265a69d666c5669fa459a31f2eb92eea30b567c894c",
+            "verified_bytes": 185672,
+            "shared": false
+          },
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-24",
+            "verified_sha256": "446feb7332d8870858c3b265a69d666c5669fa459a31f2eb92eea30b567c894c",
+            "verified_bytes": 185672
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "6761 caracteres, foto autoral idêntica."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [],
+      "tests": "Cotejo independente do conteúdo e mídia da variante aprovada; integração técnica preserva bytes.",
+      "functional_homologation": "pending_public_verification",
+      "publication": "pending_pages_verification",
+      "render_path": "assets/aprovados/p-2106451031212857194-estudo03-campo-de-visao.html"
+    },
+    {
+      "post_id": "p-9067131270631468251",
+      "title": "Um Vigésimo Saco de Cajá",
+      "variant_id": "estudo03-os-nomes",
+      "variant_name": "Estudo 03 — Os nomes",
+      "date": "2026-12-24",
+      "state": "integrated",
+      "approved": true,
+      "approved_on": "2026-12-24",
+      "author_decision": "Miguel: «Os demais pode aprovar, mas remova espaços brancos antes e depois dos textos»; publicação autorizada na retomada de 24/12/2026. Home não aprovada.",
+      "integrated": true,
+      "html": {
+        "file": "Um-Vigesimo-Saco-de-Caja-Estudo-03-Os-nomes.html",
+        "sha256": "541bfd2faa8bdaf58e8f8502d9256766b51c0c94163ade5cd843900414d9907d",
+        "bytes": 192740,
+        "archive": [
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-24",
+            "verified_sha256": "541bfd2faa8bdaf58e8f8502d9256766b51c0c94163ade5cd843900414d9907d",
+            "verified_bytes": 192740,
+            "shared": false
+          },
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-24",
+            "verified_sha256": "541bfd2faa8bdaf58e8f8502d9256766b51c0c94163ade5cd843900414d9907d",
+            "verified_bytes": 192740
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Corpo literal idêntico ao retirar três números técnicos de botões anteriores; três fotos idênticas."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [],
+      "tests": "Cotejo independente do conteúdo e mídia da variante aprovada; integração técnica preserva bytes.",
+      "functional_homologation": "pending_public_verification",
+      "publication": "pending_pages_verification",
+      "render_path": "assets/aprovados/p-9067131270631468251-estudo03-os-nomes.html"
+    },
+    {
+      "post_id": "p-8547289000665143467",
+      "title": "A Guerra (Tripe i-xii)",
+      "variant_id": "folha-de-papel",
+      "variant_name": "Estudo — Folha de papel",
+      "date": "2026-12-24",
+      "state": "integrated",
+      "approved": true,
+      "approved_on": "2026-12-24",
+      "author_decision": "Substituição expressamente solicitada por Miguel com HTML anexado em 24/12/2026.",
+      "integrated": true,
+      "html": {
+        "file": "A-Guerra-Estudo-Folha-de-papel.html",
+        "sha256": "f27035dc811340db0898cc8b7146063240e074abcfe15521114d7862bf34b415",
+        "bytes": 240781,
+        "archive": [
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-24",
+            "verified_sha256": "f27035dc811340db0898cc8b7146063240e074abcfe15521114d7862bf34b415",
+            "verified_bytes": 240781,
+            "shared": false
+          },
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-24",
+            "verified_sha256": "f27035dc811340db0898cc8b7146063240e074abcfe15521114d7862bf34b415",
+            "verified_bytes": 240781
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "Seis segmentos de texto idênticos ao corpus, fotografia idêntica."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [],
+      "tests": "Cotejo independente do conteúdo e mídia da variante aprovada; integração técnica preserva bytes.",
+      "functional_homologation": "pending_public_verification",
+      "publication": "pending_pages_verification",
+      "render_path": "assets/aprovados/p-8547289000665143467-folha-de-papel.html"
+    },
+    {
+      "post_id": "p-2912986941400061549",
+      "title": "Arnaldo Antunes",
+      "variant_id": "uns-quadrados",
+      "variant_name": "Estudo — Uns quadrados",
+      "date": "2026-12-24",
+      "state": "integrated",
+      "approved": true,
+      "approved_on": "2026-12-24",
+      "author_decision": "Substituição expressamente solicitada por Miguel com HTML anexado em 24/12/2026.",
+      "integrated": true,
+      "html": {
+        "file": "Arnaldo-Antunes-Estudo-Uns-quadrados.html",
+        "sha256": "e57815a2885599365e72bdb066002a51c6b9b5e2b052f4d7005a495bcd6d997b",
+        "bytes": 2557827,
+        "archive": [
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-24",
+            "verified_sha256": "e57815a2885599365e72bdb066002a51c6b9b5e2b052f4d7005a495bcd6d997b",
+            "verified_bytes": 2557827,
+            "shared": false
+          },
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-24",
+            "verified_sha256": "e57815a2885599365e72bdb066002a51c6b9b5e2b052f4d7005a495bcd6d997b",
+            "verified_bytes": 2557827
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "2056 caracteres e quatro ligações autorais idênticos; áudio incorporado idêntico ao anteriormente aprovado e ao arquivo anexado por Miguel."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [],
+      "tests": "Cotejo independente do conteúdo e mídia da variante aprovada; integração técnica preserva bytes.",
+      "functional_homologation": "pending_public_verification",
+      "publication": "pending_pages_verification",
+      "render_path": "assets/aprovados/p-2912986941400061549-uns-quadrados.html",
+      "audio_delivery": {
+        "sha256": "6b7b443b7b6b198e6ea7a05e30450c4fb9b041ce3610d5062c225134fce7bdca",
+        "bytes": 1887384,
+        "evidence": "Áudio incorporado no arquivo anexado autorizado, idêntico ao anterior; nenhum áudio novo nem reprodução."
+      }
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."

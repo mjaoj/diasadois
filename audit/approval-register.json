@@ -596,17 +596,17 @@
       "author": "Saavedra",
       "publication_date": "2008-01-27",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Zero ou um",
-      "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 1dd10bb86d62667fda0c5662669c46e4d1a6fe330f147d01e7d24e8f8ce35c69.",
-      "approved_html_sha256": "1dd10bb86d62667fda0c5662669c46e4d1a6fe330f147d01e7d24e8f8ce35c69",
+      "approved_version": "Estudo — Uns quadrados",
+      "approval_evidence": "Substituição expressamente solicitada por Miguel com HTML anexado em 24/12/2026.",
+      "approved_html_sha256": "e57815a2885599365e72bdb066002a51c6b9b5e2b052f4d7005a495bcd6d997b",
       "integrated": true,
-      "module": "assets/lote-05-port.js",
-      "deployment": "pages_deployment_success_public_browser_pending",
-      "functional_homologation": "passed_archived_site_browser_public_pending",
-      "batch": "lote-05",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "pending_public_verification",
+      "batch": "revisoes-aprovadas-20261224",
       "approved_html_archive": "https://drive.google.com/file/d/1jnmmMAiti2hXFh1_tQiB-eNHvzBtooSn/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_status": "candidate_verified_awaiting_pages",
       "integration_prepared": true,
       "port_evidence": {
         "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
@@ -620,7 +620,20 @@
         "pages_run": 49999661434,
         "conclusion": "success",
         "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
-      }
+      },
+      "superseded_versions": [
+        {
+          "approved_version": "Estudo 01 — Zero ou um",
+          "approved_html_sha256": "1dd10bb86d62667fda0c5662669c46e4d1a6fe330f147d01e7d24e8f8ce35c69",
+          "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 1dd10bb86d62667fda0c5662669c46e4d1a6fe330f147d01e7d24e8f8ce35c69.",
+          "module": "assets/lote-05-port.js",
+          "functional_homologation": "passed_archived_site_browser_public_pending",
+          "deployment": "pages_deployment_success_public_browser_pending",
+          "batch": "lote-05",
+          "integration_status": "integrated_deployed_public_verification_pending"
+        }
+      ],
+      "render_path": "assets/aprovados/p-2912986941400061549-uns-quadrados.html"
     },
     {
       "id": "p-5359564701190078618",
@@ -3929,28 +3942,41 @@
       "author": "Saavedra",
       "publication_date": "2009-09-22",
       "study_state": "approved",
-      "approved_version": "Estudo 02 — O saco",
-      "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
-      "approved_html_sha256": "37b9940d5796b6d7e92946d817a2317a5baf078ab997fb5ae703117ad2482da1",
+      "approved_version": "Estudo 03 — Os nomes",
+      "approval_evidence": "Miguel: «Os demais pode aprovar, mas remova espaços brancos antes e depois dos textos»; publicação autorizada na retomada de 24/12/2026. Home não aprovada.",
+      "approved_html_sha256": "541bfd2faa8bdaf58e8f8502d9256766b51c0c94163ade5cd843900414d9907d",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
-      "batch": "lote-12",
-      "render_path": "assets/aprovados/p-9067131270631468251.html",
-      "public_verification": {
-        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-        "pages_run": 51536709586,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
-        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
-      },
-      "integration_status": "integrated_release_live_verified"
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "pending_public_verification",
+      "batch": "revisoes-aprovadas-20261224",
+      "render_path": "assets/aprovados/p-9067131270631468251-estudo03-os-nomes.html",
+      "integration_status": "candidate_verified_awaiting_pages",
+      "superseded_versions": [
+        {
+          "approved_version": "Estudo 02 — O saco",
+          "approved_html_sha256": "37b9940d5796b6d7e92946d817a2317a5baf078ab997fb5ae703117ad2482da1",
+          "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
+          "module": "assets/aprovados/port.js",
+          "render_path": "assets/aprovados/p-9067131270631468251.html",
+          "public_verification": {
+            "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+            "pages_run": 51536709586,
+            "date": "2026-12-24",
+            "routes": [
+              "1280x800",
+              "390x844"
+            ],
+            "status": "render_verified",
+            "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+            "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+          },
+          "functional_homologation": "public_render_verified_prior_local_interaction_tests",
+          "deployment": "verified_on_public_site",
+          "batch": "lote-12",
+          "integration_status": "integrated_release_live_verified"
+        }
+      ]
     },
     {
       "id": "p-3433580782782963746",
@@ -4278,28 +4304,41 @@
       "author": "Saavedra",
       "publication_date": "2009-10-05",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Ver de perto",
-      "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
-      "approved_html_sha256": "ef11596cc6204a3250769cc8592b661516a4fffcb89e4ae73e5e854e93fe2869",
+      "approved_version": "Estudo 03 — Campo de visão",
+      "approval_evidence": "Miguel: «Os demais pode aprovar, mas remova espaços brancos antes e depois dos textos»; publicação autorizada na retomada de 24/12/2026. Home não aprovada.",
+      "approved_html_sha256": "446feb7332d8870858c3b265a69d666c5669fa459a31f2eb92eea30b567c894c",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
-      "batch": "lote-13",
-      "render_path": "assets/aprovados/p-2106451031212857194.html",
-      "public_verification": {
-        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-        "pages_run": 51536709586,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
-        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
-      },
-      "integration_status": "integrated_release_live_verified"
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "pending_public_verification",
+      "batch": "revisoes-aprovadas-20261224",
+      "render_path": "assets/aprovados/p-2106451031212857194-estudo03-campo-de-visao.html",
+      "integration_status": "candidate_verified_awaiting_pages",
+      "superseded_versions": [
+        {
+          "approved_version": "Estudo 01 — Ver de perto",
+          "approved_html_sha256": "ef11596cc6204a3250769cc8592b661516a4fffcb89e4ae73e5e854e93fe2869",
+          "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
+          "module": "assets/aprovados/port.js",
+          "render_path": "assets/aprovados/p-2106451031212857194.html",
+          "public_verification": {
+            "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+            "pages_run": 51536709586,
+            "date": "2026-12-24",
+            "routes": [
+              "1280x800",
+              "390x844"
+            ],
+            "status": "render_verified",
+            "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+            "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+          },
+          "functional_homologation": "public_render_verified_prior_local_interaction_tests",
+          "deployment": "verified_on_public_site",
+          "batch": "lote-13",
+          "integration_status": "integrated_release_live_verified"
+        }
+      ]
     },
     {
       "id": "p-491042961358359960",
@@ -5480,28 +5519,41 @@
       "author": "Angelus",
       "publication_date": "2009-10-22",
       "study_state": "approved",
-      "approved_version": "Estudo 02 — A janela projetada",
-      "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
-      "approved_html_sha256": "e67a6b9c8e2709bd7fc389ecdee99a7b610b282ec3956a1a4221f859588010ad",
+      "approved_version": "Estudo 03 — Janela ao lado",
+      "approval_evidence": "Miguel: «Os demais pode aprovar, mas remova espaços brancos antes e depois dos textos»; publicação autorizada na retomada de 24/12/2026. Home não aprovada.",
+      "approved_html_sha256": "f07709fe15a41f80026400bb4e9545fad50e15fcbf2150d0afc3ab4d5339bba4",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
-      "batch": "lote-14",
-      "render_path": "assets/aprovados/p-8071292766523162767.html",
-      "public_verification": {
-        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-        "pages_run": 51536709586,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
-        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
-      },
-      "integration_status": "integrated_release_live_verified"
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "pending_public_verification",
+      "batch": "revisoes-aprovadas-20261224",
+      "render_path": "assets/aprovados/p-8071292766523162767-estudo03-janela-ao-lado.html",
+      "integration_status": "candidate_verified_awaiting_pages",
+      "superseded_versions": [
+        {
+          "approved_version": "Estudo 02 — A janela projetada",
+          "approved_html_sha256": "e67a6b9c8e2709bd7fc389ecdee99a7b610b282ec3956a1a4221f859588010ad",
+          "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
+          "module": "assets/aprovados/port.js",
+          "render_path": "assets/aprovados/p-8071292766523162767.html",
+          "public_verification": {
+            "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+            "pages_run": 51536709586,
+            "date": "2026-12-24",
+            "routes": [
+              "1280x800",
+              "390x844"
+            ],
+            "status": "render_verified",
+            "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+            "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+          },
+          "functional_homologation": "public_render_verified_prior_local_interaction_tests",
+          "deployment": "verified_on_public_site",
+          "batch": "lote-14",
+          "integration_status": "integrated_release_live_verified"
+        }
+      ]
     },
     {
       "id": "p-3437266012289396189",
@@ -9916,15 +9968,15 @@
       "author": "Angelus",
       "publication_date": "2009-11-20",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Aparição, ameaça, horizonte",
-      "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
-      "approved_html_sha256": "d51a3dcb8353e69ade58a21eb1e1f8d3b50725f70ca9f1c7cc1837b8ef53a395",
+      "approved_version": "Estudo — Folha de papel",
+      "approval_evidence": "Substituição expressamente solicitada por Miguel com HTML anexado em 24/12/2026.",
+      "approved_html_sha256": "f27035dc811340db0898cc8b7146063240e074abcfe15521114d7862bf34b415",
       "integrated": true,
-      "module": "assets/a-guerra-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
-      "batch": "lote-03",
-      "integration_status": "integrated_release_live_verified",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "pending_public_verification",
+      "batch": "revisoes-aprovadas-20261224",
+      "integration_status": "candidate_verified_awaiting_pages",
       "work_record_commit": "fe3b13a780e9ca9c426387babc13d287a25d5e94",
       "integration_prepared": true,
       "port_evidence": {
@@ -9932,16 +9984,29 @@
         "source": "Atom canônico e HTML aprovado confrontados; sem alteração estética",
         "test": "Chromium em desktop e 390×844; montagem, mídia local, ampliação e modo conteúdo; Blogger bloqueado."
       },
-      "public_verification": {
-        "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
-        "pages_run": 49906468751,
-        "date": "2026-12-16",
-        "browser": "Chromium",
-        "route": "#p-8547289000665143467",
-        "composition_rendered": true,
-        "legacy_hidden": true,
-        "media_checked": true
-      }
+      "superseded_versions": [
+        {
+          "approved_version": "Estudo 01 — Aparição, ameaça, horizonte",
+          "approved_html_sha256": "d51a3dcb8353e69ade58a21eb1e1f8d3b50725f70ca9f1c7cc1837b8ef53a395",
+          "approval_evidence": "Miguel, 15/12/2026: «aprovado» após apresentação da prévia.",
+          "module": "assets/a-guerra-port.js",
+          "public_verification": {
+            "source_commit": "6af08b43e87934e432cc5e2fe77a9c169d57ed91",
+            "pages_run": 49906468751,
+            "date": "2026-12-16",
+            "browser": "Chromium",
+            "route": "#p-8547289000665143467",
+            "composition_rendered": true,
+            "legacy_hidden": true,
+            "media_checked": true
+          },
+          "functional_homologation": "passed_integrated_browser",
+          "deployment": "verified_on_public_site",
+          "batch": "lote-03",
+          "integration_status": "integrated_release_live_verified"
+        }
+      ],
+      "render_path": "assets/aprovados/p-8547289000665143467-folha-de-papel.html"
     },
     {
       "id": "p-4579250933649195539",
@@ -10188,17 +10253,14 @@
     }
   ],
   "latest_checkpoint": {
-    "batches": "Publicação expressamente autorizada: Irlanda do Norte",
+    "batches": "Cinco revisões aprovadas individualmente",
     "integrated_total": 170,
-    "published_batch_entries": 1,
-    "publication_scope": "Estudo 01, versão aprovada sem nota final; 169 integrações anteriores preservadas.",
-    "deployment": "success",
-    "public_verification": "verified_on_public_site",
-    "next_action": "Não reabrir obras integradas. Conservar histórico, arquivos aprovados e acervo. Nenhuma alteração de Algo Assim, Homem sem autorização expressa.",
+    "published_batch_entries": 5,
+    "publication_scope": "Substituições exatas, histórico preservado, Home excluída.",
+    "deployment": "pending_pages_verification",
+    "public_verification": "pending",
     "remaining_holds": [],
-    "integration_commit": "f74bc6548cc4b4c4557bf42f1a6d494e9362679a",
-    "pages_run": 51605233384,
-    "public_route_checks": 2
+    "next_action": "Confirmar Pages e renderização pública de cinco obras."
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
@@ -10602,5 +10664,18 @@
       "pages_run": 51598625110,
       "public_route_checks": 2
     }
+  },
+  "previous_checkpoint_before_five_revisoes_20261224": {
+    "batches": "Publicação expressamente autorizada: Irlanda do Norte",
+    "integrated_total": 170,
+    "published_batch_entries": 1,
+    "publication_scope": "Estudo 01, versão aprovada sem nota final; 169 integrações anteriores preservadas.",
+    "deployment": "success",
+    "public_verification": "verified_on_public_site",
+    "next_action": "Não reabrir obras integradas. Conservar histórico, arquivos aprovados e acervo. Nenhuma alteração de Algo Assim, Homem sem autorização expressa.",
+    "remaining_holds": [],
+    "integration_commit": "f74bc6548cc4b4c4557bf42f1a6d494e9362679a",
+    "pages_run": 51605233384,
+    "public_route_checks": 2
   }
 }

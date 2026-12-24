@@ -1241,3 +1241,14 @@ Todos os áudios associados a obras do Dias a Dois devem ser armazenados no repo
 - Integração pelo port aprovado; implantação e verificação pública pendentes. Após confirmação, 170/170 composições integradas sem retenções de integração individual. Preservadas as 169 anteriores e Algo Assim, Homem na versão publicada. Não confundir encerramento desta etapa com auditoria geral de todo o sistema.
 
 - Publicação efetiva: commit f74bc6548cc4b4c4557bf42f1a6d494e9362679a; [Pages run 51605233384](https://github.com/mjaoj/diasadois/actions/runs/51605233384) concluído com sucesso. [Rota pública Irlanda do Norte](https://mjaoj.github.io/diasadois/#p-333292607390581403) verificada no Chromium 1280×800 e 390×844 (2/2): canvas ativo, texto visível, 30 âncoras, ampliação e Só conteúdo funcionam; 25/25 imagens JPEG carregadas em cada viewport, sem overflow horizontal ou exceções JS. HTML público 5.922.162 bytes, SHA-256 exato da aprovação. Duas cópias privadas no Drive com tamanho e MD5 coincidentes. Temporários eliminados. **170 de 170 composições individuais integradas, verificadas e sem retenções desta etapa**; não implica homologação geral de todas as funcionalidades históricas ou recuperação do slideshow Flash original. Nenhuma obra anterior alterada.
+
+
+## 24/12/2026 — cinco versões aprovadas, integração técnica
+
+A base de apresentação f4c539dc foi implantada por Pages 51654355306 (success). As cinco substituições abaixo preservam os bytes do HTML aprovado, com custódia Drive e Library conferida; a antiga Home e os demais estudos permanecem inalterados. A publicação ainda aguarda confirmação Pages e teste público.
+
+- Ian Hamilton (p-8071292766523162767): Estudo 03 — Janela ao lado; 50511 bytes, SHA-256 `f07709fe15a41f80026400bb4e9545fad50e15fcbf2150d0afc3ab4d5339bba4`; 433 caracteres, foto autoral idêntica.
+- Castanhas, Pitangas, Araçás e Cocos (p-2106451031212857194): Estudo 03 — Campo de visão; 185672 bytes, SHA-256 `446feb7332d8870858c3b265a69d666c5669fa459a31f2eb92eea30b567c894c`; 6761 caracteres, foto autoral idêntica.
+- Um Vigésimo Saco de Cajá (p-9067131270631468251): Estudo 03 — Os nomes; 192740 bytes, SHA-256 `541bfd2faa8bdaf58e8f8502d9256766b51c0c94163ade5cd843900414d9907d`; Corpo literal idêntico ao retirar três números técnicos de botões anteriores; três fotos idênticas.
+- A Guerra (Tripe i-xii) (p-8547289000665143467): Estudo — Folha de papel; 240781 bytes, SHA-256 `f27035dc811340db0898cc8b7146063240e074abcfe15521114d7862bf34b415`; Seis segmentos de texto idênticos ao corpus, fotografia idêntica.
+- Arnaldo Antunes (p-2912986941400061549): Estudo — Uns quadrados; 2557827 bytes, SHA-256 `e57815a2885599365e72bdb066002a51c6b9b5e2b052f4d7005a495bcd6d997b`; 2056 caracteres e quatro ligações autorais idênticos; áudio incorporado idêntico ao anteriormente aprovado e ao arquivo anexado por Miguel.
