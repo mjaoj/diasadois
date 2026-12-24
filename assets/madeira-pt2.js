@@ -35,7 +35,7 @@ function start(root,signal){
  boxes.forEach(b=>b.onclick=()=>openPhoto(+b.dataset.number,b));q('.close').onclick=()=>dialog.close();dialog.addEventListener('close',()=>{if(!signal.aborted)returnFocus?.focus({preventScroll:true})});
  play.onclick=async()=>{if(!audio.paused){audio.pause();return}try{await audio.play()}catch{status.textContent='Áudio indisponível';play.textContent='Tentar ouvir'}};
  audio.onplaying=()=>{play.textContent='Pausar';play.setAttribute('aria-pressed','true');status.textContent='Em reprodução'};audio.onpause=audio.onended=()=>{play.textContent='Ouvir';play.setAttribute('aria-pressed','false');status.textContent=''};audio.onerror=()=>{status.textContent='Áudio indisponível';play.textContent='Tentar ouvir'};window.addEventListener('pagehide',()=>audio.pause(),{signal});
- show(1,true);follow();
+ show(1,true);follow();audio.play().catch(()=>{status.textContent="Toque em Ouvir para iniciar."});
 }
 new MutationObserver(update).observe(document.body,{attributes:true,attributeFilter:['data-page','class']});
 new MutationObserver(update).observe(generic,{attributes:true,attributeFilter:['hidden']});
