@@ -24,6 +24,7 @@ function mount(){
  frame.addEventListener('load',()=>{
   if(live?.root!==root)return;
   if(frame.contentDocument?.body?.dataset.dadApprovedSource!==item.approved_sha256){clear();return;}
+  window.DADIntegration?.cleanFrame(frame,item.id);
   root.dataset.sourceSha=item.approved_sha256;root.hidden=false;generic.classList.add('lote08-active');
  },{once:true});
  frame.src=item.render_path;generic.append(root);

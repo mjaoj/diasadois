@@ -4,7 +4,7 @@
 if(new URLSearchParams(location.search).get('estudo')==='musica-anterior')return;
 const page=document.getElementById('musica'),field=page?.querySelector('.field'),article=page?.querySelector('.original-prose'),player=page?.querySelector('.listen-line'),audio=player?.querySelector('audio'),post=window.DAD_POSTS?.find(p=>p.id==='musica');
 if(!field||!article||!player||!audio||!post)return;
-const source='https://archive.org/download/K2-SilenceIsSexy/K2.mp3';
+const source='media/local/audio/4db16d4e0cb30e2d845238661d5847bb9951a9f547ee4642161b0b99ee3af2b0.mp3';
 const imgSource='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_EzcGQdMR2rOXdg1YD0LKQmDxug1l2hQ2EJfSr2jTBWAK39JsG-WAQdEoHl0223fqKudG2IKHtxkHzoLpMbVLix08JexJb3k_-LiB3XiSJJSlOhz_Qc3nxRsP5QiPLKKovJ94rpbTkUEd/s200/Complemento.gif';
 // Recover only the canonical authorial body; media placeholders are presentation, not prose.
 const tpl=document.createElement('template');tpl.innerHTML=post.body;
@@ -25,12 +25,12 @@ article.replaceChildren(...paragraphs);article.classList.remove('photo-flow-pros
 field.querySelectorAll('.art,.photo-flow-stage,.photo-flow-controls').forEach(n=>n.remove());
 const title=field.querySelector('.title');title.setAttribute('aria-label','Música e Silêncio');title.innerHTML='<span class="ms-first">Música</span><span class="ms-last"><i>e</i> Silêncio</span>';
 const composition=document.createElement('div');composition.className='ms-composition';
-composition.innerHTML='<div class="ms-interval" aria-hidden="true"><span></span><span></span><span></span></div><figure class="ms-image"><a target="_blank" rel="noopener noreferrer"><img width="147" height="200" alt="Desenho de um rosto com a boca coberta por uma faixa escura"><span class="ms-unavailable" hidden>Complemento.gif — abrir original</span></a><figcaption>Complemento.gif</figcaption></figure>';
-const imageLink=composition.querySelector('a'),image=composition.querySelector('img');imageLink.href=imgSource;image.src='media/local/images/daf47267d133b195de1498b0e5b93a7f08c0d4a3eb8aff87fd65965be48696a9.gif';
-let fallback=false;image.addEventListener('error',()=>{if(!fallback){fallback=true;image.src=imgSource}else{image.hidden=true;composition.querySelector('.ms-unavailable').hidden=false}});
+composition.innerHTML='<div class="ms-interval" aria-hidden="true"><span></span><span></span><span></span></div><figure class="ms-image"><a target="_blank" rel="noopener noreferrer"><img width="147" height="200" alt="Desenho de um rosto com a boca coberta por uma faixa escura"><span class="ms-unavailable" hidden>Complemento.gif — imagem indisponível</span></a><figcaption>Complemento.gif</figcaption></figure>';
+const imageLink=composition.querySelector('a'),image=composition.querySelector('img');image.src='media/local/images/daf47267d133b195de1498b0e5b93a7f08c0d4a3eb8aff87fd65965be48696a9.gif';
+imageLink.href=image.src;image.addEventListener('error',()=>{image.hidden=true;imageLink.removeAttribute('href');composition.querySelector('.ms-unavailable').hidden=false});
 field.append(composition);
 player.replaceChildren();player.classList.add('ms-player');
-player.innerHTML='<button type="button" class="ms-control" data-mode="full"><span aria-hidden="true" class="ms-action">▷</span><span>Integral</span></button><div class="ms-track"><label for="ms-nav-seek">K2 · Silo</label><input id="ms-nav-seek" type="range" min="0" max="1" value="0" step="1" disabled aria-label="Posição na faixa K2"><span class="ms-time">0:00</span></div><button type="button" class="ms-control" data-mode="point"><span aria-hidden="true" class="ms-action">▷</span><span>4:26</span></button><p class="media-status" role="status"></p><a class="ms-original" hidden target="_blank" rel="noopener noreferrer">Abrir áudio original</a>';
+player.innerHTML='<button type="button" class="ms-control" data-mode="full"><span aria-hidden="true" class="ms-action">▷</span><span>Integral</span></button><div class="ms-track"><label for="ms-nav-seek">K2 · Silo</label><input id="ms-nav-seek" type="range" min="0" max="1" value="0" step="1" disabled aria-label="Posição na faixa K2"><span class="ms-time">0:00</span></div><button type="button" class="ms-control" data-mode="point"><span aria-hidden="true" class="ms-action">▷</span><span>4:26</span></button><p class="media-status" role="status"></p><a class="ms-original" hidden target="_blank" rel="noopener noreferrer">Abrir áudio</a>';
 audio.removeAttribute('controls');audio.preload='none';audio.src=source;player.append(audio);field.append(player);player.querySelector('.ms-original').href=source;
 const full=player.querySelector('[data-mode=full]'),jump=player.querySelector('[data-mode=point]'),seek=player.querySelector('input'),clock=player.querySelector('.ms-time'),status=player.querySelector('.media-status'),original=player.querySelector('.ms-original'),comment=page.querySelector('.original-comments');
 const style=document.createElement('style');style.textContent=

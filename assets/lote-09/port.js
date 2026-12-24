@@ -25,6 +25,7 @@ function mount(){
   if(live?.root!==root)return;
   if(frame.contentDocument?.body?.dataset.dadApprovedSource!==item.approved_sha256){clear();return;}
   for(const a of generic.querySelectorAll(':scope > .reading audio, :scope > .field audio'))a.pause();
+  window.DADIntegration?.cleanFrame(frame,item.id);
   root.dataset.sourceSha=item.approved_sha256;root.hidden=false;generic.classList.add('lote09-active');
  },{once:true});
  frame.src=item.render_path;generic.append(root);

@@ -147,3 +147,9 @@ header .minimal-nav #drift{font:400 22px/1.2 var(--ui);text-decoration:none}
 .missing-media{display:block;font:12px/1.4 var(--ui);opacity:.65;margin:.9em 0}.original-comments{max-width:65ch;margin:2.8em auto 0;font:14px/1.5 var(--ui);border-top:1px solid currentColor;padding-top:18px}.original-comments summary{cursor:pointer}.original-comments p{margin:1.5em 0}.generic-audio{max-width:65ch;margin:1.8em auto 0;font:14px/1.5 var(--ui)}.generic-audio button{padding:4px 0;text-decoration:underline;text-underline-offset:4px}.generic-audio p{font-size:12px}
 @media(max-width:800px){#generic .generic-visual{height:35%;bottom:2%}#generic .field{min-height:300px}#generic .field .title{font-size:clamp(35px,10vw,76px)}#generic .reading{padding-top:18px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.dawn-frame{transition:none!important}}
+
+/* 24/12: integração responsiva; não altera o HTML aprovado. */
+@media(max-width:800px){
+ body[data-page="joana"]:not(.focus)>header{background:var(--paper);color:var(--ink)}
+ body[data-page="joana"]:not(.focus)>header .brand{color:var(--ink)}
+}

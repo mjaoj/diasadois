@@ -28,6 +28,7 @@ function mount(){
   const doc=frame.contentDocument;if(!doc?.querySelector('script,article')){clear();return;}
   links(doc);
   for(const a of generic.querySelectorAll(':scope > .reading audio, :scope > .field audio'))a.pause();
+  window.DADIntegration?.cleanFrame(frame,item.id);
   root.dataset.sourceSha=item.approved_sha256;root.hidden=false;generic.classList.add('aprovado-active');
   frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('resize'));
  },{once:true});
