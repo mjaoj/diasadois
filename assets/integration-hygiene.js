@@ -93,6 +93,7 @@ function cleanLinks(root,id=document.body.dataset.page){
   if(/^abrir imagem na fonte original$/i.test(normalizedLabel(a.textContent))&&!isAuthorLink(a,id)){let url;try{url=new URL(a.getAttribute('href'),a.ownerDocument.baseURI)}catch{}const p=url&&(localImage(url)||(url.origin===location.origin&&url.pathname.includes('/media/local/')?url.href:null));if(p){a.href=new URL(p,location.href).href;a.setAttribute('data-dad-image-control','');a.textContent='Abrir imagem';a.target='_top'}else{a.textContent='Imagem indisponível.';removeLegacyTarget(a)}continue}
   if(!a.hasAttribute('href'))continue;
   let u;try{u=new URL(a.getAttribute('href'),a.ownerDocument.baseURI)}catch{continue}
+  if(id==='p-333292607390581403'&&u.hostname==='pic.photobucket.com'&&/^\/slideshows\/btn(?:_viewallimages)?\.gif$/i.test(u.pathname)&&normalizedLabel(a.textContent)==='[imagem original — referência externa]'){a.remove();continue}
   if(!mediaLegacy(u))continue;
   const route=ownRoute(u);if(route){a.href=new URL('./#'+route,location.href).href;a.target='_top';continue}
   const image=localImage(u)||localAudio(u);
