@@ -1205,15 +1205,26 @@
       "title": "Irlanda do Norte",
       "author": "Saavedra",
       "publication_date": "2008-03-22",
-      "study_state": "no_individual_review_recorded",
-      "approved_version": null,
-      "approval_evidence": null,
-      "approved_html_sha256": null,
-      "integrated": false,
-      "module": null,
-      "deployment": "not_applicable",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "study_state": "approved",
+      "approved_version": "Estudo 01 — versão aprovada, sem nota final",
+      "approval_evidence": "Miguel, 24/12/2026: «Aprovado, sem ao nota ao final.»; autorização de publicação registrada às 11h20 e confirmada expressamente às 11h27min51s BRT: «Publicar Irlanda do Norte».",
+      "approved_html_sha256": "f4f9cf22ad40325af4be4b972990ef33c26d529efe0e338f86ac2c57d6769e5d",
+      "integrated": true,
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_push",
+      "functional_homologation": "pending_public_render_verification",
+      "batch": null,
+      "render_path": "assets/aprovados/p-333292607390581403.html",
+      "integration_status": "committed_pending_publication",
+      "archive_status": "private_drive_sha256_verified",
+      "source_reconciliation": {
+        "authorial_text": "5897 caracteres de markup do corpo fonte coincidentes literalmente, preservadas quebras e pontuação; removidos apenas marcadores de mídia Flash indisponíveis e wrappers vazios de sincronização",
+        "photographs": "25 originais da viagem, derivados JPEG embutidos, selecionados e ordenados editorialmente com autorização; não são recuperação da sequência do slideshow Flash",
+        "photographs_embedded": 25,
+        "source_flash_status": "unrecoverable_original_sequence",
+        "checks": "25 imagens distintas, 30 cenários/âncoras, sequência 0–24; sem referências externas de mídia",
+        "html_bytes": 5922162
+      }
     },
     {
       "id": "p-6448416930776145164",
@@ -10166,23 +10177,14 @@
     }
   ],
   "latest_checkpoint": {
-    "batches": "Publicação expressamente autorizada: Escrita",
-    "integrated_total": 169,
+    "batches": "Publicação expressamente autorizada: Irlanda do Norte",
+    "integrated_total": 170,
     "published_batch_entries": 1,
-    "publication_scope": "Estudo 02 — Escrita sobre a escrita, revisão 5; 168 composições anteriores preservadas",
-    "deployment": "success",
-    "public_verification": "verified_on_public_site",
-    "next_action": "Não reabrir obras integradas. Recuperar apresentação Flash ou fotos originais de Irlanda do Norte. Não substituir Algo Assim, Homem sem autorização expressa.",
-    "remaining_holds": [
-      {
-        "id": "p-333292607390581403",
-        "title": "Irlanda do Norte",
-        "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
-      }
-    ],
-    "integration_commit": "84f9bb74a26ee577a50d70a0387f4a95a7ec5cce",
-    "pages_run": 51598625110,
-    "public_route_checks": 2
+    "publication_scope": "Estudo 01, versão aprovada sem nota final; 169 integrações anteriores preservadas.",
+    "deployment": "pending_push",
+    "public_verification": "pending",
+    "next_action": "Não reabrir obras integradas. Conservar histórico, arquivos aprovados e acervo. Nenhuma alteração de Algo Assim, Homem sem autorização expressa.",
+    "remaining_holds": []
   },
   "latest_academias_publication": {
     "source_commit": "e820468b6d2ee54fa3c00f1a0a8f83471852d773",
@@ -10232,23 +10234,17 @@
     ]
   },
   "active_study_checkpoint": {
-    "batch": "certificação textual e publicação de Escrita",
-    "integrated_total": 169,
+    "batch": "publicação de Irlanda do Norte — conclusão das composições individuais",
+    "integrated_total": 170,
     "last_approval": {
-      "id": "p-1663457707945711118",
-      "title": "Escrita",
-      "variant": "Estudo 02 — Escrita sobre a escrita, revisão 5 — variante de auditoria",
-      "sha256": "d549841b190dfd23b2894ede145756a3abb3495175b886c3ab0fc19e310952fd"
+      "id": "p-333292607390581403",
+      "title": "Irlanda do Norte",
+      "variant": "Estudo 01 — versão aprovada, sem nota final",
+      "sha256": "f4f9cf22ad40325af4be4b972990ef33c26d529efe0e338f86ac2c57d6769e5d"
     },
     "next_study": null,
-    "remaining_holds": [
-      {
-        "id": "p-333292607390581403",
-        "title": "Irlanda do Norte",
-        "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
-      }
-    ],
-    "next_action": "Não reabrir obras integradas. Recuperar apresentação Flash ou fotos originais de Irlanda do Norte. Não substituir Algo Assim, Homem sem autorização expressa.",
+    "remaining_holds": [],
+    "next_action": "Não reabrir obras integradas. Conservar histórico, arquivos aprovados e acervo. Nenhuma alteração de Algo Assim, Homem sem autorização expressa.",
     "audio_policy": {
       "date": "2026-12-20",
       "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
@@ -10259,23 +10255,14 @@
       "assessment": "Candidato parcial isolado: ramo audio-local-autoplay-20261220-candidate, commit c76a00e3924f900c8e8bb6ae1893e43558457ce4, base d14bccfc5b0667a2b933bb62a926b60475928766. assets/site.js, index.html, assets/musica-escuta-nav.js e audit/test-audio-local.cjs. Núcleo de reprodução genérica: resolução estrita dos caminhos locais, retomada e sequência, tentativa de início por visita nas rotas genéricas ainda não individualizadas; Matins usa o mesmo player e Música e Silêncio passa a tentar início na entrada. Removidos fallback e link para fontes sonoras na camada genérica; controles preservados. Ensaio Node com doubles: 80/80 referências do inventário resolvidas para caminhos MP3 locais, bloqueio de autoplay, pausa/retomada, troca, sequência, URL não mapeada e saída de rota. Blobs dos três arquivos confirmados pelo hash Git. Ainda não abrange todos os módulos individualizados (incluindo ports shadow/iframe e opt-ins), nem teste real de navegador; sem merge, sem implantação. Nenhum arquivo aprovado modificado."
     },
     "publication": {
-      "batches": "Publicação expressamente autorizada: Escrita",
-      "integrated_total": 169,
+      "batches": "Publicação expressamente autorizada: Irlanda do Norte",
+      "integrated_total": 170,
       "published_batch_entries": 1,
-      "publication_scope": "Estudo 02 — Escrita sobre a escrita, revisão 5; 168 composições anteriores preservadas",
-      "deployment": "success",
-      "public_verification": "verified_on_public_site",
-      "next_action": "Não reabrir obras integradas. Recuperar apresentação Flash ou fotos originais de Irlanda do Norte. Não substituir Algo Assim, Homem sem autorização expressa.",
-      "remaining_holds": [
-        {
-          "id": "p-333292607390581403",
-          "title": "Irlanda do Norte",
-          "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
-        }
-      ],
-      "integration_commit": "84f9bb74a26ee577a50d70a0387f4a95a7ec5cce",
-      "pages_run": 51598625110,
-      "public_route_checks": 2
+      "publication_scope": "Estudo 01, versão aprovada sem nota final; 169 integrações anteriores preservadas.",
+      "deployment": "pending_push",
+      "public_verification": "pending",
+      "next_action": "Não reabrir obras integradas. Conservar histórico, arquivos aprovados e acervo. Nenhuma alteração de Algo Assim, Homem sem autorização expressa.",
+      "remaining_holds": []
     }
   },
   "previous_checkpoint_lote09": {
@@ -10531,6 +10518,72 @@
           "reason": "Fac-símile preservado; transcrição autoral das rasuras e pontuação pendente."
         }
       ]
+    }
+  },
+  "previous_checkpoint_before_irlanda_20261224": {
+    "batches": "Publicação expressamente autorizada: Escrita",
+    "integrated_total": 169,
+    "published_batch_entries": 1,
+    "publication_scope": "Estudo 02 — Escrita sobre a escrita, revisão 5; 168 composições anteriores preservadas",
+    "deployment": "success",
+    "public_verification": "verified_on_public_site",
+    "next_action": "Não reabrir obras integradas. Recuperar apresentação Flash ou fotos originais de Irlanda do Norte. Não substituir Algo Assim, Homem sem autorização expressa.",
+    "remaining_holds": [
+      {
+        "id": "p-333292607390581403",
+        "title": "Irlanda do Norte",
+        "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
+      }
+    ],
+    "integration_commit": "84f9bb74a26ee577a50d70a0387f4a95a7ec5cce",
+    "pages_run": 51598625110,
+    "public_route_checks": 2
+  },
+  "previous_active_study_checkpoint_before_irlanda_20261224": {
+    "batch": "certificação textual e publicação de Escrita",
+    "integrated_total": 169,
+    "last_approval": {
+      "id": "p-1663457707945711118",
+      "title": "Escrita",
+      "variant": "Estudo 02 — Escrita sobre a escrita, revisão 5 — variante de auditoria",
+      "sha256": "d549841b190dfd23b2894ede145756a3abb3495175b886c3ab0fc19e310952fd"
+    },
+    "next_study": null,
+    "remaining_holds": [
+      {
+        "id": "p-333292607390581403",
+        "title": "Irlanda do Norte",
+        "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
+      }
+    ],
+    "next_action": "Não reabrir obras integradas. Recuperar apresentação Flash ou fotos originais de Irlanda do Norte. Não substituir Algo Assim, Homem sem autorização expressa.",
+    "audio_policy": {
+      "date": "2026-12-20",
+      "author_decision": "Miguel, 20/12/2026: «Todos os audios precisam estar no github e apontar pro github e iniciar automaticamente. Não existe fonte original. Remover qq menção a uma fonte original em todo o siste. Remember that and APROVE o Estudo 1 com essas modificações». Aprovação expressa da composição 01 com revisão estritamente sonora.",
+      "inventory_status": "80/80 referências nas obras com originalAudio encontram mapeamento para arquivos existentes no GitHub; 138 MP3 no diretório local; ainda não verifica comportamento público.",
+      "status": "partial_candidate_not_deployed",
+      "candidate_branch": "audio-local-autoplay-20261220-candidate",
+      "candidate_commit": "c76a00e3924f900c8e8bb6ae1893e43558457ce4",
+      "assessment": "Candidato parcial isolado: ramo audio-local-autoplay-20261220-candidate, commit c76a00e3924f900c8e8bb6ae1893e43558457ce4, base d14bccfc5b0667a2b933bb62a926b60475928766. assets/site.js, index.html, assets/musica-escuta-nav.js e audit/test-audio-local.cjs. Núcleo de reprodução genérica: resolução estrita dos caminhos locais, retomada e sequência, tentativa de início por visita nas rotas genéricas ainda não individualizadas; Matins usa o mesmo player e Música e Silêncio passa a tentar início na entrada. Removidos fallback e link para fontes sonoras na camada genérica; controles preservados. Ensaio Node com doubles: 80/80 referências do inventário resolvidas para caminhos MP3 locais, bloqueio de autoplay, pausa/retomada, troca, sequência, URL não mapeada e saída de rota. Blobs dos três arquivos confirmados pelo hash Git. Ainda não abrange todos os módulos individualizados (incluindo ports shadow/iframe e opt-ins), nem teste real de navegador; sem merge, sem implantação. Nenhum arquivo aprovado modificado."
+    },
+    "publication": {
+      "batches": "Publicação expressamente autorizada: Escrita",
+      "integrated_total": 169,
+      "published_batch_entries": 1,
+      "publication_scope": "Estudo 02 — Escrita sobre a escrita, revisão 5; 168 composições anteriores preservadas",
+      "deployment": "success",
+      "public_verification": "verified_on_public_site",
+      "next_action": "Não reabrir obras integradas. Recuperar apresentação Flash ou fotos originais de Irlanda do Norte. Não substituir Algo Assim, Homem sem autorização expressa.",
+      "remaining_holds": [
+        {
+          "id": "p-333292607390581403",
+          "title": "Irlanda do Norte",
+          "reason": "Slideshow Flash Photobucket 36350847.pbw pendente; originais não recuperados."
+        }
+      ],
+      "integration_commit": "84f9bb74a26ee577a50d70a0387f4a95a7ec5cce",
+      "pages_run": 51598625110,
+      "public_route_checks": 2
     }
   }
 }
