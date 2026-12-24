@@ -7463,10 +7463,10 @@
       "module": "assets/aprovados/port.js",
       "render_path": "janela-angelus-estudo02-20261224.html",
       "archive_status": "private_drive_sha256_verified",
-      "deployment": "publication_requested_pending_live_verification",
-      "functional_homologation": "candidate_render_verified_desktop_mobile_stub_audio",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile_stub_audio",
       "batch": "anexos-aprovados-20261224",
-      "integration_status": "integrated_publication_pending_verification",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -8013,6 +8013,17 @@
           }
         ],
         "candidate_browser": "Chrome macOS 1440×900 e 390×844, 2/2 R3 rebase; zero autoplay before reading, metric triggers once, playlist anchor triggers next group, continuation 1–10 without wrap; manual pause/resume/next/prev/seek, 8 thumbnails, unique Aa returning without repetition, no overflow/exceptions. Audio stub, no downloads or playback."
+      },
+      "public_verification": {
+        "commit": "bd3ecb1ea3c174f47225a74c5f50f9659cef1f44",
+        "pages_run": 51684056673,
+        "date": "2026-12-24",
+        "routes": [
+          "1440x900",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "note": "HTTP HTML 2452925 bytes SHA c93f670dd688aca969084b61a4f7bacbfd06caeb7df0dfb564796b1b721eb727 exact. 11/11 MP3 HEAD 200, Content-Length matching Git tree; no audio GET or playback. Browser 2/2 native frame + guard, 8 photos/thumbnails, text 4802 chars in 11 paragraphs, 3 occurrences of 2 anchors. Zero play before scroll; metric one trigger, pause/no replay/manual resume; end metric does not start playlist, second anchor starts; continuations 2–10, final no wrap, Aa no replay, prev/next and seek 120s stub, zero duplicate player/overflow/exceptions."
       }
     },
     {
