@@ -2,7 +2,7 @@
 (()=>{
 'use strict';
 const historical=u=>/(^|\.)(blogspot\.[a-z.]+|blogger\.com|blogger\.googleusercontent\.com|ggpht\.com)$/i.test(u.hostname);
-const mediaLegacy=u=>historical(u)||(/(^|\.)archive\.org$/i.test(u.hostname)&&/^\/download\//.test(u.pathname));
+const mediaLegacy=u=>historical(u)||(/(^|\.)archive\.org$/i.test(u.hostname)&&/^\/download\//.test(u.pathname))||(/(^|\.)rapidshare\.com$/i.test(u.hostname)&&/WWW\.MILSIC\.BLOGSPOT\.COM\.rar\.html$/i.test(u.pathname));
 const localImage=u=>window.DAD_LOCAL?.images?.[u.href]?.path||window.DAD_LOCAL?.images?.[u.href.replace(/^http:/,'https:')]?.path;
 const localAudio=u=>window.DAD_LOCAL?.audio?.[u.href]?.path||window.DAD_LOCAL?.audio?.[u.href.replace(/^http:/,'https:')]?.path;
 const ownRoutes={'/2007_12_05_archive.html':'p-3311739619945567509','/2008_10_27_archive.html':'p-786208632970583564','/2008/04/in-memoriam-victor-hugo-pt1-brief.html':'p-2741275478963137599','/2008/04/ipod.html':'p-3790341417888999502','/2008/10/o-medo.html':'p-6790962272696797424'};
@@ -80,18 +80,24 @@ function audioCheck(){
  if(a){attempted=true;a.play().catch(()=>{if(!a.controls&&!a.ownerDocument.querySelector('button[aria-label*="udio"],button[aria-label*="som"]'))a.controls=true});return}
  if(!composed&&window.DADPlayback?.generic())attempted=true;
 }
-function cleanLinks(root){
+const normalizedLabel=t=>String(t||'').normalize('NFC').trim().replace(/\s+/g,' ').replace(/\s*[↗→]\s*$/,'').toLocaleLowerCase('pt-BR');
+const sourceLinkLabels=new Map();
+function isAuthorLink(a,id){let labels=sourceLinkLabels.get(id);if(!labels){const post=window.DAD_POSTS?.find(p=>p.id===id);const template=document.createElement('template');template.innerHTML=post?.body||'';labels=new Set([...template.content.querySelectorAll('a')].map(x=>normalizedLabel(x.textContent)));sourceLinkLabels.set(id,labels)}return labels.has(normalizedLabel(a.textContent))}
+const legacyMeta=/^(?:publicação original|blog original|blogger original|ver no blogger|abrir no blogger|blogger|fonte original|consultar referência)$/i;
+function removeLegacyTarget(a){a.removeAttribute('href');a.removeAttribute('target');a.removeAttribute('ping');if(a.hasAttribute('onclick'))a.removeAttribute('onclick')}
+function cleanLinks(root,id=document.body.dataset.page){
  cleanMedia(root);
- for(const a of root.querySelectorAll('a[href]')){
+ for(const a of root.querySelectorAll('a')){
+  if(!a.closest('main>.page[hidden]')&&!root.host?.closest('main>.page[hidden]')&&legacyMeta.test(normalizedLabel(a.textContent))&&!isAuthorLink(a,id)){hide(a);removeLegacyTarget(a);continue}
+  if(/^fotografia indisponível\. abrir publicação original\.$/i.test(normalizedLabel(a.textContent))&&!isAuthorLink(a,id)){a.textContent='Fotografia indisponível.';removeLegacyTarget(a);continue}
+  if(/^abrir imagem na fonte original$/i.test(normalizedLabel(a.textContent))&&!isAuthorLink(a,id)){let url;try{url=new URL(a.getAttribute('href'),a.ownerDocument.baseURI)}catch{}const p=url&&(localImage(url)||(url.origin===location.origin&&url.pathname.includes('/media/local/')?url.href:null));if(p){a.href=new URL(p,location.href).href;a.setAttribute('data-dad-image-control','');a.textContent='Abrir imagem';a.target='_top'}else{a.textContent='Imagem indisponível.';removeLegacyTarget(a)}continue}
+  if(!a.hasAttribute('href'))continue;
   let u;try{u=new URL(a.getAttribute('href'),a.ownerDocument.baseURI)}catch{continue}
   if(!mediaLegacy(u))continue;
   const route=ownRoute(u);if(route){a.href=new URL('./#'+route,location.href).href;a.target='_top';continue}
   const image=localImage(u)||localAudio(u);
   if(image){a.href=new URL(image,location.href).href;a.target='_top';continue}
-  if(/^(?:publicação original|blog original|ver no blogger|abrir no blogger|blogger|fonte original|consultar referência)(?:\s*[↗→])?$/i.test(a.textContent.trim())){a.hidden=true;a.style.setProperty('display','none','important')}
-  a.removeAttribute('href');a.removeAttribute('target');
-  // Prevent legacy onclick navigation while keeping words and inline formatting.
-  if(a.hasAttribute('onclick'))a.removeAttribute('onclick');
+  removeLegacyTarget(a);
  }
 }
 function cleanFrame(frame,id){
@@ -109,14 +115,16 @@ function cleanFrame(frame,id){
  }
  normalize(doc,id);
  cleanLinks(doc);
- if(!cleanedDocs.has(doc)){cleanedDocs.add(doc);new MutationObserver(schedule).observe(doc.body,{subtree:true,attributes:true,attributeFilter:['src','controls','href','hidden'],childList:true});doc.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a)return;try{if(mediaLegacy(new URL(a.href)))e.preventDefault()}catch{}},true);}
+ if(!cleanedDocs.has(doc)){cleanedDocs.add(doc);new MutationObserver(()=>{sanitizeTree(doc,document.body.dataset.page);schedule()}).observe(doc.body,{subtree:true,attributes:true,attributeFilter:['src','srcset','poster','controls','href','hidden'],childList:true,characterData:true});doc.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a)return;try{if(mediaLegacy(new URL(a.href)))e.preventDefault()}catch{}},true);}
 }
+function watchShadow(shadow){if(observedShadows.has(shadow))return;observedShadows.add(shadow);new MutationObserver(()=>{sanitizeTree(shadow);schedule()}).observe(shadow,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['href','src','srcset','poster','controls','hidden']})}
+function sanitizeTree(root,id=document.body.dataset.page){cleanLinks(root,id);for(const host of root.querySelectorAll('*'))if(host.shadowRoot){watchShadow(host.shadowRoot);sanitizeTree(host.shadowRoot,id)}}
 function cleanPage(){
- cleanLinks(document);
- const id=document.body.dataset.page;const page=document.querySelector('main>.page:not([hidden])');if(page){normalize(page,id);for(const host of page.querySelectorAll('*'))if(host.shadowRoot){const shadow=host.shadowRoot;if(!observedShadows.has(shadow)){observedShadows.add(shadow);new MutationObserver(schedule).observe(shadow,{subtree:true,childList:true,attributes:true,attributeFilter:['src','controls','hidden']})}cleanLinks(shadow);normalize(shadow,id)}}
+ sanitizeTree(document);
+ const id=document.body.dataset.page;const page=document.querySelector('main>.page:not([hidden])');if(page){normalize(page,id);for(const host of page.querySelectorAll('*'))if(host.shadowRoot){const shadow=host.shadowRoot;watchShadow(shadow);sanitizeTree(shadow,id);normalize(shadow,id)}}
  for(const f of document.querySelectorAll('iframe')){try{if(!observedFrames.has(f)){observedFrames.add(f);f.addEventListener('load',()=>{cleanFrame(f,document.body.dataset.page);schedule()})}if(f.contentDocument?.body&&f.contentDocument.URL!=='about:blank'&&f.closest('main>.page:not([hidden])'))cleanFrame(f,document.body.dataset.page)}catch{}}
 }
-window.DADIntegration={cleanFrame,stopAudio,schedule};
+window.DADIntegration={cleanFrame,stopAudio,schedule,prepare: sanitizeTree};
 const outerHeader=document.querySelector('body>header');
 function updateHeader(){
  if(!outerHeader)return;
@@ -130,7 +138,7 @@ let pending=false,lastRoute='',frameHandle=0,timerHandle=0;
 function flush(){if(!pending)return;pending=false;cancelAnimationFrame(frameHandle);clearTimeout(timerHandle);updateHeader();const generic=document.getElementById('generic');if(generic?.hasAttribute('data-pending-composition')&&[...generic.classList].some(c=>c.endsWith('-active')))generic.removeAttribute('data-pending-composition');cleanPage();window.DADReaderUI?.toggle(activeRoots(),document.body.dataset.page);audioCheck()}
 function schedule(){const route=document.body.dataset.page;if(route!==lastRoute){lastRoute=route;for(const delay of [180,600,1600,3500])setTimeout(()=>{if(document.body.dataset.page===route)schedule()},delay)}if(pending)return;pending=true;frameHandle=requestAnimationFrame(flush);timerHandle=setTimeout(flush,120)}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&pending)flush();else schedule()});window.addEventListener('focus',()=>{if(pending)flush();else schedule()});
-new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-page','src','href','class','hidden','controls','data-pending-composition']});
-document.addEventListener('click',e=>{const a=e.composedPath().find(x=>x?.tagName==='A'&&x.href);if(a)try{if(historical(new URL(a.href)))e.preventDefault()}catch{}},true);
+new MutationObserver(records=>{if(records.some(r=>r.type==='childList'||r.attributeName==='href'||r.attributeName==='src'||r.attributeName==='srcset'||r.attributeName==='poster'))sanitizeTree(document);schedule()}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-page','src','srcset','poster','href','class','hidden','controls','data-pending-composition']});
+document.addEventListener('click',e=>{const a=e.composedPath().find(x=>x?.tagName==='A'&&x.href);if(a)try{if(mediaLegacy(new URL(a.href)))e.preventDefault()}catch{}},true);
 schedule();
 })();

@@ -18,7 +18,7 @@ function update(){
  // Keep the canonical HTML and its links; alter only the presentation of reference markers.
  const copy=footer.cloneNode(true);copy.classList.add('larano-footer');for(const b of copy.querySelectorAll('[data-step]'))b.onclick=()=>footer.querySelector('[data-step="'+b.dataset.step+'"]')?.click();root.querySelector('.larano-reading').append(copy);
  for(const a of root.querySelectorAll('a[href^="http"]:not(.larano-anchor)')){a.target='_blank';a.rel='noopener noreferrer'}
- const controller=new AbortController();generic.append(root);generic.classList.add('larano-active');current={root,controller};
+ const controller=new AbortController();window.DADIntegration?.prepare(root,ID);generic.append(root);generic.classList.add('larano-active');current={root,controller};
  try{start(root,controller.signal)}catch(e){console.error('Larano fallback',e);unmount()}
 }
 function start(root,signal){
