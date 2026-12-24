@@ -198,11 +198,6 @@ body.focus .reading-layout>.reading{padding-bottom:28px}
  body:not(.focus) .reading-layout,body.focus .reading-layout,body.focus .portrait-layout{padding-top:var(--dad-integrated-header,var(--head))}
 }
 
-/* Secondary reading control: the four principal navigation items retain their original layout. */
-:root{--dad-nav-height:64px;--dad-tools-height:26px;--head:calc(var(--dad-nav-measured,var(--dad-nav-height)) + var(--dad-tools-height))}
-body>header{height:var(--dad-nav-height);min-height:var(--dad-nav-height)}
-#reading-tools{position:fixed;z-index:19;top:var(--dad-nav-measured,var(--dad-nav-height));left:0;right:0;height:var(--dad-tools-height);display:flex;align-items:center;justify-content:flex-end;padding:0 var(--gutter);background:var(--paper);color:var(--ink);box-sizing:border-box}
-#reading-tools #focus{font:400 12px/1.2 var(--ui);color:var(--ink);background:transparent;border:0;padding:3px 0;white-space:nowrap}
-#reading-tools #focus:hover,#reading-tools #focus[aria-pressed=true]{text-decoration:underline;text-underline-offset:3px}
-#archive .archive-top{height:var(--dad-nav-height)}
-@media(max-width:800px){body>header{height:auto;min-height:var(--dad-nav-height)}#reading-tools{padding:0 4vw}#reading-tools #focus{font-size:11px}}
+/* O comando lógico de leitura fica oculto; o controle Aa é inserido nos metadados da obra. */
+#focus[hidden]{display:none!important}
+.dad-comment-widget .utterances-frame{filter:brightness(.94) sepia(.06)}

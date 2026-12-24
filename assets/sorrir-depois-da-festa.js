@@ -25,13 +25,12 @@ function phase(i){if(!state||state.phase===phaseBy[i])return;state.phase=phaseBy
 function player(s){return typeof genericPlayer!=='undefined'&&genericButton===s.cue?genericPlayer:null}
 function playing(s){const a=player(s);return Boolean(a&&!a.paused&&!a.ended&&!a.error)}
 function refresh(s){if(state!==s)return;const on=playing(s)||s.starting;s.score.setAttribute('aria-pressed',String(on));s.score.setAttribute('aria-label',(on?'Pausar':'Escutar')+' gravação original');s.score.querySelector('.sorrir-action').textContent=on?'Ⅱ':'▷';s.cue.textContent=on?'Ⅱ':'▷';s.cue.setAttribute('aria-label',(on?'Pausar':'Escutar')+' gravação original');s.score.querySelector('.sorrir-label').firstChild.data=s.failed?'tocar para ouvir ':'música ';}
-function fail(s,err){if(state!==s)return;s.starting=false;s.failed=true;s.status.hidden=false;const a=document.createElement('a');a.href=source;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Fonte original ↗';s.status.replaceChildren(document.createTextNode(err?.name==='NotAllowedError'?'Toque em música para iniciar. ':'Não foi possível reproduzir a gravação. '),a);refresh(s);queue()}
+function fail(s,err){if(state!==s)return;s.starting=false;s.failed=true;s.status.hidden=false;s.status.textContent=err?.name==='NotAllowedError'?'Toque em música para iniciar.':'Não foi possível reproduzir a gravação.';refresh(s);queue()}
 function play(s,automatic=false){
  if(state!==s||!active())return;s.attempted=true;const token=++serial;let a=player(s);
  if(!automatic&&(playing(s)||s.starting)){s.starting=false;s.manualPause=true;a?.pause();refresh(s);return}
  if(!automatic)s.manualPause=false;s.failed=false;s.status.hidden=true;s.status.replaceChildren();
- // Use the shared player state and lifecycle, but retain the documented external source:
- // the archive's rights register has not established permission for a local copy.
+ // Use the shared player state and lifecycle with the existing local archival audio mapping.
  if(!a||a.error){stopGeneric();a=new Audio();genericPlayer=a;genericButton=s.cue;genericStatus=s.status;a.src='media/local/audio/d2e8b59a931515877819693bc55a0e630f0e64a7fda9929a3d80c55f6a22de23.mp3';
  for(const e of ['play','playing','pause','ended','error'])a.addEventListener(e,()=>{if(state!==s||player(s)!==a)return;if(e==='ended'){s.starting=false;s.manualPause=true}if(e==='error')fail(s,a.error);refresh(s);queue()})}
  if(a.ended)a.currentTime=0;s.starting=true;refresh(s);

@@ -7,7 +7,7 @@ function unmount(){if(!current)return;const {root,controller}=current;current=nu
 function update(){
  if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||(mode&&mode!=='queria-dizer-estudo-05')){unmount();return}if(current)return;
  const post=window.DAD_POSTS?.find(p=>p.id===ID),asset=window.DAD_ASSETS?.['photo-096']?.data;
- if(!post||post.body.length!==4482||fnv(post.body)!=='5f482a43'||!asset?.startsWith('data:image/jpeg;base64,')||fnv(asset.split(',')[1])!=='bd68e456')return;
+ if(!post||post.body.length!==4482||fnv(post.body)!=='5f482a43'||asset!=='media/local/photos/a0fedc04a7aa9730253319d0e766b8e3749b888aff781312ebb0f8971cd82a00.jpg')return;
  const blocks=post.body.split('<br><br>');if(blocks.length!==10)return;
  const oldFooter=generic.querySelector(':scope > .reading .endnote');if(!oldFooter)return;
  const root=document.createElement('section');root.id='dad-intervalo';root.setAttribute('aria-label',post.title);
