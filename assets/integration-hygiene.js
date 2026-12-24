@@ -17,6 +17,7 @@ function makeLink(doc,kind,value){
  a.addEventListener('click',e=>{e.preventDefault();window.DADNavigation?.[kind](value)});return a;
 }
 function normalize(root,id){
+ window.DADSpacing?.apply(root,id);
  const p=window.DAD_POSTS?.find(x=>x.id===id);if(!p)return;
  for(const el of root.querySelectorAll('.meta,.metadata,.byline,.field-meta,.reading-meta')){
   if(el.closest('.comment,.original-comments,.dad-common-comments')||el.dataset.dadMeta===id)continue;
@@ -114,6 +115,7 @@ function updateHeader(){
  for(const [selector,variable] of [['.aprovado-shell','--aprovado-head'],['.lote08-shell','--lote08-head'],['.lote09-shell','--lote09-head']])for(const root of document.querySelectorAll(selector))root.style.setProperty(variable,h);
 }
 if(outerHeader)new ResizeObserver(updateHeader).observe(outerHeader);
+ window.addEventListener('resize',schedule,{passive:true});
 let pending=false;
 function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;updateHeader();const generic=document.getElementById('generic');if(generic?.hasAttribute('data-pending-composition')&&[...generic.classList].some(c=>c.endsWith('-active')))generic.removeAttribute('data-pending-composition');cleanPage();audioCheck()})}
 new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-page','src','href','class','hidden','data-pending-composition']});
