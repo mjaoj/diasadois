@@ -749,14 +749,42 @@
       "author": "Saavedra",
       "publication_date": "2008-02-06",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — A palavra que permanece",
-      "approval_evidence": "audit/README.md",
-      "approved_html_sha256": null,
+      "approved_version": "Estudo 02 — versão anexada aprovada em 24/12/2026",
+      "approval_evidence": "Miguel autorizou expressamente publicação da versão Estudo 02 fornecida como ZIP em 24/12/2026.",
+      "approved_html_sha256": "36fd4983565a235dd04ed7f2be802f38bc128be21ceb4f4de0ef0915a8c74ebd",
       "integrated": true,
-      "module": "assets/gentileza-estudo01.js",
-      "deployment": "pages_confirmed",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "module": "assets/aprovados/port.js",
+      "render_path": "gentileza-estudo02-20261224.html",
+      "archive_status": "private_drive_zip_sha256_verified",
+      "deployment": "publication_requested_pending_live_verification",
+      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "batch": "anexos-aprovados-20261224",
+      "integration_status": "integrated_publication_pending_verification",
+      "integration_prepared": true,
+      "superseded_versions": [
+        {
+          "id": "p-1631626455689249598",
+          "title": "Gentileza",
+          "author": "Saavedra",
+          "publication_date": "2008-02-06",
+          "study_state": "approved",
+          "approved_version": "Estudo 01 — A palavra que permanece",
+          "approval_evidence": "audit/README.md",
+          "approved_html_sha256": null,
+          "integrated": true,
+          "module": "assets/gentileza-estudo01.js",
+          "deployment": "pages_confirmed",
+          "functional_homologation": "not_confirmed",
+          "batch": null
+        }
+      ],
+      "port_evidence": {
+        "source_git_blob": "5d328c6f929d97cbd5385020134de4c9e7290af6",
+        "bytes": 121740,
+        "audio_git_blob": "ec09281c29901e92112b1d3b086efc6eb139c46f",
+        "audio_bytes": 7083930,
+        "candidate_browser": "Chrome macOS 1440×900 e390×844, 2/2; stub player e MP3 bloqueado na rede; controles, seek, Aa, comentário, foto e canvas validados."
+      }
     },
     {
       "id": "p-7652482982894877925",

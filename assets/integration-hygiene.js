@@ -32,7 +32,7 @@ function normalize(root,id){
   const doc=el.ownerDocument;
   const author=doc.createElement('span');author.className='author';author.append(makeLink(doc,'author',p.author));
   const time=doc.createElement('time');time.dateTime=p.date;time.textContent=p.date.split('-').reverse().join('.');
-  const ownAa=['p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234'].includes(id)?el.querySelector('#aa'):null;
+  const ownAa=['p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598'].includes(id)?el.querySelector('#aa'):null;
   el.replaceChildren(author,doc.createTextNode(' · '),time);
   for(const c of p.cats||[])el.append(doc.createTextNode(' · '),makeLink(doc,'category',c));
   if(ownAa)el.append(ownAa);
@@ -48,6 +48,7 @@ function normalize(root,id){
   const t=e.textContent.trim().replace(/\s+/g,' '),label=e.getAttribute('aria-label')||'';
   if(hiddenPresentation.test(t)||/^(?:publicação|postagem) (?:anterior|próxima)$/i.test(label))hide(e);
  }
+ if(id==='p-1631626455689249598')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (1)')hide(e);
  if(id==='p-8829597443547141797')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)'){e.style.setProperty('visibility','hidden','important');e.style.setProperty('border','0','important')}
  if(id==='p-839215230816808744')for(const e of root.querySelectorAll('details#end'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)'){e.style.setProperty('visibility','hidden','important');e.style.setProperty('border','0','important')}
  if(id==='p-4579250933649195539')for(const e of root.querySelectorAll('details'))if(e.querySelector('summary')?.textContent.trim()==='Comentários (0)')hide(e);
@@ -78,10 +79,12 @@ function audioCheck(){
  const page=document.querySelector('main>.page:not([hidden])');if(!page||page.hasAttribute('data-pending-composition'))return;
  if(id==='p-6594238775137908467'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote06-active'))return; // await verified multipart composition; prevent generic autoplay before mount
  if(id==='p-1798082612882213234'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote05-active'))return;
+ if(id==='p-1631626455689249598'&&!document.body.classList.contains('focus')&&!page.classList.contains('aprovado-active'))return;
  window.DADScrollAudio?.scan();
  const roots=activeRoots(),composed=roots.length>1||[...page.classList].some(c=>c.endsWith('-active'));
  const media=roots.flatMap(r=>[...r.querySelectorAll('audio')]).filter(a=>localSource(a)&&(!composed||!a.closest('#generic > .reading,#generic > .field')));
  for(const a of media)if(!hookedAudio.has(a)){hookedAudio.add(a);a.addEventListener('play',()=>{if(activeAudio&&activeAudio!==a)activeAudio.pause();for(const other of media)if(other!==a)other.pause();window.DADPlayback?.stop();activeAudio=a})}
+ if(id==='p-1631626455689249598'&&composed&&roots.some(r=>r.querySelector('#au')&&r.querySelector('#big'))){attempted=true;return} // the approved native player makes its one initial attempt
  if(attempted||window.DADScrollAudio?.isPure(id))return;
  const playing=media.find(a=>!a.paused);if(playing){attempted=true;activeAudio=playing;return}
  const a=media.find(a=>a.autoplay)||media[0];

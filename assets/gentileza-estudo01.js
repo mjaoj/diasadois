@@ -5,7 +5,7 @@ if(!generic)return;let current=null;
 function fnv(t){let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619);return(h>>>0).toString(16)}
 function unmount(){if(!current)return;const {root,controller}=current;current=null;controller.abort();const a=root.querySelector('audio');a.pause();a.removeAttribute('src');a.load();root.remove();generic.classList.remove('gentileza-active')}
 function update(){
- if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||(mode&&mode!=='gentileza-estudo-01')){unmount();return}if(current)return;
+ if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||mode!=='gentileza-estudo-01'){unmount();return}if(current)return;
  const post=window.DAD_POSTS?.find(p=>p.id===ID);
  if(!post||post.body.length!==4208||fnv(post.body)!=='4cdc3498')return;
  const blocks=post.body.split('<br><br>'),oldFooter=generic.querySelector(':scope > .reading .endnote');
