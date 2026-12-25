@@ -1,0 +1,14 @@
+{
+  "post": "p-7028942992145070642",
+  "anchor_text": "trecho",
+  "source_url": "http://www.archive.org/download/OKerouaquiano/kerouaquiano.pdf",
+  "source_feed_id": "tag:blogger.com,1999:blog-732528594373048478.post-7028942992145070642",
+  "path": "media/local/audio/a7ee00ee12924689834c6858e0e97f3501c0e4410f2ae9bb9366777f24afb07e.pdf",
+  "pdf_sha256": "a7ee00ee12924689834c6858e0e97f3501c0e4410f2ae9bb9366777f24afb07e",
+  "pdf_git_blob_sha": "29e123fa8e9fe625019c70fd6574bf9e36359578",
+  "bytes": 49192,
+  "pages": 3,
+  "approved_study_sha256": "70960f0bd38ba68dbf8adae061c4d559e3c36723c4adf2a53ca9e701be7dc32c",
+  "deploy_sha256": "25833a6378ede257490f6a7c1efa95efdea93f1c69939c32e74d7fd02f112ae4",
+  "description": "A edição integrada ainda apontava à URL histórica e perdia o link. O PDF que já estava no Git foi cotejado byte a byte com o arquivo efetivamente referenciado no Blogger e reutilizado. Só o destino técnico na palavra trecho foi restaurado; texto e estudo aprovado preservados. O modo Só conteúdo já utiliza esse mesmo PDF por meio do resolvedor local."
+}
