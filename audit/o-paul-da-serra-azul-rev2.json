@@ -1,0 +1,90 @@
+{
+  "id": "p-8123599039063385752",
+  "approvedSHA": "d6de7974b190a1703c0d2dfcd88f0004234412b59785fd56c8ec8278b5e793ce",
+  "publishedSHA": "31c970d2b01c08d512fe791a180f725168a8435df781511dcfb462350d2d3cb6",
+  "previous_commit": "89913752d7a0aa7ec67865e435793d5ecab72ab8",
+  "test": {
+    "live": false,
+    "results": [
+      {
+        "width": 1280,
+        "dims": [
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ]
+        ],
+        "plates": 3,
+        "visibleMenus": 0,
+        "mainMenu": 1,
+        "only": true,
+        "back": true,
+        "overflow": 0,
+        "title": "O Paul da Serra",
+        "flash": true,
+        "viewfinder": false,
+        "final": true,
+        "firstPhotoTriggered": true
+      },
+      {
+        "width": 390,
+        "dims": [
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ]
+        ],
+        "plates": 3,
+        "visibleMenus": 0,
+        "mainMenu": 1,
+        "only": true,
+        "back": true,
+        "overflow": 0,
+        "title": "O Paul da Serra",
+        "flash": true,
+        "viewfinder": false,
+        "final": true,
+        "firstPhotoTriggered": true
+      }
+    ],
+    "errors": [],
+    "seen": [
+      "index.html",
+      "assets/aprovados/port.js",
+      "assets/aprovados/p-8123599039063385752-paul-azul-rev2.html"
+    ]
+  },
+  "date": "2026-12-25"
+}

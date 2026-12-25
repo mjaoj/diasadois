@@ -3241,45 +3241,54 @@
       "author": "Saavedra",
       "publication_date": "2009-08-18",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Azul desmaiado",
-      "approval_evidence": "Miguel, 21/12/2026: «Aprovo O Paul da Serra — Estudo 01 — Azul desmaiado, SHA-256 8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc. Registre e continue.»",
-      "approved_html_sha256": "8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc",
+      "approved_version": "Estudo 02 — Azul, revisão 2",
+      "approval_evidence": "Miguel, 25/12/2026: anexou a revisão 2 e confirmou «Publicar O Paul da Serra».",
+      "approved_html_sha256": "d6de7974b190a1703c0d2dfcd88f0004234412b59785fd56c8ec8278b5e793ce",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
+      "deployment": "pages_verification_pending",
+      "functional_homologation": "predeploy_browser_verified_desktop_mobile",
       "batch": "lote-10",
-      "archive_status": "dual_private_readback_sha256_verified",
-      "study_checkpoint": {
-        "date": "2026-12-20",
-        "variant_id": "estudo-01-azul-desmaiado",
-        "variant_name": "Estudo 01 — Azul desmaiado",
-        "html_file": "O-Paul-da-Serra-Estudo-01-Azul-desmaiado.html",
-        "html_sha256": "8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc",
-        "html_bytes": 308405,
-        "state": "aesthetically_approved",
-        "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados, retorno, Só conteúdo nos dois sentidos, quatro diálogos de ampliação e fechamento. Quatro JPEGs decodificados, inspeção visual dos originais e hashes idênticos aos embutidos. Zero referências HTTP externas no HTML. Library e Drive: cinco arquivos relidos e comparados byte a byte em ambos. Chromium local sem binário; não há renderização real nem inspeção visual da composição em desktop/mobile.",
-        "archives": "HTML e quatro JPEGs privados em Library e Drive, 5/5 recuperados de ambos e comparados byte a byte; não compartilhados.",
-        "contains_original_media": true,
-        "media_reconciliation": "Quatro JPEGs Takeout: 73(1).jpg, 70(1).jpg, 74.jpg, 76(1).jpg; IDs Atom e timestamp/nome/dimensões reconciliados ao inventário, inspeção visual, sem recompressão.",
-        "design": "Duas linhas em contraponto, segmentadas por incisões, regulam distância, extensão, inclinação e cor ao longo dos seis parágrafos: mesa, conversa e câmera, subida da serra, conversa desigual, lagoa fria e subida em silêncio. No fecho, linhas horizontais se aproximam num campo azul desmaiado, uma haste vertical alusiva à torre da última fotografia; não é mapa ou medição acústica. Três fotos em P&B e última foto colorida preservadas no texto e sem reprocessamento. Campo persistente à esquerda, faixa de ~30% da altura útil no móvel e modo Só conteúdo; quatro diálogos de ampliação. Direção artística relida e referência dos HTMLs aprovados Machico 03, Radar 01, Paula 01 e A Flor do Mal 01 recuperados e preservados no lote 09.",
-        "approval_evidence": "Miguel, 21/12/2026: «Aprovo O Paul da Serra — Estudo 01 — Azul desmaiado, SHA-256 8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc. Registre e continue.»",
-        "approved_on": "2026-12-21"
-      },
+      "archive_status": "exact_bytes_compared_to_private_archive",
       "integration_status": "integrated_release_live_verified",
-      "render_path": "assets/aprovados/p-8123599039063385752.html",
-      "public_verification": {
-        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-        "pages_run": 51536709586,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
-        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
-      }
+      "render_path": "assets/aprovados/p-8123599039063385752-paul-azul-rev2.html?v=paul-azul-rev2-20261225",
+      "previous_approvals": [
+        {
+          "approved_version": "Estudo 01 — Azul desmaiado",
+          "approved_html_sha256": "8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc",
+          "study_checkpoint": {
+            "date": "2026-12-20",
+            "variant_id": "estudo-01-azul-desmaiado",
+            "variant_name": "Estudo 01 — Azul desmaiado",
+            "html_file": "O-Paul-da-Serra-Estudo-01-Azul-desmaiado.html",
+            "html_sha256": "8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc",
+            "html_bytes": 308405,
+            "state": "aesthetically_approved",
+            "tests": "JS validado em Node; DOM simulado 1440×900, 390×844, 320×568 e 844×390: seis estados, retorno, Só conteúdo nos dois sentidos, quatro diálogos de ampliação e fechamento. Quatro JPEGs decodificados, inspeção visual dos originais e hashes idênticos aos embutidos. Zero referências HTTP externas no HTML. Library e Drive: cinco arquivos relidos e comparados byte a byte em ambos. Chromium local sem binário; não há renderização real nem inspeção visual da composição em desktop/mobile.",
+            "archives": "HTML e quatro JPEGs privados em Library e Drive, 5/5 recuperados de ambos e comparados byte a byte; não compartilhados.",
+            "contains_original_media": true,
+            "media_reconciliation": "Quatro JPEGs Takeout: 73(1).jpg, 70(1).jpg, 74.jpg, 76(1).jpg; IDs Atom e timestamp/nome/dimensões reconciliados ao inventário, inspeção visual, sem recompressão.",
+            "design": "Duas linhas em contraponto, segmentadas por incisões, regulam distância, extensão, inclinação e cor ao longo dos seis parágrafos: mesa, conversa e câmera, subida da serra, conversa desigual, lagoa fria e subida em silêncio. No fecho, linhas horizontais se aproximam num campo azul desmaiado, uma haste vertical alusiva à torre da última fotografia; não é mapa ou medição acústica. Três fotos em P&B e última foto colorida preservadas no texto e sem reprocessamento. Campo persistente à esquerda, faixa de ~30% da altura útil no móvel e modo Só conteúdo; quatro diálogos de ampliação. Direção artística relida e referência dos HTMLs aprovados Machico 03, Radar 01, Paula 01 e A Flor do Mal 01 recuperados e preservados no lote 09.",
+            "approval_evidence": "Miguel, 21/12/2026: «Aprovo O Paul da Serra — Estudo 01 — Azul desmaiado, SHA-256 8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc. Registre e continue.»",
+            "approved_on": "2026-12-21"
+          },
+          "approval_evidence": "Miguel, 21/12/2026: «Aprovo O Paul da Serra — Estudo 01 — Azul desmaiado, SHA-256 8d1489c28f2710dfa68fa0e78202c1533214f6c876a3e69904f50f0af02553fc. Registre e continue.»",
+          "module": "assets/aprovados/port.js",
+          "deployment": "verified_on_public_site",
+          "public_verification": {
+            "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+            "pages_run": 51536709586,
+            "date": "2026-12-24",
+            "routes": [
+              "1280x800",
+              "390x844"
+            ],
+            "status": "render_verified",
+            "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+            "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+          }
+        }
+      ]
     },
     {
       "id": "p-8515930727549371286",
