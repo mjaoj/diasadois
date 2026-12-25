@@ -5,7 +5,7 @@ let current=null;
 function fnv(t){let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619);return(h>>>0).toString(16)}
 function unmount(){if(!current)return;const {root,controller}=current;current=null;controller.abort();const a=root.querySelector('audio');a.pause();a.removeAttribute('src');a.load();root.remove();generic.classList.remove('intervalo-active')}
 function update(){
- if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||(mode&&mode!=='queria-dizer-estudo-05')){unmount();return}if(current)return;
+ if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||mode!=='queria-dizer-estudo-05'){unmount();return}if(current)return;
  const post=window.DAD_POSTS?.find(p=>p.id===ID),asset=window.DAD_ASSETS?.['photo-096']?.data;
  if(!post||post.body.length!==4482||fnv(post.body)!=='5f482a43'||asset!=='media/local/photos/a0fedc04a7aa9730253319d0e766b8e3749b888aff781312ebb0f8971cd82a00.jpg')return;
  const blocks=post.body.split('<br><br>');if(blocks.length!==10)return;

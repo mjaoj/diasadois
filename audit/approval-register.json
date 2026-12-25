@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-24",
+  "updated_on": "2026-12-25",
   "baseline": {
     "protocol_blob": "48253d7ce2d8d4b2f2687fe6616c7e4488b357ae",
     "index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
@@ -3630,14 +3630,17 @@
       "author": "Saavedra",
       "publication_date": "2009-09-03",
       "study_state": "approved",
-      "approved_version": "Estudo 05 — O intervalo entre o dito e o pretendido",
-      "approval_evidence": "audit/README.md",
-      "approved_html_sha256": null,
+      "approved_version": "Estudo 08 — A frase interrompida",
+      "approval_evidence": "Decisão expressa de Miguel em 25/12/2026: publicar a versão anexada; HTML arquivado e conferido no Drive.",
+      "approved_html_sha256": "09494816f71c42f7ad94a105e3fb40ec455db4f6607ddba969c81dca8f14f31c",
       "integrated": true,
-      "module": "assets/queria-dizer-estudo05.js",
-      "deployment": "pages_confirmed",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages",
       "functional_homologation": "not_confirmed",
-      "batch": null
+      "batch": null,
+      "render_path": "assets/aprovados/p-663983606375899593-estudo08-20261225.html",
+      "previous_approved_version": "Estudo 05 — O intervalo entre o dito e o pretendido",
+      "previous_module": "assets/queria-dizer-estudo05.js"
     },
     {
       "id": "p-2863600659020216985",
