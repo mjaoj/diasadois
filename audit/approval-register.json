@@ -1884,37 +1884,56 @@
       "author": "Saavedra",
       "publication_date": "2008-10-06",
       "study_state": "approved",
-      "approved_version": "Estudo 01",
-      "approval_evidence": "Miguel, 17/12/2026: «Aprovo O Medo — Estudo 01, SHA-256 b575ef874aa6567d1d0b7866080798a32fe04c6e076163bc33a92a1d42a91d29. Registre a aprovação e publique o lote 07.»",
-      "approved_html_sha256": "b575ef874aa6567d1d0b7866080798a32fe04c6e076163bc33a92a1d42a91d29",
+      "approved_version": "Estudo 02 rev.1 — Nevoeiro",
+      "approval_evidence": "Miguel, 25/12/2026: “Substituir por este, com execução imediata”, com HTML anexo.",
+      "approved_html_sha256": "80c6ab0cdcb8a88046322fc2e650ea8e7069bf25b7ec72e11bc265f188b5bbdb",
       "integrated": true,
-      "module": "assets/lote-07-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "not_confirmed",
+      "module": "assets/lote-09/port.js",
+      "deployment": "pages_verification_pending",
+      "functional_homologation": "predeploy_browser_sequence_mock_verified_desktop_mobile",
       "batch": "lote-07",
-      "approved_html_archive": "https://drive.google.com/file/d/1ClSyUorVi4w1KttVme42_Kp_VNvowM6N/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_live_verified",
-      "work_record_commit": "06977fa625252c7d9078e3f701af8e38e5332c92",
+      "archive_status": "exact_bytes_verified_in_private_archive",
+      "integration_status": "integrated_revision_pending_pages",
       "integration_prepared": true,
       "port_evidence": {
-        "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
-        "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
+        "render_sha256": "8f0e16745df0a2b790e3b8486c68fce253fd14cbbe73b67eb4a4512cce1ce661",
+        "assets": [
+          {
+            "path": "media/local/audio/0e1ed2bc6c5940e99e2ea531e8345e77ba0c217b8b02f7ba6c37c9343d679a08.mp3",
+            "sha256": "0e1ed2bc6c5940e99e2ea531e8345e77ba0c217b8b02f7ba6c37c9343d679a08",
+            "bytes": 1532781
+          },
+          {
+            "path": "media/local/video/adc6845272048c5e02830ac5eb2743dc50fb6122b9c464c8833a6c6033298217.mp4",
+            "sha256": "adc6845272048c5e02830ac5eb2743dc50fb6122b9c464c8833a6c6033298217",
+            "bytes": 7573333
+          }
+        ],
+        "test": "Chromium em 1280 e 390 px, tentativa automática concedida/bloqueada simulada sem reproduzir a mídia, vídeo chamado no fim do áudio, Aa, menu único, sem módulo antigo."
       },
-      "public_verification": {
-        "date": "2026-12-17",
-        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
-        "pages_run": 50185868718,
-        "route": "#p-6790962272696797424",
-        "browser": "Chrome (extension)",
-        "composition_rendered": true,
-        "legacy_hidden": true,
-        "source_sha256_match": true,
-        "audio_ready_state": 4,
-        "content_only_mode": true,
-        "composition_return": true
-      }
+      "render_path": "assets/lote-09/p-6790962272696797424-medo-estudo02-rev1.html?v=medo-nevoeiro-rev1-20261225",
+      "previous_approvals": [
+        {
+          "approved_version": "Estudo 01",
+          "approval_evidence": "Miguel, 17/12/2026: «Aprovo O Medo — Estudo 01, SHA-256 b575ef874aa6567d1d0b7866080798a32fe04c6e076163bc33a92a1d42a91d29. Registre a aprovação e publique o lote 07.»",
+          "approved_html_sha256": "b575ef874aa6567d1d0b7866080798a32fe04c6e076163bc33a92a1d42a91d29",
+          "module": "assets/lote-07-port.js",
+          "deployment": "verified_on_public_site",
+          "public_verification": {
+            "date": "2026-12-17",
+            "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
+            "pages_run": 50185868718,
+            "route": "#p-6790962272696797424",
+            "browser": "Chrome (extension)",
+            "composition_rendered": true,
+            "legacy_hidden": true,
+            "source_sha256_match": true,
+            "audio_ready_state": 4,
+            "content_only_mode": true,
+            "composition_return": true
+          }
+        }
+      ]
     },
     {
       "id": "p-786208632970583564",

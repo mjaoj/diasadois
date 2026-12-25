@@ -1,0 +1,33 @@
+{
+  "post_id": "p-6790962272696797424",
+  "approved_attachment_sha256": "80c6ab0cdcb8a88046322fc2e650ea8e7069bf25b7ec72e11bc265f188b5bbdb",
+  "published_html_sha256": "8f0e16745df0a2b790e3b8486c68fce253fd14cbbe73b67eb4a4512cce1ce661",
+  "media": {
+    "audio/mpeg": {
+      "path": "media/local/audio/0e1ed2bc6c5940e99e2ea531e8345e77ba0c217b8b02f7ba6c37c9343d679a08.mp3",
+      "sha256": "0e1ed2bc6c5940e99e2ea531e8345e77ba0c217b8b02f7ba6c37c9343d679a08",
+      "bytes": 1532781
+    },
+    "video/mp4": {
+      "path": "media/local/video/adc6845272048c5e02830ac5eb2743dc50fb6122b9c464c8833a6c6033298217.mp4",
+      "sha256": "adc6845272048c5e02830ac5eb2743dc50fb6122b9c464c8833a6c6033298217",
+      "bytes": 7573333
+    }
+  },
+  "autoplay": "Single immediate attempt as approved; user control if blocked. Video starts at audio end. No audio or video created, edited or fetched from an external source.",
+  "date": "2026-12-25",
+  "approval": "Substituir por este, com execução imediata",
+  "previous_commit": "5abcee56d47afdf3d3238a68aa85f6f7f8d1f507",
+  "route": "#p-6790962272696797424",
+  "test": {
+    "widths": [
+      1280,
+      390
+    ],
+    "mode": "browser with media calls mocked",
+    "menu_count": 1,
+    "automatic_attempts": 1,
+    "fallback_if_browser_denies": true,
+    "on_audio_end": "video shown and requested"
+  }
+}
