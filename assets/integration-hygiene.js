@@ -118,8 +118,29 @@ function cleanLinks(root,id=document.body.dataset.page){
   removeLegacyTarget(a);
  }
 }
+function removeStandaloneMenu(doc){
+ // Embedded studies use the site's outer navigation; standalone originals stay intact.
+ const controls=new Set(['dias','dois','índice','deriva']);
+ const label=e=>e.textContent.trim().replace(/\s+/g,' ').toLowerCase();
+ for(const nav of doc.querySelectorAll('header nav')){
+  if(nav.hasAttribute('data-dad-standalone-nav'))continue;
+  const links=[...nav.querySelectorAll('a[href]')];
+  const sameSite=a=>{const u=new URL(a.href,doc.baseURI);return u.origin===location.origin&&u.pathname.startsWith('/diasadois/')};
+  if(links.length!==4||new Set(links.map(label)).size!==4||!links.every(a=>controls.has(label(a))&&sameSite(a)))continue;
+  const header=nav.parentElement;
+  nav.setAttribute('data-dad-standalone-nav','');
+  nav.style.setProperty('display','none','important');
+  // Collapse the strip only when it contains no study-specific controls or content.
+  if(header.matches('body > header')&&[...header.children].every(e=>e===nav||(/^dias\s*a\s*dois$/.test(label(e))&&!e.querySelector('button,input,nav,h1,h2')))&&[...header.childNodes].every(n=>n.nodeType!==3||!n.textContent.trim())){
+   header.style.setProperty('display','none','important');
+   const root=doc.documentElement;
+   if(doc.defaultView.getComputedStyle(root).getPropertyValue('--head').trim())root.style.setProperty('--head','0px','important');
+  }
+ }
+}
 function cleanFrame(frame,id){
  const doc=frame.contentDocument;if(!doc?.body)return;
+ removeStandaloneMenu(doc);
  for(const h of doc.querySelectorAll('header')){
   for(const el of h.querySelectorAll('a,span,b,strong,div,small')){
    if(!el.querySelector('button,input,nav,h1,h2')&&/^dias\s*a\s*dois$/i.test(el.textContent.trim().replace(/\s+/g,' '))){

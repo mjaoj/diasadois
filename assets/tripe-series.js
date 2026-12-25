@@ -24,6 +24,7 @@ function decorate(root){
    const b=d.createElement('a');b.className='dad-tripe-link';b.textContent=match[0];
    const route=new URL(location.href);route.search='';route.searchParams.set('acervo','categoria');route.searchParams.set('categoria','Tripe');route.hash=document.body.dataset.page;
    b.href=route.href;b.target='_top';b.title='Ver postagens da série Tripe no acervo';
+   b.addEventListener('click',e=>{if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||!window.DADNavigation?.tripe)return;e.preventDefault();window.DADNavigation.tripe(b.href);});
    style(el.getRootNode(),'data-dad-tripe-link-css',triggerCSS);
    const rest=node.splitText(match.index);rest.splitText(match[0].length);rest.replaceWith(b);break;
   }
