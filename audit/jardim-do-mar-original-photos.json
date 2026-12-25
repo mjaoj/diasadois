@@ -1,0 +1,65 @@
+{
+  "post": "p-1057243028551411118",
+  "source_feed_id": "tag:blogger.com,1999:blog-732528594373048478.post-1057243028551411118",
+  "approved_study_sha256": "e08fd92fa745169c4fc8be4e6a8c18aad94940bd3add07d74f76e985b6bf078a",
+  "previous_render_sha256": "6aff726b162e7cecf90392c2cd82d7bbf9fb86df041a1b333dd8acd8178e9c17",
+  "render_sha256": "a3db9aff9dcd14af4bacb086842769811ac2c385c2df258c91c8c0373421932f",
+  "diagnosis": "Anteriores: três versões menores das fotos corretas, duas fotos de outra origem associadas por nome (26.jpg e 29.JPG). Agora as cinco correspondem ao ID no Blogger, ordem 27, 26, 25, 29, 28. Fotos locais também no modo Só conteúdo. Desenho e texto autoral preservados; os dois textos alternativos técnicos foram ajustados. O estudo aprovado permanece intacto no Drive.",
+  "photos": [
+    {
+      "id": "5367927217805729106",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG0oa9xh1Y72hV7uflNM1pZddzSz8Tp0r_SkkRz2Pza02PvG-Eyj7d1E6oLbly0SbrHhMTdcFYoYGGrr6fFmlhA25vxP3qsmQc9Y6EUf8pbaAe8Hs-EboOEpSYkAtoj6T7cyJFHFvf_4GF/s0/27.jpg",
+      "name": "27.jpg",
+      "bytes": 130601,
+      "sha256": "eb311b635c4752c67c84f147a0132ab3d407507f06c74ff7961b2f7d52784c01",
+      "blob": "45a35ff0d897356f5dba083e68615d7f3c62f2a1",
+      "old_sha": "66d4faa747bd181d98bb8da3aa7f43c2dd407d1350c2003b83cc4772a726cf9f",
+      "s200_sha": "66d4faa747bd181d98bb8da3aa7f43c2dd407d1350c2003b83cc4772a726cf9f",
+      "target": "media/local/images/eb311b635c4752c67c84f147a0132ab3d407507f06c74ff7961b2f7d52784c01.jpg"
+    },
+    {
+      "id": "5367926898967795394",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEN0Y7DO-heJzF-fHsjZhN5PtwlNnaA6_ZM65CltbTG0Zri66apIozpzJx6iGZJSZu7y4ROfOYkcJfD-2CyErNkjqxSjR9TxzEkUSlUgYwUU2ucDB_wLljN4bjNDKoKqaFJVUVZG5YMd5o/s0/26.jpg",
+      "name": "26.jpg",
+      "bytes": 86170,
+      "sha256": "07d558b42f69e1b91ca29846a4836b9be59d30954d2380d26ed74aac2687848a",
+      "blob": "c21a58276920309a304d7875e05322b189153f55",
+      "old_sha": "34e1ac89a96d9e797a8f380860412adfb2b529d33160d2cca152a95a11f42a7b",
+      "s200_sha": "ed94e8633e2b433c3c394727d1ebcb059bf28afd626a21156e22a5da58933f32",
+      "target": "media/local/images/07d558b42f69e1b91ca29846a4836b9be59d30954d2380d26ed74aac2687848a.jpg"
+    },
+    {
+      "id": "5367926518875060050",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimDik_0oCmWsnUXTjZPm4YIOYolH7PZ99hyP8CdOPDravOigeRv1v_KO04ceFiYvy7VMc34gthPdZLgIdu-grSC-moxMqExFmi5_cdyzlbE0BHiGu0UVHVvzx2KnA4pUztgHdwEzM5QVg8/s0/25.jpg",
+      "name": "25.jpg",
+      "bytes": 85431,
+      "sha256": "50e96cec1ed5a2563a76dc65224a6161fbd302fdf8658422b4592b423b50ce3f",
+      "blob": "b4d21cef4339341ae27ce8eb4a1286b6ea78b39d",
+      "old_sha": "da0cf9cbdec11f509ab0a93005d0b7fb6a7b31501e5a09e2fb3c96fcca4a9526",
+      "s200_sha": "7c640f06ddb1f78293d8fe62ac577fc69457a00e1d74b238a93a7c4327c7f32f",
+      "target": "media/local/images/50e96cec1ed5a2563a76dc65224a6161fbd302fdf8658422b4592b423b50ce3f.jpg"
+    },
+    {
+      "id": "5367928030058096674",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgERw9tfXGMgLE5W9DJoCRxvnIuMlWmQ8Oaxc4L6899z9fP3WAptaoU2l19KhGq43NR6FV1X5B6KFUX94ReaZNGi4b95R91QOsCxfYHJixx_dXPs9OrvZQ8Zd7MwOyAcTEAw24av8fxvLqe/s0/29.JPG",
+      "name": "29.JPG",
+      "bytes": 131863,
+      "sha256": "b6cdfe63146d1ff42d9ee3806effa04b3b5d5e1daffa74661a2a9b8a4875fe94",
+      "blob": "a6659331c1ced49a9c35cd67e39a529457fa1d85",
+      "old_sha": "681724038b2abf862cd1bc1998d30e2d6cd67c74f28375e4af0a525659ea1b44",
+      "s200_sha": "3ca1a62c628afac44c94b60df39425525486e262d4fc4a2e368bf4501ea8eb11",
+      "target": "media/local/images/b6cdfe63146d1ff42d9ee3806effa04b3b5d5e1daffa74661a2a9b8a4875fe94.jpg"
+    },
+    {
+      "id": "5367928375358931554",
+      "source": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdEraCGNOKgEBJIlYoH706f-YfqpZlSCuqX0h_tlfQAW_hfxtRKCovob9lc5E4I-Q8M19CUi0uIz7eutmsgx03Q1JQQ7g72lf8qcAu1l89EycIPVYmB1whqoMrgaq7eoce4nr1XFTZWoG3/s0/28.jpg",
+      "name": "28.jpg",
+      "bytes": 128926,
+      "sha256": "33fa672b476ccf006bee24d1a7746d90ea155d752ec7db829e6f08da5eba17b7",
+      "blob": "55be94191567271d64b9c224513cb4d53bb7787c",
+      "old_sha": "e235ea3341c542db42654581103cb3157c7c07b31056f181fa4aaa777496f1f2",
+      "s200_sha": "f46fba5a1a7572feb9f9318f11636fa9356e08d6666b41e607d093d6f12c20c8",
+      "target": "media/local/images/33fa672b476ccf006bee24d1a7746d90ea155d752ec7db829e6f08da5eba17b7.jpg"
+    }
+  ]
+}
