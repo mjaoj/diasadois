@@ -1,0 +1,194 @@
+{
+  "id": "p-6790962272696797424",
+  "date": "2026-12-25",
+  "render_sha256": "73011d68bcdc767d1e392f78db875bdf092a836268c5b103db1ed3c691ba36a2",
+  "source_approved_unchanged": "80c6ab0cdcb8a88046322fc2e650ea8e7069bf25b7ec72e11bc265f188b5bbdb",
+  "rollback_parent": "6d8b4007ea455002762322350c9240281a74b03d",
+  "change": "Retira a tentativa antecipada de iniciar o vídeo. URL só entra no player quando a narração sinaliza ended e está pausada. Voltar a tocar a leitura encerra o vídeo. Nenhuma mudança nos bytes originais, no menu ou nas outras postagens.",
+  "test": [
+    {
+      "allowedMode": true,
+      "live": false,
+      "initial": {
+        "attempts": [
+          {
+            "id": "a",
+            "gesture": false,
+            "result": "ok",
+            "narrationEnded": false,
+            "at": 23
+          }
+        ],
+        "a": {
+          "paused": false,
+          "ended": false,
+          "time": 0.046556
+        },
+        "video": {
+          "paused": true,
+          "src": null,
+          "time": 0
+        },
+        "visible": false
+      },
+      "mid": {
+        "attempts": [
+          {
+            "id": "a",
+            "gesture": false,
+            "result": "ok",
+            "narrationEnded": false,
+            "at": 23
+          }
+        ],
+        "a": {
+          "paused": false,
+          "ended": false,
+          "time": 0.290909
+        },
+        "video": {
+          "paused": true,
+          "src": null,
+          "time": 0
+        },
+        "visible": false
+      },
+      "last": {
+        "attempts": [
+          {
+            "id": "a",
+            "gesture": false,
+            "result": "ok",
+            "narrationEnded": false,
+            "at": 23
+          },
+          {
+            "id": "v",
+            "gesture": false,
+            "result": "ok",
+            "narrationEnded": true,
+            "at": 2692.2000000476837
+          }
+        ],
+        "a": {
+          "paused": true,
+          "ended": true,
+          "time": 2.4
+        },
+        "video": {
+          "paused": false,
+          "src": "../../media/local/video/adc6845272048c5e02830ac5eb2743dc50fb6122b9c464c8833a6c6033298217.mp4",
+          "time": 0.06329
+        },
+        "visible": true
+      },
+      "replacedMedia": [
+        "index.html",
+        "assets/lote-09/port.js",
+        "assets/lote-09/p-6790962272696797424-medo-estudo02-rev1-sequencia.html",
+        "media/local/audio/0e1ed2bc6c5940e99e2ea531e8345e77ba0c217b8b02f7ba6c37c9343d679a08.mp3",
+        "media/local/video/adc6845272048c5e02830ac5eb2743dc50fb6122b9c464c8833a6c6033298217.mp4"
+      ],
+      "errors": []
+    },
+    {
+      "allowedMode": false,
+      "live": false,
+      "initial": {
+        "attempts": [
+          {
+            "id": "a",
+            "gesture": false,
+            "result": "NotAllowedError",
+            "narrationEnded": false,
+            "at": 22.09999990463257
+          }
+        ],
+        "a": {
+          "paused": true,
+          "ended": false,
+          "time": 0
+        },
+        "video": {
+          "paused": true,
+          "src": null,
+          "time": 0
+        },
+        "visible": false
+      },
+      "mid": {
+        "attempts": [
+          {
+            "id": "a",
+            "gesture": false,
+            "result": "NotAllowedError",
+            "narrationEnded": false,
+            "at": 22.09999990463257
+          },
+          {
+            "id": "a",
+            "gesture": true,
+            "result": "ok",
+            "narrationEnded": false,
+            "at": 505.09999990463257
+          }
+        ],
+        "a": {
+          "paused": false,
+          "ended": false,
+          "time": 0.258437
+        },
+        "video": {
+          "paused": true,
+          "src": null,
+          "time": 0
+        },
+        "visible": false
+      },
+      "last": {
+        "attempts": [
+          {
+            "id": "a",
+            "gesture": false,
+            "result": "NotAllowedError",
+            "narrationEnded": false,
+            "at": 22.09999990463257
+          },
+          {
+            "id": "a",
+            "gesture": true,
+            "result": "ok",
+            "narrationEnded": false,
+            "at": 505.09999990463257
+          },
+          {
+            "id": "v",
+            "gesture": true,
+            "result": "ok",
+            "narrationEnded": true,
+            "at": 2989.5
+          }
+        ],
+        "a": {
+          "paused": true,
+          "ended": true,
+          "time": 2.4
+        },
+        "video": {
+          "paused": false,
+          "src": "../../media/local/video/adc6845272048c5e02830ac5eb2743dc50fb6122b9c464c8833a6c6033298217.mp4",
+          "time": 0.069097
+        },
+        "visible": true
+      },
+      "replacedMedia": [
+        "index.html",
+        "assets/lote-09/port.js",
+        "assets/lote-09/p-6790962272696797424-medo-estudo02-rev1-sequencia.html",
+        "media/local/audio/0e1ed2bc6c5940e99e2ea531e8345e77ba0c217b8b02f7ba6c37c9343d679a08.mp3",
+        "media/local/video/adc6845272048c5e02830ac5eb2743dc50fb6122b9c464c8833a6c6033298217.mp4"
+      ],
+      "errors": []
+    }
+  ]
+}
