@@ -4,6 +4,7 @@ window.DADPhotoFlow=(()=>{
  let scheduled=false;
  const number=i=>String(i+1).padStart(2,'0');
  const norm=s=>{try{return decodeURIComponent(String(s).split(/[?#]/)[0].split('/').pop().replace(/\+/g,' ')).toLowerCase()}catch{return String(s).toLowerCase()}};
+ const matinsDescriptions={'01.jpg':'Vista noturna de Lisboa, luzes distantes e edifícios em silhueta','03.jpg':'Janelas iluminadas de um edifício, em enquadramento panorâmico','02.jpg':'Livro Love On The Left Bank ao lado de uma luz artificial','04.jpg':'Cortina junto à janela e céu que clareia','05.jpg':'Edifícios sob o céu azul da manhã','06.jpg':'Nuvens iluminadas por tons quentes'};
  const isBlock=n=>n.nodeType===1&&/^(P|DIV|BLOCKQUOTE|H[1-6]|UL|OL|TABLE|PRE|SECTION|HR)$/.test(n.tagName);
  const isBreak=n=>n?.nodeType===1&&n.tagName==='BR';
  const isSpace=n=>n?.nodeType===3&&!n.data.trim();
@@ -53,7 +54,7 @@ window.DADPhotoFlow=(()=>{
     const rail=document.createElement('div');rail.className='photo-flow-rail';rail.setAttribute('aria-label','Fotografias referenciadas neste trecho');
     for(const ref of refs){
      const i=Number(ref.dataset.photoIndex),b=document.createElement('button');b.type='button';b.className='photo-flow-number';b.textContent=number(i);b.dataset.photoIndex=String(i);
-     b.setAttribute('aria-label','Abrir fotografia '+number(i)+' — '+items[i].name);b.title='Ver fotografia '+number(i)+' integralmente';
+     const detail=items[i].description;b.setAttribute('aria-label','Abrir fotografia '+number(i)+' — '+(detail||items[i].name));b.title=detail||('Ver fotografia '+number(i)+' integralmente');
      b.addEventListener('click',()=>{update(i);open(items,i)});rail.append(b);buttons.set(i,b);
      // A break following a photograph is a layout remnant, not textual punctuation.
      const next=ref.nextSibling;if(isBreak(next))next.remove();ref.remove();
@@ -72,6 +73,7 @@ window.DADPhotoFlow=(()=>{
   field.classList.remove('photo-flow-field');root.classList.remove('photo-flow-prose');
   if(hideLevada(post))for(const a of root.querySelectorAll('a[href]'))if(a.textContent.trim()==='[Imagem original — referência externa]'&&levadaMissing.has(norm(a.getAttribute('href')))){const next=a.nextSibling;if(isBreak(next))next.remove();a.remove()}
   const items=getItems(post);if(!items.length)return false;
+  if(matins)for(const item of items)item.description=matinsDescriptions[norm(item.name)];
   // All records must match actual markers; never invent a position for an unmatched image.
   const original=root.innerHTML;
   if(!mark(root,items,matins)){root.innerHTML=original;return false}
@@ -85,8 +87,8 @@ window.DADPhotoFlow=(()=>{
   counter.className='photo-flow-count';controls.append(prev,counter,next);if(items.length===1){prev.hidden=true;next.hidden=true;controls.classList.add('photo-flow-single');}
   const variants=['soft','wide','portrait','edge','wide','soft'];
   const frames=items.map((r,i)=>{
-   const b=document.createElement('button');b.type='button';b.className='photo-flow-frame';b.dataset.effect=variants[i%variants.length];b.tabIndex=-1;b.setAttribute('aria-hidden','true');b.setAttribute('aria-label','Ver fotografia '+number(i)+' integralmente');
-   const img=document.createElement('img');img.alt=r.name;img.decoding='async';b.append(img);
+   const b=document.createElement('button');b.type='button';b.className='photo-flow-frame';b.dataset.effect=variants[i%variants.length];b.tabIndex=-1;b.setAttribute('aria-hidden','true');b.setAttribute('aria-label','Ver fotografia '+number(i)+(r.description?' — '+r.description:' integralmente'));
+   const img=document.createElement('img');img.alt=r.description||r.name;img.decoding='async';b.append(img);
    const status=document.createElement('span');status.className='photo-flow-unavailable';status.textContent='Fotografia '+number(i)+' · original indisponível';status.hidden=r.available;b.append(status);
    img.addEventListener('error',()=>{status.hidden=false;img.hidden=true});img.addEventListener('load',()=>{status.hidden=true;img.hidden=false});
    b.addEventListener('click',()=>open(items,i));stage.append(b);return {b,img};
