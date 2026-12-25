@@ -1,0 +1,25 @@
+{
+  "post_id": "p-8022878925331180324",
+  "date": "2026-12-25",
+  "changes": [
+    "Botão transparente na área fixa",
+    "Leitura começa no topo",
+    "Escuta por rolagem ao chegar à referência textual"
+  ],
+  "reference": "um um um um um um um um",
+  "media_sha256": "d49f42966e37d486143c5bce3941a7a3a25f4a4117e9f454e691013c8719c5c5",
+  "render_sha256": "ffdb36fbb47ac96081d8727d9c10305dcea94d8bbc3fa3e84c90d4307f53bc54",
+  "rollback_parent": "fb64e560b34e6cb2cc0d7b2c7d2235e1173a1c87",
+  "test": {
+    "viewport_px": [
+      1280,
+      390
+    ],
+    "media_mocked": true,
+    "autoplay_on_open": false,
+    "after_scroll_attempts": 1,
+    "pause_and_manual_resume": true,
+    "responsive_no_repeat": true,
+    "menu_count": 1
+  }
+}
