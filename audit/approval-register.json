@@ -3638,9 +3638,11 @@
       "deployment": "pending_pages",
       "functional_homologation": "not_confirmed",
       "batch": null,
-      "render_path": "assets/aprovados/p-663983606375899593-estudo08-20261225.html",
+      "render_path": "assets/aprovados/p-663983606375899593-estudo08-autoplay-20261225.html",
       "previous_approved_version": "Estudo 05 — O intervalo entre o dito e o pretendido",
-      "previous_module": "assets/queria-dizer-estudo05.js"
+      "previous_module": "assets/queria-dizer-estudo05.js",
+      "approved_render_path": "assets/aprovados/p-663983606375899593-estudo08-20261225.html",
+      "technical_revision": "2026-12-25: autoplay on reference visibility; single automatic attempt; manual fallback; approved HTML unchanged."
     },
     {
       "id": "p-2863600659020216985",

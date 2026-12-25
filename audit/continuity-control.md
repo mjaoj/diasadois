@@ -1302,3 +1302,7 @@ Implantação pública e831c6e61460022560ed7652f15fb9693b0f020e Pages 5168566711
 
 ## 25/12/2026 — O Que Eu Queria Dizer, De Fato: Estudo 08
 Decisão expressa de Miguel: publicar o Estudo 08 — A frase interrompida (SHA-256 `09494816f71c42f7ad94a105e3fb40ec455db4f6607ddba969c81dca8f14f31c`, 959712 bytes). Cópia exata recuperada do Drive; composição integrada na rota padrão `#p-663983606375899593`, preservado Estudo 05 em `?estudo=queria-dizer-estudo-05#p-663983606375899593`. A sequência audiovisual pertence ao estudo; a reprodução automática global não concorre com ela. O controle Aa próprio e os comentários comuns são preservados. Implantação Pages e conferência pública pendentes.
+
+
+## 25/12/2026 — correção do autoplay do Estudo 08
+Miguel informou que o áudio não começava automaticamente. O HTML aprovado permanece imutável; cópia de renderização ajustada apenas na lógica de reprodução e no controle discreto de fallback, com tentativa na entrada da referência Bob Dylan na área de leitura, ou no final se a referência não foi alcançada, sem repetir tentativa ao retornar, após pausa ou alternância de modo. Preservados arquivo sonoro fornecido e todos os tempos da sequência visual. Navegador pode bloquear áudio audível sem interação; acionamento manual disponível. Implantação pendente.
