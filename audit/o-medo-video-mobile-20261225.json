@@ -1,0 +1,59 @@
+{
+  "post_id": "p-6790962272696797424",
+  "revision": "mobile cover após leitura",
+  "public_approval": "Publicar vídeo em tela cheia no celular",
+  "published_sha256": "e59104d014797e6123359ae1c7b67bdc89abe89d9ddb153efe593581ed98e552",
+  "previous_commit": "3554295a6398dc217f8f4cd527dbf3b046c65620",
+  "test": [
+    {
+      "mobile": true,
+      "view": {
+        "frame": [
+          0,
+          0,
+          390,
+          844
+        ],
+        "viewport": [
+          390,
+          844
+        ],
+        "fit": "cover",
+        "parentFullscreen": true,
+        "video": [
+          160,
+          90
+        ]
+      },
+      "closed": true,
+      "no_video_before_narration": true,
+      "video_after_narration": true,
+      "no_media_played_in_test": true
+    },
+    {
+      "mobile": false,
+      "view": {
+        "frame": [
+          0,
+          0,
+          1280,
+          900
+        ],
+        "viewport": [
+          1280,
+          900
+        ],
+        "fit": "cover",
+        "parentFullscreen": false,
+        "video": [
+          160,
+          90
+        ]
+      },
+      "closed": true,
+      "no_video_before_narration": true,
+      "video_after_narration": true,
+      "no_media_played_in_test": true
+    }
+  ]
+}
