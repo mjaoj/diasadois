@@ -1,7 +1,7 @@
 /* Nós — Duas individualidades. Composição aprovada em 14/12/2026; escuta sequencial. */
 (()=>{
 'use strict';
-if(['nos-dialogo','nos-anterior'].includes(new URLSearchParams(location.search).get('estudo')))return;
+const study=new URLSearchParams(location.search);if(!study.has('estudo')||['nos-dialogo','nos-anterior'].includes(study.get('estudo')))return; // padrão: composição fornecida de Nós
 const id='p-8493091643744715237',post=window.DAD_POSTS?.find(p=>p.id===id),page=document.getElementById('generic'),field=page?.querySelector('.field'),article=document.getElementById('generic-prose');
 if(!post||!field||!article)return;
 const chunks=post.body.split(/<br><br>\*\*\*<br><br>/),first=chunks[0]?.split(/<br><br>/);
