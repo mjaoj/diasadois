@@ -1,0 +1,82 @@
+{
+  "post_id": "p-6790962272696797424",
+  "date": "2026-12-25",
+  "change": "Menu oculto ao abrir e ao voltar ao topo; retorna ao rolar, sem mudança de mídia ou outro post.",
+  "source_commit": "590ab4b92c1d4e46ea7198ea6d8cc3256570a76e",
+  "test": {
+    "live": false,
+    "results": [
+      {
+        "width": 1280,
+        "initial": {
+          "head": "none",
+          "headerHeight": 0,
+          "frameTop": 0,
+          "frameHeight": 900,
+          "winHeight": 900,
+          "scroll": 0,
+          "mainMenu": 1,
+          "tries": 1
+        },
+        "down": {
+          "head": "flex",
+          "headerHeight": 88,
+          "frameTop": 88,
+          "frameHeight": 812,
+          "winHeight": 900,
+          "scroll": 340,
+          "mainMenu": 1,
+          "tries": 1
+        },
+        "top": {
+          "head": "none",
+          "headerHeight": 0,
+          "frameTop": 0,
+          "frameHeight": 900,
+          "winHeight": 900,
+          "scroll": 0,
+          "mainMenu": 1,
+          "tries": 1
+        }
+      },
+      {
+        "width": 390,
+        "initial": {
+          "head": "none",
+          "headerHeight": 0,
+          "frameTop": 0,
+          "frameHeight": 844,
+          "winHeight": 844,
+          "scroll": 0,
+          "mainMenu": 1,
+          "tries": 1
+        },
+        "down": {
+          "head": "flex",
+          "headerHeight": 64,
+          "frameTop": 64,
+          "frameHeight": 780,
+          "winHeight": 844,
+          "scroll": 340,
+          "mainMenu": 1,
+          "tries": 1
+        },
+        "top": {
+          "head": "none",
+          "headerHeight": 0,
+          "frameTop": 0,
+          "frameHeight": 844,
+          "winHeight": 844,
+          "scroll": 0,
+          "mainMenu": 1,
+          "tries": 1
+        }
+      }
+    ],
+    "errors": [],
+    "seen": [
+      "index.html",
+      "assets/o-medo-abertura-imersiva.js"
+    ]
+  }
+}
