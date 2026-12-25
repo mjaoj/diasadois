@@ -1,0 +1,100 @@
+{
+  "id": "p-8093491598519804459",
+  "date": "2026-12-25",
+  "serial": "rev.1 anexada, não rev.2",
+  "approved_sha256": "d7235bdb0ef82789f4f84c8e94a65f7f3e5dd18145995d1b92e9633f1b0eeeb5",
+  "published_sha256": "16fc437d7de6f90253fb048732ced09c5218e2cff492e14d5faae5716a99eaa2",
+  "rollback_parent": "b37d2a6ac639663248dba262a5342bdf52ad5bc3",
+  "test": {
+    "live": false,
+    "results": [
+      {
+        "width": 1280,
+        "dims": [
+          [
+            500,
+            229
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            640,
+            139
+          ],
+          [
+            500,
+            375
+          ]
+        ],
+        "only": true,
+        "back": true,
+        "fields": 3,
+        "mainMenu": 1,
+        "extraMenus": 0,
+        "overflow": 0,
+        "sceneStartsByScroll": true
+      },
+      {
+        "width": 390,
+        "dims": [
+          [
+            500,
+            229
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            500,
+            375
+          ],
+          [
+            640,
+            139
+          ],
+          [
+            500,
+            375
+          ]
+        ],
+        "only": true,
+        "back": true,
+        "fields": 3,
+        "mainMenu": 1,
+        "extraMenus": 0,
+        "overflow": 0,
+        "sceneStartsByScroll": true
+      }
+    ],
+    "errors": [],
+    "seen": [
+      "index.html",
+      "assets/lote-09/port.js",
+      "assets/lote-09/p-8093491598519804459-pico-descida-estudo05-rev1.html"
+    ]
+  },
+  "public_approval": "Publicar a revisão 1 anexada"
+}
