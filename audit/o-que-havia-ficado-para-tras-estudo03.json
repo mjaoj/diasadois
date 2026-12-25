@@ -1,0 +1,23 @@
+{
+  "post_id": "p-2841322636385273053",
+  "study": "Estudo 03",
+  "approved_source_sha256": "f4d427e1dc8018d282a195d61443fbc4fc63b32c946b92d95e76f5ebbb65e8d5",
+  "previous": "assets/aprovados/p-2841322636385273053.html",
+  "render": "assets/aprovados/p-2841322636385273053-estudo03-20261225.html",
+  "verification": {
+    "viewports": [
+      1280,
+      390
+    ],
+    "single_site_menu": true,
+    "reading_mode_and_return": true,
+    "image": [
+      400,
+      300
+    ],
+    "end_blocks": 4,
+    "end_activates_on_scroll": true,
+    "errors": 0
+  },
+  "technical_integration": "Apenas o menu duplicado é retirado da moldura em tempo de execução; HTML anexado preservado byte a byte."
+}
