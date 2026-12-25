@@ -7,8 +7,10 @@ window.DADPhotoFlow=(()=>{
  const isBlock=n=>n.nodeType===1&&/^(P|DIV|BLOCKQUOTE|H[1-6]|UL|OL|TABLE|PRE|SECTION|HR)$/.test(n.tagName);
  const isBreak=n=>n?.nodeType===1&&n.tagName==='BR';
  const isSpace=n=>n?.nodeType===3&&!n.data.trim();
+ const levadaMissing=new Set(['happy_over_the_pipe.jpg','view.jpg','river.jpg','no_hay_paso.jpg']);
+ const hideLevada=post=>post.id==='p-3311739619945567509';
  function getItems(post){
-  return (window.DAD_MEDIA?.images?.[post.id]||[]).map(r=>{
+  return (window.DAD_MEDIA?.images?.[post.id]||[]).filter(r=>!hideLevada(post)||!levadaMissing.has(norm(r.name))).map(r=>{
    const asset=r.asset&&window.DAD_ASSETS?.[r.asset]?.data;
    const remote=String(r.source||'').replace(/^http:/i,'https:');
    const local=window.DAD_LOCAL?.images?.[remote]?.path||window.DAD_LOCAL?.images?.[r.source]?.path;
@@ -68,6 +70,7 @@ window.DADPhotoFlow=(()=>{
   const previous=states.get(root);
   if(previous){previous.stage.remove();previous.controls.remove();states.delete(root)}
   field.classList.remove('photo-flow-field');root.classList.remove('photo-flow-prose');
+  if(hideLevada(post))for(const a of root.querySelectorAll('a[href]'))if(a.textContent.trim()==='[Imagem original — referência externa]'&&levadaMissing.has(norm(a.getAttribute('href')))){const next=a.nextSibling;if(isBreak(next))next.remove();a.remove()}
   const items=getItems(post);if(!items.length)return false;
   // All records must match actual markers; never invent a position for an unmatched image.
   const original=root.innerHTML;
