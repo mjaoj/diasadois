@@ -104,7 +104,7 @@ function scan(){const vh=innerHeight;
  let k=0;ts.forEach(s=>{const r=s.getBoundingClientRect();if(r.top<vh*.6)k=+s.dataset.z;s.classList.toggle('on',r.top<vh&&r.bottom>0)});
  if(end.getBoundingClientRect().top<vh*.6)k=5;target=k;arrive()}
 addEventListener('scroll',scan,{passive:true});addEventListener('resize',()=>{size();scan()});
-$('#aa').onclick=()=>{B.classList.toggle('only');document.documentElement.classList.toggle('only');reset();scrollTo(0,0);size();scan()};
+const localAa=$('#aa');if(localAa)localAa.onclick=()=>{B.classList.toggle('only');document.documentElement.classList.toggle('only');reset();scrollTo(0,0);size();scan()};
 size();scan();
 (function loop(t){if(!B.classList.contains('only')){weather(t||0);road(performance.now())}requestAnimationFrame(loop)})();
 })();
