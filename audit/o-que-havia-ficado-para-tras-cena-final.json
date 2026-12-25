@@ -1,0 +1,19 @@
+{
+  "post_id": "p-2841322636385273053",
+  "approved_source_sha256": "f4d427e1dc8018d282a195d61443fbc4fc63b32c946b92d95e76f5ebbb65e8d5",
+  "scope": "Cena final ocupa a janela e cobre menu somente durante a cena; HTML exato preservado.",
+  "candidate_checks": {
+    "desktop": [
+      1280,
+      900
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "corner_element_is_frame": true,
+    "escape_and_scroll_up_restore_menu": true,
+    "reading_mode_roundtrip": true,
+    "errors": 0
+  }
+}
