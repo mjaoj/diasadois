@@ -2930,30 +2930,21 @@
       "author": "Saavedra",
       "publication_date": "2009-08-13",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Volta e fecho",
-      "approval_evidence": "Miguel, 20/12/2026: «Aprove o estudo 1 de Vinho da Volta.» — seleção expressa do Estudo 01, após apresentação do Estudo 05; reiterada ordem de registro e continuidade.",
-      "approved_html_sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de",
+      "approved_version": "Estudo 07 — A cor do tempo",
+      "approval_evidence": "Publicação autorizada por Miguel em 26/12/2026, 09h35 (Maceió); audit/o-vinho-de-volta-estudo07.json.",
+      "approved_html_sha256": "951032f824d74c23ed04a32a2b87d3f80bfed28461073df68c11a579777d2d62",
       "integrated": true,
       "module": "assets/lote-09/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "not_confirmed",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "approved_source_awaiting_live_verification",
       "batch": "lote-09",
       "archive_status": "sha256_remote_verified",
       "study_checkpoint": {
-        "date": "2026-12-20",
-        "variant_id": "estudo-01-volta-e-fecho",
-        "variant_name": "Estudo 01 — Volta e fecho",
-        "html_file": "O-Vinho-de-Volta-Estudo-01-Volta-e-fecho.html",
-        "html_sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de",
-        "html_bytes": 96301,
-        "state": "aesthetically_approved",
-        "tests": "Atom e corpus literalmente iguais após normalizar exclusivamente 12 quebras e wrapper técnico da foto. Corpo Atom preservado integral, JPEG embutido SHA-256 idêntico ao s0. Sintaxe JS válida. DOM simulado Node 1440×900,390×844,320×568: rotação 360°, seis fases, fecho 88°, retorno, ampliação da foto e modo Só conteúdo. Chromium local ausente; renderização e interação real não confirmadas.",
-        "archives": "HTML e JPEG s0 privados em Library e Drive; tamanho e SHA-256 de ambos conferidos no Drive, sem compartilhamento.",
-        "contains_original_media": true,
-        "media_reconciliation": "Atom contém uma fotografia ID 5368860572255018674, 51.jpg, sem arquivo no álbum Takeout; corpus conserva referência externa. Recuperados JPEG s200 (151×200, 18227 bytes, SHA-256 05d5fdd15909a5097c616b716106b7f6076b0b680aae6c7b5e7df3209274d510) e s0 (337×446, 63178 bytes, SHA-256 b3a23f34ee40a931400bafb16360dc741dd10ffeb7bdaab001e8bdcb8db265e5); correspondência visual conferida, livros e objetos. Rendição s0 incorporada sem recompressão na posição original; conservar referência de origem; futura integração deve servir arquivo local.",
-        "author_decision": "Miguel, 20/12/2026: «Faça uma melhor relação com o texto e a fotografia.» — solicitação de revisão da composição, sem aprovação ou rejeição explícita.",
-        "feedback_on": "2026-12-20",
-        "approval_evidence": "Miguel, 20/12/2026: «Aprove o estudo 1 de Vinho da Volta.» — seleção expressa do Estudo 01, após apresentação do Estudo 05; reiterada ordem de registro e continuidade."
+        "date": "2026-12-26",
+        "variant_id": "estudo-07-a-cor-do-tempo",
+        "html_bytes": 472388,
+        "html_sha256": "951032f824d74c23ed04a32a2b87d3f80bfed28461073df68c11a579777d2d62",
+        "state": "approved_for_publication"
       },
       "previous_study_checkpoints": [
         {
@@ -3021,15 +3012,21 @@
       "approved_html_archive": "HTML e JPEG s0 privados em Library e Drive; tamanho e SHA-256 de ambos conferidos no Drive, sem compartilhamento.",
       "integration_status": "integrated_release_live_verified",
       "integration_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
-      "public_verification": {
-        "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
-        "pages_run": 50688361124,
-        "date": "2026-12-20",
-        "route": "?v=l9-20261220#p-6796195907213985036",
-        "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
-        "composition_rendered": true,
-        "legacy_hidden": true,
-        "approved_source_sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de"
+      "render_path": "assets/lote-09/p-6796195907213985036-estudo07-20261226.html",
+      "previous_release": {
+        "approved_version": "Estudo 01 — Volta e fecho",
+        "approved_html_sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de",
+        "render_path": "assets/lote-09/p-6796195907213985036.html",
+        "public_verification": {
+          "source_commit": "33527ba8ce0dfde0dc60943fb7640cdc61eb3766",
+          "pages_run": 50688361124,
+          "date": "2026-12-20",
+          "route": "?v=l9-20261220#p-6796195907213985036",
+          "browser": "Chrome: rota pública, composição individual visível, camada genérica oculta, identificador SHA aprovado igual no port e HTML. Sem recertificação móvel.",
+          "composition_rendered": true,
+          "legacy_hidden": true,
+          "approved_source_sha256": "014248913ac014a85763e2d11019b4a21b1055fb2f294e068ca070ec082af9de"
+        }
       }
     },
     {
