@@ -5375,12 +5375,12 @@
       "approved_html_sha256": "314548e47e5502836cd7ebbc6111ea2071c8d58a3428b894a0c7036951ef2454",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "pending_integrated_browser",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "partial_browser_verified_autoplay_permission_limit",
       "batch": null,
       "approved_html_archive": "Cópia exata arquivada no Drive privado, SHA-256 verificado.",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "prepared_pending_public_verification",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "port_evidence": {
         "source_path": "assets/aprovados/p-156143166709419981-estudo07-20261226.html",
@@ -5389,6 +5389,20 @@
         "previous_version": "Estudo 02 — movimento tipográfico",
         "previous_route": "?estudo=camisa-estudo-02#p-156143166709419981",
         "text": "O modo Só conteúdo coincide literalmente com o corpus, incluindo o fecho original. O fecho visual e a locução foram aprovados expressamente pelo autor. Dez ocorrências nominais, vozes incorporadas no HTML fornecido; sem fonte externa de mídia."
+      },
+      "public_verification": {
+        "date": "2026-12-26",
+        "source_commit": "f64516be35dd15574592f66ebfe17a58b33dd9d6",
+        "integration_commit": "f64516be35dd15574592f66ebfe17a58b33dd9d6",
+        "pages_run": 51990663350,
+        "route": "#p-156143166709419981",
+        "browser": "Chrome Mac",
+        "composition_rendered": true,
+        "content_only_mode": true,
+        "menu_single": true,
+        "source_sha256_verified": true,
+        "previous_version_verified": true,
+        "interactive_media": "Vozes embutidas preservadas; controle de ativação do som aparece quando navegador bloqueia áudio inicial. Escuta humana, rolagem sonora, Safari e aparelhos físicos não repetidos; nenhum áudio acionado no teste."
       }
     },
     {
@@ -11221,6 +11235,8 @@
     "approved": "2026-12-26T15:30:07-03:00",
     "previous_version": "Estudo 02 — movimento tipográfico",
     "scope": "Substituição expressa, fonte aprovada imutável, versão anterior acessível por parâmetro, corpus intacto.",
-    "deployment": "pending_pages_verification"
+    "deployment": "verified_on_public_site",
+    "integration_commit": "f64516be35dd15574592f66ebfe17a58b33dd9d6",
+    "pages_run": 51990663350
   }
 }
