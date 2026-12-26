@@ -344,37 +344,25 @@
       "author": "Angelus",
       "publication_date": "2007-11-17",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — A linha interrompida",
-      "approval_evidence": "Miguel, 16/12/2026: aprovação explícita do Estudo 01 e SHA-256 correspondente; autorização de publicação conjunta do lote.",
-      "approved_html_sha256": "b9e5d1ce15fe2a94cd560f15450aee4d1e46082559ec03a19cefbe52f6ca9018",
+      "approved_version": "Estudo 03 — A voz na linha",
+      "approval_evidence": "Miguel, 26/12/2026, 11:04 BRT: republicar o HTML enviado nesta mensagem. Substituição explícita da versão vigente.",
+      "approved_html_sha256": "424669d6ab97741d6931d5992d582ba3e10cb42ad38dfc4fb9d5f4b5cd39fa30",
       "integrated": true,
-      "module": "assets/lote-04-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "pending_integrated_browser",
       "batch": "lote-04",
-      "approved_html_archive": "https://drive.google.com/file/d/18cAV--yBdvN1G2k-si9ZHg5soIm0GKD2/view",
+      "approved_html_archive": "Cópia exata arquivada no Drive privado, SHA-256 verificado.",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_live_verified",
+      "integration_status": "prepared_pending_public_verification",
       "integration_prepared": true,
       "port_evidence": {
-        "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a",
-        "source_git_blob": "edd1ccdc85a2167a63445e87d954b5d0995ad465",
-        "browser": "Chrome macOS; desktop 1440×900 e celular 390×844, 20/20 montagens; campo persistente 234–238 px em 390×844, sem excesso lateral ou exceções."
-      },
-      "public_verification": {
-        "date": "2026-12-17",
-        "source_commit": "05198f8f4e04507624d43427ab37695baa19f776",
-        "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
-        "pages_run": 49979341458,
-        "route": "#p-6251190246813657406",
-        "browser": "Chrome (macOS)",
-        "viewports": [
-          "390×844",
-          "1440×900"
-        ],
-        "composition_rendered": true,
-        "content_only_mode": true,
-        "interactive_media": "Áudio reproduz, avança e pausa ao sair; sem duplicação."
+        "source_path": "assets/aprovados/p-6251190246813657406-estudo03-20261226.html",
+        "source_size_bytes": 491600,
+        "source_sha256": "424669d6ab97741d6931d5992d582ba3e10cb42ad38dfc4fb9d5f4b5cd39fa30",
+        "previous_version": "Estudo 01 — A linha interrompida",
+        "previous_source_sha256": "b9e5d1ce15fe2a94cd560f15450aee4d1e46082559ec03a19cefbe52f6ca9018",
+        "text": "Texto coincide literalmente com a versão anterior; áudio original incorporado no HTML enviado, sem fontes externas de mídia."
       }
     },
     {

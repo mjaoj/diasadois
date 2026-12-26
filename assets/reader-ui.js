@@ -84,7 +84,7 @@ function apply(root,id){if(!root?.querySelector||document.body.dataset.page!==id
 let mirror=null,host=null,pair=null,paired=null;
 function removeToggle(){mirror?.remove();if(pair?.isConnected&&paired?.parentNode===pair){pair.before(paired);pair.remove()}mirror=null;host=null;pair=null;paired=null}
 function toggle(roots,id){
- if(['p-8954135389489649908','p-6796195907213985036','p-1631294835053839642','p-663983606375899593','p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598','p-3790341417888999502','p-990727968734429900'].includes(id)&&roots.some(root=>root.querySelector('#aa'))){removeToggle();return}
+ if(['p-6251190246813657406','p-8954135389489649908','p-6796195907213985036','p-1631294835053839642','p-663983606375899593','p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598','p-3790341417888999502','p-990727968734429900'].includes(id)&&roots.some(root=>root.querySelector('#aa'))){removeToggle();return}
  const focus=document.body.classList.contains('focus'),post=window.DAD_POSTS?.find(x=>x.id===id);const active=document.querySelector('main>.page:not([hidden])');if(!post||active?.hasAttribute('data-pending-composition')){removeToggle();return}
  let target=null,fallback=false;
  const ordered=[...roots].reverse();
