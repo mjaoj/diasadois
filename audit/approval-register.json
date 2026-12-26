@@ -5375,12 +5375,12 @@
       "approved_html_sha256": "445beaaf4e34f41cccc9169f5fc255e96c61fb4e836bc353518e277186d6e659",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages",
-      "functional_homologation": "pending_public_verification",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "partial_browser_verified_audio_disabled",
       "batch": null,
       "approved_html_archive": "Cópia exata arquivada no Drive privado, SHA-256 verificado.",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_pending_pages",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "port_evidence": {
         "source_path": "assets/aprovados/p-156143166709419981-estudo11-20261226.html",
@@ -5390,7 +5390,26 @@
         "previous_route": "?estudo=camisa-estudo-07#p-156143166709419981",
         "text": "Texto do artigo e doze vozes incorporadas idênticos ao Estudo 07 aprovado. Nenhuma mídia remota."
       },
-      "public_verification": null,
+      "public_verification": {
+        "date": "2026-12-26",
+        "source_commit": "30dfc195a81e8066d650a55c6d8270e5c115f1c3",
+        "integration_commit": "30dfc195a81e8066d650a55c6d8270e5c115f1c3",
+        "pages_run": 52000753187,
+        "route": "#p-156143166709419981",
+        "browser": "Chromium headless isolated",
+        "viewports": [
+          "1440x900",
+          "390x844"
+        ],
+        "composition_rendered": true,
+        "content_only_mode": true,
+        "menu_single": true,
+        "source_sha256_verified": true,
+        "previous_version_verified": true,
+        "overflow_horizontal": 0,
+        "exceptions": 0,
+        "interactive_media": "Doze vozes incorporadas idênticas à versão aprovada anterior; desbloqueio nativo previsto; áudio deliberadamente desabilitado no QA; nenhuma reprodução ou captação. Safari físico não testado."
+      },
       "previous_replacement": {
         "id": "p-156143166709419981",
         "title": "Por Baixo da Minha Camisa",
@@ -11263,6 +11282,9 @@
     "approved": "2026-12-26T16:55:43-03:00",
     "previous_version": "Estudo 07 — Um beijo",
     "scope": "Substituição expressa única; fonte aprovada imutável e histórico preservado.",
-    "deployment": "pending_pages"
+    "deployment": "verified_on_public_site",
+    "integration_commit": "30dfc195a81e8066d650a55c6d8270e5c115f1c3",
+    "pages_run": 52000753187,
+    "public_route_checks": 3
   }
 }
