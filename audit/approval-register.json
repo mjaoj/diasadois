@@ -4038,28 +4038,56 @@
       "author": "Saavedra",
       "publication_date": "2009-09-18",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — O leque",
-      "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
-      "approved_html_sha256": "ea09079ec43a1986013f6447d0d78762ee4d55cb3041bc6969c08578d50ba7ea",
+      "approved_version": "Estudo 03 — A demão",
+      "approval_evidence": "Miguel, 26/12/2026, 20:28 BRT: substituição explícita pelo HTML anexado.",
+      "approved_html_sha256": "0a7a3804804121495a887e88c22340c7194995b1f720b5ab4f1f04e25015cdcf",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
-      "batch": "lote-12",
-      "render_path": "assets/aprovados/p-421265135769930307.html",
-      "public_verification": {
-        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-        "pages_run": 51536709586,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
-        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+      "deployment": "pending_public_verification",
+      "functional_homologation": "pending_public_verification",
+      "batch": null,
+      "render_path": "assets/aprovados/p-421265135769930307-estudo03-20261226.html",
+      "integration_status": "integrated_pending_deployment",
+      "approved_html_archive": "HTML exato preservado no Drive privado, SHA-256 verificado em checkpoint de custódia e anexo idêntico.",
+      "archive_status": "sha256_remote_verified",
+      "integration_prepared": true,
+      "port_evidence": {
+        "source_path": "assets/aprovados/p-421265135769930307-estudo03-20261226.html",
+        "source_size_bytes": 13937,
+        "source_sha256": "0a7a3804804121495a887e88c22340c7194995b1f720b5ab4f1f04e25015cdcf",
+        "previous_version": "Estudo 01 — O leque",
+        "previous_route": "?estudo=tinta-estudo-01#p-421265135769930307",
+        "text": "Texto integral já conferido na preparação do estudo; sem mídia."
       },
-      "integration_status": "integrated_release_live_verified"
+      "previous_replacement": {
+        "id": "p-421265135769930307",
+        "title": "Por Trás da Tinta Branca",
+        "author": "Saavedra",
+        "publication_date": "2009-09-18",
+        "study_state": "approved",
+        "approved_version": "Estudo 01 — O leque",
+        "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
+        "approved_html_sha256": "ea09079ec43a1986013f6447d0d78762ee4d55cb3041bc6969c08578d50ba7ea",
+        "integrated": true,
+        "module": "assets/aprovados/port.js",
+        "deployment": "verified_on_public_site",
+        "functional_homologation": "public_render_verified_prior_local_interaction_tests",
+        "batch": "lote-12",
+        "render_path": "assets/aprovados/p-421265135769930307.html",
+        "public_verification": {
+          "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+          "pages_run": 51536709586,
+          "date": "2026-12-24",
+          "routes": [
+            "1280x800",
+            "390x844"
+          ],
+          "status": "render_verified",
+          "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+          "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+        },
+        "integration_status": "integrated_release_live_verified"
+      }
     },
     {
       "id": "p-3391736186415326856",
@@ -11286,5 +11314,14 @@
     "integration_commit": "30dfc195a81e8066d650a55c6d8270e5c115f1c3",
     "pages_run": 52000753187,
     "public_route_checks": 3
+  },
+  "latest_tinta_replacement": {
+    "id": "p-421265135769930307",
+    "version": "Estudo 03 — A demão",
+    "source_sha256": "0a7a3804804121495a887e88c22340c7194995b1f720b5ab4f1f04e25015cdcf",
+    "source_size_bytes": 13937,
+    "approved": "2026-12-26T20:28:00-03:00",
+    "previous_version": "Estudo 01 — O leque",
+    "deployment": "pending_public_verification"
   }
 }
