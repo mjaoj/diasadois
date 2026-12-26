@@ -264,12 +264,12 @@
       "approved_html_sha256": "1ae05515dd4e84ee9fcc493b73eba72c0152b6a5bb5ca5d873408be717f25cc2",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_current_pages_build",
-      "functional_homologation": "pending_integrated_browser",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "desktop_render_verified; mobile and audible media not independently tested",
       "batch": "lote-04",
       "approved_html_archive": "Arquivo exato arquivado no Google Drive pessoal; SHA-256 conferido.",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integration_prepared_for_republication",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "port_evidence": {
         "source_git_blob": "2754904a88349704385219bb8276761983781716",
@@ -285,6 +285,18 @@
         "source_git_blob": "5b009d224a085d98b564df7bbfb847d865dfba69",
         "active": false,
         "reason": "republicação expressa de 26/12/2026"
+      },
+      "integration_commit": "28acfdbad58d739c5b10b5e1f04b0ad46cad8778",
+      "public_verification": {
+        "date": "2026-12-26",
+        "source_commit": "28acfdbad58d739c5b10b5e1f04b0ad46cad8778",
+        "pages_run": 51956898064,
+        "route": "#p-8954135389489649908",
+        "browser": "Chromium desktop: iframe Novo Estudo 02, cinco parágrafos, 376 fragmentos de palavras, player embutido pronto (153.069714 s), versão anterior não montada; autoplay bloqueado pela preferência da sessão fria. Sem reprodução induzida.",
+        "composition_rendered": true,
+        "old_composition_removed": true,
+        "approved_source_sha256": "1ae05515dd4e84ee9fcc493b73eba72c0152b6a5bb5ca5d873408be717f25cc2",
+        "public_http": 200
       }
     },
     {
