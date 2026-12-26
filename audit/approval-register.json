@@ -349,12 +349,12 @@
       "approved_html_sha256": "424669d6ab97741d6931d5992d582ba3e10cb42ad38dfc4fb9d5f4b5cd39fa30",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "pending_integrated_browser",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "partial_browser_verified_autoplay_permission_limit",
       "batch": "lote-04",
       "approved_html_archive": "Cópia exata arquivada no Drive privado, SHA-256 verificado.",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "prepared_pending_public_verification",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "port_evidence": {
         "source_path": "assets/aprovados/p-6251190246813657406-estudo03-20261226.html",
@@ -363,6 +363,19 @@
         "previous_version": "Estudo 01 — A linha interrompida",
         "previous_source_sha256": "b9e5d1ce15fe2a94cd560f15450aee4d1e46082559ec03a19cefbe52f6ca9018",
         "text": "Texto coincide literalmente com a versão anterior; áudio original incorporado no HTML enviado, sem fontes externas de mídia."
+      },
+      "public_verification": {
+        "date": "2026-12-26",
+        "source_commit": "2ed5538927087fb6c31d81561d99ba55e0d90408",
+        "integration_commit": "2ed5538927087fb6c31d81561d99ba55e0d90408",
+        "pages_run": 51958898329,
+        "route": "#p-6251190246813657406",
+        "browser": "Chrome cloud",
+        "composition_rendered": true,
+        "content_only_mode": true,
+        "menu_single": true,
+        "source_sha256_verified": true,
+        "interactive_media": "Composição visual começa automaticamente; áudio pronto (12.060714 s), autoplay com som bloqueado na sessão Chrome sem gesto; botão de ativação presente. Safari e aparelho físico não ensaiados."
       }
     },
     {
