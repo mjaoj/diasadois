@@ -1,0 +1,14 @@
+{
+  "post_id": "p-1954936702686114511",
+  "title": "O Que Tem de Mais?",
+  "version": "Estudo 06",
+  "approved_at": "2026-12-25T21:31:06-03:00",
+  "approved_source_sha256": "a90dc66552de6ebac8363a9e0df23f38fc70112df9e6aad01ec07d11df348448",
+  "render_path": "assets/aprovados/p-1954936702686114511-estudo06-20261225.html",
+  "replaces": {
+    "version": "Estudo 01 — Quatro peças",
+    "render_path": "assets/aprovados/p-1954936702686114511.html",
+    "sha256": "46abb0837eea82b28fe6f4787d8eaecb1a06406e8a66556df5be10c4c23dfd6a"
+  },
+  "integration": "HTML idêntico; menu unificado e Aa junto aos metadados apenas na apresentação integrada."
+}
