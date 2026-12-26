@@ -4043,11 +4043,11 @@
       "approved_html_sha256": "0a7a3804804121495a887e88c22340c7194995b1f720b5ab4f1f04e25015cdcf",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_public_verification",
-      "functional_homologation": "pending_public_verification",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_desktop_verified_prior_mobile_standalone_verified",
       "batch": null,
       "render_path": "assets/aprovados/p-421265135769930307-estudo03-20261226.html",
-      "integration_status": "integrated_pending_deployment",
+      "integration_status": "integrated_release_live_verified",
       "approved_html_archive": "HTML exato preservado no Drive privado, SHA-256 verificado em checkpoint de custódia e anexo idêntico.",
       "archive_status": "sha256_remote_verified",
       "integration_prepared": true,
@@ -4087,6 +4087,24 @@
           "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
         },
         "integration_status": "integrated_release_live_verified"
+      },
+      "public_verification": {
+        "date": "2026-12-26",
+        "source_commit": "5e4699a03ba4c7ec71a7e014dad3031f4b0a7d27",
+        "pages_run": 52025292036,
+        "source_sha256_verified": true,
+        "route": "#p-421265135769930307",
+        "viewport": "1363x936",
+        "public_render": true,
+        "visible_menu_single": true,
+        "only_content_toggle": true,
+        "author_and_category_traversal": true,
+        "previous_route": "?estudo=tinta-estudo-01#p-421265135769930307",
+        "prior_version_verified": true,
+        "horizontal_overflow": 0,
+        "audio": "Sem mídia na fonte aprovada",
+        "script_errors": "Nenhum erro do site; somente log da extensão do navegador.",
+        "mobile": "Teste Chromium 390x760 na fonte conforme checkpoint da preparação; integração pública em viewport móvel não repetida (navegador de teste desktop)."
       }
     },
     {
@@ -11322,6 +11340,8 @@
     "source_size_bytes": 13937,
     "approved": "2026-12-26T20:28:00-03:00",
     "previous_version": "Estudo 01 — O leque",
-    "deployment": "pending_public_verification"
+    "deployment": "verified_on_public_site",
+    "pages_run": 52025292036,
+    "integration_commit": "5e4699a03ba4c7ec71a7e014dad3031f4b0a7d27"
   }
 }
