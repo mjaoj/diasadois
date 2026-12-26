@@ -1,0 +1,14 @@
+{
+  "post_id": "p-1631294835053839642",
+  "title": "O Segundo Disco",
+  "version": "Estudo 05",
+  "approved_at": "2026-12-26T08:47:16-03:00",
+  "approved_source_sha256": "fb88a0d844af2ddd93a585b98ee6491a94bcf7dd73959427fe9ba2951d568518",
+  "render_path": "assets/aprovados/p-1631294835053839642-estudo05-20261226.html",
+  "replaces": {
+    "version": "Estudo 02 — Toca-discos",
+    "render_path": "assets/aprovados/p-1631294835053839642.html",
+    "sha256": "4b9bca6d970dc47c3c90c21529e234fe91822238593363d2e8e58c3bcaed782b"
+  },
+  "integration": "HTML aprovado mantido byte a byte. A marca interna repetida é retirada apenas na apresentação integrada; o Aa e o menu global são preservados."
+}

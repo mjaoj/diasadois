@@ -4217,28 +4217,33 @@
       "author": "Saavedra",
       "publication_date": "2009-09-24",
       "study_state": "approved",
-      "approved_version": "Estudo 02 — Toca-discos",
-      "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
-      "approved_html_sha256": "4b9bca6d970dc47c3c90c21529e234fe91822238593363d2e8e58c3bcaed782b",
+      "approved_version": "Estudo 05",
+      "approval_evidence": "Publicação autorizada expressamente por Miguel em 26/12/2026; audit/o-segundo-disco-estudo05.json.",
+      "approved_html_sha256": "fb88a0d844af2ddd93a585b98ee6491a94bcf7dd73959427fe9ba2951d568518",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
-      "batch": "lote-12",
-      "render_path": "assets/aprovados/p-1631294835053839642.html",
-      "public_verification": {
-        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-        "pages_run": 51536709586,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
-        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
-      },
-      "integration_status": "integrated_release_live_verified"
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "approved_source_local_render_verified",
+      "batch": null,
+      "render_path": "assets/aprovados/p-1631294835053839642-estudo05-20261226.html",
+      "integration_status": "awaiting_pages",
+      "previous_release": {
+        "approved_version": "Estudo 02 — Toca-discos",
+        "approved_html_sha256": "4b9bca6d970dc47c3c90c21529e234fe91822238593363d2e8e58c3bcaed782b",
+        "render_path": "assets/aprovados/p-1631294835053839642.html",
+        "public_verification": {
+          "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+          "pages_run": 51536709586,
+          "date": "2026-12-24",
+          "routes": [
+            "1280x800",
+            "390x844"
+          ],
+          "status": "render_verified",
+          "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+          "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+        }
+      }
     },
     {
       "id": "p-1060635184429683028",
