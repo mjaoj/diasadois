@@ -2,7 +2,7 @@
 const ID='p-156143166709419981',generic=document.getElementById('generic'),mode=new URLSearchParams(location.search).get('estudo');if(!generic)return;let current=null;
 function fnv(t){let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619);return(h>>>0).toString(16)}
 function unmount(){if(!current)return;const {root,controller}=current;current=null;controller.abort();root.remove();generic.classList.remove('camisa-active')}
-function update(){if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||(mode&&mode!=='camisa-estudo-02')){unmount();return}if(current)return;
+function update(){if(document.body.dataset.page!==ID||generic.hidden||document.body.classList.contains('focus')||mode!=='camisa-estudo-02'){unmount();return}if(current)return;
 const post=window.DAD_POSTS?.find(p=>p.id===ID),oldFooter=generic.querySelector(':scope > .reading .endnote');if(!post||post.body.length!==2366||fnv(post.body)!=='b3eb8b38'||!oldFooter)return;
 const blocks=post.body.split('<br><br>');if(blocks.length!==7||post.pics?.length||post.media?.length||post.comments?.length||!post.event?.date)return;
 const root=document.createElement('section');root.id='dad-camisa';root.setAttribute('aria-label',post.title);

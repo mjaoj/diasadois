@@ -5370,14 +5370,26 @@
       "author": "Saavedra",
       "publication_date": "2009-10-16",
       "study_state": "approved",
-      "approved_version": "Estudo 02 — movimento tipográfico",
-      "approval_evidence": "audit/README.md",
-      "approved_html_sha256": null,
+      "approved_version": "Estudo 07 — Um beijo",
+      "approval_evidence": "Miguel, 26/12/2026, 15:30 BRT: «usar esta versao», com o HTML exato anexado. Substituição explícita da composição vigente.",
+      "approved_html_sha256": "314548e47e5502836cd7ebbc6111ea2071c8d58a3428b894a0c7036951ef2454",
       "integrated": true,
-      "module": "assets/camisa-estudo02.js",
-      "deployment": "pages_confirmed",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "pending_integrated_browser",
+      "batch": null,
+      "approved_html_archive": "Cópia exata arquivada no Drive privado, SHA-256 verificado.",
+      "archive_status": "sha256_remote_verified",
+      "integration_status": "prepared_pending_public_verification",
+      "integration_prepared": true,
+      "port_evidence": {
+        "source_path": "assets/aprovados/p-156143166709419981-estudo07-20261226.html",
+        "source_size_bytes": 479079,
+        "source_sha256": "314548e47e5502836cd7ebbc6111ea2071c8d58a3428b894a0c7036951ef2454",
+        "previous_version": "Estudo 02 — movimento tipográfico",
+        "previous_route": "?estudo=camisa-estudo-02#p-156143166709419981",
+        "text": "O modo Só conteúdo coincide literalmente com o corpus, incluindo o fecho original. O fecho visual e a locução foram aprovados expressamente pelo autor. Dez ocorrências nominais, vozes incorporadas no HTML fornecido; sem fonte externa de mídia."
+      }
     },
     {
       "id": "p-2333572221519233437",
@@ -11200,5 +11212,15 @@
     "pages_run": 51677932110,
     "public_verification": "verified_on_public_site",
     "public_route_checks": 2
+  },
+  "latest_camisa_replacement": {
+    "id": "p-156143166709419981",
+    "version": "Estudo 07 — Um beijo",
+    "source_sha256": "314548e47e5502836cd7ebbc6111ea2071c8d58a3428b894a0c7036951ef2454",
+    "source_size_bytes": 479079,
+    "approved": "2026-12-26T15:30:07-03:00",
+    "previous_version": "Estudo 02 — movimento tipográfico",
+    "scope": "Substituição expressa, fonte aprovada imutável, versão anterior acessível por parâmetro, corpus intacto.",
+    "deployment": "pending_pages_verification"
   }
 }
