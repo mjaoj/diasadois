@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-25",
+  "updated_on": "2026-12-26",
   "baseline": {
     "protocol_blob": "48253d7ce2d8d4b2f2687fe6616c7e4488b357ae",
     "index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
@@ -259,37 +259,32 @@
       "author": "Saavedra",
       "publication_date": "2007-11-09",
       "study_state": "approved",
-      "approved_version": "Estudo 01, revisão 1 — O enquadramento",
-      "approval_evidence": "Miguel, 16/12/2026: aprovação explícita do Estudo 01 revisão 1 e SHA-256 correspondente.",
-      "approved_html_sha256": "f19f05b91e54ac6495fdab3fdbafeac16bd5938be3fce163b70147c3e918d3ca",
+      "approved_version": "Estudo 02 — Sessão",
+      "approval_evidence": "Miguel, 26/12/2026: «Publicar esta versão.» e «Remover a anterio. É uma republicação. Substituir.»; arquivo entregue diretamente.",
+      "approved_html_sha256": "1ae05515dd4e84ee9fcc493b73eba72c0152b6a5bb5ca5d873408be717f25cc2",
       "integrated": true,
-      "module": "assets/lote-04-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_current_pages_build",
+      "functional_homologation": "pending_integrated_browser",
       "batch": "lote-04",
-      "approved_html_archive": "https://drive.google.com/file/d/1-sYvU7Q0eyMoHahJ66GmUd_g748Y3zrb/view",
+      "approved_html_archive": "Arquivo exato arquivado no Google Drive pessoal; SHA-256 conferido.",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_live_verified",
+      "integration_status": "integration_prepared_for_republication",
       "integration_prepared": true,
       "port_evidence": {
-        "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a",
-        "source_git_blob": "5b009d224a085d98b564df7bbfb847d865dfba69",
-        "browser": "Chrome macOS; desktop 1440×900 e celular 390×844, 20/20 montagens; campo persistente 234–238 px em 390×844, sem excesso lateral ou exceções."
+        "source_git_blob": "2754904a88349704385219bb8276761983781716",
+        "render_path": "assets/aprovados/p-8954135389489649908-estudo02-20261226.html",
+        "source_text": "2180 caracteres e cinco parágrafos literais do corpus, autoria/data preservados",
+        "script_check": "node --check",
+        "source_preserved": true
       },
-      "public_verification": {
-        "date": "2026-12-17",
-        "source_commit": "05198f8f4e04507624d43427ab37695baa19f776",
-        "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
-        "pages_run": 49979341458,
-        "route": "#p-8954135389489649908",
-        "browser": "Chrome (macOS)",
-        "viewports": [
-          "390×844",
-          "1440×900"
-        ],
-        "composition_rendered": true,
-        "content_only_mode": true,
-        "interactive_media": "Áudio reproduz, avança e pausa ao sair; sem duplicação."
+      "superseded_version": {
+        "version": "Estudo 01, revisão 1 — O enquadramento",
+        "sha256": "f19f05b91e54ac6495fdab3fdbafeac16bd5938be3fce163b70147c3e918d3ca",
+        "module": "assets/lote-04-port.js",
+        "source_git_blob": "5b009d224a085d98b564df7bbfb847d865dfba69",
+        "active": false,
+        "reason": "republicação expressa de 26/12/2026"
       }
     },
     {
