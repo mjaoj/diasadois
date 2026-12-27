@@ -1,0 +1,125 @@
+<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Não Sou Eu — Estudo 06 — Primeiro (rev. 2)</title>
+<style>
+:root{--paper:#f3f1ec;--ink:#111013;--head:62px;--fw:44vw;--wall:0px}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif}
+a,a:visited,a:hover{color:inherit}
+header{position:fixed;inset:0 0 auto;height:var(--head);z-index:30;background:var(--paper);display:flex;justify-content:space-between;align-items:center;padding:0 3.4vw}
+.brand{font-weight:700;font-size:23px;letter-spacing:-.04em;text-decoration:none}.brand i{font:italic 400 1em Georgia,serif;margin:0 .22em}
+header nav{display:flex;gap:clamp(12px,2.6vw,34px)}header nav a{text-decoration:none;font-size:16px}
+.field{position:fixed;left:0;top:var(--head);bottom:0;width:var(--fw);z-index:5;overflow:hidden;background:var(--paper)}
+.field canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.top{position:absolute;left:0;right:0;top:0;z-index:2;padding:1.6vh 3vw 12px 3.4vw;background:var(--paper)}
+h1{margin:0;font:900 clamp(34px,4.4vw,72px)/.96 "Bricolage Grotesque","Archivo Black","Helvetica Neue",Arial,sans-serif;letter-spacing:-.055em;white-space:nowrap}
+.meta{font-size:12.5px;margin-top:8px}.meta a{text-decoration:none}.meta button{font:inherit;background:none;border:0;color:inherit;cursor:pointer;padding:0 0 0 8px;opacity:.65}
+main{margin-left:var(--fw);padding:calc(var(--head) + 7vh) calc(6vw + 40px) 14vh 4vw}
+article{max-width:34rem;font:400 clamp(19px,1.5vw,22px)/1.64 Georgia,"Times New Roman",serif}
+article p{margin:0 0 .72em}.sign{font-style:italic;font-size:.9em;margin-top:1.2em}
+details{margin-top:40px;font-size:14px}summary{cursor:pointer}
+#fin{position:fixed;inset:0;z-index:40;background:#000;visibility:hidden}
+#fin.on{visibility:visible}#fin canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ctl{position:absolute;right:3.4vw;bottom:2.4vh;display:flex;gap:22px;opacity:0;color:#f3f1ec}.ctl button{background:none;border:0;color:inherit;font:13px Arial;cursor:pointer}
+#fin.c .ctl{opacity:.6;transition:opacity 1.5s}
+body.cut{overflow:hidden}
+body.so .field{position:static;width:auto;margin-top:var(--head);height:110px}body.so .field canvas{display:none}body.so main{margin:0 auto;max-width:44rem;padding:10px 22px 12vh}
+@media(max-width:760px){
+ :root{--head:54px}
+ header{padding:0 18px}.brand{font-size:19px}header nav{gap:13px}header nav a{font-size:14px}
+ .field{right:0;width:auto;bottom:auto;height:calc((100svh - var(--head))*.32)}
+ .top{padding:6px 18px}h1{font-size:30px}.meta{font-size:11px;margin-top:3px}
+ main{margin-left:0;padding:calc(var(--head) + (100svh - var(--head))*.32 + 14px) 34px 10vh}
+ article{font-size:18.5px;line-height:1.6}
+ body.so .field{height:90px}
+}
+</style></head><body>
+<header><a class="brand" href="https://mjaoj.github.io/diasadois/home.html">dias<i>a</i>dois</a><nav><a href="https://mjaoj.github.io/diasadois/">dias</a><a href="https://mjaoj.github.io/diasadois/">dois</a><a href="https://mjaoj.github.io/diasadois/">índice</a><a href="https://mjaoj.github.io/diasadois/">deriva</a></nav></header>
+<aside class="field" id="field"><canvas id="c" aria-hidden="true"></canvas><div class="top" id="top"><h1 id="h">Não Sou Eu</h1><div class="meta"><a data-author="Saavedra" href="https://mjaoj.github.io/diasadois/">Saavedra</a> · 27.10.2009 · <a data-category="Epíst(o)l(a)s" href="https://mjaoj.github.io/diasadois/">Epíst(o)l(a)s</a><button id="aa" title="Só conteúdo">Aa</button></div></div></aside>
+<main><article id="art"></article><details><summary>Comentários</summary></details></main>
+<div id="fin"><canvas id="e" aria-label="não sou eu. As criancinhas ficam para depois. Primeiro vai ser o Tiago."></canvas><div class="ctl"><button id="again">ver de novo</button><button id="back">voltar à carta</button></div></div>
+<script>
+const BODY="Querida Maria de Fátima,<br><br>Quando abri a janela, olhei estupefacto para as coisas, sob a manhã cheia de sol, como se elas estivessem loucas. Todos os dias tenho acordado com os gritos das crianças daqui ao lado. É uma escola, uma creche, nunca percebi esse pátio de piso vermelho. O curioso é que o número de crianças que vejo através da cortina diáfana não justifica o barulho que sempre me desperta, como um desses relógios precisos e frios. Não há nada mais aborrecido do que ser acordado assim, sem trégua.<br><br>Eu tenho essa idéia desde sempre. Lembro-me particularmente do cachorro que me acordava todos os dias, quando eu morava com a Maria. Eu saía da cama tão ensadecido que prometia jogar veneno. Depois foi um passarinho. Quis comprar um bodoque. Acontece que no decorrer do dia, esquecia-me quão desagradável tinha sido o despertar, e todos os planos homicidas eram desfeitos. Até a manhã seguinte.<br><br>Ora, quando se tem, afinal, uma Smith&amp;Wesson modelo 15, calibre .38, de ação dupla, com capacidade de 6 tiros e miras ajustáveis, a coisa muda um bocadinho de figura. O James apresentou-me o Carlos, e a arma saiu por um preço bastante acessível. Não me parece ser nova, mas se estamos lidando com a ilegalidade, também não tenho autorização para porte de arma.<br><br>Há aqui perto da Freguesia de Nossa Senhora de Fátima um desses lugares que só se conhece através de gente como o Carlos. Os caras te ensinam o que é preciso saber, tipo como segurar a arma: <em>é uma extensão de teu braço</em>, como num filme. O importante é que lá tem aqueles corredores escuros em que podemos praticar tiro ao alvo. Uma hora por sessão é suficiente. Pago, escondo a arma, e saio com a sensação de inevitabilidade.<br><br>O sangue que sai dali pode ser de que cor? Em que quantidade? A bala entra e perfura o que exatamente? Queima? Deixa a pele chamuscada? Na cabeça, ouvi dizer, ainda tem o cérebro que se espalha em pequenos pedaços vermelho-acizentados por toda a parte. E depois? Se é na cabeça, quanto tempo até a morte? Tempo suficiente para falar? Onde produz a menor sujeira sendo, ao mesmo tempo, eficaz, rápido? Eles respondem com o fastio de quem embrulha pães. Sabem tudo, não olham pra tua cara, porque têm a certeza do que vais fazer. Mas já habituados, não olham.<br><br>Existem coisas que precisam ficar adormecidas, e aquelas criancinhas ali fora gritam pra caralho. A Smith&amp;Wesson fica na cabeceira, num armário muito pequeno, quase escondido, ao lado da cama. Hoje, quando acordei e olhei através da cortina, tive a certeza de que não sou eu. As criancinhas ficam para depois. Primeiro vai ser o Tiago.<br><br>Beijos.<br><br><div>Lisboa, 27 de Outubro de 2002, 18:33h</div>";
+const $=i=>document.getElementById(i),art=$('art');
+BODY.split('<br><br>').forEach(b=>{const p=document.createElement('p');if(b.startsWith('<div>')){p.className='sign';b=b.slice(5,-6)}p.innerHTML=b;art.appendChild(p)});
+const ps=[...art.children];
+const cl=x=>Math.max(0,Math.min(1,x)),sm=x=>{x=cl(x);return x*x*(3-2*x)};
+function hash(n){const s=Math.sin(n*127.1+311.7)*43758.5453;return s-Math.floor(s)}
+/* ponto em que o ruído é cortado: a arma na cabeceira */
+const CUT=6.3;let t6=0;
+/* leitura -> irritação, rigidez fria, corredor, paredes(px a 1280) */
+const K=[[0,.07,0,0,0],[1,.22,0,0,6],[1.9,.45,0,0,16],[2.45,.72,0,0,30],[2.95,.3,0,0,26],[3.25,.04,1,0,34],[3.9,.05,1,.15,44],[4.4,.1,1,1,70],[5,.3,.6,1,84],[5.6,.62,.15,.8,100],[6,.8,0,.45,112],[6.2,1,0,0,128]];
+function key(x){let a=K[0],b=K[K.length-1];for(let i=1;i<K.length;i++)if(x<=K[i][0]){a=K[i-1];b=K[i];break}const u=a===b?1:sm((x-a[0])/(b[0]-a[0]));return a.map((v,j)=>v+(b[j]-v)*u)}
+const c=$('c'),g=c.getContext('2d'),ec=$('e'),eg=ec.getContext('2d');
+const HEAVY='"Bricolage Grotesque","Archivo Black","Helvetica Neue",Arial,sans-serif';
+/* cada linha é esticada até à largura toda */
+function poster(x,lines,L,T,W,H,color,maxSy){x.textAlign='left';x.textBaseline='alphabetic';x.fillStyle=color;const m=lines.map(t=>{x.font='900 100px '+HEAVY;const q=x.measureText(t);return{t,w:q.width,a:q.actualBoundingBoxAscent,d:q.actualBoundingBoxDescent,l:q.actualBoundingBoxLeft,r:q.actualBoundingBoxRight}});
+ /* um só corpo por cartaz: manda a linha mais longa */
+ const lh=Math.max(...m.map(q=>q.a))*1.08,desc=m[m.length-1].d,mw=Math.max(...m.map(q=>q.l+q.r));
+ let k=W/mw,sy=k*(maxSy>1?1.3:1);const tot=()=>(lh*(lines.length-1)+Math.max(...m.map(q=>q.a))+desc)*sy;
+ if(tot()>H){const f=H/tot();sy*=f;k*=f}
+ const top=T+(H-tot())/2+Math.max(...m.map(q=>q.a))*sy;
+ m.forEach((q,i)=>{x.save();x.translate(L+q.l*k,top+i*lh*sy);x.scale(k,sy);x.font='900 100px '+HEAVY;x.fillText(q.t,0,0);x.restore()})}
+/* cores por momento: manhã, gritos, cão, a arma, o sangue, a certeza, o berro */
+const PAL=[['#f7e9a8','#f3f1ec','#f4c20d'],['#f4c20d','#ea5b0c','#f7e9a8'],['#ea5b0c','#d3160c','#f4c20d','#111013'],['#111013','#1d2a44','#3b4a63'],['#111013','#6e0d12','#1d2a44','#a3120e'],['#d3160c','#111013','#6e0d12'],['#d3160c','#111013','#ea5b0c','#d3160c','#f4c20d']];
+const WORDS=[[.9,1.9,['sem','trégua.']],[2.1,2.95,['Até a','manhã','seguinte.']],[3.2,3.95,['muda de','figura.']],[4.1,4.95,['inevita-','bilidade.']],[5.05,5.75,['não','olham.']],[5.9,6.3,['gritam','pra','caralho.']]];
+let prog=0,P=0,beat=0,kick=0,n=0,last=performance.now(),silent=false;
+function read(){if(playing)return;const small=innerWidth<=760,goal=innerHeight*(small?.65:.56),first=ps[0].getBoundingClientRect().top+scrollY,line=first+(goal-first)*Math.min(1,scrollY/400);
+ let v=0;ps.forEach((el,i)=>{const r=el.getBoundingClientRect();if(line>r.top)v=i+cl((line-r.top)/Math.max(1,r.height))});
+ /* o clímax corre no tempo, com o fim da carta já à vista */
+ const now=performance.now(),climax=ps[6].getBoundingClientRect().top<innerHeight*(small?.72:.6);
+ if(!climax){t6=0;prog=Math.min(v,5.9);return}
+ if(!t6)t6=now;const e=(now-t6)/1000;prog=e<.8?5.8:e<2?6.1:6.4;
+ const end=ps[ps.length-1].getBoundingClientRect().bottom<innerHeight+4;
+ if(!end)tEnd=0;else if(!tEnd)tEnd=now;
+ if(end&&now-tEnd>2200&&!dismissed&&!playing&&!document.body.classList.contains('so'))play();
+ if(!end)dismissed=false}
+let playing=false,dismissed=false,tEnd=0;
+/* [segundos, fundo, tinta, linhas] */
+const SEQ=[[0,'#000'],[.25,'#f4c20d','#111013',['não','sou','eu.']],[1.6,'#ea5b0c','#111013',['As','criancinhas','ficam para','depois.']],[3.4,'#111013','#f4c20d',['Primeiro']],[4.2,'#111013','#ff3b1f',['vai ser']],[4.9,'#000'],[5.4,'#d3160c','#000',['o','Tiago.']]];
+let t0=0,raf=0;
+function seq(now){if(!playing)return;const t=(now-t0)/1000;let i=0;while(i<SEQ.length-1&&t>=SEQ[i+1][0])i++;const [at,bg,ink,lines]=SEQ[i];
+ const d=Math.min(2,devicePixelRatio||1),W=ec.clientWidth,H=ec.clientHeight;if(ec.width!==Math.round(W*d)||ec.height!==Math.round(H*d)){ec.width=Math.round(W*d);ec.height=Math.round(H*d)}
+ eg.setTransform(d,0,0,d,0,0);eg.fillStyle=bg;eg.fillRect(0,0,W,H);
+ if(lines){const red=bg==='#d3160c',u=t-at,slam=1+.16*Math.pow(1-cl(u/.16),3),z=slam+u*(red?.012:.02),q=Math.exp(-u*(red?3.5:7))*(red?26:12),f=Math.floor(t*30);
+  eg.save();eg.translate(W/2+(hash(f)-.5)*q,H/2+(hash(f*3)-.5)*q);eg.scale(z,z);eg.translate(-W/2,-H/2);const p=Math.max(12,W*.04);poster(eg,lines,p,p,W-p*2,H-p*2,ink,2.6);eg.restore();
+  if(red&&u>3)$('fin').classList.add('c')}
+ raf=requestAnimationFrame(seq)}
+function play(){playing=true;document.body.classList.add('cut');$('fin').className='on';t0=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(seq)}
+function leave(){if(!playing)return;playing=false;dismissed=true;cancelAnimationFrame(raf);document.body.classList.remove('cut');$('fin').className=''}
+$('back').onclick=()=>{leave();scrollBy({top:-innerHeight*.4,behavior:'smooth'})};$('again').onclick=()=>{$('fin').className='on';play()};
+addEventListener('wheel',e=>{if(e.deltaY<-8)leave()},{passive:true});
+let y0=0;addEventListener('touchstart',e=>y0=e.touches[0].clientY,{passive:true});addEventListener('touchmove',e=>{if(e.touches[0].clientY-y0>40)leave()},{passive:true});
+addEventListener('scroll',read,{passive:true});
+addEventListener('resize',read);
+$('aa').onclick=()=>{const so=document.body.classList.toggle('so');$('aa').title=so?'Ver composição':'Só conteúdo';leave()};
+function draw(now){const dt=Math.min(50,now-last)/1000;last=now;read();
+ /* corte seco: sem transição */
+ const cut=prog>=CUT;if(cut&&!silent){silent=true;P=prog}if(!cut&&silent){silent=false;P=prog}
+ P+=(prog-P)*Math.min(1,dt*3.5);
+ let [,agit,rigid,corr,wall]=key(Math.min(P,6.2));if(silent){agit=0;rigid=1;corr=0;wall=128}
+ /* relógio preciso e frio, cada vez mais depressa */
+ beat+=dt*(silent?0:(.85+agit*2.1));if(beat>=1){beat%=1;kick=1;n++}kick*=Math.pow(.004,dt);
+
+ const d=Math.min(2,devicePixelRatio||1),W=c.clientWidth,H=c.clientHeight;if(c.width!==Math.round(W*d)||c.height!==Math.round(H*d)){c.width=Math.round(W*d);c.height=Math.round(H*d)}
+ g.setTransform(d,0,0,d,0,0);
+ const top=$('top').offsetHeight+8,area=H-top-14,t=now/1000;
+ $('h').style.transform=(!silent&&agit>.55)?`translate(${(hash(n*3)-.5)*kick*agit*9}px,${(hash(n*7)-.5)*kick*agit*6}px)`:'none';
+ g.fillStyle='#f3f1ec';g.fillRect(0,0,W,H);
+ if(silent){g.fillStyle='#d3160c';g.fillRect(0,top,W,H-top);requestAnimationFrame(draw);return}
+ const ph=P<1?0:P<1.9?1:P<2.45?2:P<3.2?0:P<4.1?3:P<5.05?4:P<5.75?5:6,pal=PAL[ph];
+ /* cada batida empurra as massas para um lugar novo; o salto é cada vez mais curto e mais largo */
+ const N=pal.length*2,snap=1-Math.pow(1-cl(beat/(.55-.4*cl(agit))),3),HT=H-top;
+ const size=(i,m)=>.25+Math.pow(hash(i*7.7+m*13.3+ph),1+agit*1.6)*(1+agit*3);
+ const w=[];let sum=0;for(let i=0;i<N;i++){const v=size(i,n-1)+(size(i,n)-size(i,n-1))*snap+.08*Math.sin(t*1.4+i*2);w.push(v);sum+=v}
+ const vert=ph===3||ph===4,len=vert?W:HT;g.save();g.beginPath();g.rect(0,top,W,HT);g.clip();
+ let pos=0;for(let i=0;i<N;i++){const sz=w[i]/sum*len;g.fillStyle=pal[i%pal.length];
+  const tilt=(hash(i*3.1+n)-.5)*agit*agit*len*.22*snap,j=(hash(i+Math.floor(t*24))-.5)*Math.max(0,agit-.55)*26;g.beginPath();
+  if(vert){g.moveTo(pos+tilt+j,top);g.lineTo(pos+sz-tilt+j+W*.04,top);g.lineTo(pos+sz+tilt+j+W*.04,H);g.lineTo(pos-tilt+j,H)}
+  else{const y=top+pos;g.moveTo(0,y+tilt+j);g.lineTo(W,y-tilt+j);g.lineTo(W,y+sz+tilt+j+HT*.06);g.lineTo(0,y+sz-tilt+j+HT*.06)}
+  g.fill();pos+=sz}
+ g.restore();
+ const wd=WORDS.find(w=>P>=w[0]&&P<w[1]);if(wd){const j=kick*agit*18,pad=innerWidth<=760?14:W*.06;g.save();g.shadowColor='rgba(0,0,0,.55)';g.shadowBlur=ph<2?0:22;
+  poster(g,wd[2],pad+(hash(n*5)-.5)*j,top+6+(hash(n*9)-.5)*j,W-pad*2,area-10,ph<2?'#111013':'#fff',innerWidth<=760?1:2.1);g.restore()}
+ requestAnimationFrame(draw)}
+read();requestAnimationFrame(draw);
+</script></body></html>
