@@ -314,38 +314,19 @@
       "author": "Saavedra",
       "publication_date": "2007-11-11",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — A memória dos outros",
-      "approval_evidence": "Miguel, 16/12/2026: aprovação explícita do Estudo 01 e SHA-256 correspondente.",
-      "approved_html_sha256": "74c44e3ad828e5a25d758427d4de7ec781402cf52505bde2b89ac92ff8396f75",
+      "approved_version": "Estudo 03 — Diz e faz",
+      "approval_evidence": "Em 27/12/2026 às 17h22 Maceió, Miguel pediu a publicação da versão anexada.",
+      "approved_html_sha256": "7526de17f9f4e9474eef3202a358855e3404eec3fa123bcaaa2403b9805abab6",
       "integrated": true,
-      "module": "assets/lote-04-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pages_commit_pending_postdeployment_verification",
+      "functional_homologation": "postdeployment_browser_check_required",
       "batch": "lote-04",
-      "approved_html_archive": "https://drive.google.com/file/d/1-KqJvLPOY7SzVUi7_T2F3XWOgsirKwxD/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_live_verified",
+      "approved_html_archive": "HTML exato no acervo privado do titular.",
+      "archive_status": "exact_attachment_sha256_verified",
+      "integration_status": "exact_attachment_replaces_previous_public_version",
       "integration_prepared": true,
-      "port_evidence": {
-        "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a",
-        "source_git_blob": "b43baad11f159336a57f1d7a5a7f04b522fb0822",
-        "browser": "Chrome macOS; desktop 1440×900 e celular 390×844, 20/20 montagens; campo persistente 234–238 px em 390×844, sem excesso lateral ou exceções."
-      },
-      "public_verification": {
-        "date": "2026-12-17",
-        "source_commit": "05198f8f4e04507624d43427ab37695baa19f776",
-        "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
-        "pages_run": 49979341458,
-        "route": "#p-8977468515106068579",
-        "browser": "Chrome (macOS)",
-        "viewports": [
-          "390×844",
-          "1440×900"
-        ],
-        "composition_rendered": true,
-        "content_only_mode": true,
-        "interactive_media": "Áudio reproduz, avança e pausa ao sair; sem duplicação."
-      }
+      "current_public_route": "#p-8977468515106068579"
     },
     {
       "id": "p-6251190246813657406",

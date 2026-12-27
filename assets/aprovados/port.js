@@ -9,6 +9,7 @@ records.push(right07,room03,rutila03,silence05);
 records.push({"id":"p-93384519950435280","title":"Silo Back!","render_path":"assets/aprovados/p-93384519950435280-estudo04-uma-linha-20261227.html","approved_sha256":"347ba9c259797e8696e8286d09c78ef6ffcb52280c8a6353f266d23d3db9b669","owned_sequence":true});
 const generic=document.getElementById('generic');if(!generic)return;
 const byId=new Map(records.map(x=>[x.id,x]));
+const aniv03={"id":"p-8977468515106068579","title":"Aniversário","render_path":"assets/aprovados/p-8977468515106068579.html?v=7526de17","approved_sha256":"7526de17f9f4e9474eef3202a358855e3404eec3fa123bcaaa2403b9805abab6","owned_sequence":true};byId.set(aniv03.id,aniv03);
 const spp04={"id":"p-4678198761672823710","title":"The Prosody of EP Expressive Speech in SPPs to Direct Complaints - Pt2","render_path":"assets/aprovados/p-4678198761672823710.html?v=475ccf0d","approved_sha256":"475ccf0df522ceb9bc9aa24e3cc755a671d2b951ff2ef73b91a9ac9386e96f8a","owned_sequence":true};byId.set(spp04.id,spp04);
 const marta05={"id":"p-8863332152657239514","title":"Marta Hugon, Lux, 17.10.07, 5*","render_path":"assets/aprovados/p-8863332152657239514.html?v=a437c5aa","approved_sha256":"a437c5aa003ea875c33d93cc0b0fb291e1335cd22445c75a1352e9463390b02b","owned_sequence":true};byId.set(marta05.id,marta05);
 const balcoes03={"id":"p-3311739619945567509","title":"Levada dos Balcões","render_path":"assets/aprovados/p-3311739619945567509.html","approved_sha256":"2a5adef433651bf587e9ba4b5593dd5e6cd39dbaed70ecf74f62caae72b92527","owned_sequence":true};byId.set(balcoes03.id,balcoes03);
@@ -70,6 +71,18 @@ body.plain>main{grid-row:2}
    doc.getElementById('score')?.setAttribute('aria-hidden','true');
   }
   links(doc);
+  if(item.id===aniv03.id){
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty('--head','0px','important');
+   const aa=doc.getElementById('aa'),audio=doc.getElementById('au');
+   if(aa){
+    aa.classList.add('dad-reading-toggle','dad-exact-nav-aa');
+    const sync=()=>{const plain=doc.body.classList.contains('plain'),label=plain?'Ver composição':'Só conteúdo';aa.title=label;aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(plain));};
+    aa.addEventListener('click',()=>queueMicrotask(sync));sync();
+   }
+   root.addEventListener('dad-scene-cleanup',()=>audio?.pause(),{once:true});
+  }
+
   if(item.id===spp04.id){
    const win=doc.defaultView,aa=doc.querySelector('button.aa'),audio=doc.getElementById('au');
    doc.querySelector('body>header')?.style.setProperty('display','none','important');
