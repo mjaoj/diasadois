@@ -62,7 +62,7 @@ const player=document.getElementById('player'),elapsed=document.getElementById('
 const generic=document.getElementById('generic');if(!generic)return;
 const sources=new Map(entries.map(e=>[e.id,e]));let current=null,pending=null;
 const nativeHeader=()=>document.querySelector('body>header')?.getBoundingClientRect().height||64;
-const eligible=()=>{const id=document.body.dataset.page;return !generic.hidden&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&sources.has(id)?id:null};
+const eligible=()=>{const id=document.body.dataset.page,params=new URLSearchParams(location.search);const chosen=id==='p-7386315050996339698'?params.get('estudo')==='frederico-estudo-01':!params.has('estudo');return !generic.hidden&&!document.body.classList.contains('focus')&&chosen&&sources.has(id)?id:null};
 function release(c){if(!c)return;c.abort.abort();for(const k of c.frames)cancelAnimationFrame(k);for(const a of c.shadow?.querySelectorAll('audio,video')||[]){a.pause();a.removeAttribute('src');a.load()}c.root?.remove()}
 function unmount(){if(pending){release(pending);pending=null}if(current){release(current);current=null}generic.classList.remove('lote06-active')}
 const scopeCss=s=>s.replace(/(^|[{}])([^{}]+)\{/g,(m,b,sel)=>b+(/^\s*@/.test(sel)?sel:sel.replace(/:root\b|(?<![.\w-])(?:html|body)(?![\w-])/g,'.port-body'))+'{').replace(/(top:\s*)52px(?=[;}])/g,'$1var(--native-head)').replace(/(100(?:d|s)?vh\s*-\s*)52px/g,'$1var(--native-head)').replace(/(--header:\s*)52px/g,'$1var(--native-head)');
