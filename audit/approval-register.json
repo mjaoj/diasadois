@@ -6852,20 +6852,21 @@
       "author": "Angelus",
       "publication_date": "2009-11-01",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Rearranjo em dípticos",
-      "approval_evidence": "Miguel, 15/12/2026: «aprovado», em resposta ao HTML final Estudo 01 — Rearranjo em dípticos.",
-      "approved_html_sha256": "744d91fef63704ebedc45ffeba7ea58a86191e2dab3919ede2485b5ee188712d",
+      "approved_version": "Estudo 02 — Prelo",
+      "approval_evidence": "27/12/2026: «muito bom; congrats!» na aprovação estética e «substitua por esta» ao entregar o mesmo HTML para publicação.",
+      "approved_html_sha256": "82532a175a4e2820b4461a979e05eec61f951ed876eaadc756e474d63702adb3",
       "integrated": true,
       "module": "assets/primeiras-impressoes-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "deployment": "integrado à main do GitHub Pages",
+      "functional_homologation": "Teste funcional de integração em Chromium desktop e móvel; checagem de produção no checkpoint privado.",
       "batch": "lote-01",
       "candidate": {
-        "version": "Estudo 01 — Rearranjo em dípticos",
-        "preview": "primeiras-impressoes-estudo-01-dipticos.html",
-        "sha256": "744d91fef63704ebedc45ffeba7ea58a86191e2dab3919ede2485b5ee188712d",
-        "source": "HTML exato enviado por Miguel primeiras-impressoes-estudo-01(1).html, SHA-256 65c87472efdc83eebb4b2bcc1574ccdc94da3ead3e620340797cee96db68d074",
-        "validation": "Coluna fixa e SVG idênticos ao HTML enviado; duas duplas assimétricas no desktop, desdobramento alternado em mobile, quinta fotografia ampliada; cinco URLs e comentário idênticos; área de comentários conforme regra já estabelecida. Chromium com imagens sintéticas: 11/11 dimensões, 55/55 estados de rolagem, sem overflow ou exceções, modo só conteúdo. Ajuste na linha de disparo após detectar salto do estado inicial em 801px; repetição aprovada. DNS impede renderização local das imagens autênticas."
+        "version": "Estudo 02 — Prelo",
+        "preview": "Primeiras-Impressoes-Estudo-02-Prelo.html",
+        "sha256": "82532a175a4e2820b4461a979e05eec61f951ed876eaadc756e474d63702adb3",
+        "bytes": 256482,
+        "source": "HTML exato autorizado por Miguel, confrontado byte a byte com o arquivo privado aprovado.",
+        "validation": "Prelo, montagem e impressão em desktop/móvel, cinco fontes JPEG canônicas, mesa final e ampliação, modo Aa, menu e comentário nativos, sem exceções."
       },
       "previous_candidates": [
         {
@@ -6902,11 +6903,17 @@
           "validation": "HTML revisão 1 reaberto, SHA-256 confirmado. Revisão 2: fundo papel #f5f3ed, atmosfera fotográfica discreta sem escurecimento, ampliações e aproximações, máscaras mais estreitas, área de comentários inalterada. Chromium com JPEGs sintéticos nas proporções originais, 11/11 dimensões, 44/44 sobreposições consecutivas, ordem galeria/comentários, sequência, abertura Enter e fechamento Escape, movimento reduzido, sem overflow/exceções. DNS não permite carregar fotografias autênticas; avaliação visual com mídia real pendente.",
           "status": "aguarda aprovação individual",
           "audit_verdict": "Miguel retomou explicitamente a estrutura original do Estudo 01 e solicitou apenas rearranjo fotográfico; primeira tentativa de rearranjo não satisfez a solicitação."
+        },
+        {
+          "version": "Estudo 01 — Rearranjo em dípticos",
+          "preview": "primeiras-impressoes-estudo-01-dipticos.html",
+          "sha256": "744d91fef63704ebedc45ffeba7ea58a86191e2dab3919ede2485b5ee188712d",
+          "source": "HTML exato enviado por Miguel primeiras-impressoes-estudo-01(1).html, SHA-256 65c87472efdc83eebb4b2bcc1574ccdc94da3ead3e620340797cee96db68d074",
+          "validation": "Coluna fixa e SVG idênticos ao HTML enviado; duas duplas assimétricas no desktop, desdobramento alternado em mobile, quinta fotografia ampliada; cinco URLs e comentário idênticos; área de comentários conforme regra já estabelecida. Chromium com imagens sintéticas: 11/11 dimensões, 55/55 estados de rolagem, sem overflow ou exceções, modo só conteúdo. Ajuste na linha de disparo após detectar salto do estado inicial em 801px; repetição aprovada. DNS impede renderização local das imagens autênticas."
         }
       ],
       "integration_status": "integrated_release_verified_candidate",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/10JD3smCcy5EAbTg6YSfzdjM5T-_lJF5J/view",
       "authorized_editorial_addendum": {
         "date": "2026-12-15",
         "scope": "Ligação recíproca solicitada por Miguel; preservar composição aprovada e hash original.",
@@ -7217,6 +7224,21 @@
         "browser": "Chrome (macOS)",
         "route": "#p-2743500895237122204",
         "composition_rendered": true
+      },
+      "replacement_2026_12_27": {
+        "previous_approved_version": "Estudo 01 — Rearranjo em dípticos",
+        "previous_approved_html_sha256": "744d91fef63704ebedc45ffeba7ea58a86191e2dab3919ede2485b5ee188712d",
+        "previous_link": "?estudo=primeiras-impressoes-estudo#p-2743500895237122204",
+        "previous_deployment": "verified_on_public_site",
+        "previous_approved_html_archive": "https://drive.google.com/file/d/10JD3smCcy5EAbTg6YSfzdjM5T-_lJF5J/view",
+        "publication_module_sha256": "e3eb50210c6c85cbc78c18f20c8ef0e579e5324c2614a27e07f57cda1d85ba3a",
+        "photo_hashes": [
+          "6f55757e321cdc06309a321be70f9274ae20ceb5df38a6adfbfe81e76e49d09e",
+          "b621bc7e6c9d7412db98f548362bfc05377f7b074e60fa3227dbc6e1c994868f",
+          "74d35eb101614ed39da3c688b0c7e873ceb465ef9c867def9c6b53f76048678c",
+          "4bc5bde1f2f7496a8a5fc7cfad614a63fd43f86386ba86d549df15e49361a6fd",
+          "68d99a0d22d57e1ef3f343e8ca3118c4f6e3a830ee9f528b59a1abc42fd3be92"
+        ]
       }
     },
     {
