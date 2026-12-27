@@ -6,6 +6,7 @@ const room03={"id":"p-206374035799111734","title":"Room At The Top","render_path
 const rutila03={"id":"p-2763300035128404368","title":"Rútila Vermelhidão","render_path":"assets/aprovados/p-2763300035128404368-estudo03-o-arco-20261227.html","approved_sha256":"6ca05a950050dfdb7e6f0e103daf977d546ed36e84f91383c6d08ab0ee28ced3"};
 const silence05={"id":"p-5928207239501075227","title":"Silence","render_path":"assets/aprovados/p-5928207239501075227-estudo05-ar-rev1-20261227.html","approved_sha256":"a99aed6bf66f1881e3d294af265e1fa9049f77eadac9e6720cd9995683b5f7ec","owned_sequence":true};
 records.push(right07,room03,rutila03,silence05);
+records.push({"id":"p-93384519950435280","title":"Silo Back!","render_path":"assets/aprovados/p-93384519950435280-estudo04-uma-linha-20261227.html","approved_sha256":"347ba9c259797e8696e8286d09c78ef6ffcb52280c8a6353f266d23d3db9b669","owned_sequence":true});
 const generic=document.getElementById('generic');if(!generic)return;
 const byId=new Map(records.map(x=>[x.id,x]));
 const roupa09={"id":"p-4784869097622189607","title":"Roupa A Secar","render_path":"assets/aprovados/p-4784869097622189607-estudo09-no-topo-20261227.html","approved_sha256":"8e780150562722ed46f174dcd6073a45223dded4f84c9e71560b69181d28bca1"};
@@ -185,6 +186,25 @@ function mount(){
     a.addEventListener('click',e=>{e.preventDefault();doc.getElementById('a')?.pause();window.DADNavigation?.[autor?'author':'category'](autor||categoria);});
    }
    root.addEventListener('dad-scene-cleanup',()=>doc.getElementById('a')?.pause(),{once:true});
+  }
+  if(item.id==='p-93384519950435280'){
+   const win=doc.defaultView, audio=doc.getElementById('a'), b=doc.getElementById('mode'),hero=doc.getElementById('hero');
+   doc.querySelector('body > header')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty('--head','0px','important');
+   const layout=doc.createElement('style');layout.textContent='body.only .hero{display:block!important;position:fixed!important;inset:0 auto auto -200vw!important;width:100vw!important;height:100vh!important;visibility:hidden!important;pointer-events:none!important}';
+   doc.head.append(layout);
+
+   if(document.querySelector('#common-comments'))for(const box of doc.querySelectorAll('.reading details'))if(/^Coment/i.test(box.querySelector('summary')?.textContent||''))box.hidden=true;
+   const sync=()=>{
+    const plain=doc.body.classList.contains('only'),label=plain?'Ver composição':'Só conteúdo';
+    if(b){b.title=label;b.setAttribute('aria-label',label);b.setAttribute('aria-pressed',String(plain));b.textContent='Aa';}
+    const immersive=!plain&&win.scrollY<4;
+    root.classList.toggle('silo-immersive',immersive);
+    if((plain||hero?.getBoundingClientRect().bottom<win.innerHeight*.15)&&audio&&!audio.paused)audio.pause();
+   };
+   if(b){b.classList.add('dad-reading-toggle','dad-silo-aa');b.addEventListener('click',()=>queueMicrotask(sync));}
+   win.addEventListener('scroll',sync,{passive:true});sync();
+   root.addEventListener('dad-scene-cleanup',()=>{audio?.pause();win.removeEventListener('scroll',sync);},{once:true});
   }
   window.DADIntegration?.cleanFrame(frame,item.id);
   if(item.id==='p-3437266012289396189'&&item.owned_sequence){const aa=doc.getElementById('mode');if(aa)doc.querySelector('.head .meta')?.append(aa);}

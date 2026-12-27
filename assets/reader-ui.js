@@ -89,6 +89,7 @@ function toggle(roots,id){
  if(id==='p-4784869097622189607'&&roots.some(root=>root.querySelector('#aa.dad-roupa-aa'))){removeToggle();return}
  if(id==='p-206374035799111734'&&roots.some(root=>root.querySelector('#aa.dad-room-aa'))){removeToggle();return}
  if(id==='p-4907349557938095065'&&roots.some(root=>root.querySelector('.dad-sebastiao-aa'))){removeToggle();return}
+ if(id==='p-93384519950435280'&&roots.some(root=>root.querySelector('.dad-silo-aa'))){removeToggle();return}
  if(id==='p-3974530358063486058'&&roots.some(root=>root.querySelector('.dad-saturdays-aa'))){removeToggle();return}
  if(id==='p-8939976724289444201'&&roots.some(root=>root.querySelector('.dad-mataras-aa'))){removeToggle();return}
  if(id==='p-5176382227849641691'&&roots.some(root=>root.querySelector('#aa.dad-right-aa'))){removeToggle();return}
