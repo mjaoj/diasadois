@@ -165,38 +165,24 @@
       "author": "Angelus",
       "publication_date": "2007-11-04",
       "study_state": "approved",
-      "approved_version": "Estudo 02 — Rotação do palco",
-      "approval_evidence": "Miguel, 16/12/2026: aprovação explícita do Estudo 02 e SHA-256 correspondente.",
-      "approved_html_sha256": "4c28bd0dbeb684554c626cb0d0b62158931951b20c1b035b792a9539ad559a46",
+      "approved_version": "Estudo 05",
+      "approval_evidence": "Em 27/12/2026 às 17h07 Maceió, Miguel pediu a substituição pela versão anexada.",
+      "approved_html_sha256": "a437c5aa003ea875c33d93cc0b0fb291e1335cd22445c75a1352e9463390b02b",
       "integrated": true,
-      "module": "assets/lote-04-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pages_commit_pending_postdeployment_verification",
+      "functional_homologation": "postdeployment_browser_check_required",
       "batch": "lote-04",
-      "approved_html_archive": "https://drive.google.com/file/d/1SdYIrNqBa48rWZzaQqkH0Wa0378y-rIX/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_live_verified",
+      "approved_html_archive": "HTML exato no acervo privado do titular.",
+      "archive_status": "exact_attachment_sha256_verified",
+      "integration_status": "exact_attachment_replaces_previous_public_version",
       "integration_prepared": true,
       "port_evidence": {
         "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a",
         "source_git_blob": "d7b9200b2bf40d70335ef3fbb69ba5f58e769d52",
         "browser": "Chrome macOS; desktop 1440×900 e celular 390×844, 20/20 montagens; campo persistente 234–238 px em 390×844, sem excesso lateral ou exceções."
       },
-      "public_verification": {
-        "date": "2026-12-17",
-        "source_commit": "05198f8f4e04507624d43427ab37695baa19f776",
-        "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
-        "pages_run": 49979341458,
-        "route": "#p-8863332152657239514",
-        "browser": "Chrome (macOS)",
-        "viewports": [
-          "390×844",
-          "1440×900"
-        ],
-        "composition_rendered": true,
-        "content_only_mode": true,
-        "interactive_media": "Áudio reproduz, avança e pausa ao sair; sem duplicação."
-      }
+      "current_public_route": "#p-8863332152657239514"
     },
     {
       "id": "p-206374035799111734",
@@ -439,31 +425,26 @@
       "author": "Angelus",
       "publication_date": "2007-11-21",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Entre a fala e a música",
-      "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 e811a2bd78ed69e2479b2dc3537eac100b7d5d2ffa6f30f0d5183b71ba5034e7.",
-      "approved_html_sha256": "e811a2bd78ed69e2479b2dc3537eac100b7d5d2ffa6f30f0d5183b71ba5034e7",
+      "approved_version": "Estudo 04",
+      "approval_evidence": "Em 27/12/2026 às 17h09 Maceió, Miguel pediu substituir pela versão anexada.",
+      "approved_html_sha256": "475ccf0df522ceb9bc9aa24e3cc755a671d2b951ff2ef73b91a9ac9386e96f8a",
       "integrated": true,
-      "module": "assets/lote-05-port.js",
-      "deployment": "pages_deployment_success_public_browser_pending",
-      "functional_homologation": "passed_archived_site_browser_public_pending",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pages_commit_pending_postdeployment_verification",
+      "functional_homologation": "postdeployment_browser_check_required",
       "batch": "lote-05",
-      "approved_html_archive": "https://drive.google.com/file/d/1gIGv7JRuWoDYaig7zW5M71vNLcJlTV_U/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_deployed_public_verification_pending",
+      "approved_html_archive": "HTML exato no acervo privado do titular.",
+      "archive_status": "exact_attachment_sha256_verified",
+      "integration_status": "exact_attachment_replaces_previous_public_version",
       "integration_prepared": true,
-      "port_evidence": {
-        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-        "source_git_blob": "00e75fa381f9628179db3a9dd874c60ecce9e958",
-        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
-        "source_manifest": "audit/lote-05/manifest.json"
-      },
       "deployment_evidence": {
         "date": "2026-12-17",
         "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
         "pages_run": 49999661434,
         "conclusion": "success",
         "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
-      }
+      },
+      "current_public_route": "#p-4678198761672823710"
     },
     {
       "id": "p-1174621368282982230",
