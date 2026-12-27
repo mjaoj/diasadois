@@ -1188,50 +1188,72 @@
       "author": "Angelus",
       "publication_date": "2008-03-05",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Sem retorno",
-      "approval_evidence": "Miguel, 17/12/2026: «Aprovo There Are So Many - Pt2 — Estudo 01, Sem retorno, SHA-256 08fb22ebe5d8152dec0608a0797bbd424477e5f52f26a4af2a315da445616766. Registre e apresente a próxima composição do lote 06.»",
-      "approved_html_sha256": "08fb22ebe5d8152dec0608a0797bbd424477e5f52f26a4af2a315da445616766",
+      "approved_version": "Estudo 02 — Adeus",
+      "approval_evidence": "Miguel, 27/12/2026: envio do HTML exato e ordem expressa de substituição; checkpoint privado de aprovação verificado.",
+      "approved_html_sha256": "83461bac5fd665f00586d1b69eabcf2d8efa1ffd223228ab1e8de33361d50155",
       "integrated": true,
-      "module": "assets/lote-06-port.js",
-      "deployment": "pages_deployment_success_public_browser_pending",
-      "functional_homologation": "passed_isolated_integration_harness_public_pending",
-      "batch": "lote-06",
-      "approved_html_archive": "https://drive.google.com/file/d/1r0nWRQzVntvJv15GLB8_ckb2copcB--_/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_deployed_public_verification_pending",
-      "work_record_commit": "01c0319c6fd5d8931cb58892047a5353f0866486",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "approved_exact_integration_pending_public_test",
+      "batch": "republicacoes-20261227",
+      "archive_status": "two_private_drive_copies_verified_against_approval",
+      "integration_status": "integrated_pending_deploy",
       "integration_prepared": true,
-      "port_evidence": {
-        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
-        "source_git_parts": [
-          {
-            "path": "audit/lote-06/approved/p-7023450566639187425.html.part1",
-            "git_blob": "ba95e4cbe3e9474154c212b6b5090f8ec2cbe848"
+      "superseded_versions": [
+        {
+          "id": "p-7023450566639187425",
+          "title": "There Are So Many - Pt2",
+          "author": "Angelus",
+          "publication_date": "2008-03-05",
+          "study_state": "approved",
+          "approved_version": "Estudo 01 — Sem retorno",
+          "approval_evidence": "Miguel, 17/12/2026: «Aprovo There Are So Many - Pt2 — Estudo 01, Sem retorno, SHA-256 08fb22ebe5d8152dec0608a0797bbd424477e5f52f26a4af2a315da445616766. Registre e apresente a próxima composição do lote 06.»",
+          "approved_html_sha256": "08fb22ebe5d8152dec0608a0797bbd424477e5f52f26a4af2a315da445616766",
+          "integrated": true,
+          "module": "assets/lote-06-port.js",
+          "deployment": "pages_deployment_success_public_browser_pending",
+          "functional_homologation": "passed_isolated_integration_harness_public_pending",
+          "batch": "lote-06",
+          "approved_html_archive": "https://drive.google.com/file/d/1r0nWRQzVntvJv15GLB8_ckb2copcB--_/view",
+          "archive_status": "sha256_remote_verified",
+          "integration_status": "integrated_deployed_public_verification_pending",
+          "work_record_commit": "01c0319c6fd5d8931cb58892047a5353f0866486",
+          "integration_prepared": true,
+          "port_evidence": {
+            "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+            "source_git_parts": [
+              {
+                "path": "audit/lote-06/approved/p-7023450566639187425.html.part1",
+                "git_blob": "ba95e4cbe3e9474154c212b6b5090f8ec2cbe848"
+              },
+              {
+                "path": "audit/lote-06/approved/p-7023450566639187425.html.part2",
+                "git_blob": "622fbc9772b223fb7c210e6e9c5d529bbdc63d60"
+              },
+              {
+                "path": "audit/lote-06/approved/p-7023450566639187425.html.part3",
+                "git_blob": "96d23ad78b7ee63f2a2389b162af76e64e961cbd"
+              },
+              {
+                "path": "audit/lote-06/approved/p-7023450566639187425.html.part4",
+                "git_blob": "d28b6bd78fc4b177191efb5b118740a878cf205c"
+              }
+            ],
+            "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
+            "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
+            "source_manifest": "audit/lote-06/manifest.json"
           },
-          {
-            "path": "audit/lote-06/approved/p-7023450566639187425.html.part2",
-            "git_blob": "622fbc9772b223fb7c210e6e9c5d529bbdc63d60"
-          },
-          {
-            "path": "audit/lote-06/approved/p-7023450566639187425.html.part3",
-            "git_blob": "96d23ad78b7ee63f2a2389b162af76e64e961cbd"
-          },
-          {
-            "path": "audit/lote-06/approved/p-7023450566639187425.html.part4",
-            "git_blob": "d28b6bd78fc4b177191efb5b118740a878cf205c"
+          "deployment_evidence": {
+            "date": "2026-12-17",
+            "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
+            "pages_run": 50021962988,
+            "conclusion": "success",
+            "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
           }
-        ],
-        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
-        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
-        "source_manifest": "audit/lote-06/manifest.json"
-      },
-      "deployment_evidence": {
-        "date": "2026-12-17",
-        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
-        "pages_run": 50021962988,
-        "conclusion": "success",
-        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
-      }
+        }
+      ],
+      "render_path": "assets/aprovados/p-7023450566639187425-estudo02-adeus-20261227.html",
+      "previous_version_optin": "?estudo=pt2-estudo-01#p-7023450566639187425"
     },
     {
       "id": "p-921942397207799434",
@@ -4517,16 +4539,16 @@
       "author": "Saavedra",
       "publication_date": "2009-10-05",
       "study_state": "approved",
-      "approved_version": "Estudo 03 — Campo de visão",
-      "approval_evidence": "Miguel: «Os demais pode aprovar, mas remova espaços brancos antes e depois dos textos»; publicação autorizada na retomada de 24/12/2026. Home não aprovada.",
-      "approved_html_sha256": "446feb7332d8870858c3b265a69d666c5669fa459a31f2eb92eea30b567c894c",
+      "approved_version": "Estudo 04 — A coluna social",
+      "approval_evidence": "Miguel, 27/12/2026: envio do HTML exato e ordem expressa de substituição; checkpoint privado de aprovação verificado.",
+      "approved_html_sha256": "18c5dbf292b43659aea7e34b46980b8f34c7ad5512eb18ccd210ffb0316d0433",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_desktop_mobile",
-      "batch": "revisoes-aprovadas-20261224",
-      "render_path": "assets/aprovados/p-2106451031212857194-estudo03-campo-de-visao.html",
-      "integration_status": "integrated_release_live_verified",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "approved_exact_integration_pending_public_test",
+      "batch": "republicacoes-20261227",
+      "render_path": "assets/aprovados/p-2106451031212857194-estudo04-coluna-social-20261227.html",
+      "integration_status": "integrated_pending_deploy",
       "superseded_versions": [
         {
           "approved_version": "Estudo 01 — Ver de perto",
@@ -4550,19 +4572,38 @@
           "deployment": "verified_on_public_site",
           "batch": "lote-13",
           "integration_status": "integrated_release_live_verified"
+        },
+        {
+          "id": "p-2106451031212857194",
+          "title": "Castanhas, Pitangas, Araçás e Cocos",
+          "author": "Saavedra",
+          "publication_date": "2009-10-05",
+          "study_state": "approved",
+          "approved_version": "Estudo 03 — Campo de visão",
+          "approval_evidence": "Miguel: «Os demais pode aprovar, mas remova espaços brancos antes e depois dos textos»; publicação autorizada na retomada de 24/12/2026. Home não aprovada.",
+          "approved_html_sha256": "446feb7332d8870858c3b265a69d666c5669fa459a31f2eb92eea30b567c894c",
+          "integrated": true,
+          "module": "assets/aprovados/port.js",
+          "deployment": "verified_on_public_site",
+          "functional_homologation": "public_render_verified_desktop_mobile",
+          "batch": "revisoes-aprovadas-20261224",
+          "render_path": "assets/aprovados/p-2106451031212857194-estudo03-campo-de-visao.html",
+          "integration_status": "integrated_release_live_verified",
+          "public_verification": {
+            "commit": "61f6631c4021e03e8843bff90f4afa9f9f244b5b",
+            "pages_run": 51656722751,
+            "date": "2026-12-24",
+            "routes": [
+              "1280x800",
+              "390x844"
+            ],
+            "status": "render_verified",
+            "audio_network": "All real audio playback blocked, stub controls; unchanged embedded user-authorized file retained."
+          }
         }
       ],
-      "public_verification": {
-        "commit": "61f6631c4021e03e8843bff90f4afa9f9f244b5b",
-        "pages_run": 51656722751,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "audio_network": "All real audio playback blocked, stub controls; unchanged embedded user-authorized file retained."
-      }
+      "archive_status": "two_private_drive_copies_verified_against_approval",
+      "previous_version_optin": "?estudo=castanhas-estudo-03#p-2106451031212857194"
     },
     {
       "id": "p-491042961358359960",

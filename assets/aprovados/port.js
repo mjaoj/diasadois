@@ -30,6 +30,10 @@ const navegaire03={"id":"p-3657037202863761900","title":"Navegaire","render_path
 const narciso07={"id":"p-8753943792164162085","title":"O Aparente Narcisismo","render_path":"assets/aprovados/p-8753943792164162085.html","approved_sha256":"2bec73088b3825ca2b192245959e3db227bca754ebc8958a78603dc5a11828e2","owned_sequence":true};byId.set(narciso07.id,narciso07);
 const maquinas06={"id":"p-6963563483176612340","title":"Máquinas Digitais","render_path":"assets/aprovados/p-6963563483176612340.html","approved_sha256":"33869e0448a395b26e08a1352e740c172c6d27a4b8c0117ca5fbcadadab894cb","owned_sequence":true};byId.set(maquinas06.id,maquinas06);
 const naosou06={"id":"p-1952829215101036996","title":"Não Sou Eu","render_path":"assets/aprovados/p-1952829215101036996.html","approved_sha256":"80897d330aa61fc60bafccc2293bca7e01e71e83127ade94bf28e5573223e018","owned_sequence":true};byId.set(naosou06.id,naosou06);
+const manyPt202={"id":"p-7023450566639187425","title":"There Are So Many - Pt2","render_path":"assets/aprovados/p-7023450566639187425-estudo02-adeus-20261227.html","approved_sha256":"83461bac5fd665f00586d1b69eabcf2d8efa1ffd223228ab1e8de33361d50155","owned_sequence":true};
+if(new URLSearchParams(location.search).get('estudo')!=='pt2-estudo-01')byId.set(manyPt202.id,manyPt202);
+const castanhas04={"id":"p-2106451031212857194","title":"Castanhas, Pitangas, Araçás e Cocos","render_path":"assets/aprovados/p-2106451031212857194-estudo04-coluna-social-20261227.html","approved_sha256":"18c5dbf292b43659aea7e34b46980b8f34c7ad5512eb18ccd210ffb0316d0433"};
+if(new URLSearchParams(location.search).get('estudo')!=='castanhas-estudo-03')byId.set(castanhas04.id,castanhas04);
 const header=document.querySelector('body>header');
 let live=null;
 function clearOwnedPending(item){if(item?.ownedPending){clearTimeout(item.ownedTimer);generic.removeAttribute('data-pending-composition');item.ownedPending=false;}}
@@ -565,6 +569,15 @@ body.plain>main{grid-row:2}
    if(b){b.classList.add('dad-reading-toggle','dad-silo-aa');b.addEventListener('click',()=>queueMicrotask(sync));}
    win.addEventListener('scroll',sync,{passive:true});sync();
    root.addEventListener('dad-scene-cleanup',()=>{audio?.pause();win.removeEventListener('scroll',sync);},{once:true});
+  }
+  if(item.render_path===manyPt202.render_path||item.render_path===castanhas04.render_path){
+   const isPt2=item.render_path===manyPt202.render_path;
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty(isPt2?'--h':'--head','0px','important');
+   const aa=[...doc.querySelectorAll(isPt2?'button.mode':'button.aa')];
+   const sync=()=>{const only=doc.body.classList.contains('only'),label=only?'Ver composição':'Só conteúdo';aa.forEach(b=>{b.title=label; b.setAttribute('aria-label',label);});if(isPt2&&only)doc.getElementById('au')?.pause();};
+   aa.forEach(b=>{b.classList.add('dad-reading-toggle');b.addEventListener('click',()=>queueMicrotask(sync));});sync();
+   if(isPt2)root.addEventListener('dad-scene-cleanup',()=>doc.getElementById('au')?.pause(),{once:true});
   }
   window.DADIntegration?.cleanFrame(frame,item.id);
   if(item.id==='p-3437266012289396189'&&item.owned_sequence){const aa=doc.getElementById('mode');if(aa)doc.querySelector('.head .meta')?.append(aa);}
