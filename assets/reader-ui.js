@@ -84,6 +84,7 @@ function apply(root,id){if(!root?.querySelector||document.body.dataset.page!==id
 let mirror=null,host=null,pair=null,paired=null;
 function removeToggle(){mirror?.remove();if(pair?.isConnected&&paired?.parentNode===pair){pair.before(paired);pair.remove()}mirror=null;host=null;pair=null;paired=null}
 function toggle(roots,id){
+ if(id==='p-4784869097622189607'&&roots.some(root=>root.querySelector('#aa.dad-roupa-aa'))){removeToggle();return}
  if(id==='p-206374035799111734'&&roots.some(root=>root.querySelector('#aa.dad-room-aa'))){removeToggle();return}
  if(id==='p-5176382227849641691'&&roots.some(root=>root.querySelector('#aa.dad-right-aa'))){removeToggle();return}
  if(id==='p-3437266012289396189'&&roots.some(root=>root.querySelector('#mode.dad-rosas-aa'))){removeToggle();return}
