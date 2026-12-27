@@ -88,6 +88,7 @@ function toggle(roots,id){
  if(id==='p-2763300035128404368'&&roots.some(root=>root.querySelector('#aa.dad-rutila-aa'))){removeToggle();return}
  if(id==='p-4784869097622189607'&&roots.some(root=>root.querySelector('#aa.dad-roupa-aa'))){removeToggle();return}
  if(id==='p-206374035799111734'&&roots.some(root=>root.querySelector('#aa.dad-room-aa'))){removeToggle();return}
+ if(id==='p-8939976724289444201'&&roots.some(root=>root.querySelector('.dad-mataras-aa'))){removeToggle();return}
  if(id==='p-5176382227849641691'&&roots.some(root=>root.querySelector('#aa.dad-right-aa'))){removeToggle();return}
  if(id==='p-3437266012289396189'&&roots.some(root=>root.querySelector('#mode.dad-rosas-aa'))){removeToggle();return}
  if(['p-421265135769930307','p-156143166709419981','p-6251190246813657406','p-8954135389489649908','p-6796195907213985036','p-1631294835053839642','p-663983606375899593','p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598','p-3790341417888999502','p-990727968734429900'].includes(id)&&roots.some(root=>root.querySelector('#aa'))){removeToggle();return}

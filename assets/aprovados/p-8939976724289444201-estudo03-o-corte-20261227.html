@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="only light">
+<title>Não Matarás · Dias a Dois</title>
+<style>
+/* Jade, tónica e limão: o lugar e o copo da carta */
+:root{--jade:#0c5a49;--fundo:#06392f;--tonica:#e9f4ee;--limao:#d9ef5b;--ink:#0b241e;--paper:#f4f3ee;--head:60px}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;font-family:Arial,Helvetica,sans-serif;background:var(--fundo);color:var(--ink)}
+a,a:visited,a:hover{color:#111;text-decoration:none}a:hover{text-decoration:underline}
+header{position:fixed;inset:0 0 auto 0;height:var(--head);z-index:40;background:var(--paper);display:flex;justify-content:space-between;align-items:center;padding:0 24px}
+.brand{font-weight:700;font-size:18px}.brand i{font:italic 400 18px Georgia,serif}
+nav{display:flex;gap:26px;font-size:14px}
+#palco{position:fixed;inset:var(--head) 0 0 0;overflow:hidden;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.folha{position:absolute;inset:0;background:var(--bg);color:var(--fg);--bg:var(--tonica);--fg:var(--ink);--cor:var(--jade)}
+.folha.c1{--bg:var(--jade);--fg:var(--tonica);--cor:var(--limao)}
+.folha.c2{--bg:var(--limao);--fg:var(--ink);--cor:var(--jade)}
+.folha.c3{--bg:var(--fundo);--fg:var(--tonica);--cor:var(--limao)}
+.aba{position:absolute;left:0;top:0;bottom:0;width:86px;border-right:1px solid color-mix(in srgb,var(--fg) 22%,transparent);display:flex;align-items:center;justify-content:center}
+.aba h1{margin:0;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;font:400 clamp(30px,3vw,44px)/1 Georgia,serif;letter-spacing:-.035em}
+.meta{position:absolute;left:118px;top:22px;font:11px/1.8 Arial;letter-spacing:.04em;background:var(--paper);color:#111;padding:7px 12px}
+.aa{border:0;background:none;padding:0 0 0 8px;font:11px Arial;cursor:pointer;color:#111}
+.caixa{position:absolute;left:118px;right:6vw;top:92px;bottom:78px;display:flex;align-items:center}
+.pg{width:100%;max-width:58em;font-family:Georgia,"Times New Roman",serif;line-height:1.48;letter-spacing:-.008em}
+.pg p{margin:0 0 .45em}
+.entra .pg{animation:gim 1.5s cubic-bezier(.2,.7,.2,1) both}
+/* visão dupla de gim que se acerta */
+@keyframes gim{from{text-shadow:.55em .06em 0 color-mix(in srgb,var(--cor) 60%,transparent);filter:blur(2px)}to{text-shadow:0 0 0 transparent;filter:none}}
+.lamina{position:absolute;inset:0;z-index:8;pointer-events:none}
+.lamina.a{clip-path:polygon(0 0,66% 0,34% 100%,0 100%);animation:sai-a .95s cubic-bezier(.7,0,.25,1) .24s forwards}
+.lamina.b{clip-path:polygon(66% 0,100% 0,100% 100%,34% 100%);animation:sai-b .95s cubic-bezier(.7,0,.25,1) .24s forwards}
+@keyframes sai-a{to{transform:translate(-75%,16%) rotate(-5deg)}}
+@keyframes sai-b{to{transform:translate(75%,-16%) rotate(-5deg)}}
+.fio{position:absolute;z-index:9;left:50%;top:-10%;width:4px;height:120%;pointer-events:none;transform-origin:50% 0;animation:fio .5s cubic-bezier(.7,0,.3,1) forwards}
+@keyframes fio{0%{transform:rotate(var(--ang)) scaleY(0)}55%{transform:rotate(var(--ang)) scaleY(1);opacity:1}100%{transform:rotate(var(--ang)) scaleY(1);opacity:0}}
+#segue{position:absolute;z-index:12;right:22px;bottom:16px;width:52px;height:52px;border-radius:50%;border:1px solid #111;background:var(--paper);color:#111;font:italic 30px/1 Georgia,serif;cursor:pointer}
+#marcas{position:absolute;z-index:12;left:118px;bottom:26px;display:flex;gap:4px}
+#marcas button{border:0;background:var(--paper);color:#111;font:italic 18px Georgia,serif;width:22px;height:28px;cursor:pointer;opacity:.45;padding:0}
+#marcas button.on{opacity:1}
+.escrita span{opacity:0}.escrita span.v{opacity:1;transition:opacity .2s}
+.escrita .pg{transition:opacity 2.6s,filter 2.6s}.escrita.sono .pg{opacity:.14;filter:blur(6px)}.escrita.acorda .pg{opacity:1;filter:none;transition-duration:.15s}
+#jack{position:absolute;z-index:20;inset:0;background:var(--limao);color:var(--ink);visibility:hidden;cursor:default}
+#jack.on{visibility:visible;animation:abre .45s cubic-bezier(.6,0,.2,1)}
+@keyframes abre{from{clip-path:polygon(66% 0,66.4% 0,34.4% 100%,34% 100%)}to{clip-path:polygon(-60% 0,200% 0,160% 100%,-100% 100%)}}
+.dentro{position:absolute;left:118px;right:6vw;top:50%;transform:translateY(-50%)}
+#jack b{display:block;font:400 clamp(60px,11.5vw,190px)/.94 Georgia,serif;letter-spacing:-.055em;max-width:8em}
+#jack.on b{animation:treme 2.4s .25s linear 2}
+@keyframes treme{0%,17%,25%,42%,100%{transform:none}2%,6%,10%,14%,27%,31%,35%,39%{transform:translateX(-11px)}4%,8%,12%,16%,29%,33%,37%,41%{transform:translateX(11px)}}
+#jack em,#jack small,#jack details{display:block;font-family:Georgia,serif;opacity:0}
+#jack em{margin-top:.8em;font-size:clamp(24px,2.8vw,42px)}#jack small{margin-top:2em;font:italic 15px Georgia,serif}#jack details{margin-top:1.6em;font:12px Arial}
+#jack.on em{animation:surge 1s 3.6s forwards}#jack.on small,#jack.on details{animation:surge 1.4s 4.8s forwards}
+@keyframes surge{to{opacity:1}}
+.pe{position:absolute;right:18px;bottom:16px;display:flex;gap:18px}.pe button{border:0;background:none;color:#111;font:12px Arial;cursor:pointer;padding:8px}
+#toque{display:none}.mudo #toque{display:block}
+#so{display:none}
+html:has(body.plain){overflow:auto;height:auto}body.plain{overflow:auto;height:auto;background:var(--paper)}
+.plain #palco{display:none}
+.plain #so{display:block;max-width:720px;margin:calc(var(--head) + 30px) auto 60px;padding:0 22px;font:19px/1.65 Georgia,serif}
+.plain #so p{margin:0 0 .6em}.plain #so h1{font-weight:400;margin:0 0 .2em}
+@media(max-width:700px){
+ :root{--head:52px}header{padding:0 14px}nav{gap:12px;font-size:12px}
+ .aba{width:42px}.aba h1{font-size:23px}.meta{left:56px;top:12px}
+ .caixa{left:56px;right:16px;top:70px;bottom:74px}.pg{line-height:1.42}
+ #marcas{left:56px;bottom:22px}.dentro{left:56px;right:16px}
+}
+</style></head>
+<body>
+<header><a class="brand" href="https://mjaoj.github.io/diasadois/home.html">dias <i>a</i> dois</a>
+<nav><a href="https://mjaoj.github.io/diasadois/?acervo=dias">dias</a><a href="https://mjaoj.github.io/diasadois/?acervo=dois">dois</a><a href="https://mjaoj.github.io/diasadois/?acervo=indice">índice</a><a href="https://mjaoj.github.io/diasadois/">deriva</a></nav></header>
+<main id="palco">
+<div id="fontes" hidden><section class="pg"><p>Querida Ângela Lipério,</p><p>Imagine que mesmo depois de cinco doses de gim com tônica, duas de vodka puríssima e alguns copos de cerveja, eu ainda posso escrever. A noite aqui terminou do melhor/ quero dizer, ainda há tempo para alguma coisa, e o Jack acabou de me ligar dizendo que passava aqui dentro de uma hora aproximadamente. Quero dizer, não há melhor opção aqui em Lisboa, o Jade é mesmo um lugar que/ Como se diz? Must. A música ali é sempre a melhor. Nada de comercial, e dá para dançar. Claro, precisei de pelo menos duas doses de gim, porque/ o gim foi considerado há que tempos a fonte de todos os males. Mas quem disse que o bem vale a pena?</p></section><section class="pg"><p>O que vale a pena é dançar, e depois o gim se desfaz, e fica uma alegria esfumarada. Como a alegria de ver a Felippa, oblíqua, dançando sem olhar para ninguém. Acho que se eu tivesse de escolher/ Acho que eu/ Quando o Jack foi ter lá com a amiga, eu fiquei mesmo querendo me aproximar e dizer qualquer coisa. Mas a Felippa é tão estranha... E tem aquela música dos Blurs, não sei se conhece os Blurs. Eu particularmente adoro cada uma das músicas/ Só lançaram até agora um disco, mas são absolutamente fantásticos. E sempre no Jade tocam aquela música específica.</p></section><section class="pg"><p>Eu não sei se devo sair hoje de novo. Afinal, não tenho os vinte e três anos do Jack, afinal. Eu estou um bocado velho. Agora se quer saber a verdade... Ontem, quero dizer, hoje, por volta de uma da madrugada, o Jack ligou e queria saber se eu estava a fim de ir a uma festa na casa de uns amigos que estavam organizando um evento performático e eu fiquei curioso porque pensei que coisas assim já não mais existissem. Existem, com todo o tipo de gente engraçada, recitando poemas, tocando zítara, tomando banho, dançando e rindo desvairadamente. Eu cheguei em casa, acredite, às nove e meia da manhã, e compramos um pão que tem aqui na padaria do prédio, quente, bom com ou sem manteiga. Eu tomo café, mas não o Jack. Quando acordei, ele já tinha desaparecido sem deixar vestígio.</p></section><section class="pg"><p>Logo mais, depois da noite, quero ver se não durmo, pois é o dia do museu. Aos domingos pode-se visitar os museus sem ter de pagar por isso. Eu, por exemplo, já fui ao de Arte Antiga umas duzentas vezes sem pagar. É que adoro a coleção do Museu de Arte Antiga. Mas agora quero ver se vou ao Museu do Traje. Dizem que é fantástico. Eu gostei do Museu do Chiado. Mas o Chiado deixa-me sempre desejoso de comprar livros; eu não resisto. E agora ando meio sem dinheiro. A dose de gim-tônica é quase cinco euros! Com o dinheiro que eu gastei no Jade, podia comprar outro livro do Paar...</p></section><section class="pg"><p>Quanto ao projeto... Você perguntou sobre o projeto? O projeto anda de vento em popa. Tenho três dos melhores alunos da Faculdade de Letras da UL trabalhando como meus assistentes. Tenho certeza de que vão fazer um ótimo trabalho. Mas, enfim, tem o Ceará no mês que vem, pela primeira vez, que eu nunca conheço o Ceará...</p></section><section class="pg"><p>E hoje comi arroz de pato na casa da Maria Helena, e depois revi o decálogo 5, aquele premiadíssimo, o não matarás. Eu sempre tenho vontade de chorar ao final do decálogo 5, mas choro sempre ao final do 6. Eu gosto bastante desse. Saí dizendo que estava com sono, mas vim chorar em casa, no banheiro. Depois o Jack ligou e fomos ao Jade e o resto da história eu já contei. Enquanto o Jack não liga, eu vou escrevendo porque não tenho muita paciência de continuar a ler o Livro do Desassossego. E se parar, eu durmo. Mas como provavelmente a Felippa/...</p></section></div>
+<div id="folhas"></div>
+<div id="marcas"></div><button id="segue" aria-label="continuar">/</button>
+<div id="jack"><div class="aba"><h1>Não Matarás</h1></div><div class="dentro"><b>Agora é o Jack.</b><em>Beijos.</em><small>17 de Agosto de 2002, 03:25h</small><details><summary>Comentários (0)</summary></details></div>
+<div class="pe"><button id="toque">tocar o telefone</button><button id="volta">voltar à carta</button></div></div>
+</main>
+<article id="so"><h1>Não Matarás</h1><p class="m"></p><div id="author-body"><p>Querida Ângela Lipério,</p><p>Imagine que mesmo depois de cinco doses de gim com tônica, duas de vodka puríssima e alguns copos de cerveja, eu ainda posso escrever. A noite aqui terminou do melhor/ quero dizer, ainda há tempo para alguma coisa, e o Jack acabou de me ligar dizendo que passava aqui dentro de uma hora aproximadamente. Quero dizer, não há melhor opção aqui em Lisboa, o Jade é mesmo um lugar que/ Como se diz? Must. A música ali é sempre a melhor. Nada de comercial, e dá para dançar. Claro, precisei de pelo menos duas doses de gim, porque/ o gim foi considerado há que tempos a fonte de todos os males. Mas quem disse que o bem vale a pena?</p><p>O que vale a pena é dançar, e depois o gim se desfaz, e fica uma alegria esfumarada. Como a alegria de ver a Felippa, oblíqua, dançando sem olhar para ninguém. Acho que se eu tivesse de escolher/ Acho que eu/ Quando o Jack foi ter lá com a amiga, eu fiquei mesmo querendo me aproximar e dizer qualquer coisa. Mas a Felippa é tão estranha... E tem aquela música dos Blurs, não sei se conhece os Blurs. Eu particularmente adoro cada uma das músicas/ Só lançaram até agora um disco, mas são absolutamente fantásticos. E sempre no Jade tocam aquela música específica.</p><p>Eu não sei se devo sair hoje de novo. Afinal, não tenho os vinte e três anos do Jack, afinal. Eu estou um bocado velho. Agora se quer saber a verdade... Ontem, quero dizer, hoje, por volta de uma da madrugada, o Jack ligou e queria saber se eu estava a fim de ir a uma festa na casa de uns amigos que estavam organizando um evento performático e eu fiquei curioso porque pensei que coisas assim já não mais existissem. Existem, com todo o tipo de gente engraçada, recitando poemas, tocando zítara, tomando banho, dançando e rindo desvairadamente. Eu cheguei em casa, acredite, às nove e meia da manhã, e compramos um pão que tem aqui na padaria do prédio, quente, bom com ou sem manteiga. Eu tomo café, mas não o Jack. Quando acordei, ele já tinha desaparecido sem deixar vestígio.</p><p>Logo mais, depois da noite, quero ver se não durmo, pois é o dia do museu. Aos domingos pode-se visitar os museus sem ter de pagar por isso. Eu, por exemplo, já fui ao de Arte Antiga umas duzentas vezes sem pagar. É que adoro a coleção do Museu de Arte Antiga. Mas agora quero ver se vou ao Museu do Traje. Dizem que é fantástico. Eu gostei do Museu do Chiado. Mas o Chiado deixa-me sempre desejoso de comprar livros; eu não resisto. E agora ando meio sem dinheiro. A dose de gim-tônica é quase cinco euros! Com o dinheiro que eu gastei no Jade, podia comprar outro livro do Paar...</p><p>Quanto ao projeto... Você perguntou sobre o projeto? O projeto anda de vento em popa. Tenho três dos melhores alunos da Faculdade de Letras da UL trabalhando como meus assistentes. Tenho certeza de que vão fazer um ótimo trabalho. Mas, enfim, tem o Ceará no mês que vem, pela primeira vez, que eu nunca conheço o Ceará...</p><p>E hoje comi arroz de pato na casa da Maria Helena, e depois revi o decálogo 5, aquele premiadíssimo, o não matarás. Eu sempre tenho vontade de chorar ao final do decálogo 5, mas choro sempre ao final do 6. Eu gosto bastante desse. Saí dizendo que estava com sono, mas vim chorar em casa, no banheiro. Depois o Jack ligou e fomos ao Jade e o resto da história eu já contei. Enquanto o Jack não liga, eu vou escrevendo porque não tenho muita paciência de continuar a ler o Livro do Desassossego. E se parar, eu durmo. Mas como provavelmente a Felippa/...</p><p>Agora é o Jack.</p><p>Beijos.</p><div style="text-align: right;"><span style="font-style: italic;">17 de Agosto de 2002, 03:25h</span></div></div><details><summary>Comentários (0)</summary></details></article>
+<script>
+(()=>{'use strict';
+const $=i=>document.getElementById(i),palco=$('palco'),folhas=$('folhas'),jack=$('jack'),F=[...$('fontes').children],N=F.length;
+const META='<a href="https://mjaoj.github.io/diasadois/?acervo=dois&amp;autor=Saavedra">Saavedra</a><br>05.09.2009 · <a href="https://mjaoj.github.io/diasadois/?acervo=dois&amp;categoria=Ep%C3%ADst%28o%29l%28a%29s">Epíst(o)l(a)s</a>';
+document.querySelector('#so .m').innerHTML=META+' <button class="aa">Ver composição</button>';
+const COR=[0,1,2,0,1,3];
+let at=0,folha,timers=[],cortando=false,fila=null;
+const depois=(ms,f)=>timers.push(setTimeout(f,ms)),limpa=()=>{timers.forEach(clearTimeout);timers=[]};
+/* toque de campainha sintetizado */
+let ac=null,sons=[];
+function destrava(){ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume()}
+function toca(){destrava();cala();const go=()=>{document.body.classList.remove('mudo');const t0=ac.currentTime+.05;
+ [0,.6,2.4,3].forEach(d=>{const g=ac.createGain(),t=t0+d;g.gain.setValueAtTime(0,t);
+  for(let k=0;k<16;k++){g.gain.setValueAtTime(.16,t+k*.028);g.gain.setValueAtTime(.02,t+k*.028+.017)}
+  g.gain.setValueAtTime(.08,t+.45);g.gain.exponentialRampToValueAtTime(.001,t+.6);g.connect(ac.destination);
+  [1318,1661,2637].forEach((f,i)=>{const o=ac.createOscillator(),v=ac.createGain();o.frequency.value=f;v.gain.value=[1,.7,.2][i];o.connect(v).connect(g);o.start(t);o.stop(t+.62);sons.push(o)})})};
+ if(ac.state==='running')go();else{document.body.classList.add('mudo');ac.resume().then(()=>{if(jack.classList.contains('on'))go()})}}
+function cala(){sons.forEach(o=>{try{o.stop()}catch(e){}});sons=[]}
+function cria(i){const f=document.createElement('div');f.className='folha c'+COR[i];
+ f.innerHTML='<div class="aba"><h1>Não Matarás</h1></div><div class="meta">'+META+'<button class="aa" title="Só conteúdo">Aa</button></div><div class="caixa"></div>';
+ f.querySelector('.caixa').append(F[i].cloneNode(true));return f}
+function ajusta(f){const c=f.querySelector('.caixa'),p=c.firstChild;let a=12,b=innerWidth>700?34:24;
+ for(let k=0;k<9;k++){const m=(a+b)/2;p.style.fontSize=m+'px';p.offsetHeight>c.clientHeight?b=m:a=m}p.style.fontSize=a+'px'}
+function marcas(){[...$('marcas').children].forEach((b,i)=>b.classList.toggle('on',i<=at))}
+function vai(i,corte){limpa();cala();jack.classList.remove('on');cortando=false;
+ const velha=folha;at=i;folha=cria(i);folhas.textContent='';folhas.append(folha);ajusta(folha);marcas();
+ $('segue').hidden=false;
+ if(corte&&velha){cortando=true;
+  const fio=document.createElement('div');fio.className='fio';fio.style.background=i===N-1?'var(--limao)':'#d9ef5b';
+  fio.style.setProperty('--ang',Math.atan(.32*palco.clientWidth/palco.clientHeight)+'rad');
+  ['a','b'].forEach(s=>{const l=velha.cloneNode(true);l.classList.remove('entra','escrita','sono','acorda');l.classList.add('lamina',s);folhas.append(l)});
+  folhas.append(fio);depois(1250,()=>{folhas.querySelectorAll('.lamina,.fio').forEach(e=>e.remove());cortando=false})}
+ depois(corte?420:0,()=>folha.classList.add('entra'));
+ if(i===N-1)escreve()}
+/* último parágrafo: escreve-se diante do leitor */
+function escreve(){const f=folha;f.classList.add('escrita');const p=f.querySelector('.pg p'),txt=p.textContent;p.textContent='';
+ const S=[...txt].map(ch=>{const s=document.createElement('span');s.textContent=ch;p.append(s);return s});
+ const sono=txt.indexOf('E se parar'),fim=txt.indexOf('Mas como provavelmente');let n=0,dormiu=false;
+ const passo=()=>{if(n===fim&&!dormiu){dormiu=true;f.classList.add('sono');depois(2900,()=>{f.classList.add('acorda');passo()});return}
+  if(n>=S.length){depois(650,chama);return}
+  S[n].classList.add('v');const ch=txt[n];n++;
+  depois(n>sono&&n<=fim?125:(/[.!?]/.test(ch)?330:ch===','?170:38),passo)};
+ $('segue').hidden=true;
+ /* um toque adianta até «E se parar» */
+ fila=()=>{if(n<sono){limpa();while(n<sono)S[n++].classList.add('v');passo()}};
+ depois(1300,passo)}
+function chama(){jack.classList.add('on');toca()}
+function segue(){if(cortando||jack.classList.contains('on'))return;if(at<N-1)vai(at+1,true);else if(fila)fila()}
+F.forEach((_,i)=>{const b=document.createElement('button');b.textContent='/';b.setAttribute('aria-label','parte '+(i+1));b.onclick=()=>vai(i,false);$('marcas').append(b)});
+palco.addEventListener('click',e=>{destrava();if(e.target.closest('.aa')){plain(true);return}if(e.target.closest('a,button,summary,#jack'))return;segue()});
+$('segue').addEventListener('click',segue);
+addEventListener('keydown',e=>{destrava();if(document.body.classList.contains('plain'))return;if(['ArrowRight','ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault();segue()}if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)&&at>0)vai(at-1,false)});
+addEventListener('pointerdown',destrava);
+let w=0;addEventListener('wheel',e=>{if(document.body.classList.contains('plain'))return;const now=Date.now(),novo=now-w>350;w=now;if(!novo||Math.abs(e.deltaY)<8)return;if(e.deltaY>0)segue();else if(at>0)vai(at-1,false)},{passive:true});
+let y0=null;palco.addEventListener('touchstart',e=>y0=e.touches[0].clientY,{passive:true});palco.addEventListener('touchend',e=>{if(y0===null)return;const d=y0-e.changedTouches[0].clientY;y0=null;if(d>50)segue();else if(d<-50&&at>0)vai(at-1,false)});
+function plain(on){document.body.classList.toggle('plain',on);if(on){limpa();cala();jack.classList.remove('on')}else vai(at,false);scrollTo(0,0)}
+$('so').addEventListener('click',e=>{if(e.target.closest('.aa'))plain(false)});
+$('volta').onclick=()=>vai(0,false);$('toque').onclick=toca;
+addEventListener('resize',()=>{if(folha&&!document.body.classList.contains('plain'))ajusta(folha)});
+window.__som=()=>({estado:ac&&ac.state,n:sons.length});
+vai(0,false);
+})();
+</script></body></html>
