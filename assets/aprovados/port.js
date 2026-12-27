@@ -212,7 +212,38 @@ body.plain>main{grid-row:2}
    root.addEventListener('dad-scene-cleanup',()=>a?.pause(),{once:true});
   }
   if(item.id===silence05.id){
-   // Aprovado sem controles do site: a moldura cobre a tela inteira, inclusive o menu (pedido de Miguel).
+   // A abertura continua imersiva; a rolagem recupera o menu sem remontar a obra.
+   const win=doc.defaultView,end=doc.getElementById('end'),again=doc.getElementById('again');
+   const showMenu=forward=>{
+    if(root.classList.contains('silence-menu')===forward)return;
+    const fullscreen=doc.exitFullscreen||doc.webkitExitFullscreen;
+    if(forward&&(doc.fullscreenElement||doc.webkitFullscreenElement))fullscreen?.call(doc)?.catch(()=>{});
+    resize();root.classList.toggle('silence-menu',forward);
+   };
+   const scrollsComments=(target,forward)=>end?.classList.contains('on')&&end.contains(target)&&
+    (forward?end.scrollTop+end.clientHeight<end.scrollHeight-2:end.scrollTop>2);
+   const wheel=e=>{
+    if(e.ctrlKey||!e.deltaY||Math.abs(e.deltaY)<=Math.abs(e.deltaX)||scrollsComments(e.target,e.deltaY>0))return;
+    if(e.cancelable)e.preventDefault();showMenu(e.deltaY>0);
+   };
+   let touch=null;
+   const touchStart=e=>{touch=e.touches.length===1?{
+    x:e.touches[0].clientX,y:e.touches[0].clientY,
+    canScrollDown:scrollsComments(e.target,true),canScrollUp:scrollsComments(e.target,false)
+   }:null;};
+   const touchEnd=e=>{
+    const start=touch;touch=null;if(!start||e.touches.length||e.changedTouches.length!==1)return;
+    const t=e.changedTouches[0],dy=start.y-t.clientY;
+    if(Math.abs(dy)>42&&Math.abs(dy)>Math.abs(start.x-t.clientX)&&!(dy>0?start.canScrollDown:start.canScrollUp))showMenu(dy>0);
+   };
+   const touchCancel=()=>{touch=null;};
+   const replay=()=>showMenu(false);
+   win.addEventListener('wheel',wheel,{passive:false});
+   win.addEventListener('touchstart',touchStart,{passive:true});
+   win.addEventListener('touchend',touchEnd,{passive:true});
+   win.addEventListener('touchcancel',touchCancel,{passive:true});
+   again?.addEventListener('click',replay);
+   const ro=new ResizeObserver(resize);if(header)ro.observe(header);
    for(const a of doc.querySelectorAll('#title a,#end a')){
     const u=new URL(a.href),autor=u.searchParams.get('autor'),categoria=u.searchParams.get('categoria');
     if(!autor&&!categoria)continue;
@@ -220,7 +251,12 @@ body.plain>main{grid-row:2}
     // Abre o recorte no próprio acervo, sem recarregar a obra por baixo dele, e para o áudio ao sair.
     a.addEventListener('click',e=>{e.preventDefault();doc.getElementById('a')?.pause();window.DADNavigation?.[autor?'author':'category'](autor||categoria);});
    }
-   root.addEventListener('dad-scene-cleanup',()=>doc.getElementById('a')?.pause(),{once:true});
+   root.addEventListener('dad-scene-cleanup',()=>{
+    doc.getElementById('a')?.pause();ro.disconnect();
+    win.removeEventListener('wheel',wheel);win.removeEventListener('touchstart',touchStart);
+    win.removeEventListener('touchend',touchEnd);win.removeEventListener('touchcancel',touchCancel);
+    again?.removeEventListener('click',replay);
+   },{once:true});
   }
   if(item.id==='p-93384519950435280'){
    const win=doc.defaultView, audio=doc.getElementById('a'), b=doc.getElementById('mode'),hero=doc.getElementById('hero');
