@@ -36,6 +36,27 @@ function mount(){
  frame.addEventListener('load',()=>{
   if(live?.root!==root)return;
   const doc=frame.contentDocument;if(!doc?.querySelector('script,article')){clear();return;}
+  if(item.id==='p-445830969091130784'){
+   // The approved HTML, audio and score stay untouched; place art and text in separate viewport rows.
+   const style=doc.createElement('style');style.dataset.dadEndingViewport='';
+   style.textContent=`
+/* Ending: reserve separate viewport rows for the score and for scrolling text. */
+html,body{height:100%;overflow:hidden!important}
+body{height:100svh;display:grid;grid-template-rows:auto minmax(0,1fr) var(--score)}
+body>header{grid-row:1}
+body>main{grid-row:2;min-width:0;min-height:0;width:100%;overflow:hidden auto;padding-bottom:40px}
+body>footer{grid-row:3;position:relative;inset:auto;min-height:0;height:auto}
+body>footer #play{top:6px;right:max(12px,3vw);width:min(56px,calc(var(--score) - 13px));height:min(56px,calc(var(--score) - 13px))}
+body>footer #play svg{width:min(28px,68%);height:min(28px,68%)}
+body.plain{grid-template-rows:auto minmax(0,1fr)}
+body.plain>main{grid-row:2}
+@media(max-width:700px),(max-height:520px) and (max-width:1000px){
+ body:not(.plain){grid-template-rows:auto var(--score) minmax(0,1fr)}
+ body:not(.plain)>footer{grid-row:2}
+ body:not(.plain)>main{grid-row:3}
+}
+`;doc.head.append(style);
+  }
   links(doc);
   for(const a of generic.querySelectorAll(':scope > .reading audio, :scope > .field audio'))a.pause();
   if(item.id==='p-8954135389489649908'){
@@ -94,6 +115,8 @@ function mount(){
   }
   if(item.id===right07.id){
    // The supplied composition owns its one native autoplay attempt and manual controls.
+   // Use the public menu paper, without changing the approved standalone source.
+   if(header)doc.documentElement.style.setProperty('--paper',getComputedStyle(header).backgroundColor);
    doc.querySelector('body > header')?.style.setProperty('display','none','important');
    doc.documentElement.style.setProperty('--head','0px','important');
    if(doc.querySelector('body > details > summary')?.textContent.trim()==='Comentários 00')doc.querySelector('body > details').hidden=true;
