@@ -9,6 +9,8 @@ records.push(right07,room03,rutila03,silence05);
 records.push({"id":"p-93384519950435280","title":"Silo Back!","render_path":"assets/aprovados/p-93384519950435280-estudo04-uma-linha-20261227.html","approved_sha256":"347ba9c259797e8696e8286d09c78ef6ffcb52280c8a6353f266d23d3db9b669","owned_sequence":true});
 const generic=document.getElementById('generic');if(!generic)return;
 const byId=new Map(records.map(x=>[x.id,x]));
+const manyPt303={"id":"p-915344731115499141","title":"There Are So Many - Pt3","render_path":"assets/aprovados/p-915344731115499141-estudo03-20261227.html","approved_sha256":"8fa1db40c1a51b4903b2c2c2baf3435ab27c67351742ce26e751b253a5e43ee7","owned_sequence":true};
+byId.set(manyPt303.id,manyPt303);
 const reis04={"id":"p-6819072598240742381","title":"Morte ao Ricardo Reis","render_path":"assets/aprovados/p-6819072598240742381-estudo04-de-um-para-o-outro-rev1-20261227.html","approved_sha256":"989c86d9827e639f944692f82d007773977fa5a726a7d2f7e533e1044cb63005"};
 byId.set(reis04.id,reis04);
 const roupa09={"id":"p-4784869097622189607","title":"Roupa A Secar","render_path":"assets/aprovados/p-4784869097622189607-estudo09-no-topo-20261227.html","approved_sha256":"8e780150562722ed46f174dcd6073a45223dded4f84c9e71560b69181d28bca1"};
@@ -60,6 +62,19 @@ body.plain>main{grid-row:2}
 `;doc.head.append(style);
   }
   links(doc);
+  if(item.id===manyPt303.id){
+   // The archive owns its single menu/comments; preserve the approved study file byte for byte.
+   doc.querySelector('body > header')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty('--h','0px','important');
+   for(const detail of doc.querySelectorAll('article > details'))if(detail.querySelector('summary')?.textContent.trim()==='Comentários (0)')detail.style.setProperty('display','none','important');
+   const aa=doc.getElementById('aa'),a=doc.getElementById('a');
+   if(aa){aa.classList.add('dad-reading-toggle','dad-many-pt3-aa');const sync=()=>{
+    const only=doc.body.classList.contains('only'),title=only?'Ver composição':'Só conteúdo';
+    aa.title=title;aa.setAttribute('aria-label',title);aa.setAttribute('aria-pressed',String(only));
+    if(only)a?.pause();
+   };aa.addEventListener('click',()=>queueMicrotask(sync));sync();}
+  }
+
   if(item.id==='p-7028942992145070642'){
    const aa=doc.getElementById('aa');
    if(aa){aa.classList.add('dad-reading-toggle','dad-kerouaquiano-aa');
