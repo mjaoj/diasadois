@@ -84,6 +84,7 @@ function apply(root,id){if(!root?.querySelector||document.body.dataset.page!==id
 let mirror=null,host=null,pair=null,paired=null;
 function removeToggle(){mirror?.remove();if(pair?.isConnected&&paired?.parentNode===pair){pair.before(paired);pair.remove()}mirror=null;host=null;pair=null;paired=null}
 function toggle(roots,id){
+ if(id==='p-7028942992145070642'&&roots.some(root=>root.querySelector('#aa.dad-kerouaquiano-aa'))){removeToggle();return}
  if(id==='p-8609850581484203634'&&roots.some(root=>root.querySelector('#aa.dad-fumo02-aa'))){removeToggle();return}
  if(id==='p-6819072598240742381'&&roots.some(root=>root.querySelector('#aa.dad-reis04-aa'))){removeToggle();return}
  if(id==='p-7383360374793046054'&&roots.some(root=>root.querySelector('.dad-luis-aa'))){removeToggle();return}
