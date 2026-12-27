@@ -5099,22 +5099,14 @@
       "author": "Saavedra",
       "publication_date": "2009-10-15",
       "study_state": "approved",
-      "approved_version": "Estudo 02 — O intervalo permanece",
-      "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
-      "approved_html_sha256": "185b609294e98dbb44a3c7a347b1c7efe90a9230259dfad0cdd6da596308d9e2",
+      "approved_version": "Estudo 04 — O que sobra, revisão 1",
+      "approval_evidence": "Em 27/12/2026 às 17h37–17h38 Maceió, Miguel pediu publicar o anexo em substituição à edição pública.",
+      "approved_html_sha256": "3ae4d3b2b9655376e174e841b0f47c8ea7e65d8f41463e87db022e345df30398",
       "integrated": true,
-      "module": "assets/venha-estudo02.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pages_commit_pending_postdeployment_verification",
+      "functional_homologation": "postdeployment_browser_check_required",
       "batch": "lote-01",
-      "candidate": {
-        "version": "Estudo 02 — O intervalo permanece",
-        "preview": "venha-me-buscar-estudo-02.html",
-        "sha256": "185b609294e98dbb44a3c7a347b1c7efe90a9230259dfad0cdd6da596308d9e2",
-        "source_fnv1a": "ab949323",
-        "source_length": 2802,
-        "validation": "7/7 estados completos em 11 viewports (77/77), modo texto e movimento reduzido em todos; sem overflow ou exceção; inspeção da captura final desktop"
-      },
       "previous_candidates": [
         {
           "version": "Estudo 01 — A distância e o apelo",
@@ -5132,9 +5124,9 @@
       "integration_branch": "curadoria/lote-01",
       "module_blob": "de13de3e77217b15382dd5c51ed6fade649f08ef",
       "css_blob": "ad1fdba8183ff25c73079f5cccce6646cc259595",
-      "approved_html_archive": "https://drive.google.com/file/d/1X848r3QVMqhx9wsFwZ-BpnPMiMgeh4sJ/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_verified_candidate",
+      "approved_html_archive": "HTML exato no acervo privado do titular.",
+      "archive_status": "exact_attachment_sha256_verified",
+      "integration_status": "exact_attachment_replaces_previous_public_version",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
@@ -5380,14 +5372,7 @@
         }
       },
       "homologation_group": "01-A-nine-approved-ports",
-      "public_verification": {
-        "source_commit": "2c499d73411f40a9313b1cf2e29d7980983f516e",
-        "pages_run": 49903183235,
-        "date": "2026-12-16",
-        "browser": "Chrome (macOS)",
-        "route": "#p-8192549122197207186",
-        "composition_rendered": true
-      }
+      "current_public_route": "#p-8192549122197207186"
     },
     {
       "id": "p-156143166709419981",

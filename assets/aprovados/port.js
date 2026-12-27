@@ -9,6 +9,7 @@ records.push(right07,room03,rutila03,silence05);
 records.push({"id":"p-93384519950435280","title":"Silo Back!","render_path":"assets/aprovados/p-93384519950435280-estudo04-uma-linha-20261227.html","approved_sha256":"347ba9c259797e8696e8286d09c78ef6ffcb52280c8a6353f266d23d3db9b669","owned_sequence":true});
 const generic=document.getElementById('generic');if(!generic)return;
 const byId=new Map(records.map(x=>[x.id,x]));
+const venha04={"id":"p-8192549122197207186","title":"Venha Me Buscar","render_path":"assets/aprovados/p-8192549122197207186.html?v=3ae4d3b2","approved_sha256":"3ae4d3b2b9655376e174e841b0f47c8ea7e65d8f41463e87db022e345df30398","owned_sequence":true};byId.set(venha04.id,venha04);
 const aniv03={"id":"p-8977468515106068579","title":"Aniversário","render_path":"assets/aprovados/p-8977468515106068579.html?v=7526de17","approved_sha256":"7526de17f9f4e9474eef3202a358855e3404eec3fa123bcaaa2403b9805abab6","owned_sequence":true};byId.set(aniv03.id,aniv03);
 const spp04={"id":"p-4678198761672823710","title":"The Prosody of EP Expressive Speech in SPPs to Direct Complaints - Pt2","render_path":"assets/aprovados/p-4678198761672823710.html?v=475ccf0d","approved_sha256":"475ccf0df522ceb9bc9aa24e3cc755a671d2b951ff2ef73b91a9ac9386e96f8a","owned_sequence":true};byId.set(spp04.id,spp04);
 const marta05={"id":"p-8863332152657239514","title":"Marta Hugon, Lux, 17.10.07, 5*","render_path":"assets/aprovados/p-8863332152657239514.html?v=a437c5aa","approved_sha256":"a437c5aa003ea875c33d93cc0b0fb291e1335cd22445c75a1352e9463390b02b","owned_sequence":true};byId.set(marta05.id,marta05);
@@ -71,6 +72,17 @@ body.plain>main{grid-row:2}
    doc.getElementById('score')?.setAttribute('aria-hidden','true');
   }
   links(doc);
+  if(item.id===venha04.id){
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty('--head','0px','important');
+   const aa=doc.getElementById('aa');
+   if(aa){
+    aa.classList.add('dad-reading-toggle','dad-exact-nav-aa');
+    const sync=()=>{const plain=doc.body.classList.contains('plain'),label=plain?'Ver composição':'Só conteúdo';aa.title=label;aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(plain))};
+    aa.addEventListener('click',()=>queueMicrotask(sync));sync();
+   }
+  }
+
   if(item.id===aniv03.id){
    doc.querySelector('body>header')?.style.setProperty('display','none','important');
    doc.documentElement.style.setProperty('--head','0px','important');
