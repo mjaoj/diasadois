@@ -88,7 +88,7 @@ function audioCheck(){
  window.DADScrollAudio?.scan();
  const roots=activeRoots(),composed=roots.length>1||[...page.classList].some(c=>c.endsWith('-active'));const editorialReady=composed||[...page.classList].some(c=>c.endsWith('-composition')||c==='nos-study');
  if(id==='p-6790962272696797424'&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))return; // O Medo owns its two-media sequence
- if(['p-156143166709419981','p-8493091643744715237','p-663983606375899593'].includes(id)&&page.querySelector('iframe[data-dad-owned-audio]'))return; // a sequência do estudo não concorre com o autoplay global
+ if(['p-156143166709419981','p-8493091643744715237','p-663983606375899593','p-3437266012289396189'].includes(id)&&page.querySelector('iframe[data-dad-owned-audio]'))return; // a sequência do estudo não concorre com o autoplay global
  if(!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&typeof asyncCompositions!=='undefined'&&asyncCompositions.has(id)&&!editorialReady)return; // fallbacks remain manually usable; await intended composition
  const media=roots.flatMap(r=>[...r.querySelectorAll('audio')]).filter(a=>localSource(a)&&(!composed||!a.closest('#generic > .reading,#generic > .field')));
  for(const a of media)if(!hookedAudio.has(a)){hookedAudio.add(a);a.addEventListener('play',()=>{if(activeAudio&&activeAudio!==a)activeAudio.pause();for(const other of media)if(other!==a)other.pause();window.DADPlayback?.stop();activeAudio=a})}
