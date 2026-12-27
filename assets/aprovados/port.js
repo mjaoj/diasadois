@@ -9,6 +9,8 @@ records.push(right07,room03,rutila03,silence05);
 records.push({"id":"p-93384519950435280","title":"Silo Back!","render_path":"assets/aprovados/p-93384519950435280-estudo04-uma-linha-20261227.html","approved_sha256":"347ba9c259797e8696e8286d09c78ef6ffcb52280c8a6353f266d23d3db9b669","owned_sequence":true});
 const generic=document.getElementById('generic');if(!generic)return;
 const byId=new Map(records.map(x=>[x.id,x]));
+const dois04={"id":"p-6005040321554632117","title":"Dois","render_path":"assets/aprovados/p-6005040321554632117-estudo04-os-dois-rev1-20261227.html","approved_sha256":"ac710378465d75bd808e14059a60a43149aabdcd4faeba68077a86fb94cd68ef"};
+byId.set(dois04.id,dois04);
 const manyPt303={"id":"p-915344731115499141","title":"There Are So Many - Pt3","render_path":"assets/aprovados/p-915344731115499141-estudo03-20261227.html","approved_sha256":"8fa1db40c1a51b4903b2c2c2baf3435ab27c67351742ce26e751b253a5e43ee7","owned_sequence":true};
 byId.set(manyPt303.id,manyPt303);
 const reis04={"id":"p-6819072598240742381","title":"Morte ao Ricardo Reis","render_path":"assets/aprovados/p-6819072598240742381-estudo04-de-um-para-o-outro-rev1-20261227.html","approved_sha256":"989c86d9827e639f944692f82d007773977fa5a726a7d2f7e533e1044cb63005"};
@@ -33,7 +35,7 @@ function mount(){
  if(live?.id===id&&live.variant===item.render_path)return;clear();
  const oldFooter=generic.querySelector(':scope > .reading .endnote');if(!oldFooter)return;
  const root=document.createElement('section');root.className='aprovado-shell';root.id='dad-aprovado-'+id;root.hidden=true;
- const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow',item.id===silence05.id?'autoplay; fullscreen':'autoplay');if(item.owned_sequence)frame.setAttribute('data-dad-owned-audio','');
+ const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow',item.id===silence05.id||item.id===dois04.id?'autoplay; fullscreen':'autoplay');if(item.id===dois04.id)frame.allowFullscreen=true;if(item.owned_sequence)frame.setAttribute('data-dad-owned-audio','');
  const footer=oldFooter.cloneNode(true);
  for(const b of footer.querySelectorAll('[data-step]'))b.addEventListener('click',()=>oldFooter.querySelector('[data-step="'+b.dataset.step+'"]')?.click());
  root.append(frame,footer);live={id,root,variant:item.render_path};resize();
@@ -62,6 +64,15 @@ body.plain>main{grid-row:2}
 `;doc.head.append(style);
   }
   links(doc);
+  if(item.id===dois04.id){
+   // The parent site supplies the master menu and the original comment.
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty('--h','0px','important');
+   const aa=doc.getElementById('aa');
+   if(aa){aa.classList.add('dad-reading-toggle','dad-dois04-aa');
+    const sync=()=>{const plain=doc.body.classList.contains('plain'),label=plain?'Ver composição':'Só conteúdo';aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(plain));aa.title=label;};
+    aa.addEventListener('click',()=>queueMicrotask(sync));sync();}
+  }
   if(item.id===manyPt303.id){
    // The archive owns its single menu/comments; preserve the approved study file byte for byte.
    doc.querySelector('body > header')?.style.setProperty('display','none','important');
