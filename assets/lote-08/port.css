@@ -1,3 +1,5 @@
 #generic.lote08-active:not([hidden]){display:block}
 #generic.lote08-active>.field,#generic.lote08-active>.reading{display:none!important}
 .lote08-shell>iframe{display:block;width:100%;height:calc(100vh - var(--lote08-head,64px));height:calc(100dvh - var(--lote08-head,64px));border:0}
+
+#dad-lote08-p-4907349557938095065[data-scene-fullscreen="true"]>iframe{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;max-width:none!important;max-height:none!important;border:0!important;margin:0!important;padding:0!important;z-index:2147483647!important;background:#140f0a}
