@@ -9,6 +9,7 @@ records.push(right07,room03,rutila03,silence05);
 records.push({"id":"p-93384519950435280","title":"Silo Back!","render_path":"assets/aprovados/p-93384519950435280-estudo04-uma-linha-20261227.html","approved_sha256":"347ba9c259797e8696e8286d09c78ef6ffcb52280c8a6353f266d23d3db9b669","owned_sequence":true});
 const generic=document.getElementById('generic');if(!generic)return;
 const byId=new Map(records.map(x=>[x.id,x]));
+const many03={"id":"p-8958872205963291533","title":"There Are So Many","render_path":"assets/aprovados/p-8958872205963291533.html?v=842c1ab1","approved_sha256":"842c1ab1d87db2f819e86206ca087b2d53efff8f74a10c8acd7c96068e71cfcd","owned_sequence":true};byId.set(many03.id,many03);
 const venha04={"id":"p-8192549122197207186","title":"Venha Me Buscar","render_path":"assets/aprovados/p-8192549122197207186.html?v=3ae4d3b2","approved_sha256":"3ae4d3b2b9655376e174e841b0f47c8ea7e65d8f41463e87db022e345df30398","owned_sequence":true};byId.set(venha04.id,venha04);
 const aniv03={"id":"p-8977468515106068579","title":"Aniversário","render_path":"assets/aprovados/p-8977468515106068579.html?v=7526de17","approved_sha256":"7526de17f9f4e9474eef3202a358855e3404eec3fa123bcaaa2403b9805abab6","owned_sequence":true};byId.set(aniv03.id,aniv03);
 const spp04={"id":"p-4678198761672823710","title":"The Prosody of EP Expressive Speech in SPPs to Direct Complaints - Pt2","render_path":"assets/aprovados/p-4678198761672823710.html?v=475ccf0d","approved_sha256":"475ccf0df522ceb9bc9aa24e3cc755a671d2b951ff2ef73b91a9ac9386e96f8a","owned_sequence":true};byId.set(spp04.id,spp04);
@@ -42,7 +43,7 @@ function mount(){
  if(live?.id===id&&live.variant===item.render_path)return;clear();
  const oldFooter=generic.querySelector(':scope > .reading .endnote');if(!oldFooter)return;
  const root=document.createElement('section');root.className='aprovado-shell';root.id='dad-aprovado-'+id;root.hidden=true;
- const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow',item.id===silence05.id||item.id===dois04.id?'autoplay; fullscreen':'autoplay');if(item.id===dois04.id)frame.allowFullscreen=true;if(item.owned_sequence)frame.setAttribute('data-dad-owned-audio','');
+ const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow',item.id===silence05.id||item.id===dois04.id||item.id===many03.id?'autoplay; fullscreen':'autoplay');if(item.id===dois04.id||item.id===many03.id)frame.allowFullscreen=true;if(item.owned_sequence)frame.setAttribute('data-dad-owned-audio','');
  const footer=oldFooter.cloneNode(true);
  for(const b of footer.querySelectorAll('[data-step]'))b.addEventListener('click',()=>oldFooter.querySelector('[data-step="'+b.dataset.step+'"]')?.click());
  root.append(frame,footer);live={id,root,variant:item.render_path};resize();
@@ -72,6 +73,28 @@ body.plain>main{grid-row:2}
    doc.getElementById('score')?.setAttribute('aria-hidden','true');
   }
   links(doc);
+  if(item.id===many03.id){
+   const win=doc.defaultView,mode=doc.getElementById('mode'),audio=doc.getElementById('player'),home=mode?.parentElement;
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   const style=doc.createElement('style');style.textContent='body.only .stage{display:none!important}body.only .reading{padding-top:36px}@media(max-width:600px){.stage .meta{right:58px}}@media (prefers-reduced-motion:reduce){.stage.chour:not(.ended){background:#17161a!important;color:#f5f3ed!important}.stage.chour:not(.ended) .end{color:#f5f3ed!important}.stage.ended .end{color:#f5f3ed!important}.end b{animation:none!important}}';
+   doc.head.append(style);
+   const sync=()=>{
+    const only=doc.body.classList.contains('only'),label=only?'Ver composição':'Só conteúdo';
+    if(mode){mode.setAttribute('aria-label',label);mode.setAttribute('aria-pressed',String(only));mode.title=label;}
+    const immersive=!only&&win.scrollY<=60;
+    if(root.classList.contains('many03-immersive')!==immersive){root.classList.toggle('many03-immersive',immersive);resize();}
+   };
+   if(mode){mode.classList.add('dad-reading-toggle','dad-exact-nav-aa');mode.onclick=()=>{
+    const active=doc.body.classList.toggle('only');
+    const destination=active?doc.querySelector('.reading .sub'):home;
+    destination?.append(mode);
+    if(active){audio?.pause();doc.exitFullscreen?.().catch(()=>{});}
+    win.scrollTo({top:0,behavior:'instant'});sync();
+   };}
+   win.addEventListener('scroll',sync,{passive:true});sync();
+   root.addEventListener('dad-scene-cleanup',()=>{audio?.pause();win.removeEventListener('scroll',sync);},{once:true});
+  }
+
   if(item.id===venha04.id){
    doc.querySelector('body>header')?.style.setProperty('display','none','important');
    doc.documentElement.style.setProperty('--head','0px','important');

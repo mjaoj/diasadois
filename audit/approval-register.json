@@ -1021,38 +1021,27 @@
       "author": "Angelus",
       "publication_date": "2008-02-29",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — A exceção em espelho",
-      "approval_evidence": "Miguel, 17/12/2026: «Aprovo There Are So Many — Estudo 01, A exceção em espelho, SHA-256 6915b63c3c89822cebd2f784caa2fea57382c4f025b8dce1a855c85a0d5f510d. Registre e apresente a próxima composição do lote 06.»",
-      "approved_html_sha256": "6915b63c3c89822cebd2f784caa2fea57382c4f025b8dce1a855c85a0d5f510d",
+      "approved_version": "Estudo 03 — Palavra por palavra",
+      "approval_evidence": "Em 27/12/2026 às 17h41 Maceió, Miguel pediu substituir pela versão anexada.",
+      "approved_html_sha256": "842c1ab1d87db2f819e86206ca087b2d53efff8f74a10c8acd7c96068e71cfcd",
       "integrated": true,
-      "module": "assets/lote-06-port.js",
-      "deployment": "pages_deployment_success_public_browser_pending",
-      "functional_homologation": "passed_isolated_integration_harness_public_pending",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pages_commit_pending_postdeployment_verification",
+      "functional_homologation": "postdeployment_browser_check_required",
       "batch": "lote-06",
-      "approved_html_archive": "https://drive.google.com/file/d/1BSP-8kWuAiOzbXFI5QDbMOBcLAEkDxTZ/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_deployed_public_verification_pending",
+      "approved_html_archive": "HTML exato no acervo privado do titular.",
+      "archive_status": "exact_attachment_sha256_verified",
+      "integration_status": "exact_attachment_replaces_previous_public_version",
       "work_record_commit": "537b9db8954c0b0f0510c506e1b02e6bb42ec6ca",
       "integration_prepared": true,
-      "port_evidence": {
-        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
-        "source_git_parts": [
-          {
-            "path": "audit/lote-06/approved/p-8958872205963291533.html",
-            "git_blob": "ab5286df759ba7a253f88fd1bf427b2bdb91a734"
-          }
-        ],
-        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
-        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
-        "source_manifest": "audit/lote-06/manifest.json"
-      },
       "deployment_evidence": {
         "date": "2026-12-17",
         "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
         "pages_run": 50021962988,
         "conclusion": "success",
         "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
-      }
+      },
+      "current_public_route": "#p-8958872205963291533"
     },
     {
       "id": "p-1026430077101873362",
