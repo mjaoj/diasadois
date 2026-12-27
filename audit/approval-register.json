@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-26",
+  "updated_on": "2026-12-27",
   "baseline": {
     "protocol_blob": "48253d7ce2d8d4b2f2687fe6616c7e4488b357ae",
     "index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
@@ -1512,14 +1512,30 @@
       "author": "Angelus",
       "publication_date": "2008-04-11",
       "study_state": "approved",
-      "approved_version": "Entre a maré e a montanha",
-      "approval_evidence": "audit/README.md",
-      "approved_html_sha256": null,
+      "approved_version": "Estudo 03 — Expedição",
+      "approval_evidence": "27/12/2026: «Muito bom! Congrats!» no estudo exato; «substitua por esta versao» com o HTML anexado.",
+      "approved_html_sha256": "537a43f2de102478ebf4b6ee3f772ef700e94353d761499d7273d106dc1aa150",
       "integrated": true,
       "module": "assets/madeira-pt2.js",
-      "deployment": "pages_confirmed",
-      "functional_homologation": "not_confirmed",
-      "batch": null
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "passed_isolated_public_route_desktop_mobile",
+      "batch": null,
+      "integration_status": "compiled_from_exact_approved_html",
+      "replaced_version": {
+        "version": "Entre a maré e a montanha",
+        "source_commit": "4a1a5ad404dfbbd55ac20c0f073032178da37798",
+        "preserved_route": "?estudo=madeira-pt2-estudo-01#p-7761474665471314316"
+      },
+      "port_evidence": {
+        "module_sha256": "530ed146e2fc33b9787e1aca35b0b4ffa1ac23dd597d7574b6b4166e7d26a841",
+        "stylesheet_sha256": "9980fda958f7fb60e69336b46b1c848af60fce396563e763216cf69fe985a5e3",
+        "test_sha256": "f705a8421a318dc0cf1792aeb9ad88134c8d071501d47b8c28f926dc27ff3e36",
+        "source_bytes": 5666701,
+        "photos": 21,
+        "scene_markers": 22,
+        "local_audio_sha256": "d591b68d7310b1bcfee48fc0c68d0400efd43886e2a6493d9a3e5ed90d2d6435",
+        "test": "Chromium 1366×768 e 390×780, com áudio bloqueado: texto canônico exato, menu e Aa únicos, comentários comuns, fotografia local e alternância de modo; sem erro JS, overflow ou link Blogger ativo."
+      }
     },
     {
       "id": "polidez",
