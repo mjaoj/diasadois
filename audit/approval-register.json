@@ -6428,8 +6428,10 @@
       "approved_html_sha256": "a99aed6bf66f1881e3d294af265e1fa9049f77eadac9e6720cd9995683b5f7ec",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending",
-      "functional_homologation": "pending",
+      "deployment": "verified_on_public_site",
+      "integration_commit": "95d4a28830124a35e32bf46108ebb12ab851e146",
+      "pages_run": 52133280222,
+      "functional_homologation": "public_browser_check_desktop_mobile",
       "batch": "lote-01",
       "candidate": {
         "version": "Estudo 03 — Som como conteúdo, revisão 1",
@@ -11480,6 +11482,8 @@
     "source_size_bytes": 9139164,
     "approved": "2026-12-27T12:46:00-03:00",
     "previous_version": "Estudo 03 — Som como conteúdo, revisão 1",
-    "deployment": "pending"
+    "deployment": "verified_on_public_site",
+    "integration_commit": "95d4a28830124a35e32bf46108ebb12ab851e146",
+    "pages_run": 52133280222
   }
 }
