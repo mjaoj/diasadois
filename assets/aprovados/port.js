@@ -9,6 +9,7 @@ records.push(right07,room03,rutila03,silence05);
 records.push({"id":"p-93384519950435280","title":"Silo Back!","render_path":"assets/aprovados/p-93384519950435280-estudo04-uma-linha-20261227.html","approved_sha256":"347ba9c259797e8696e8286d09c78ef6ffcb52280c8a6353f266d23d3db9b669","owned_sequence":true});
 const generic=document.getElementById('generic');if(!generic)return;
 const byId=new Map(records.map(x=>[x.id,x]));
+const novasMadeira=[{"id":"matins","title":"Tout Les Matins","render_path":"assets/aprovados/matins-estudo03-graos-rev1-20261227.html","approved_sha256":"3b222962bc4f7fbadbad01cb4a1a935c2a582895ebfd9ed313f24a9275bf89f2","owned_sequence":true},{"id":"p-8522849280570779717","title":"O Bailinho da Madeira","render_path":"assets/lote-09/p-8522849280570779717.html","approved_sha256":"e9c64aa673e5be1610610fa04513a12f0a3924c09c8414173031f627c33eee95","owned_sequence":true}];for(const row of novasMadeira)byId.set(row.id,row);
 const dois04={"id":"p-6005040321554632117","title":"Dois","render_path":"assets/aprovados/p-6005040321554632117-estudo04-os-dois-rev1-20261227.html","approved_sha256":"ac710378465d75bd808e14059a60a43149aabdcd4faeba68077a86fb94cd68ef"};
 byId.set(dois04.id,dois04);
 const manyPt303={"id":"p-915344731115499141","title":"There Are So Many - Pt3","render_path":"assets/aprovados/p-915344731115499141-estudo03-20261227.html","approved_sha256":"8fa1db40c1a51b4903b2c2c2baf3435ab27c67351742ce26e751b253a5e43ee7","owned_sequence":true};
@@ -64,6 +65,21 @@ body.plain>main{grid-row:2}
 `;doc.head.append(style);
   }
   links(doc);
+  if(novasMadeira.some(row=>row.id===item.id)){
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   const style=doc.createElement('style');
+   style.textContent=item.id==='matins'?':root{--h:0px!important}':'body>header.bar{display:none!important}:root{--head:0px!important}';
+   doc.head.append(style);
+   const aa=doc.querySelector('#aa,#mode');
+   if(aa){aa.classList.add('dad-reading-toggle','dad-exact-nav-aa');
+    const sync=()=>{const plain=doc.body.classList.contains('plain'),label=plain?'Ver composição':'Só conteúdo';aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(plain));aa.title=label;};
+    aa.addEventListener('click',()=>queueMicrotask(sync));sync();
+   }
+   if(item.id==='matins')for(const detail of doc.querySelectorAll('main>details')){
+    if(detail.children.length===1&&detail.querySelector('summary')?.textContent.trim()==='Comentários')detail.style.setProperty('display','none','important');
+   }
+  }
+
   if(item.id===dois04.id){
    // The parent site supplies the master menu and the original comment.
    doc.querySelector('body>header')?.style.setProperty('display','none','important');
