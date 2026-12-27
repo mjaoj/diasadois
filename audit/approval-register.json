@@ -6423,13 +6423,13 @@
       "author": "Angelus",
       "publication_date": "2009-10-30",
       "study_state": "approved",
-      "approved_version": "Estudo 03 — Som como conteúdo, revisão 1",
-      "approval_evidence": "Miguel: aprovado com ajustes, 15/12/2026; audit/README.md",
-      "approved_html_sha256": "9258a7eb29584fcb47c8b1cfd595fe79433e943d07f53e7f796ed4d51b2d6100",
+      "approved_version": "Estudo 05 — Ar, revisão 1",
+      "approval_evidence": "Miguel, 27.12.2026 12:46 (America/Maceio): «Publique esta versão no site.»; checkpoint no Drive",
+      "approved_html_sha256": "a99aed6bf66f1881e3d294af265e1fa9049f77eadac9e6720cd9995683b5f7ec",
       "integrated": true,
-      "module": "assets/silence-estudo03.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending",
+      "functional_homologation": "pending",
       "batch": "lote-01",
       "candidate": {
         "version": "Estudo 03 — Som como conteúdo, revisão 1",
@@ -11472,5 +11472,14 @@
     "deployment": "verified_on_public_site",
     "pages_run": 52030012079,
     "integration_commit": "952d773efc66bf23d3b984acb0a758eeba94e0ad"
+  },
+  "latest_silence_replacement": {
+    "id": "p-5928207239501075227",
+    "version": "Estudo 05 — Ar, revisão 1",
+    "source_sha256": "a99aed6bf66f1881e3d294af265e1fa9049f77eadac9e6720cd9995683b5f7ec",
+    "source_size_bytes": 9139164,
+    "approved": "2026-12-27T12:46:00-03:00",
+    "previous_version": "Estudo 03 — Som como conteúdo, revisão 1",
+    "deployment": "pending"
   }
 }

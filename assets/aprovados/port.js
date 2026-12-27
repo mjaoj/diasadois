@@ -4,7 +4,8 @@ const records=[{"id":"p-7386315050996339698","title":"Porque deveis vós amar o 
 const right07={"id":"p-5176382227849641691","title":"Right in Two","render_path":"assets/aprovados/p-5176382227849641691-estudo07-global-e-espacial-20261227.html","approved_sha256":"65b68aec64da01f6fdae7b65b047eaa1ba8d32b07fb1a7eaa0f6fbb94d4c896c","owned_sequence":true};
 const room03={"id":"p-206374035799111734","title":"Room At The Top","render_path":"assets/aprovados/p-206374035799111734-estudo03-rev1-a-sessao-20261227.html","approved_sha256":"8be0bd2e4f7c07ca37986b9d0b5eb4e99e80d291fd5584a86379213847aaeacf","owned_sequence":true};
 const rutila03={"id":"p-2763300035128404368","title":"Rútila Vermelhidão","render_path":"assets/aprovados/p-2763300035128404368-estudo03-o-arco-20261227.html","approved_sha256":"6ca05a950050dfdb7e6f0e103daf977d546ed36e84f91383c6d08ab0ee28ced3"};
-records.push(right07,room03,rutila03);
+const silence05={"id":"p-5928207239501075227","title":"Silence","render_path":"assets/aprovados/p-5928207239501075227-estudo05-ar-rev1-20261227.html","approved_sha256":"a99aed6bf66f1881e3d294af265e1fa9049f77eadac9e6720cd9995683b5f7ec","owned_sequence":true};
+records.push(right07,room03,rutila03,silence05);
 const generic=document.getElementById('generic');if(!generic)return;
 const byId=new Map(records.map(x=>[x.id,x]));
 const roupa09={"id":"p-4784869097622189607","title":"Roupa A Secar","render_path":"assets/aprovados/p-4784869097622189607-estudo09-no-topo-20261227.html","approved_sha256":"8e780150562722ed46f174dcd6073a45223dded4f84c9e71560b69181d28bca1"};
@@ -27,7 +28,7 @@ function mount(){
  if(live?.id===id&&live.variant===item.render_path)return;clear();
  const oldFooter=generic.querySelector(':scope > .reading .endnote');if(!oldFooter)return;
  const root=document.createElement('section');root.className='aprovado-shell';root.id='dad-aprovado-'+id;root.hidden=true;
- const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow','autoplay');if(item.owned_sequence)frame.setAttribute('data-dad-owned-audio','');
+ const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow',item.id===silence05.id?'autoplay; fullscreen':'autoplay');if(item.owned_sequence)frame.setAttribute('data-dad-owned-audio','');
  const footer=oldFooter.cloneNode(true);
  for(const b of footer.querySelectorAll('[data-step]'))b.addEventListener('click',()=>oldFooter.querySelector('[data-step="'+b.dataset.step+'"]')?.click());
  root.append(frame,footer);live={id,root,variant:item.render_path};resize();
@@ -173,6 +174,17 @@ function mount(){
     const sync=()=>{const plain=doc.body.classList.contains('plain'),label=plain?'Ver composição':'Só conteúdo';b.textContent='Aa';b.setAttribute('aria-label',label);b.setAttribute('aria-pressed',String(plain));b.title=label;};
     sync();b.addEventListener('click',()=>queueMicrotask(sync));}
    root.addEventListener('dad-scene-cleanup',()=>a?.pause(),{once:true});
+  }
+  if(item.id===silence05.id){
+   // Aprovado sem controles do site: a moldura cobre a tela inteira, inclusive o menu (pedido de Miguel).
+   for(const a of doc.querySelectorAll('#title a,#end a')){
+    const u=new URL(a.href),autor=u.searchParams.get('autor'),categoria=u.searchParams.get('categoria');
+    if(!autor&&!categoria)continue;
+    u.searchParams.set('acervo',autor?'dois':'categoria');u.hash=item.id;a.href=u.href;
+    // Abre o recorte no próprio acervo, sem recarregar a obra por baixo dele, e para o áudio ao sair.
+    a.addEventListener('click',e=>{e.preventDefault();doc.getElementById('a')?.pause();window.DADNavigation?.[autor?'author':'category'](autor||categoria);});
+   }
+   root.addEventListener('dad-scene-cleanup',()=>doc.getElementById('a')?.pause(),{once:true});
   }
   window.DADIntegration?.cleanFrame(frame,item.id);
   if(item.id==='p-3437266012289396189'&&item.owned_sequence){const aa=doc.getElementById('mode');if(aa)doc.querySelector('.head .meta')?.append(aa);}

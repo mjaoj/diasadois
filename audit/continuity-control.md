@@ -1306,3 +1306,7 @@ Decisão expressa de Miguel: publicar o Estudo 08 — A frase interrompida (SHA-
 
 ## 25/12/2026 — correção do autoplay do Estudo 08
 Miguel informou que o áudio não começava automaticamente. O HTML aprovado permanece imutável; cópia de renderização ajustada apenas na lógica de reprodução e no controle discreto de fallback, com tentativa na entrada da referência Bob Dylan na área de leitura, ou no final se a referência não foi alcançada, sem repetir tentativa ao retornar, após pausa ou alternância de modo. Preservados arquivo sonoro fornecido e todos os tempos da sequência visual. Navegador pode bloquear áudio audível sem interação; acionamento manual disponível. Implantação pendente.
+
+
+## 27/12/2026 — Silence: Estudo 05 «Ar», revisão 1
+Pedido e aprovação de Miguel («Publique esta versão no site»). HTML exato recuperado do Drive, 9.139.164 bytes, SHA-256 a99aed6bf66f1881e3d294af265e1fa9049f77eadac9e6720cd9995683b5f7ec, servido sem alteração de bytes em `assets/aprovados/`. Mesma rota `#p-5928207239501075227`; Estudo 03 rev1 retirado do site (Prompt Mestre §14). Camada de integração: moldura em tela inteira sobre o menu; áudio parado ao sair; ligações de autoria e categoria abrem o recorte do acervo. Sem controle «Só conteúdo» nesta versão. Teste local Chromium 1280×720 e 390×780, sem erros. Não verificado: audição, telefone real, Safari. `audit/check.mjs` já falhava antes desta mudança (tamanho ausente em `DAD_LOCAL`). Implantação pendente.

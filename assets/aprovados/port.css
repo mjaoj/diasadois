@@ -1,3 +1,5 @@
 #generic.aprovado-active:not([hidden]){display:block}
 #generic.aprovado-active>.field,#generic.aprovado-active>.reading{display:none!important}
 .aprovado-shell>iframe{display:block;width:100%;height:calc(100vh - var(--aprovado-head,64px));height:calc(100dvh - var(--aprovado-head,64px));border:0}
+
+#dad-aprovado-p-5928207239501075227>iframe{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;max-width:none!important;max-height:none!important;border:0!important;margin:0!important;padding:0!important;z-index:2147483647!important;background:#050506}
