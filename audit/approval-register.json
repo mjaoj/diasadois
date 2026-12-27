@@ -1463,35 +1463,16 @@
       "author": "Angelus",
       "publication_date": "2008-04-07",
       "study_state": "approved",
-      "approved_version": "Estudo 05 — Entre o nome e a memória",
-      "approval_evidence": "Miguel, 17/12/2026: «Aprovo In memoriam Victor Hugo Pt1 — Estudo 05, SHA-256 6a2c58e0d56a600b8a20b3717c36c61be1f4ddd00d4ab566c09a29867b140382. Registre e apresente o próximo estudo.»",
-      "approved_html_sha256": "6a2c58e0d56a600b8a20b3717c36c61be1f4ddd00d4ab566c09a29867b140382",
+      "approved_version": "Estudo 07 — Requiem",
+      "approval_evidence": "Miguel aprovou o anexo para substituir a edição anterior em 27/12/2026 às 18h05 (Maceió).",
+      "approved_html_sha256": "6e72fdf62f930c831b7d58d6adde32702fd445c8e4a429a816d2e37a10388e81",
       "integrated": true,
-      "module": "assets/lote-07-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_isolated_study",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pages_pending_verification",
+      "functional_homologation": "isolated_integration_verified",
       "batch": "lote-07",
-      "approved_html_archive": "https://drive.google.com/file/d/1F7rnwZUsfNK020d3mjoBW2DjM3nftQ84/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_live_verified",
-      "work_record_commit": "8db4c00cb64495cb0212bfd3e642a96cbb7244bb",
       "integration_prepared": true,
-      "port_evidence": {
-        "module_sha256": "5d01c8a52dc93680b452834b1321fb48ac35054ef3d025b70fac6b0430380f9a",
-        "source": "HTML aprovado preservado integralmente; SHA-256 coincide; partes Git verificadas; adaptador isolado com script original e navegação nativa.",
-        "test": "Sintaxe Node verificada; montagem na rota pública, título, SHA-256, supressão do layout anterior, áudio pronto quando existente. Modo só conteúdo e retorno conferidos em O Medo; sem nova avaliação estética."
-      },
-      "public_verification": {
-        "date": "2026-12-17",
-        "source_commit": "3a69e02fc19f55e69ee94b0def39a394008e3c5c",
-        "pages_run": 50185868718,
-        "route": "#p-2741275478963137599",
-        "browser": "Chrome (extension)",
-        "composition_rendered": true,
-        "legacy_hidden": true,
-        "source_sha256_match": true,
-        "audio_ready_state": 4
-      }
+      "render_path": "assets/aprovados/p-2741275478963137599.html"
     },
     {
       "id": "p-7761474665471314316",
@@ -4933,28 +4914,15 @@
       "author": "Saavedra",
       "publication_date": "2009-10-10",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Um pouco de atenção",
-      "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
-      "approved_html_sha256": "cbc5dd558f509b3fbc7067c0e61dccd5d3fc0eb590520de3da351c8a2cb0a0a2",
+      "approved_version": "Estudo 03",
+      "approval_evidence": "Miguel aprovou o anexo para substituir a edição anterior em 27/12/2026 às 18h04 (Maceió).",
+      "approved_html_sha256": "d060b1f1e71309dcf97c1413eb82d028080fefcbd530f93ae53b95b336e38066",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
+      "deployment": "pages_pending_verification",
+      "functional_homologation": "isolated_integration_verified",
       "batch": "lote-13",
-      "render_path": "assets/aprovados/p-5290679311490583841.html",
-      "public_verification": {
-        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-        "pages_run": 51536709586,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
-        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
-      },
-      "integration_status": "integrated_release_live_verified"
+      "render_path": "assets/aprovados/p-5290679311490583841.html"
     },
     {
       "id": "p-2262134756778442412",
