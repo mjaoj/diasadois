@@ -34,6 +34,8 @@ const manyPt202={"id":"p-7023450566639187425","title":"There Are So Many - Pt2",
 if(new URLSearchParams(location.search).get('estudo')!=='pt2-estudo-01')byId.set(manyPt202.id,manyPt202);
 const castanhas04={"id":"p-2106451031212857194","title":"Castanhas, Pitangas, Araçás e Cocos","render_path":"assets/aprovados/p-2106451031212857194-estudo04-coluna-social-20261227.html","approved_sha256":"18c5dbf292b43659aea7e34b46980b8f34c7ad5512eb18ccd210ffb0316d0433"};
 if(new URLSearchParams(location.search).get('estudo')!=='castanhas-estudo-03')byId.set(castanhas04.id,castanhas04);
+const bild02={"id":"p-6753443650622301942","title":"Bildungsroman","render_path":"assets/aprovados/p-6753443650622301942-estudo02-sete-barras-rev1-20261227.html","approved_sha256":"7bb1e3c4f3cd4ccf22c8c04282fa6737f2d0eeee1763540f205525bac01b1dc0","owned_sequence":true};
+if(new URLSearchParams(location.search).get('estudo')!=='bildungsroman-estudo-01')byId.set(bild02.id,bild02);
 const header=document.querySelector('body>header');
 let live=null;
 function clearOwnedPending(item){if(item?.ownedPending){clearTimeout(item.ownedTimer);generic.removeAttribute('data-pending-composition');item.ownedPending=false;}}
@@ -578,6 +580,13 @@ body.plain>main{grid-row:2}
    const sync=()=>{const only=doc.body.classList.contains('only'),label=only?'Ver composição':'Só conteúdo';aa.forEach(b=>{b.title=label; b.setAttribute('aria-label',label);});if(isPt2&&only)doc.getElementById('au')?.pause();};
    aa.forEach(b=>{b.classList.add('dad-reading-toggle');b.addEventListener('click',()=>queueMicrotask(sync));});sync();
    if(isPt2)root.addEventListener('dad-scene-cleanup',()=>doc.getElementById('au')?.pause(),{once:true});
+  }
+  if(item.render_path===bild02.render_path){
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty('--head','0px','important');
+   const aa=doc.getElementById('aa'),au=doc.getElementById('au');
+   if(aa){aa.classList.add('dad-reading-toggle');aa.addEventListener('click',()=>queueMicrotask(()=>{if(doc.body.classList.contains('only'))au?.pause()}));}
+   root.addEventListener('dad-scene-cleanup',()=>au?.pause(),{once:true});
   }
   window.DADIntegration?.cleanFrame(frame,item.id);
   if(item.id==='p-3437266012289396189'&&item.owned_sequence){const aa=doc.getElementById('mode');if(aa)doc.querySelector('.head .meta')?.append(aa);}

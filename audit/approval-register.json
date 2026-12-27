@@ -4466,28 +4466,49 @@
       "author": "Saavedra",
       "publication_date": "2009-10-02",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — O grupo",
-      "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
-      "approved_html_sha256": "8ad373a307dcf9f240431820e0ce6dd9650d81a47b51a15e33df7cbca9483c55",
+      "approved_version": "Estudo 02 — Sete barras — revisão 1",
+      "approval_evidence": "Miguel, 27/12/2026: envio do HTML exato e ordem expressa de substituição.",
+      "approved_html_sha256": "7bb1e3c4f3cd4ccf22c8c04282fa6737f2d0eeee1763540f205525bac01b1dc0",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
-      "batch": "lote-13",
-      "render_path": "assets/aprovados/p-6753443650622301942.html",
-      "public_verification": {
-        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-        "pages_run": 51536709586,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
-        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
-      },
-      "integration_status": "integrated_release_live_verified"
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "approved_exact_integration_pending_public_test",
+      "batch": "republicacoes-20261227",
+      "render_path": "assets/aprovados/p-6753443650622301942-estudo02-sete-barras-rev1-20261227.html",
+      "integration_status": "integrated_pending_deploy",
+      "superseded_versions": [
+        {
+          "id": "p-6753443650622301942",
+          "title": "Bildungsroman",
+          "author": "Saavedra",
+          "publication_date": "2009-10-02",
+          "study_state": "approved",
+          "approved_version": "Estudo 01 — O grupo",
+          "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
+          "approved_html_sha256": "8ad373a307dcf9f240431820e0ce6dd9650d81a47b51a15e33df7cbca9483c55",
+          "integrated": true,
+          "module": "assets/aprovados/port.js",
+          "deployment": "verified_on_public_site",
+          "functional_homologation": "public_render_verified_prior_local_interaction_tests",
+          "batch": "lote-13",
+          "render_path": "assets/aprovados/p-6753443650622301942.html",
+          "public_verification": {
+            "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+            "pages_run": 51536709586,
+            "date": "2026-12-24",
+            "routes": [
+              "1280x800",
+              "390x844"
+            ],
+            "status": "render_verified",
+            "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+            "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+          },
+          "integration_status": "integrated_release_live_verified"
+        }
+      ],
+      "archive_status": "two_private_drive_copies_verified_against_approval",
+      "previous_version_optin": "?estudo=bildungsroman-estudo-01#p-6753443650622301942"
     },
     {
       "id": "p-4103520854312803644",
