@@ -9,6 +9,8 @@ records.push(right07,room03,rutila03,silence05);
 records.push({"id":"p-93384519950435280","title":"Silo Back!","render_path":"assets/aprovados/p-93384519950435280-estudo04-uma-linha-20261227.html","approved_sha256":"347ba9c259797e8696e8286d09c78ef6ffcb52280c8a6353f266d23d3db9b669","owned_sequence":true});
 const generic=document.getElementById('generic');if(!generic)return;
 const byId=new Map(records.map(x=>[x.id,x]));
+const reis04={"id":"p-6819072598240742381","title":"Morte ao Ricardo Reis","render_path":"assets/aprovados/p-6819072598240742381-estudo04-de-um-para-o-outro-rev1-20261227.html","approved_sha256":"989c86d9827e639f944692f82d007773977fa5a726a7d2f7e533e1044cb63005"};
+byId.set(reis04.id,reis04);
 const roupa09={"id":"p-4784869097622189607","title":"Roupa A Secar","render_path":"assets/aprovados/p-4784869097622189607-estudo09-no-topo-20261227.html","approved_sha256":"8e780150562722ed46f174dcd6073a45223dded4f84c9e71560b69181d28bca1"};
 byId.set(roupa09.id,roupa09);
 const header=document.querySelector('body>header');
@@ -58,6 +60,16 @@ body.plain>main{grid-row:2}
 `;doc.head.append(style);
   }
   links(doc);
+  if(item.id===reis04.id){
+   // A moldura pública fornece o único menu; o HTML aprovado se mantém byte a byte.
+   doc.querySelector('body>header.bar')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty('--head','0px','important');
+   if(doc.querySelector('#com')?.textContent.includes('Sem comentários.'))doc.getElementById('com').hidden=true;
+   const aa=doc.getElementById('aa');
+   if(aa){aa.classList.add('dad-reading-toggle','dad-reis04-aa');
+    const sync=()=>{const plain=doc.body.classList.contains('plain'),label=plain?'Ver composição':'Só conteúdo';aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(plain));aa.title=label;};
+    aa.addEventListener('click',()=>queueMicrotask(sync));sync();}
+  }
   for(const a of generic.querySelectorAll(':scope > .reading audio, :scope > .field audio'))a.pause();
   if(item.id==='p-8954135389489649908'){
    for(const bar of doc.querySelectorAll('header.bar')){
