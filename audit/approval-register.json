@@ -103,37 +103,60 @@
       "author": "Angelus",
       "publication_date": "2007-11-03",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — O campo da escuta",
-      "approval_evidence": "Miguel, 16/12/2026: aprovação explícita do Estudo 01 e SHA-256 correspondente.",
-      "approved_html_sha256": "108f12fe78d4d015b0bc3f42970aaba56b2e68cb79f2d96fe52f6b292017ea98",
+      "approved_version": "Estudo 03 — Análise",
+      "approval_evidence": "27/12/2026: «Muito bom!» na avaliação e «usar esta versão» ao enviar o HTML exato Registos-de-Voz-Estudo-03-Analise.html para substituir a edição vigente.",
+      "approved_html_sha256": "eba5e3c1ce365b95f6ab54f3a8d9ab3d2dc6614cb224d7896efefd86a0b628a2",
       "integrated": true,
-      "module": "assets/lote-04-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
+      "module": "assets/registos-de-voz-analise.js",
+      "deployment": "integrado à main do GitHub Pages",
+      "functional_homologation": "Desktop/móvel Chromium: texto canônico, sete painéis, controles, final, menu e Aa; relógio simulado sem reproduzir áudio.",
       "batch": "lote-04",
-      "approved_html_archive": "https://drive.google.com/file/d/1WiARmuDKsHd7o9eiAVS8RPd9K_GgmZtr/view",
       "archive_status": "sha256_remote_verified",
       "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
-      "port_evidence": {
-        "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a",
-        "source_git_blob": "ec9a4b708b8633c1750004f2f67c273f1965f57f",
-        "browser": "Chrome macOS; desktop 1440×900 e celular 390×844, 20/20 montagens; campo persistente 234–238 px em 390×844, sem excesso lateral ou exceções."
+      "approved_source": {
+        "file": "Registos-de-Voz-Estudo-03-Analise.html",
+        "bytes": 2234410,
+        "validation": "SHA-256 e tamanho coincidem com o checkpoint privado; MD5 confere com metadados da cópia canônica. Sete painéis JPEG originais e dados da análise do HTML aprovado, sem recálculo."
       },
-      "public_verification": {
-        "date": "2026-12-17",
-        "source_commit": "05198f8f4e04507624d43427ab37695baa19f776",
-        "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
-        "pages_run": 49979341458,
-        "route": "#p-4948685963255079012",
-        "browser": "Chrome (macOS)",
-        "viewports": [
-          "390×844",
-          "1440×900"
+      "replacement_2026_12_27": {
+        "prior_approved_version": "Estudo 01 — O campo da escuta",
+        "prior_approved_html_sha256": "108f12fe78d4d015b0bc3f42970aaba56b2e68cb79f2d96fe52f6b292017ea98",
+        "prior_link": "?estudo=registos-de-voz-estudo-01#p-4948685963255079012",
+        "prior_module": "assets/lote-04-port.js",
+        "prior_approved_html_archive": "https://drive.google.com/file/d/1WiARmuDKsHd7o9eiAVS8RPd9K_GgmZtr/view",
+        "prior_port_evidence": {
+          "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a",
+          "source_git_blob": "ec9a4b708b8633c1750004f2f67c273f1965f57f",
+          "browser": "Chrome macOS; desktop 1440×900 e celular 390×844, 20/20 montagens; campo persistente 234–238 px em 390×844, sem excesso lateral ou exceções."
+        },
+        "prior_public_verification": {
+          "date": "2026-12-17",
+          "source_commit": "05198f8f4e04507624d43427ab37695baa19f776",
+          "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
+          "pages_run": 49979341458,
+          "route": "#p-4948685963255079012",
+          "browser": "Chrome (macOS)",
+          "viewports": [
+            "390×844",
+            "1440×900"
+          ],
+          "composition_rendered": true,
+          "content_only_mode": true,
+          "interactive_media": "Áudio reproduz, avança e pausa ao sair; sem duplicação."
+        },
+        "local_audio_sha256": "36f784057e49788c3109d2441e5712699e1461faa1d2af80d4eca0ab30534bbc",
+        "approved_tiles": [
+          "0a918403fd930b1f0df102c2a4b3deacb166a508f719c2870336e74ac388568a",
+          "80c01dde34554e7cde726c95fccf2985c546cdad1d923776a9289cdc40e040da",
+          "4a22a619339c90c3e568614ba179114c35aa2e3f1745b2c53105c8d506f2e921",
+          "8713315e108d912fa64d74026d85f724e32e10e41c2a6a4c6474e5ecb137bbc4",
+          "18672d79fe02edee800d48979aeb3f721583c65222e9c7fe80a814233a568b34",
+          "1771454c88a46b2140ad71bba8838359292fd0cfdb71062144231ca8a62489e8",
+          "d289513a2c7586af654084bae8f3737fbacd48f955667cd962f98019c604adb1"
         ],
-        "composition_rendered": true,
-        "content_only_mode": true,
-        "interactive_media": "Áudio reproduz, avança e pausa ao sair; sem duplicação."
+        "analysis_data_sha256": "62bfc5effd68eb918c48ec635eb89e910edc73f5240edb8007e5f7b7af242079",
+        "module_sha256": "9df472b264604534621275986d5f2606c925f865360e5cae3bb0f76e1a9058f4"
       }
     },
     {
