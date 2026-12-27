@@ -33,7 +33,7 @@ function normalize(root,id){
   const doc=el.ownerDocument;
   const author=doc.createElement('span');author.className='author';author.append(makeLink(doc,'author',p.author));
   const time=doc.createElement('time');time.dateTime=p.date;time.textContent=p.date.split('-').reverse().join('.');
-  const ownAa=['p-156143166709419981','p-663983606375899593','p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598','p-3790341417888999502','p-990727968734429900'].includes(id)?el.querySelector('#aa'):null;
+  const ownAa=['p-5176382227849641691','p-156143166709419981','p-663983606375899593','p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598','p-3790341417888999502','p-990727968734429900'].includes(id)?el.querySelector('#aa'):null;
   el.replaceChildren(author,doc.createTextNode(' · '),time);
   for(const c of p.cats||[])el.append(doc.createTextNode(' · '),makeLink(doc,'category',c));
   if(ownAa)el.append(ownAa);
@@ -87,6 +87,7 @@ function audioCheck(){
  if(['p-6251190246813657406','p-8954135389489649908','p-990727968734429900'].includes(id)&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&!page.classList.contains('aprovado-active'))return;
  window.DADScrollAudio?.scan();
  const roots=activeRoots(),composed=roots.length>1||[...page.classList].some(c=>c.endsWith('-active'));const editorialReady=composed||[...page.classList].some(c=>c.endsWith('-composition')||c==='nos-study');
+ if(id==='p-5176382227849641691'&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))return; // Right in Two owns its single narration, including initial mount
  if(id==='p-6790962272696797424'&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))return; // O Medo owns its two-media sequence
  if(['p-156143166709419981','p-8493091643744715237','p-663983606375899593','p-3437266012289396189'].includes(id)&&page.querySelector('iframe[data-dad-owned-audio]'))return; // a sequência do estudo não concorre com o autoplay global
  if(!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&typeof asyncCompositions!=='undefined'&&asyncCompositions.has(id)&&!editorialReady)return; // fallbacks remain manually usable; await intended composition
