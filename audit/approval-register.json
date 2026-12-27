@@ -755,17 +755,17 @@
       "author": "Saavedra",
       "publication_date": "2008-02-06",
       "study_state": "approved",
-      "approved_version": "Estudo 02 — versão anexada aprovada em 24/12/2026",
-      "approval_evidence": "Miguel autorizou expressamente publicação da versão Estudo 02 fornecida como ZIP em 24/12/2026.",
-      "approved_html_sha256": "36fd4983565a235dd04ed7f2be802f38bc128be21ceb4f4de0ef0915a8c74ebd",
+      "approved_version": "Estudo 07 — Em sincronia",
+      "approval_evidence": "Miguel, 27/12/2026: envio do HTML exato e ordem expressa de substituição.",
+      "approved_html_sha256": "d7daa5607378d39f578ce45aa73d4289cba5b605e22a78afc9218fef6f7d4280",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "render_path": "gentileza-estudo02-20261224.html",
-      "archive_status": "private_drive_zip_sha256_verified",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_desktop_mobile_stub_audio",
-      "batch": "anexos-aprovados-20261224",
-      "integration_status": "integrated_release_live_verified",
+      "render_path": "assets/aprovados/p-1631626455689249598-estudo07-em-sincronia-20261227.html",
+      "archive_status": "two_private_drive_copies_verified_against_approval",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "approved_exact_integration_pending_public_test",
+      "batch": "republicacoes-20261227",
+      "integration_status": "integrated_pending_deploy",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -782,26 +782,46 @@
           "deployment": "pages_confirmed",
           "functional_homologation": "not_confirmed",
           "batch": null
+        },
+        {
+          "id": "p-1631626455689249598",
+          "title": "Gentileza",
+          "author": "Saavedra",
+          "publication_date": "2008-02-06",
+          "study_state": "approved",
+          "approved_version": "Estudo 02 — versão anexada aprovada em 24/12/2026",
+          "approval_evidence": "Miguel autorizou expressamente publicação da versão Estudo 02 fornecida como ZIP em 24/12/2026.",
+          "approved_html_sha256": "36fd4983565a235dd04ed7f2be802f38bc128be21ceb4f4de0ef0915a8c74ebd",
+          "integrated": true,
+          "module": "assets/aprovados/port.js",
+          "render_path": "gentileza-estudo02-20261224.html",
+          "archive_status": "private_drive_zip_sha256_verified",
+          "deployment": "verified_on_public_site",
+          "functional_homologation": "public_render_verified_desktop_mobile_stub_audio",
+          "batch": "anexos-aprovados-20261224",
+          "integration_status": "integrated_release_live_verified",
+          "integration_prepared": true,
+          "port_evidence": {
+            "source_git_blob": "5d328c6f929d97cbd5385020134de4c9e7290af6",
+            "bytes": 121740,
+            "audio_git_blob": "ec09281c29901e92112b1d3b086efc6eb139c46f",
+            "audio_bytes": 7083930,
+            "candidate_browser": "Chrome macOS 1440×900 e390×844, 2/2; stub player e MP3 bloqueado na rede; controles, seek, Aa, comentário, foto e canvas validados."
+          },
+          "public_verification": {
+            "commit": "3dac9335a71741636af985efe16d423f8079b105",
+            "pages_run": 51680035977,
+            "date": "2026-12-24",
+            "routes": [
+              "1440x900",
+              "390x844"
+            ],
+            "status": "render_verified",
+            "note": "HTTP 200 HTML 121740 bytes, SHA-256 exact 36fd4983565a235dd04ed7f2be802f38bc128be21ceb4f4de0ef0915a8c74ebd. MP3 HEAD only 200, 7083930 bytes, audio/mp3; Git tree existing audio blob ec09281c29901e92112b1d3b086efc6eb139c46f. Media requests intercepted before download; no real playback. Both viewport: photo 500×500, 674 spans, 3893 chars, initial one blocked autoplay attempt, native player fallback, stub play/pause/seek, word highlight, zoom, Aa mode/return; single comment verified in common, zero duplicate player, overflow or exceptions."
+          }
         }
       ],
-      "port_evidence": {
-        "source_git_blob": "5d328c6f929d97cbd5385020134de4c9e7290af6",
-        "bytes": 121740,
-        "audio_git_blob": "ec09281c29901e92112b1d3b086efc6eb139c46f",
-        "audio_bytes": 7083930,
-        "candidate_browser": "Chrome macOS 1440×900 e390×844, 2/2; stub player e MP3 bloqueado na rede; controles, seek, Aa, comentário, foto e canvas validados."
-      },
-      "public_verification": {
-        "commit": "3dac9335a71741636af985efe16d423f8079b105",
-        "pages_run": 51680035977,
-        "date": "2026-12-24",
-        "routes": [
-          "1440x900",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "note": "HTTP 200 HTML 121740 bytes, SHA-256 exact 36fd4983565a235dd04ed7f2be802f38bc128be21ceb4f4de0ef0915a8c74ebd. MP3 HEAD only 200, 7083930 bytes, audio/mp3; Git tree existing audio blob ec09281c29901e92112b1d3b086efc6eb139c46f. Media requests intercepted before download; no real playback. Both viewport: photo 500×500, 674 spans, 3893 chars, initial one blocked autoplay attempt, native player fallback, stub play/pause/seek, word highlight, zoom, Aa mode/return; single comment verified in common, zero duplicate player, overflow or exceptions."
-      }
+      "previous_version_optin": "?estudo=gentileza-estudo-02#p-1631626455689249598"
     },
     {
       "id": "p-7652482982894877925",
