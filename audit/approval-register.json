@@ -448,30 +448,43 @@
       "author": "Saavedra",
       "publication_date": "2007-11-23",
       "study_state": "approved",
-      "approved_version": "Estudo 04 — O espaço que se abre",
-      "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 04 e SHA-256 08d89474c6813e5fccb980e8ccfd8e427bd48cef2931b0f9a1f5395fafc141b7.",
-      "approved_html_sha256": "08d89474c6813e5fccb980e8ccfd8e427bd48cef2931b0f9a1f5395fafc141b7",
+      "approved_version": "Estudo 05 — A roda",
+      "approval_evidence": "27/12/2026: «Substitua por esta», referindo-se ao HTML exato Protect-Me-Estudo-05-A-roda.html.",
+      "approved_html_sha256": "fd83c9cddd51fcbe3d431a1fdf5335ba6ac86a09778c145bdc9a6e8695623b82",
       "integrated": true,
-      "module": "assets/lote-05-port.js",
-      "deployment": "pages_deployment_success_public_browser_pending",
-      "functional_homologation": "passed_archived_site_browser_public_pending",
+      "module": "assets/protect-me-roda.js",
+      "deployment": "integrado à main do GitHub Pages",
+      "functional_homologation": "Chromium desktop/móvel: texto canônico, cenas, controles, modo Aa e fallback de autoplay; relógio de áudio simulado, gravação não reproduzida.",
       "batch": "lote-05",
-      "approved_html_archive": "https://drive.google.com/file/d/1iZcuo1XOqrYKfrtGgDnKahw-G2TjgYau/view",
       "archive_status": "sha256_remote_verified",
       "integration_status": "integrated_deployed_public_verification_pending",
       "integration_prepared": true,
-      "port_evidence": {
-        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-        "source_git_blob": "a771bc5749f1912a545c04e7764aacf62890d69a",
-        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
-        "source_manifest": "audit/lote-05/manifest.json"
+      "approved_source": {
+        "file": "Protect-Me-Estudo-05-A-roda.html",
+        "bytes": 533326,
+        "validation": "HTML exato confrontado byte a byte com a cópia canônica aprovada; áudio local existente de 382555 bytes, sem fonte externa."
       },
-      "deployment_evidence": {
-        "date": "2026-12-17",
-        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-        "pages_run": 49999661434,
-        "conclusion": "success",
-        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+      "replacement_2026_12_27": {
+        "previous_approved_version": "Estudo 04 — O espaço que se abre",
+        "previous_approved_html_sha256": "08d89474c6813e5fccb980e8ccfd8e427bd48cef2931b0f9a1f5395fafc141b7",
+        "previous_link": "?estudo=protect-me-estudo-04#p-1174621368282982230",
+        "previous_module": "assets/lote-05-port.js",
+        "previous_approved_html_archive": "https://drive.google.com/file/d/1iZcuo1XOqrYKfrtGgDnKahw-G2TjgYau/view",
+        "previous_port_evidence": {
+          "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+          "source_git_blob": "a771bc5749f1912a545c04e7764aacf62890d69a",
+          "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+          "source_manifest": "audit/lote-05/manifest.json"
+        },
+        "previous_deployment_evidence": {
+          "date": "2026-12-17",
+          "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+          "pages_run": 49999661434,
+          "conclusion": "success",
+          "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+        },
+        "publication_module_sha256": "89c86cd6844a0951957eff0f1d6c4f5585e91dd272ad830ae04c193112fa2931",
+        "local_audio_sha256": "2dfbdda41ba5da197bc044911d1d4a5fa991e97a99573b726c8933bf351b265a"
       }
     },
     {
