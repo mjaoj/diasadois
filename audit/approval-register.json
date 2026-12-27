@@ -863,12 +863,12 @@
       "approved_html_sha256": "eed3dd3aa7c2fbc02007e7bb88b7cdee6a879ecbc131030dfa8c995caa3e4665",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "prior_standalone_desktop_mobile_verified_integration_pending",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_mount_verified_prior_standalone_desktop_mobile_verified",
       "batch": null,
       "approved_html_archive": "HTML exato preservado no Drive privado; SHA-256 e tamanho conferidos com anexo e checkpoint.",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_pending_verification",
+      "integration_status": "integrated_release_live_verified",
       "work_record_commit": "ba339994a8c5d28e59c7a09071faab3563596405",
       "integration_prepared": true,
       "port_evidence": {
@@ -922,6 +922,21 @@
           "conclusion": "success",
           "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
         }
+      },
+      "public_verification": {
+        "date": "2026-12-26",
+        "source_commit": "952d773efc66bf23d3b984acb0a758eeba94e0ad",
+        "pages_run": 52030012079,
+        "source_sha256_verified": true,
+        "route": "#p-7386315050996339698",
+        "viewports": [
+          "1440x900",
+          "390x844"
+        ],
+        "public_mount": true,
+        "legacy_mount_absent": true,
+        "audio": "Embedded recording unchanged by SHA-256; no playback performed. Source requests autoplay, subject to browser policy.",
+        "limitations": "Public DOM mount and source verified; standalone preparation had desktop/mobile visual testing; no auditory test."
       }
     },
     {
@@ -11380,6 +11395,8 @@
     "source_size_bytes": 2611370,
     "approved": "2026-12-26T21:07:58-03:00",
     "previous_version": "Estudo 01 — Pulso e desvio",
-    "deployment": "pending_pages_verification"
+    "deployment": "verified_on_public_site",
+    "pages_run": 52030012079,
+    "integration_commit": "952d773efc66bf23d3b984acb0a758eeba94e0ad"
   }
 }
