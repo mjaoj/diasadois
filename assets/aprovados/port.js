@@ -225,6 +225,12 @@ function mount(){
    if(brand&&aa&&/^dias\s*a\s*dois$/i.test(brand.textContent.trim())){brand.remove();nav.style.justifyContent='flex-end';}
   }
   if(item.id==='p-1954936702686114511'){
+   // Match the opening paper to the real site menu; the approved color transitions remain intact.
+   const menuColor=header&&getComputedStyle(header).backgroundColor||'rgb(245, 243, 237)';
+   doc.body.style.setProperty('transition','none');
+   doc.documentElement.style.setProperty('--lamp',menuColor);
+   void doc.body.offsetWidth;
+   doc.body.style.removeProperty('transition');
    const nav=doc.querySelector('body>nav'), aa=nav?.querySelector('#aa'), meta=doc.querySelector('main>header .meta');
    if(aa&&meta){aa.style.marginInlineStart='.55em';meta.append(aa);nav.remove();}
   }
