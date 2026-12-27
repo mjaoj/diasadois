@@ -28,6 +28,7 @@ byId.set(roupa09.id,roupa09);
 const victor07={"id":"p-2741275478963137599","title":"In memoriam Victor Hugo Pt1","render_path":"assets/aprovados/p-2741275478963137599.html","approved_sha256":"6e72fdf62f930c831b7d58d6adde32702fd445c8e4a429a816d2e37a10388e81","owned_sequence":true};byId.set(victor07.id,victor07);
 const navegaire03={"id":"p-3657037202863761900","title":"Navegaire","render_path":"assets/aprovados/p-3657037202863761900.html","approved_sha256":"c1c4e2877243f34a103b18c86e1c31c98503efad32025c90f3087b81b25d047a","owned_sequence":true};byId.set(navegaire03.id,navegaire03);
 const narciso07={"id":"p-8753943792164162085","title":"O Aparente Narcisismo","render_path":"assets/aprovados/p-8753943792164162085.html","approved_sha256":"2bec73088b3825ca2b192245959e3db227bca754ebc8958a78603dc5a11828e2","owned_sequence":true};byId.set(narciso07.id,narciso07);
+const maquinas06={"id":"p-6963563483176612340","title":"Máquinas Digitais","render_path":"assets/aprovados/p-6963563483176612340.html","approved_sha256":"33869e0448a395b26e08a1352e740c172c6d27a4b8c0117ca5fbcadadab894cb","owned_sequence":true};byId.set(maquinas06.id,maquinas06);
 const header=document.querySelector('body>header');
 let live=null;
 function clearOwnedPending(item){if(item?.ownedPending){clearTimeout(item.ownedTimer);generic.removeAttribute('data-pending-composition');item.ownedPending=false;}}
@@ -218,6 +219,19 @@ body.plain>main{grid-row:2}
     const sync=()=>{const plain=doc.body.classList.contains('solo'),label=plain?'Ver composição':'Só conteúdo';aa.title=label;aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(plain));};
     aa.addEventListener('click',()=>queueMicrotask(sync));sync();
    }
+  }
+  if(item.id===maquinas06.id){
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty('--head','0px','important');
+   const win=frame.contentWindow,media=win.matchMedia('(max-width: 800px)'),seen=new WeakSet();
+   const decorate=()=>{
+    const aa=doc.getElementById('aa');if(!aa)return;
+    aa.classList.add('dad-reading-toggle','dad-exact-nav-aa');
+    const sync=()=>{const plain=doc.body.classList.contains('plain'),label=plain?'Ver composição':'Só conteúdo';aa.title=label;aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(plain));};
+    if(!seen.has(aa)){seen.add(aa);aa.addEventListener('click',()=>queueMicrotask(sync));}sync();
+   };
+   const onChange=()=>win.requestAnimationFrame(decorate);win.addEventListener('resize',onChange);media.addEventListener('change',onChange);decorate();
+   root.addEventListener('dad-scene-cleanup',()=>{win.removeEventListener('resize',onChange);media.removeEventListener('change',onChange)},{once:true});
   }
   if(item.id===balcoes03.id){
    doc.querySelector('body>header')?.style.setProperty('display','none','important');
