@@ -1704,11 +1704,11 @@
       "approved_html_sha256": "6ca13c9c9b8b97911b9d0444bcf6c8f116fee4ed8cf51396aed1e64210ebd247",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "approved_exact_integration_pending_public_test",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "republicacoes-20261227",
       "archive_status": "two_private_drive_copies_verified_against_approval",
-      "integration_status": "integrated_pending_deploy",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -1749,7 +1749,25 @@
         }
       ],
       "render_path": "assets/aprovados/p-8458747309726566818-estudo04-raiva-20261227.html",
-      "previous_version_optin": "?estudo=dimitri-estudo-02#p-8458747309726566818"
+      "previous_version_optin": "?estudo=dimitri-estudo-02#p-8458747309726566818",
+      "public_verification": {
+        "commit": "4c8a0f631534fd3a4883afc4ac5fe7c1ee147a12",
+        "pages_run": 52189659134,
+        "date": "2026-12-27",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "source_sha256": "6ca13c9c9b8b97911b9d0444bcf6c8f116fee4ed8cf51396aed1e64210ebd247",
+        "tests": "HTTP 200; response SHA exact; one native menu; one visible Aa; toggle composition/content; no page errors or horizontal overflow; actual media playback disabled in test.",
+        "embedded_audio_sha256": "9a30f82aebaf632057a5d4feda7fc43f2be105c0583ea48661aef7e90f801b11",
+        "audio_identical_to_prior_approved": true,
+        "prior_version": {
+          "route": "?estudo=dimitri-estudo-02#p-8458747309726566818",
+          "status": "public_render_verified_previous_sha"
+        }
+      }
     },
     {
       "id": "p-3657037202863761900",
