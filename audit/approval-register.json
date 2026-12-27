@@ -1750,29 +1750,19 @@
       "author": "Angelus",
       "publication_date": "2008-06-11",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — móbile do equilíbrio",
-      "approval_evidence": "Aprovação individual de Miguel na conversa de 24/12/2026; decisão registrada no Drive.",
-      "approved_html_sha256": "41d28ab315f6b0e33a011d3dc356209fa4bf70745bc00bc36b3a400bd5916226",
+      "approved_version": "Estudo 03 — A árvore da voz",
+      "approval_evidence": "Em 27/12/2026 às 17h47 Maceió, Miguel pediu substituir pela versão anexada.",
+      "approved_html_sha256": "7975ad1b33ab541a9fd3bde9b81ff6645d95c77b4b1e09a4adb968143e5a93e5",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_audio_not_played",
+      "deployment": "pages_commit_pending_postdeployment_verification",
+      "functional_homologation": "postdeployment_browser_check_required",
       "batch": null,
       "render_path": "assets/aprovados/p-8812773331083856423.html",
-      "integration_status": "integrated_release_live_verified",
-      "archive_status": "dual_private_drive_md5_and_approved_sha256_verified",
-      "public_verification": {
-        "commit": "0bf0ccd751c32904152606a1b719df514c9e030d",
-        "pages_run": 51593158917,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "audio_network": "Áudio incorporado; nenhuma reprodução durante a verificação pública (paused=true, played.length=0).",
-        "note": "SHA-256 exato do HTML servido e do aprovado no Drive; capa carregada, texto e iframe visíveis, sem exceder largura nem exceções JS; camada genérica ocultada. A verificação não acrescenta aprovação estética."
-      }
+      "integration_status": "exact_attachment_replaces_previous_public_version",
+      "archive_status": "exact_attachment_sha256_verified",
+      "approved_html_archive": "HTML exato no acervo privado do titular.",
+      "current_public_route": "#p-8812773331083856423"
     },
     {
       "id": "p-4886652728371841982",
