@@ -1193,11 +1193,11 @@
       "approved_html_sha256": "83461bac5fd665f00586d1b69eabcf2d8efa1ffd223228ab1e8de33361d50155",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "approved_exact_integration_pending_public_test",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "republicacoes-20261227",
       "archive_status": "two_private_drive_copies_verified_against_approval",
-      "integration_status": "integrated_pending_deploy",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -1253,7 +1253,25 @@
         }
       ],
       "render_path": "assets/aprovados/p-7023450566639187425-estudo02-adeus-20261227.html",
-      "previous_version_optin": "?estudo=pt2-estudo-01#p-7023450566639187425"
+      "previous_version_optin": "?estudo=pt2-estudo-01#p-7023450566639187425",
+      "public_verification": {
+        "commit": "5f51e0ce241f55a2160fb91336ba6db12211afc5",
+        "pages_run": 52188194658,
+        "date": "2026-12-27",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "source_sha256": "83461bac5fd665f00586d1b69eabcf2d8efa1ffd223228ab1e8de33361d50155",
+        "tests": "HTTP 200; response SHA exact; one native menu; one visible Aa; toggle composition/content; no page errors or horizontal overflow; actual media playback disabled in test.",
+        "prior_version": {
+          "commit": "5a0dabd831a8f5f22d53db3a4a020473e6f63ca9",
+          "pages_run": 52188593053,
+          "route": "?estudo=pt2-estudo-01#p-7023450566639187425",
+          "status": "public_render_verified_previous_sha"
+        }
+      }
     },
     {
       "id": "p-921942397207799434",
@@ -4471,11 +4489,11 @@
       "approved_html_sha256": "7bb1e3c4f3cd4ccf22c8c04282fa6737f2d0eeee1763540f205525bac01b1dc0",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "approved_exact_integration_pending_public_test",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "republicacoes-20261227",
       "render_path": "assets/aprovados/p-6753443650622301942-estudo02-sete-barras-rev1-20261227.html",
-      "integration_status": "integrated_pending_deploy",
+      "integration_status": "integrated_release_live_verified",
       "superseded_versions": [
         {
           "id": "p-6753443650622301942",
@@ -4508,7 +4526,25 @@
         }
       ],
       "archive_status": "two_private_drive_copies_verified_against_approval",
-      "previous_version_optin": "?estudo=bildungsroman-estudo-01#p-6753443650622301942"
+      "previous_version_optin": "?estudo=bildungsroman-estudo-01#p-6753443650622301942",
+      "public_verification": {
+        "commit": "5f51e0ce241f55a2160fb91336ba6db12211afc5",
+        "pages_run": 52188194658,
+        "date": "2026-12-27",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "source_sha256": "7bb1e3c4f3cd4ccf22c8c04282fa6737f2d0eeee1763540f205525bac01b1dc0",
+        "tests": "HTTP 200; response SHA exact; one native menu; one visible Aa; toggle composition/content; no page errors or horizontal overflow; actual media playback disabled in test.",
+        "prior_version": {
+          "commit": "5a0dabd831a8f5f22d53db3a4a020473e6f63ca9",
+          "pages_run": 52188593053,
+          "route": "?estudo=bildungsroman-estudo-01#p-6753443650622301942",
+          "status": "public_render_verified_previous_sha"
+        }
+      }
     },
     {
       "id": "p-4103520854312803644",
@@ -4565,11 +4601,11 @@
       "approved_html_sha256": "18c5dbf292b43659aea7e34b46980b8f34c7ad5512eb18ccd210ffb0316d0433",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "approved_exact_integration_pending_public_test",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "republicacoes-20261227",
       "render_path": "assets/aprovados/p-2106451031212857194-estudo04-coluna-social-20261227.html",
-      "integration_status": "integrated_pending_deploy",
+      "integration_status": "integrated_release_live_verified",
       "superseded_versions": [
         {
           "approved_version": "Estudo 01 — Ver de perto",
@@ -4624,7 +4660,25 @@
         }
       ],
       "archive_status": "two_private_drive_copies_verified_against_approval",
-      "previous_version_optin": "?estudo=castanhas-estudo-03#p-2106451031212857194"
+      "previous_version_optin": "?estudo=castanhas-estudo-03#p-2106451031212857194",
+      "public_verification": {
+        "commit": "5f51e0ce241f55a2160fb91336ba6db12211afc5",
+        "pages_run": 52188194658,
+        "date": "2026-12-27",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "source_sha256": "18c5dbf292b43659aea7e34b46980b8f34c7ad5512eb18ccd210ffb0316d0433",
+        "tests": "HTTP 200; response SHA exact; one native menu; one visible Aa; toggle composition/content; no page errors or horizontal overflow; actual media playback disabled in test.",
+        "prior_version": {
+          "commit": "5a0dabd831a8f5f22d53db3a4a020473e6f63ca9",
+          "pages_run": 52188593053,
+          "route": "?estudo=castanhas-estudo-03#p-2106451031212857194",
+          "status": "public_render_verified_previous_sha"
+        }
+      }
     },
     {
       "id": "p-491042961358359960",
