@@ -2045,29 +2045,18 @@
       "author": "Saavedra",
       "publication_date": "2008-10-27",
       "study_state": "approved",
-      "approved_version": "Estudo 04",
-      "approval_evidence": "Miguel, 17/12/2026: «Aprovo Sou — Estudo 04, SHA-256 3206c9758c69860283a90fd3099eab75133cfccb2176edaf003c5a8dee7bb47c. Registre a aprovação e apresente o próximo estudo.»",
-      "approved_html_sha256": "3206c9758c69860283a90fd3099eab75133cfccb2176edaf003c5a8dee7bb47c",
+      "approved_version": "Estudo 10 — De cabeça para baixo",
+      "approval_evidence": "Em 27/12/2026 às 16h51 Maceió, Miguel pediu substituir pela versão anexada.",
+      "approved_html_sha256": "b3931c5f3976f4c20c7af98e2b35f234e87cf3daa370b8fed54ca13b03acb1d8",
       "integrated": true,
       "module": "assets/lote-08/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
+      "deployment": "pages_commit_pending_postdeployment_verification",
+      "functional_homologation": "postdeployment_browser_check_required",
       "batch": "lote-08",
-      "archive_status": "zip_approved_html_extracted_sha256_verified",
-      "approved_html_archive": "Drive privado do titular: Sou — Estudo 04 — HTML aprovado.zip",
-      "approved_zip_sha256": "dd59a8043629a1538320fcf747b383a6eb651d3845f851115343bab895a9deaf",
-      "integration_status": "integrated_release_live_verified",
-      "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
-      "public_verification": {
-        "source_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
-        "pages_run": 50383132339,
-        "date": "2026-12-18",
-        "route": "#p-786208632970583564",
-        "browser": "Chromium desktop 1440×900 e mobile 390×844",
-        "composition_rendered": true,
-        "legacy_hidden": true,
-        "media_checked": true
-      }
+      "archive_status": "exact_attachment_sha256_verified",
+      "approved_html_archive": "Versão exata no acervo privado do titular; cópia publicada no caminho atual.",
+      "integration_status": "exact_attachment_replaces_previous_public_path",
+      "current_public_route": "#p-786208632970583564"
     },
     {
       "id": "p-3949423304395641811",
@@ -2573,86 +2562,18 @@
       "author": "Saavedra",
       "publication_date": "2009-08-06",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — A travessia",
-      "approval_evidence": "audit/continuity-control.md — aprovação expressa de Miguel em 19/12/2026",
-      "approved_html_sha256": "a73859226f2fbf7451cebcd5bbd519a66997def3276ceff6b7142778dbe3af95",
+      "approved_version": "Estudo 05",
+      "approval_evidence": "Em 27/12/2026 às 16h53 Maceió, Miguel pediu substituir pela versão anexada.",
+      "approved_html_sha256": "baa84aca30ea0f46738373282af8c5cc9681252ea0e0fc6206698e77af782048",
       "integrated": true,
       "module": "assets/lote-08/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
+      "deployment": "pages_commit_pending_postdeployment_verification",
+      "functional_homologation": "postdeployment_browser_check_required",
       "batch": "lote-08",
-      "study_checkpoint": {
-        "version": "Estudo 01 — A travessia",
-        "status": "aesthetically_approved",
-        "phase": "integration_gate_pending",
-        "reason": "Suspeita inicial resolvida documentalmente pela associação exata de URLs/nome/posição nas entradas Atom e arquivos do Blogger Takeout. A aparência incomum das fotos não justifica substituição autoral; preservar conforme a fonte.",
-        "source": "data/posts-2.js e audit/inventory.json em 19/12/2026",
-        "post_date": "2009-08-06",
-        "expected_pictures": [
-          {
-            "name": "17.jpg",
-            "photo_id": "5366781931670970354",
-            "asset": "photo-005"
-          },
-          {
-            "name": "18.jpg",
-            "photo_id": "5366782181469472930",
-            "asset": "photo-006"
-          },
-          {
-            "name": "20.jpg",
-            "photo_id": "5366782656833743394",
-            "asset": "photo-007"
-          }
-        ],
-        "provisional_candidate_image_sha256": [
-          "b0fa8b42d903f90005ffc45b019f0163cc16434742cfbf6da85a5a4967806bfd",
-          "835ceb5d5e730664ac8daa0326fadde7de6a025e82ee851e55ef45906b9fed56",
-          "788c6f173616234c5edc0ebc0aff9700da37700f25b473364c82d028ccee151f"
-        ],
-        "candidate_images_not_authenticated": true,
-        "design_approval": "approved",
-        "html_created": true,
-        "integrated": false,
-        "published": false,
-        "source_verification": {
-          "archive": "02 — Acervo original do Blogger / Dias-a-Dois-Takeout.zip",
-          "atom_entry_id": "tag:blogger.com,1999:blog-732528594373048478.post-3637295212473149874",
-          "atom_text_normalized_length": 3442,
-          "post_text_normalized_length": 3442,
-          "text_identical": true,
-          "photos_bytes_identical_to_takeout": true,
-          "photo_url_positions_verified": true,
-          "previous_visual_suspicion": "documented_and_resolved_by_primary_source_crosscheck"
-        },
-        "html_file": "A-Lagoa-do-Cais-Estudo-01-A-Travessia.html",
-        "html_bytes": 80238,
-        "html_sha256": "a73859226f2fbf7451cebcd5bbd519a66997def3276ceff6b7142778dbe3af95",
-        "archive_locations": [
-          "Library privada /Dias a Dois",
-          "Drive privado do projeto"
-        ],
-        "readbacks_verified": true,
-        "media_sha256": [
-          "b0fa8b42d903f90005ffc45b019f0163cc16434742cfbf6da85a5a4967806bfd",
-          "835ceb5d5e730664ac8daa0326fadde7de6a025e82ee851e55ef45906b9fed56",
-          "788c6f173616234c5edc0ebc0aff9700da37700f25b473364c82d028ccee151f"
-        ],
-        "browser_tests": "Chromium desktop/mobile via page.set_content: 3 fases, 3 fotos, modal e Escape, Só conteúdo, sem overflow ou erros JS; file:// bloqueado; homologação integral não realizada."
-      },
-      "integration_status": "integrated_release_live_verified",
-      "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
-      "public_verification": {
-        "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
-        "pages_run": 50536525539,
-        "date": "2026-12-19",
-        "route": "#p-3637295212473149874",
-        "browser": "Candidato: Chromium 1440×900 / 390×844; produção: Chrome, cinco rotas e alternância Só conteúdo",
-        "composition_rendered": true,
-        "legacy_hidden": true,
-        "media_checked": true,
-        "render_sha256": "e9a9a41b64fac379dca09d2b550df9fbec309816cc9a9cc451926a3208366ba9"
-      }
+      "integration_status": "exact_attachment_replaces_previous_public_path",
+      "approved_html_archive": "Versão exata no acervo privado do titular; cópia publicada no caminho atual.",
+      "archive_status": "exact_attachment_sha256_verified",
+      "current_public_route": "#p-3637295212473149874"
     },
     {
       "id": "p-2763300035128404368",
