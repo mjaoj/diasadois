@@ -84,7 +84,7 @@ function apply(root,id){if(!root?.querySelector||document.body.dataset.page!==id
 let mirror=null,host=null,pair=null,paired=null;
 function removeToggle(){mirror?.remove();if(pair?.isConnected&&paired?.parentNode===pair){pair.before(paired);pair.remove()}mirror=null;host=null;pair=null;paired=null}
 function toggle(roots,id){
- if(['p-7023450566639187425','p-2106451031212857194','p-6753443650622301942'].includes(id)&&roots.some(root=>root.querySelector('.dad-revision-20261227-aa'))){removeToggle();return}
+ if(['p-7023450566639187425','p-2106451031212857194','p-6753443650622301942','p-8458747309726566818'].includes(id)&&roots.some(root=>root.querySelector('.dad-revision-20261227-aa'))){removeToggle();return}
  if(['p-3248182212529454633','p-189159697157993321','p-1952829215101036996','p-6963563483176612340','p-8753943792164162085','p-1060635184429683028','p-2262134756778442412','p-3657037202863761900','p-5290679311490583841','p-2741275478963137599','p-8812773331083856423','p-8958872205963291533','p-8192549122197207186','p-8977468515106068579','p-4678198761672823710','p-8863332152657239514','p-3637295212473149874','p-786208632970583564','p-3311739619945567509','p-2402865880312139907','polidez','matins','p-8522849280570779717'].includes(id)&&roots.some(root=>root.querySelector('.dad-exact-nav-aa'))){removeToggle();return}
  if(id==='p-6005040321554632117'&&roots.some(root=>root.querySelector('#aa.dad-dois04-aa'))){removeToggle();return}
  if(id==='p-915344731115499141'&&roots.some(root=>root.querySelector('#aa.dad-many-pt3-aa'))){removeToggle();return}

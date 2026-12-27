@@ -36,6 +36,8 @@ const castanhas04={"id":"p-2106451031212857194","title":"Castanhas, Pitangas, Ar
 if(new URLSearchParams(location.search).get('estudo')!=='castanhas-estudo-03')byId.set(castanhas04.id,castanhas04);
 const bild02={"id":"p-6753443650622301942","title":"Bildungsroman","render_path":"assets/aprovados/p-6753443650622301942-estudo02-sete-barras-rev1-20261227.html","approved_sha256":"7bb1e3c4f3cd4ccf22c8c04282fa6737f2d0eeee1763540f205525bac01b1dc0","owned_sequence":true};
 if(new URLSearchParams(location.search).get('estudo')!=='bildungsroman-estudo-01')byId.set(bild02.id,bild02);
+const dimitri04={"id":"p-8458747309726566818","title":"Dimitri e o Cão Raivoso","render_path":"assets/aprovados/p-8458747309726566818-estudo04-raiva-20261227.html","approved_sha256":"6ca13c9c9b8b97911b9d0444bcf6c8f116fee4ed8cf51396aed1e64210ebd247","owned_sequence":true};
+if(new URLSearchParams(location.search).get('estudo')!=='dimitri-estudo-02')byId.set(dimitri04.id,dimitri04);
 const header=document.querySelector('body>header');
 let live=null;
 function clearOwnedPending(item){if(item?.ownedPending){clearTimeout(item.ownedTimer);generic.removeAttribute('data-pending-composition');item.ownedPending=false;}}
@@ -586,6 +588,14 @@ body.plain>main{grid-row:2}
    doc.documentElement.style.setProperty('--head','0px','important');
    const aa=doc.getElementById('aa'),au=doc.getElementById('au');
    if(aa){aa.classList.add('dad-reading-toggle','dad-revision-20261227-aa');aa.addEventListener('click',()=>queueMicrotask(()=>{if(doc.body.classList.contains('only'))au?.pause()}));}
+   root.addEventListener('dad-scene-cleanup',()=>au?.pause(),{once:true});
+  }
+  if(item.render_path===dimitri04.render_path){
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty('--h','0px','important');
+   const aa=doc.getElementById('only'),au=doc.getElementById('au');
+   const sync=()=>{if(!aa)return;const only=doc.body.classList.contains('only'),label=only?'Ver composição':'Só conteúdo';aa.textContent='Aa';aa.title=label;aa.setAttribute('aria-label',label);if(only)au?.pause();};
+   if(aa){aa.classList.add('dad-reading-toggle','dad-revision-20261227-aa');aa.addEventListener('click',()=>queueMicrotask(sync));sync();}
    root.addEventListener('dad-scene-cleanup',()=>au?.pause(),{once:true});
   }
   window.DADIntegration?.cleanFrame(frame,item.id);

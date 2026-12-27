@@ -37,7 +37,7 @@ const mode=document.querySelector('#mode'), hole=document.querySelector('#hole')
 const generic=document.getElementById('generic');if(!generic)return;
 const sources=new Map(entries.filter(e=>e.id!=='p-6790962272696797424').map(e=>[e.id,e]));let current=null,pending=null;
 const nativeHeader=()=>document.querySelector('body>header')?.getBoundingClientRect().height||64;
-const eligible=()=>{const id=document.body.dataset.page;return !generic.hidden&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&sources.has(id)?id:null};
+const eligible=()=>{const id=document.body.dataset.page,params=new URLSearchParams(location.search),chosen=id==='p-8458747309726566818'?params.get('estudo')==='dimitri-estudo-02':!params.has('estudo');return !generic.hidden&&!document.body.classList.contains('focus')&&chosen&&sources.has(id)?id:null};
 function release(c){if(!c)return;c.abort.abort();for(const k of c.frames)cancelAnimationFrame(k);for(const a of c.shadow?.querySelectorAll('audio,video')||[]){a.pause();a.removeAttribute('src');a.load()}c.root?.remove()}
 function unmount(){if(pending){release(pending);pending=null}if(current){release(current);current=null}generic.classList.remove('lote07-active')}
 const scopeCss=s=>s.replace(/(^|[{}])([^{}]+)\{/g,(m,b,sel)=>b+(/^\s*@/.test(sel)?sel:sel.replace(/:root\b|(?<![.\w-])(?:html|body)(?![\w-])/g,'.port-body'))+'{').replace(/(top:\s*)52px(?=[;}])/g,'$1var(--native-head)').replace(/(100(?:d|s)?vh\s*-\s*)52px/g,'$1var(--native-head)').replace(/(--header:\s*)52px/g,'$1var(--native-head)');
