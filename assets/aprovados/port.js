@@ -89,6 +89,31 @@ function mount(){
  frame.addEventListener('load',()=>{
   if(live?.root!==root)return;
   const doc=frame.contentDocument;if(!doc?.querySelector('script,article')){clear();return;}
+  if(item.id==='p-6123789445828786631'){
+   // The title and player must not consume the illustration's entire mobile panel.
+   const title=doc.querySelector('.side .tab');
+   if(title){
+    const style=doc.createElement('style');
+    style.dataset.dadConjugalCanvas='';
+    style.textContent=`@media(max-width:760px){
+body{--dad-sea-panel:max(calc((100svh - var(--h))*.34), calc(var(--dad-sea-title, 0px) + 96px))}
+body:not(.plain):not(.end) .side{height:var(--dad-sea-panel)}
+body:not(.plain):not(.end) .side .tab{flex:none}
+body:not(.plain) article{padding-top:calc(var(--h) + var(--dad-sea-panel) + 24px)}
+}`;
+    doc.head.append(style);
+    const measure=()=>{
+     if(!doc.body.matches('.end,.plain')){
+      const height=Math.ceil(title.getBoundingClientRect().height)+'px';
+      const pageStyle=doc.documentElement.style;
+      if(pageStyle.getPropertyValue('--dad-sea-title')!==height)pageStyle.setProperty('--dad-sea-title',height);
+     }
+    };
+    const observer=new doc.defaultView.ResizeObserver(measure);
+    observer.observe(title);measure();
+    root.addEventListener('dad-scene-cleanup',()=>observer.disconnect(),{once:true});
+   }
+  }
   if(item.id==='p-445830969091130784'){
    // Keep the approved word animation and play control. No visible score canvas.
    const style=doc.createElement('style');style.dataset.dadEndingViewport='';
