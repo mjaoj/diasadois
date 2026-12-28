@@ -87,7 +87,7 @@ function audioCheck(){
  if(id==='p-6594238775137908467'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote06-active'))return; // await verified multipart composition; prevent generic autoplay before mount
  if(id==='p-1798082612882213234'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote05-active'))return;
  if(id==='p-1631626455689249598'&&!document.body.classList.contains('focus')&&!page.classList.contains('aprovado-active'))return;
- if(['p-6251190246813657406','p-8954135389489649908','p-990727968734429900','p-921942397207799434'].includes(id)&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&!page.classList.contains('aprovado-active'))return;
+ if(['p-6251190246813657406','p-8954135389489649908','p-990727968734429900','p-921942397207799434','p-7652482982894877925'].includes(id)&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&!page.classList.contains('aprovado-active'))return;
  window.DADScrollAudio?.scan();
  const roots=activeRoots(),composed=roots.length>1||[...page.classList].some(c=>c.endsWith('-active'));const editorialReady=composed||[...page.classList].some(c=>c.endsWith('-composition')||c==='nos-study');
  if(['p-206374035799111734','p-5176382227849641691'].includes(id)&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))return; // Right in Two owns its single narration, including initial mount
@@ -99,7 +99,7 @@ function audioCheck(){
  if(!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&typeof asyncCompositions!=='undefined'&&asyncCompositions.has(id)&&!editorialReady)return; // fallbacks remain manually usable; await intended composition
  const media=roots.flatMap(r=>[...r.querySelectorAll('audio')]).filter(a=>localSource(a)&&(!composed||!a.closest('#generic > .reading,#generic > .field')));
  for(const a of media)if(!hookedAudio.has(a)){hookedAudio.add(a);a.addEventListener('play',()=>{if(activeAudio&&activeAudio!==a)activeAudio.pause();for(const other of media)if(other!==a)other.pause();window.DADPlayback?.stop();activeAudio=a})}
- if(composed&&['p-445830969091130784','p-2502563284993760051','p-3974530358063486058','p-189159697157993321','p-7383360374793046054','p-1631626455689249598','p-921942397207799434','p-8812773331083856423','p-2741275478963137599','p-3657037202863761900','p-1060635184429683028','p-5404435154875788231'].includes(id)&&media.some(a=>a.ownerDocument!==document)){attempted=true;return} // approved frame owns its explicit initial attempt
+ if(composed&&['p-445830969091130784','p-2502563284993760051','p-3974530358063486058','p-189159697157993321','p-7383360374793046054','p-1631626455689249598','p-921942397207799434','p-7652482982894877925','p-8812773331083856423','p-2741275478963137599','p-3657037202863761900','p-1060635184429683028','p-5404435154875788231'].includes(id)&&media.some(a=>a.ownerDocument!==document)){attempted=true;return} // approved frame owns its explicit initial attempt
  if(attempted||window.DADScrollAudio?.isPure(id))return;
  const playing=media.find(a=>!a.paused);if(playing){attempted=true;activeAudio=playing;return}
  const ambient=media.filter(a=>!window.DADScrollAudio?.isReferenced(a,id));const a=ambient.find(a=>a.autoplay)||ambient[0];
