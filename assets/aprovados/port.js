@@ -8,6 +8,7 @@ const silence05={"id":"p-5928207239501075227","title":"Silence","render_path":"a
 records.push(right07,room03,rutila03,silence05);
 records.push({"id":"p-93384519950435280","title":"Silo Back!","render_path":"assets/aprovados/p-93384519950435280-estudo04-uma-linha-20261227.html","approved_sha256":"347ba9c259797e8696e8286d09c78ef6ffcb52280c8a6353f266d23d3db9b669","owned_sequence":true});
 const generic=document.getElementById('generic');if(!generic)return;
+records.push({"id":"p-8374504579995487321","title":"Ele Há Tantas - Pt3","render_path":"audit/lote-06/approved/p-8374504579995487321.html?v=fbd404b3","approved_sha256":"fbd404b356c69fc0b55de361919b4a9b866ed9a42d029e3294100c6ba60679a0","owned_sequence":true});
 const byId=new Map(records.map(x=>[x.id,x]));
 const many03={"id":"p-8958872205963291533","title":"There Are So Many","render_path":"assets/aprovados/p-8958872205963291533.html?v=842c1ab1","approved_sha256":"842c1ab1d87db2f819e86206ca087b2d53efff8f74a10c8acd7c96068e71cfcd","owned_sequence":true};byId.set(many03.id,many03);
 const venha04={"id":"p-8192549122197207186","title":"Venha Me Buscar","render_path":"assets/aprovados/p-8192549122197207186.html?v=3ae4d3b2","approved_sha256":"3ae4d3b2b9655376e174e841b0f47c8ea7e65d8f41463e87db022e345df30398","owned_sequence":true};byId.set(venha04.id,venha04);
@@ -82,7 +83,7 @@ function mount(){
  if(live?.id===id&&live.variant===item.render_path)return;clear();
  const oldFooter=generic.querySelector(':scope > .reading .endnote');if(!oldFooter)return;
  const root=document.createElement('section');root.className='aprovado-shell';root.id='dad-aprovado-'+id;root.hidden=true;
- const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow',item.id===linguagem04.id||item.id===sorrir06.id||item.id===silence05.id||item.id===dois04.id||item.id===many03.id||item.id==='p-1060635184429683028'?'autoplay; fullscreen':'autoplay');if(item.id===linguagem04.id||item.id===sorrir06.id||item.id===dois04.id||item.id===many03.id||item.id==='p-1060635184429683028')frame.allowFullscreen=true;if(item.owned_sequence)frame.setAttribute('data-dad-owned-audio','');
+ const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow',item.id===linguagem04.id||item.id===sorrir06.id||item.id===silence05.id||item.id===dois04.id||item.id===many03.id||item.id==='p-1060635184429683028'||item.id==='p-8374504579995487321'?'autoplay; fullscreen':'autoplay');if(item.id===linguagem04.id||item.id===sorrir06.id||item.id===dois04.id||item.id===many03.id||item.id==='p-1060635184429683028'||item.id==='p-8374504579995487321')frame.allowFullscreen=true;if(item.owned_sequence)frame.setAttribute('data-dad-owned-audio','');
  const footer=oldFooter.cloneNode(true);
  for(const b of footer.querySelectorAll('[data-step]'))b.addEventListener('click',()=>oldFooter.querySelector('[data-step="'+b.dataset.step+'"]')?.click());
  root.append(frame,footer);live={id,root,variant:item.render_path};resize();
@@ -816,6 +817,13 @@ body.plain>main{grid-row:2}
     root.addEventListener('dad-scene-cleanup',()=>{observer.disconnect();window.removeEventListener('keydown',escape);audio?.pause();if(expanded)restore()},{once:true});
     sync();
    }
+  }
+  if(item.id==='p-8374504579995487321'){
+   // Keep the supplied composition controls; the parent already provides the site brand.
+   const head=doc.querySelector('body>header');
+   head?.querySelector(':scope > a')?.remove();
+   if(head)head.style.justifyContent='flex-end';
+   root.addEventListener('dad-scene-cleanup',()=>doc.querySelector('audio')?.pause(),{once:true});
   }
   window.DADIntegration?.cleanFrame(frame,item.id);
   if(item.id==='p-3437266012289396189'&&item.owned_sequence){const aa=doc.getElementById('mode');if(aa)doc.querySelector('.head .meta')?.append(aa);}

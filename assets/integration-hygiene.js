@@ -51,7 +51,7 @@ function normalize(root,id){
  }
  for(const e of root.querySelectorAll('button,a,footer span,footer small,footer p,aside small,header small')){
   if(e===document.getElementById('focus')||e.closest('#common-comments')||e.closest('article.prose,.original-prose'))continue;
-  if(id==='p-4500720981578299805'&&root.nodeType===9&&e.matches('button.mode2'))continue;
+  if(root.nodeType===9&&((id==='p-4500720981578299805'&&e.matches('button.mode2'))||(id==='p-8374504579995487321'&&e.matches('button#mode'))))continue;
   const t=e.textContent.trim().replace(/\s+/g,' '),label=e.getAttribute('aria-label')||'';
   if(hiddenPresentation.test(t)||/^(?:publicação|postagem) (?:anterior|próxima)$/i.test(label))hide(e);
  }
@@ -86,7 +86,7 @@ function activeRoots(){
 function stopAudio(nextId){const same=Boolean(nextId&&nextId===document.body.dataset.page);window.DADScrollAudio?.stop(same);for(const root of activeRoots())for(const a of root.querySelectorAll('audio'))a.pause();activeAudio=null;if(same){attempted=true;lastPage=nextId}else{attempted=false;lastPage=''}}
 function audioCheck(){
  const id=document.body.dataset.page;if(id!==lastPage){lastPage=id;attempted=false;activeAudio=null}
- if(id==='p-4500720981578299805'||id==='p-6375781908113509666')return; // These compositions own their final sound cues.
+ if(['p-4500720981578299805','p-6375781908113509666','p-8374504579995487321'].includes(id))return; // These compositions own their sound cues.
  const page=document.querySelector('main>.page:not([hidden])');if(!page||page.hasAttribute('data-pending-composition'))return;
  if(id==='p-6594238775137908467'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote06-active'))return; // await verified multipart composition; prevent generic autoplay before mount
  if(id==='p-1798082612882213234'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote05-active'))return;
