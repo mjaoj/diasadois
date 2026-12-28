@@ -40,6 +40,8 @@ const dimitri04={"id":"p-8458747309726566818","title":"Dimitri e o Cão Raivoso"
 if(new URLSearchParams(location.search).get('estudo')!=='dimitri-estudo-02')byId.set(dimitri04.id,dimitri04);
 const gentileza07={"id":"p-1631626455689249598","title":"Gentileza","render_path":"assets/aprovados/p-1631626455689249598-estudo07-em-sincronia-20261227.html","approved_sha256":"d7daa5607378d39f578ce45aa73d4289cba5b605e22a78afc9218fef6f7d4280","owned_sequence":true};
 if(new URLSearchParams(location.search).get('estudo')!=='gentileza-estudo-02')byId.set(gentileza07.id,gentileza07);
+const reiPersa02={"id":"p-491042961358359960","title":"A Chegada de Um Rei Persa","render_path":"assets/aprovados/p-491042961358359960-estudo02-os-nomes-rev2-20261227.html","approved_sha256":"2a4cbbb8ecde6a8349f563ab11b5530e8e9e742208f343547daed216a1cae1ef"};
+if(new URLSearchParams(location.search).get('estudo')!=='rei-persa-estudo-01')byId.set(reiPersa02.id,reiPersa02);
 const header=document.querySelector('body>header');
 let live=null;
 function clearOwnedPending(item){if(item?.ownedPending){clearTimeout(item.ownedTimer);generic.removeAttribute('data-pending-composition');item.ownedPending=false;}}
@@ -610,6 +612,13 @@ body.plain>main{grid-row:2}
    if(aa){aa.classList.add('dad-reading-toggle','dad-revision-20261227-aa');aa.addEventListener('click',()=>queueMicrotask(fitHeader));}
    root.addEventListener('dad-scene-cleanup',()=>{obs.disconnect();au?.pause()},{once:true});
    queueMicrotask(fitHeader);
+  }
+  if(item.render_path===reiPersa02.render_path){
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty('--h','0px','important');
+   const aa=[...doc.querySelectorAll('button.aa')];
+   const sync=()=>{const only=doc.body.classList.contains('only'),label=only?'Ver composição':'Só conteúdo';aa.forEach(b=>{b.title=label;b.setAttribute('aria-label',label);});};
+   aa.forEach(b=>{b.classList.add('dad-reading-toggle','dad-revision-20261227-aa');b.addEventListener('click',()=>queueMicrotask(sync));});sync();
   }
   window.DADIntegration?.cleanFrame(frame,item.id);
   if(item.id==='p-3437266012289396189'&&item.owned_sequence){const aa=doc.getElementById('mode');if(aa)doc.querySelector('.head .meta')?.append(aa);}
