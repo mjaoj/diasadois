@@ -4635,12 +4635,12 @@
       "approved_html_sha256": "b113d19f0afd950ae22e78db524140b8cf3c17453cedc2cc6ccd9bbe76a1a2b0",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "republicacoes-20261227",
       "render_path": "assets/aprovados/p-4103520854312803644-estudo06-olhos-20261227.html",
       "archive_status": "two_private_remote_copies_readback_verified",
-      "integration_status": "integrated_deployment_pending",
+      "integration_status": "integrated_release_live_verified",
       "superseded_versions": [
         {
           "id": "p-4103520854312803644",
@@ -4661,7 +4661,28 @@
         }
       ],
       "previous_version_route": "?estudo=sorrir-depois-da-festa#p-4103520854312803644",
-      "previous_version_route_behavior": "opens_current_edition"
+      "previous_version_route_behavior": "opens_current_edition",
+      "public_verification": {
+        "commit": "2d8b2aee5ded34896622f44d5a83d7931c4a6557",
+        "pages_run": 52202304855,
+        "date": "2026-12-27",
+        "routes": [
+          "1280x800",
+          "390x844",
+          "?estudo=sorrir-depois-da-festa#p-4103520854312803644"
+        ],
+        "status": "render_verified",
+        "source_sha256": "b113d19f0afd950ae22e78db524140b8cf3c17453cedc2cc6ccd9bbe76a1a2b0",
+        "tests": "HTTP 200 exact HTML bytes + four technical modules; 3/3 headless public route tests, 14 photos, one Aa, one common comments block, 0 initial audio, one attempt on scroll reaching authorial music anchor, pause & no repeat, 0 errors/overflow; audio mocked, not played.",
+        "prior_version": {
+          "route": "?estudo=sorrir-depois-da-festa#p-4103520854312803644",
+          "status": "redirects_to_current_edition",
+          "retired_modules_http": [
+            404,
+            404
+          ]
+        }
+      }
     },
     {
       "id": "p-6378064402504987838",
