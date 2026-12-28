@@ -3927,9 +3927,32 @@
         "evidence": "MP3 fornecido no HTML exato e já idêntico ao arquivo Git local; não houve reprodução nem obtenção externa."
       },
       "tests": "3/3 candidato desktop/móvel/alias antigo: 10 parágrafos, 2 fotos, menu único, Aa e comentários comuns, faixa móvel 30%, zero áudio na abertura e referência intermediária, uma tentativa automática no marcador após último parágrafo; bloqueio simulado, fallback Tocar, retoma manual e Parar, sem repetição por rolagem; zero erros/overflow, áudio não reproduzido.",
-      "functional_homologation": "candidate_render_verified_desktop_mobile",
-      "publication": "pending_pages_verification",
-      "render_path": "assets/aprovados/p-5515196175712266752-estudo04-cordas-20261227.html"
+      "functional_homologation": "public_render_verified_desktop_mobile",
+      "publication": "verified_on_public_site",
+      "render_path": "assets/aprovados/p-5515196175712266752-estudo04-cordas-20261227.html",
+      "deployment_evidence": {
+        "commit": "e35bc56c0f0c5c8fba24dfa443200b98aba0ff7f",
+        "pages_run": 52204561195,
+        "date": "2026-12-27",
+        "routes": [
+          "1280x800",
+          "390x844",
+          "?estudo=linguagem-fresta-limiar#p-5515196175712266752"
+        ],
+        "status": "render_verified",
+        "source_sha256": "1d396719170f17eea8f0d19da5633231ccbad7936e8b69c151edc82e89989827",
+        "tests": "HTTP 200 exact original HTML + six modules; public headless 3/3, final-only autoplay one mocked attempt at #end after last paragraph, initial/intermediate 0, simulated denial, Tocar manual and Parar pause, no repeat on re-scroll, 0 competing audio/exception/overflow. Two photos, 10 paragraphs, common menu/Aa/comments, mobile 30%. No audio playback.",
+        "prior_version": {
+          "route": "?estudo=linguagem-fresta-limiar#p-5515196175712266752",
+          "status": "redirects_to_current_edition",
+          "retired_modules_http": [
+            404,
+            404,
+            404,
+            404
+          ]
+        }
+      }
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."

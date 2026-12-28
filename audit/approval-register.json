@@ -2376,12 +2376,12 @@
       "approved_html_sha256": "1d396719170f17eea8f0d19da5633231ccbad7936e8b69c151edc82e89989827",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "republicacoes-20261227",
       "render_path": "assets/aprovados/p-5515196175712266752-estudo04-cordas-20261227.html",
       "archive_status": "two_private_remote_copies_readback_verified",
-      "integration_status": "integrated_deployment_pending",
+      "integration_status": "integrated_release_live_verified",
       "superseded_versions": [
         {
           "id": "p-5515196175712266752",
@@ -2402,7 +2402,30 @@
         }
       ],
       "previous_version_route": "?estudo=linguagem-fresta-limiar#p-5515196175712266752",
-      "previous_version_route_behavior": "opens_current_edition"
+      "previous_version_route_behavior": "opens_current_edition",
+      "public_verification": {
+        "commit": "e35bc56c0f0c5c8fba24dfa443200b98aba0ff7f",
+        "pages_run": 52204561195,
+        "date": "2026-12-27",
+        "routes": [
+          "1280x800",
+          "390x844",
+          "?estudo=linguagem-fresta-limiar#p-5515196175712266752"
+        ],
+        "status": "render_verified",
+        "source_sha256": "1d396719170f17eea8f0d19da5633231ccbad7936e8b69c151edc82e89989827",
+        "tests": "HTTP 200 exact original HTML + six modules; public headless 3/3, final-only autoplay one mocked attempt at #end after last paragraph, initial/intermediate 0, simulated denial, Tocar manual and Parar pause, no repeat on re-scroll, 0 competing audio/exception/overflow. Two photos, 10 paragraphs, common menu/Aa/comments, mobile 30%. No audio playback.",
+        "prior_version": {
+          "route": "?estudo=linguagem-fresta-limiar#p-5515196175712266752",
+          "status": "redirects_to_current_edition",
+          "retired_modules_http": [
+            404,
+            404,
+            404,
+            404
+          ]
+        }
+      }
     },
     {
       "id": "p-2861741222008789281",
