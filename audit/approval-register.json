@@ -762,10 +762,10 @@
       "module": "assets/aprovados/port.js",
       "render_path": "assets/aprovados/p-1631626455689249598-estudo07-em-sincronia-20261227.html",
       "archive_status": "two_private_drive_copies_verified_against_approval",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "approved_exact_integration_pending_public_test",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile_stub_audio",
       "batch": "republicacoes-20261227",
-      "integration_status": "integrated_pending_deploy",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -821,7 +821,25 @@
           }
         }
       ],
-      "previous_version_optin": "?estudo=gentileza-estudo-02#p-1631626455689249598"
+      "previous_version_optin": "?estudo=gentileza-estudo-02#p-1631626455689249598",
+      "public_verification": {
+        "commit": "499df13f4805c18e343b4d2601227f0e3ad88089",
+        "pages_run": 52191403003,
+        "date": "2026-12-27",
+        "routes": [
+          "1280x800",
+          "390x844"
+        ],
+        "status": "render_verified",
+        "source_sha256": "d7daa5607378d39f578ce45aa73d4289cba5b605e22a78afc9218fef6f7d4280",
+        "tests": "HTTP 200; response SHA exact; one native menu; one visible Aa; toggle composition/content; play control visible in mobile and desktop reading/content; autoplay play() request detected with actual media playback disabled; no page errors or horizontal overflow.",
+        "embedded_audio_sha256": "cefd1a6c92b966c7746b2ed6fc78ffdb3ff088d0914f0aa4d727e785357f4083",
+        "audio_identical_to_prior_approved": true,
+        "prior_version": {
+          "route": "?estudo=gentileza-estudo-02#p-1631626455689249598",
+          "status": "public_render_verified_previous_sha"
+        }
+      }
     },
     {
       "id": "p-7652482982894877925",
