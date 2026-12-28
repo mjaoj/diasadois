@@ -4895,12 +4895,12 @@
       "approved_html_sha256": "12e80883ae94c567637a02bed696320c578d8bb6197f08d61933884709fc5781",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop_mobile",
       "batch": "republicacoes-20261227",
       "render_path": "assets/aprovados/p-5713692733865415110-estudo06-rev2-20261227.html",
       "archive_status": "two_private_remote_copies_readback_verified",
-      "integration_status": "integrated_deployment_pending",
+      "integration_status": "integrated_release_live_verified",
       "superseded_versions": [
         {
           "id": "p-5713692733865415110",
@@ -4919,7 +4919,28 @@
         }
       ],
       "previous_version_route": "?estudo=festa-estudo-01#p-5713692733865415110",
-      "previous_version_route_behavior": "opens_current_edition"
+      "previous_version_route_behavior": "opens_current_edition",
+      "public_verification": {
+        "commit": "39c26852373eec524a72fec04089daddb525db4e",
+        "pages_run": 52203367026,
+        "date": "2026-12-27",
+        "routes": [
+          "1280x800",
+          "390x844",
+          "?estudo=festa-estudo-01#p-5713692733865415110"
+        ],
+        "status": "render_verified",
+        "source_sha256": "12e80883ae94c567637a02bed696320c578d8bb6197f08d61933884709fc5781",
+        "tests": "HTTP 200 exact HTML + five modules; 3/3 headless public tests, canvas rendered, 9 paragraphs, one Aa, one comments block, read to end, 0 audio, errors and overflow.",
+        "prior_version": {
+          "route": "?estudo=festa-estudo-01#p-5713692733865415110",
+          "status": "redirects_to_current_edition",
+          "retired_modules_http": [
+            404,
+            404
+          ]
+        }
+      }
     },
     {
       "id": "p-4252390715712230970",
