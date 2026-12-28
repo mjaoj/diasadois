@@ -3802,6 +3802,50 @@
           ]
         }
       }
+    },
+    {
+      "post_id": "p-5713692733865415110",
+      "title": "A Alegria de Poder Aproveitar Uma Festa",
+      "variant_id": "estudo-06-rev2",
+      "variant_name": "Estudo 06 — revisão 2",
+      "date": "2026-12-27",
+      "state": "integrated",
+      "approved": true,
+      "approved_on": "2026-12-27",
+      "author_decision": "Substituição expressa pelo HTML anexado por Miguel, 22h28.",
+      "integrated": true,
+      "html": {
+        "file": "A-Alegria-de-Poder-Aproveitar-Uma-Festa-Estudo-06-rev2.html",
+        "sha256": "12e80883ae94c567637a02bed696320c578d8bb6197f08d61933884709fc5781",
+        "bytes": 16570,
+        "archive": [
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-27",
+            "verified_sha256": "12e80883ae94c567637a02bed696320c578d8bb6197f08d61933884709fc5781",
+            "verified_bytes": 16570,
+            "shared": false
+          },
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-27",
+            "verified_sha256": "12e80883ae94c567637a02bed696320c578d8bb6197f08d61933884709fc5781",
+            "verified_bytes": 16570
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "9/9 parágrafos, 4216 caracteres literais iguais ao corpus data/posts-3.js, título, Saavedra, 08.10.2009, Epíst(o)l(a)s, sem comentários históricos. Sem mídia externa."
+      },
+      "media_reconciliation": "no_original_media",
+      "media": [],
+      "tests": "Candidato headless 3/3 desktop 1280×800, móvel 390×844 e alias antigo: canvas renderizado, 9 parágrafos, menu único, Aa reversível, comentários comum único, inner comments redundante oculto, 0 áudio, 0 exceções/overflow, leitura até o fim, faixa móvel 30%. HTML aprovado intacto.",
+      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "publication": "pending_pages_verification",
+      "render_path": "assets/aprovados/p-5713692733865415110-estudo06-rev2-20261227.html"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."

@@ -43,6 +43,7 @@ if(new URLSearchParams(location.search).get('estudo')!=='gentileza-estudo-02')by
 const reiPersa02={"id":"p-491042961358359960","title":"A Chegada de Um Rei Persa","render_path":"assets/aprovados/p-491042961358359960-estudo02-os-nomes-rev2-20261227.html","approved_sha256":"2a4cbbb8ecde6a8349f563ab11b5530e8e9e742208f343547daed216a1cae1ef"};
 if(new URLSearchParams(location.search).get('estudo')!=='rei-persa-estudo-01')byId.set(reiPersa02.id,reiPersa02);
 const sorrir06={"id":"p-4103520854312803644","title":"A Sorrir","render_path":"assets/aprovados/p-4103520854312803644-estudo06-olhos-20261227.html","approved_sha256":"b113d19f0afd950ae22e78db524140b8cf3c17453cedc2cc6ccd9bbe76a1a2b0","owned_sequence":true};byId.set(sorrir06.id,sorrir06);
+const alegria06={"id":"p-5713692733865415110","title":"A Alegria de Poder Aproveitar Uma Festa","render_path":"assets/aprovados/p-5713692733865415110-estudo06-rev2-20261227.html","approved_sha256":"12e80883ae94c567637a02bed696320c578d8bb6197f08d61933884709fc5781"};byId.set(alegria06.id,alegria06);
 const header=document.querySelector('body>header');
 let live=null;
 function clearOwnedPending(item){if(item?.ownedPending){clearTimeout(item.ownedTimer);generic.removeAttribute('data-pending-composition');item.ownedPending=false;}}
@@ -664,6 +665,18 @@ body.plain>main{grid-row:2}
     win.addEventListener('scroll',reached,{passive:true});
     root.addEventListener('dad-scene-cleanup',()=>{au.pause();obs.disconnect();win.removeEventListener('scroll',reached);if(popped)try{frame.hidePopover()}catch{}},{once:true});
    }
+  }
+  if(item.id===alegria06.id){
+   // Preserve authored canvas/text; integrate only common navigation and reading control.
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   doc.documentElement.style.setProperty('--head','0px','important');
+   const style=doc.createElement('style');style.dataset.dadAlegria06='';
+   style.textContent='@media(max-width:800px){body:not(.so) #campo{height:30vh!important;height:30svh!important;top:0!important}}';
+   doc.head.append(style);
+   const aa=doc.getElementById('aa');const sync=()=>{if(!aa)return;const only=doc.body.classList.contains('so'),label=only?'Ver composição':'Só conteúdo';aa.title=label;aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(only));};
+   aa?.classList.add('dad-reading-toggle','dad-revision-20261227-aa');aa?.addEventListener('click',()=>queueMicrotask(sync));sync();
+   if(document.querySelector('#common-comments'))for(const box of doc.querySelectorAll('main details'))if(/^Coment/i.test(box.querySelector('summary')?.textContent||''))box.hidden=true;
+   for(const a of doc.querySelectorAll('.meta a')){const u=new URL(a.href),author=u.searchParams.get('autor'),cat=u.searchParams.get('categoria');if(!author&&!cat)continue;a.addEventListener('click',e=>{e.preventDefault();if(author)window.DADNavigation?.author(author);else window.DADNavigation?.category(cat)});}
   }
   window.DADIntegration?.cleanFrame(frame,item.id);
   if(item.id==='p-3437266012289396189'&&item.owned_sequence){const aa=doc.getElementById('mode');if(aa)doc.querySelector('.head .meta')?.append(aa);}

@@ -4890,284 +4890,36 @@
       "author": "Saavedra",
       "publication_date": "2009-10-08",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Da ordem ao vazio",
-      "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
-      "approved_html_sha256": "da61d598bd059ce85aefa2f5444d72b75ba3d27d64208334321bf46273e3a585",
+      "approved_version": "Estudo 06 — revisão 2",
+      "approval_evidence": "Miguel, 27/12/2026 às 22h28: envio do HTML exato e ordem de substituição; checkpoint privado e duas cópias confirmadas.",
+      "approved_html_sha256": "12e80883ae94c567637a02bed696320c578d8bb6197f08d61933884709fc5781",
       "integrated": true,
-      "module": "assets/festa-estudo01.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_with_explicit_orca_waiver",
-      "batch": "lote-01",
-      "candidate": {
-        "version": "Estudo 01 — Da ordem ao vazio",
-        "preview": "a-alegria-de-poder-aproveitar-uma-festa-estudo-01.html",
-        "sha256": "da61d598bd059ce85aefa2f5444d72b75ba3d27d64208334321bf46273e3a585",
-        "source_fnv1a": "36e08ac4",
-        "source_length": 4295,
-        "validation": "88/88 verificações em Chromium local; sete estados atingidos na varredura desktop; não homologado"
-      },
-      "approved_artifact_drive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view",
-      "integration_prepared": true,
-      "integration_branch": "curadoria/lote-01",
-      "module_blob": "19c34bbdecb856fa95fac4bea60acc70fa9735ef",
-      "css_blob": "99e31037fbbab88b7cd149a3e55deffd49cc001f",
-      "approved_html_archive": "https://drive.google.com/file/d/1KUzhi0AMnbu7q0hs0c1GcofSw58vKaSQ/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_verified_candidate",
-      "port_validation": "Guard title fixed in 5d44a8b6f3bb883a1442acfdcbea597808169d3d; source ID/title/length/FNV/blocks verified. Full motor test pending.",
-      "reconciliation_2026_12_16": {
-        "archive_individual_sha256": "matched",
-        "source_check": "body_text_and_br_equal",
-        "integrated_browser": {
-          "run_id": 49837382755,
-          "head_sha": "185e913750712f764be76ef6a8e61c73fce3f51d",
-          "job_id": 153561379626,
-          "viewport_checks_passed": 5,
-          "viewport_checks_total": 5,
-          "scope": "mount, layout, generic hidden, no JS exceptions, navigation/unmount where tested; not full homologation"
-        },
-        "scope": "partial_source_audit_no_publication",
-        "xml_content_sha256": "061422c722d5479646cce65fed86e6204c151c2e520a07c6c3807bfbbec335b9",
-        "last_error": null,
-        "global_reading_test": {
-          "run_id": 49863592340,
-          "job_id": 153654670844,
-          "head_sha": "dec85a08490ed767a59ecd086c34010f230a25bb",
-          "results": {
-            "id": "p-5713692733865415110",
-            "root": "dad-festa",
-            "focusMode": true,
-            "presentation": "generic",
-            "reading": true,
-            "individualVisible": false,
-            "bodyReadable": true,
-            "focusOff": true,
-            "restored": true
-          }
-        },
-        "accessibility_automated": {
-          "run_id": 49863822854,
-          "job_id": 153655502263,
-          "head_sha": "cd83e02513e6fdf63c53e597404dbd52d97cfecb",
-          "checks": [
-            {
-              "engine": "chromium",
-              "violations": [],
-              "incomplete": [
-                {
-                  "id": "color-contrast",
-                  "nodes": 2
-                }
-              ],
-              "skip": {
-                "active": "ft-reading",
-                "within": true
-              },
-              "reflow720": 0,
-              "reflow320": 0,
-              "rootOverflow": 0,
-              "errors": []
-            },
-            {
-              "engine": "webkit",
-              "violations": [],
-              "incomplete": [
-                {
-                  "id": "color-contrast",
-                  "nodes": 2
-                }
-              ],
-              "skip": {
-                "active": "ft-reading",
-                "within": true
-              },
-              "reflow720": 0,
-              "reflow320": 0,
-              "rootOverflow": 0,
-              "errors": []
-            }
-          ],
-          "scope": "axe rules evaluated, not full WCAG conformance or screen reader/native zoom"
-        },
-        "accessibility_retest": {
-          "run_id": 49865603783,
-          "job_id": 153661815682,
-          "head_sha": "2a4f622c6605c9de652fa21796c3543758613e29",
-          "checks": [
-            {
-              "engine": "chromium",
-              "violations": [],
-              "incomplete": [
-                {
-                  "id": "color-contrast",
-                  "nodes": [
-                    {
-                      "target": [
-                        ".ft-reading > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
-                      ],
-                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
-                    },
-                    {
-                      "target": [
-                        ".ft-reading > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
-                      ],
-                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
-                    }
-                  ]
-                }
-              ],
-              "skip": {
-                "active": "ft-reading",
-                "within": true
-              },
-              "reflow720": 0,
-              "reflow320": 0,
-              "rootOverflow": 0,
-              "errors": []
-            },
-            {
-              "engine": "webkit",
-              "violations": [],
-              "incomplete": [
-                {
-                  "id": "color-contrast",
-                  "nodes": [
-                    {
-                      "target": [
-                        ".ft-reading > footer > .viewnav > button[aria-label=\"Publicação anterior\"][data-step=\"-1\"][title=\"\"]"
-                      ],
-                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
-                    },
-                    {
-                      "target": [
-                        ".ft-reading > footer > .viewnav > button[aria-label=\"Próxima publicação\"][data-step=\"1\"][title=\"\"]"
-                      ],
-                      "summary": "Fix any of the following:\n  Element content contains only non-text characters"
-                    }
-                  ]
-                }
-              ],
-              "skip": {
-                "active": "ft-reading",
-                "within": true
-              },
-              "reflow720": 0,
-              "reflow320": 0,
-              "rootOverflow": 0,
-              "errors": []
-            }
-          ],
-          "scope": "axe + keyboard skip + reflow; native zoom and real screen reader not certified"
-        },
-        "native_zoom_ax": {
-          "run_id": 49867039239,
-          "job_id": 153666908055,
-          "head_sha": "3a29869515e4b0d27fa40b2e6d022839c2e1587a",
-          "original_job_conclusion": "failure",
-          "classification": "Floating point equality false negative, re-evaluated original raw measurements with abs tolerance 1e-9, no browser rerun claimed",
-          "pass": true,
-          "zoom": [
-            {
-              "factor": 1,
-              "actual": 1,
-              "viewport": 1440,
-              "height": 761,
-              "dpr": 1,
-              "overflow": 0,
-              "rootOverflow": 0,
-              "titleVisible": true,
-              "scrollHeight": 2913,
-              "skip": true,
-              "nextVisible": true
-            },
-            {
-              "factor": 2,
-              "actual": 2,
-              "viewport": 720,
-              "height": 380,
-              "dpr": 2,
-              "overflow": 0,
-              "rootOverflow": 0,
-              "titleVisible": true,
-              "scrollHeight": 2955,
-              "skip": true,
-              "nextVisible": true
-            },
-            {
-              "factor": 4,
-              "actual": 3.9999999999999996,
-              "viewport": 360,
-              "height": 190,
-              "dpr": 4,
-              "overflow": 0,
-              "rootOverflow": 0,
-              "titleVisible": true,
-              "scrollHeight": 5126,
-              "skip": true,
-              "nextVisible": true
-            }
-          ],
-          "accessibility": {
-            "heading": [
-              "A Alegria de Poder Aproveitar Uma Festa"
-            ],
-            "title": true,
-            "previous": true,
-            "next": true,
-            "images": [
-              "Dois semicírculos e quatro fragmentos passam de uma ordem inicial a uma dispersão, aproximam-se em pares e deixam um intervalo vazio no desfecho."
-            ],
-            "buttonNames": [
-              "dias",
-              "dois",
-              "índice",
-              "deriva",
-              "só texto",
-              "Publicação anterior",
-              "Próxima publicação"
-            ]
-          },
-          "scope": "Native tab zoom and Chromium accessibility tree; not actual screen reader"
-        },
-        "orca_acceptance": "waived_by_Miguel_2026_12_16_not_a_pass",
-        "candidate_acceptance": {
-          "run": 49893070555,
-          "job": 153758964171,
-          "head": "dc493e0b9eaa8dc2b2675f90159d2e5cb46c6565",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "batch": "republicacoes-20261227",
+      "render_path": "assets/aprovados/p-5713692733865415110-estudo06-rev2-20261227.html",
+      "archive_status": "two_private_remote_copies_readback_verified",
+      "integration_status": "integrated_deployment_pending",
+      "superseded_versions": [
+        {
           "id": "p-5713692733865415110",
-          "root": "dad-festa",
-          "mounted": true,
           "title": "A Alegria de Poder Aproveitar Uma Festa",
-          "overflow": 0,
-          "arrows": [
-            {
-              "name": "Publicação anterior",
-              "fg": "rgb(41, 42, 48)",
-              "bg": "rgb(245, 243, 237)",
-              "ratio": 12.89079988764697
-            },
-            {
-              "name": "Próxima publicação",
-              "fg": "rgb(41, 42, 48)",
-              "bg": "rgb(245, 243, 237)",
-              "ratio": 12.89079988764697
-            }
-          ],
-          "local_image_requests": 0,
-          "errors": [],
-          "orca": "waived_not_passed",
-          "scope": "Prior integrated tests, actual native zoom and AX; final exact candidate mounts, local media and contrast passed"
+          "author": "Saavedra",
+          "publication_date": "2009-10-08",
+          "approved_version": "Estudo 01 — Da ordem ao vazio",
+          "approved_html_sha256": "da61d598bd059ce85aefa2f5444d72b75ba3d27d64208334321bf46273e3a585",
+          "integrated": true,
+          "module": "assets/festa-estudo01.js",
+          "module_blob": "19c34bbdecb856fa95fac4bea60acc70fa9735ef",
+          "css_blob": "99e31037fbbab88b7cd149a3e55deffd49cc001f",
+          "archive_status": "private_drive_hash_verified_20261227",
+          "public_availability": "withdrawn_from_site_under_prompt_mestre_14",
+          "history_commit": "c5b4098d9d522b2012596d4899d70f00ee035584"
         }
-      },
-      "homologation_group": "01-A-nine-approved-ports",
-      "public_verification": {
-        "source_commit": "2c499d73411f40a9313b1cf2e29d7980983f516e",
-        "pages_run": 49903183235,
-        "date": "2026-12-16",
-        "browser": "Chrome (macOS)",
-        "route": "#p-5713692733865415110",
-        "composition_rendered": true
-      }
+      ],
+      "previous_version_route": "?estudo=festa-estudo-01#p-5713692733865415110",
+      "previous_version_route_behavior": "opens_current_edition"
     },
     {
       "id": "p-4252390715712230970",
