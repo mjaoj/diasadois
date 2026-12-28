@@ -3358,7 +3358,9 @@
       "tests": "Cotejo independente do conteúdo e mídia da variante aprovada; integração técnica preserva bytes.",
       "functional_homologation": "public_render_verified",
       "publication": "verified_on_public_site",
-      "render_path": "assets/aprovados/p-2106451031212857194-estudo03-campo-de-visao.html"
+      "render_path": "assets/aprovados/p-2106451031212857194-estudo03-campo-de-visao.html",
+      "public_availability": "retired_pending_pages_verification",
+      "archive_retirement": "private_drive_package_sha_verified_and_git_history"
     },
     {
       "post_id": "p-9067131270631468251",

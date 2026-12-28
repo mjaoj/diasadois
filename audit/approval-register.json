@@ -781,7 +781,13 @@
           "module": "assets/gentileza-estudo01.js",
           "deployment": "pages_confirmed",
           "functional_homologation": "not_confirmed",
-          "batch": null
+          "batch": null,
+          "public_availability": "retired_pending_pages_verification",
+          "archive_status": "private_drive_package_and_git_history_exact_modules_verified",
+          "retired_public_paths": [
+            "assets/gentileza-estudo01.css",
+            "assets/gentileza-estudo01.js"
+          ]
         },
         {
           "id": "p-1631626455689249598",
@@ -795,7 +801,7 @@
           "integrated": true,
           "module": "assets/aprovados/port.js",
           "render_path": "gentileza-estudo02-20261224.html",
-          "archive_status": "private_drive_zip_sha256_verified",
+          "archive_status": "private_drive_package_and_git_history_sha_verified",
           "deployment": "verified_on_public_site",
           "functional_homologation": "public_render_verified_desktop_mobile_stub_audio",
           "batch": "anexos-aprovados-20261224",
@@ -818,10 +824,13 @@
             ],
             "status": "render_verified",
             "note": "HTTP 200 HTML 121740 bytes, SHA-256 exact 36fd4983565a235dd04ed7f2be802f38bc128be21ceb4f4de0ef0915a8c74ebd. MP3 HEAD only 200, 7083930 bytes, audio/mp3; Git tree existing audio blob ec09281c29901e92112b1d3b086efc6eb139c46f. Media requests intercepted before download; no real playback. Both viewport: photo 500×500, 674 spans, 3893 chars, initial one blocked autoplay attempt, native player fallback, stub play/pause/seek, word highlight, zoom, Aa mode/return; single comment verified in common, zero duplicate player, overflow or exceptions."
-          }
+          },
+          "public_availability": "retired_pending_pages_verification",
+          "retired_public_paths": [
+            "gentileza-estudo02-20261224.html"
+          ]
         }
       ],
-      "previous_version_optin": "?estudo=gentileza-estudo-02#p-1631626455689249598",
       "public_verification": {
         "commit": "499df13f4805c18e343b4d2601227f0e3ad88089",
         "pages_run": 52191403003,
@@ -839,6 +848,26 @@
           "route": "?estudo=gentileza-estudo-02#p-1631626455689249598",
           "status": "public_render_verified_previous_sha"
         }
+      },
+      "previous_version_route": "?estudo=gentileza-estudo-02#p-1631626455689249598",
+      "previous_version_route_behavior": "opens_current_edition_pending_pages_verification",
+      "historical_prior_version_verification": {
+        "route": "?estudo=gentileza-estudo-02#p-1631626455689249598",
+        "status": "public_render_verified_previous_sha"
+      },
+      "edition_retirement": {
+        "policy": "Prompt Mestre §14",
+        "date": "2026-12-27",
+        "retired_public_paths": [
+          "gentileza-estudo02-20261224.html",
+          "assets/gentileza-estudo01.css",
+          "assets/gentileza-estudo01.js"
+        ],
+        "previous_sha256": "36fd4983565a235dd04ed7f2be802f38bc128be21ceb4f4de0ef0915a8c74ebd",
+        "status": "pending_pages_verification",
+        "archive_sha256": "216108d2cc5fa9b7ef457bc2753408a7093de9dd8545d5214801fe82c5d30bb8",
+        "archive_bytes": 13312483,
+        "candidate_verification": "14/14 desktop/mobile current and aliases, no retired requests/errors/overflow, source SHA unchanged, common comments; audio mocked."
       }
     },
     {
@@ -1204,7 +1233,14 @@
           "functional_homologation": "passed_isolated_integration_harness_public_pending",
           "batch": "lote-06",
           "integration_status": "integrated_deployed_public_verification_pending",
-          "archive_status": "sha256_remote_verified"
+          "archive_status": "private_drive_package_and_git_history_sha_verified",
+          "public_availability": "retired_pending_pages_verification",
+          "retired_public_paths": [
+            "audit/lote-06/approved/p-6594238775137908467.html.part1",
+            "audit/lote-06/approved/p-6594238775137908467.html.part2",
+            "audit/lote-06/approved/p-6594238775137908467.html.part3",
+            "audit/lote-06/approved/p-6594238775137908467.html.part4"
+          ]
         }
       ],
       "public_verification": {
@@ -1218,6 +1254,21 @@
         "status": "render_verified",
         "audio": "Mocked play: one automatic attempt at embedded approved audio, manual pause/resume, zero real media requests; no playback.",
         "states": "0, 5, 10; common six original comments"
+      },
+      "edition_retirement": {
+        "policy": "Prompt Mestre §14",
+        "date": "2026-12-27",
+        "retired_public_paths": [
+          "audit/lote-06/approved/p-6594238775137908467.html.part1",
+          "audit/lote-06/approved/p-6594238775137908467.html.part2",
+          "audit/lote-06/approved/p-6594238775137908467.html.part3",
+          "audit/lote-06/approved/p-6594238775137908467.html.part4"
+        ],
+        "previous_sha256": "c4c5be3bae5b661f1536e78bb3f6d8cb69f9c6dbe7e899649c5a4ebddb270668",
+        "status": "pending_pages_verification",
+        "archive_sha256": "216108d2cc5fa9b7ef457bc2753408a7093de9dd8545d5214801fe82c5d30bb8",
+        "archive_bytes": 13312483,
+        "candidate_verification": "14/14 desktop/mobile current and aliases, no retired requests/errors/overflow, source SHA unchanged, common comments; audio mocked."
       }
     },
     {
@@ -1253,7 +1304,7 @@
           "functional_homologation": "passed_isolated_integration_harness_public_pending",
           "batch": "lote-06",
           "approved_html_archive": "https://drive.google.com/file/d/1r0nWRQzVntvJv15GLB8_ckb2copcB--_/view",
-          "archive_status": "sha256_remote_verified",
+          "archive_status": "private_drive_package_and_git_history_sha_verified",
           "integration_status": "integrated_deployed_public_verification_pending",
           "work_record_commit": "01c0319c6fd5d8931cb58892047a5353f0866486",
           "integration_prepared": true,
@@ -1287,11 +1338,17 @@
             "pages_run": 50021962988,
             "conclusion": "success",
             "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
-          }
+          },
+          "public_availability": "retired_pending_pages_verification",
+          "retired_public_paths": [
+            "audit/lote-06/approved/p-7023450566639187425.html.part1",
+            "audit/lote-06/approved/p-7023450566639187425.html.part2",
+            "audit/lote-06/approved/p-7023450566639187425.html.part3",
+            "audit/lote-06/approved/p-7023450566639187425.html.part4"
+          ]
         }
       ],
       "render_path": "assets/aprovados/p-7023450566639187425-estudo02-adeus-20261227.html",
-      "previous_version_optin": "?estudo=pt2-estudo-01#p-7023450566639187425",
       "public_verification": {
         "commit": "5f51e0ce241f55a2160fb91336ba6db12211afc5",
         "pages_run": 52188194658,
@@ -1309,6 +1366,29 @@
           "route": "?estudo=pt2-estudo-01#p-7023450566639187425",
           "status": "public_render_verified_previous_sha"
         }
+      },
+      "previous_version_route": "?estudo=pt2-estudo-01#p-7023450566639187425",
+      "previous_version_route_behavior": "opens_current_edition_pending_pages_verification",
+      "historical_prior_version_verification": {
+        "commit": "5a0dabd831a8f5f22d53db3a4a020473e6f63ca9",
+        "pages_run": 52188593053,
+        "route": "?estudo=pt2-estudo-01#p-7023450566639187425",
+        "status": "public_render_verified_previous_sha"
+      },
+      "edition_retirement": {
+        "policy": "Prompt Mestre §14",
+        "date": "2026-12-27",
+        "retired_public_paths": [
+          "audit/lote-06/approved/p-7023450566639187425.html.part1",
+          "audit/lote-06/approved/p-7023450566639187425.html.part2",
+          "audit/lote-06/approved/p-7023450566639187425.html.part3",
+          "audit/lote-06/approved/p-7023450566639187425.html.part4"
+        ],
+        "previous_sha256": "08fb22ebe5d8152dec0608a0797bbd424477e5f52f26a4af2a315da445616766",
+        "status": "pending_pages_verification",
+        "archive_sha256": "216108d2cc5fa9b7ef457bc2753408a7093de9dd8545d5214801fe82c5d30bb8",
+        "archive_bytes": 13312483,
+        "candidate_verification": "14/14 desktop/mobile current and aliases, no retired requests/errors/overflow, source SHA unchanged, common comments; audio mocked."
       }
     },
     {
@@ -1764,7 +1844,7 @@
           "functional_homologation": "passed_isolated_study",
           "batch": "lote-07",
           "approved_html_archive": "https://drive.google.com/file/d/1gZLOTyJtg61NFB0q1GSixPCyIDAcZazf/view",
-          "archive_status": "sha256_remote_verified",
+          "archive_status": "private_drive_package_and_git_history_sha_verified",
           "integration_status": "integrated_release_live_verified",
           "work_record_commit": "b1714236832346926f38c3721cdee10597c245d9",
           "integration_prepared": true,
@@ -1783,11 +1863,17 @@
             "legacy_hidden": true,
             "source_sha256_match": true,
             "audio_ready_state": 4
-          }
+          },
+          "public_availability": "retired_pending_pages_verification",
+          "retired_public_paths": [
+            "audit/lote-07/approved/p-8458747309726566818.html.part1",
+            "audit/lote-07/approved/p-8458747309726566818.html.part2",
+            "audit/lote-07/approved/p-8458747309726566818.html.part3",
+            "audit/lote-07/approved/p-8458747309726566818.html.part4"
+          ]
         }
       ],
       "render_path": "assets/aprovados/p-8458747309726566818-estudo04-raiva-20261227.html",
-      "previous_version_optin": "?estudo=dimitri-estudo-02#p-8458747309726566818",
       "public_verification": {
         "commit": "4c8a0f631534fd3a4883afc4ac5fe7c1ee147a12",
         "pages_run": 52189659134,
@@ -1805,6 +1891,27 @@
           "route": "?estudo=dimitri-estudo-02#p-8458747309726566818",
           "status": "public_render_verified_previous_sha"
         }
+      },
+      "previous_version_route": "?estudo=dimitri-estudo-02#p-8458747309726566818",
+      "previous_version_route_behavior": "opens_current_edition_pending_pages_verification",
+      "historical_prior_version_verification": {
+        "route": "?estudo=dimitri-estudo-02#p-8458747309726566818",
+        "status": "public_render_verified_previous_sha"
+      },
+      "edition_retirement": {
+        "policy": "Prompt Mestre §14",
+        "date": "2026-12-27",
+        "retired_public_paths": [
+          "audit/lote-07/approved/p-8458747309726566818.html.part1",
+          "audit/lote-07/approved/p-8458747309726566818.html.part2",
+          "audit/lote-07/approved/p-8458747309726566818.html.part3",
+          "audit/lote-07/approved/p-8458747309726566818.html.part4"
+        ],
+        "previous_sha256": "22b2e64ce3ce037cf42d061d0d79c4053a08ddfacd09e4f25bace7366782a253",
+        "status": "pending_pages_verification",
+        "archive_sha256": "216108d2cc5fa9b7ef457bc2753408a7093de9dd8545d5214801fe82c5d30bb8",
+        "archive_bytes": 13312483,
+        "candidate_verification": "14/14 desktop/mobile current and aliases, no retired requests/errors/overflow, source SHA unchanged, common comments; audio mocked."
       }
     },
     {
@@ -4647,11 +4754,15 @@
             "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
             "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
           },
-          "integration_status": "integrated_release_live_verified"
+          "integration_status": "integrated_release_live_verified",
+          "public_availability": "retired_pending_pages_verification",
+          "archive_status": "private_drive_package_and_git_history_sha_verified",
+          "retired_public_paths": [
+            "assets/aprovados/p-6753443650622301942.html"
+          ]
         }
       ],
       "archive_status": "two_private_drive_copies_verified_against_approval",
-      "previous_version_optin": "?estudo=bildungsroman-estudo-01#p-6753443650622301942",
       "public_verification": {
         "commit": "5f51e0ce241f55a2160fb91336ba6db12211afc5",
         "pages_run": 52188194658,
@@ -4669,6 +4780,26 @@
           "route": "?estudo=bildungsroman-estudo-01#p-6753443650622301942",
           "status": "public_render_verified_previous_sha"
         }
+      },
+      "previous_version_route": "?estudo=bildungsroman-estudo-01#p-6753443650622301942",
+      "previous_version_route_behavior": "opens_current_edition_pending_pages_verification",
+      "historical_prior_version_verification": {
+        "commit": "5a0dabd831a8f5f22d53db3a4a020473e6f63ca9",
+        "pages_run": 52188593053,
+        "route": "?estudo=bildungsroman-estudo-01#p-6753443650622301942",
+        "status": "public_render_verified_previous_sha"
+      },
+      "edition_retirement": {
+        "policy": "Prompt Mestre §14",
+        "date": "2026-12-27",
+        "retired_public_paths": [
+          "assets/aprovados/p-6753443650622301942.html"
+        ],
+        "previous_sha256": "8ad373a307dcf9f240431820e0ce6dd9650d81a47b51a15e33df7cbca9483c55",
+        "status": "pending_pages_verification",
+        "archive_sha256": "216108d2cc5fa9b7ef457bc2753408a7093de9dd8545d5214801fe82c5d30bb8",
+        "archive_bytes": 13312483,
+        "candidate_verification": "14/14 desktop/mobile current and aliases, no retired requests/errors/overflow, source SHA unchanged, common comments; audio mocked."
       }
     },
     {
@@ -4826,11 +4957,15 @@
             ],
             "status": "render_verified",
             "audio_network": "All real audio playback blocked, stub controls; unchanged embedded user-authorized file retained."
-          }
+          },
+          "public_availability": "retired_pending_pages_verification",
+          "archive_status": "private_drive_package_and_git_history_sha_verified",
+          "retired_public_paths": [
+            "assets/aprovados/p-2106451031212857194-estudo03-campo-de-visao.html"
+          ]
         }
       ],
       "archive_status": "two_private_drive_copies_verified_against_approval",
-      "previous_version_optin": "?estudo=castanhas-estudo-03#p-2106451031212857194",
       "public_verification": {
         "commit": "5f51e0ce241f55a2160fb91336ba6db12211afc5",
         "pages_run": 52188194658,
@@ -4848,6 +4983,26 @@
           "route": "?estudo=castanhas-estudo-03#p-2106451031212857194",
           "status": "public_render_verified_previous_sha"
         }
+      },
+      "previous_version_route": "?estudo=castanhas-estudo-03#p-2106451031212857194",
+      "previous_version_route_behavior": "opens_current_edition_pending_pages_verification",
+      "historical_prior_version_verification": {
+        "commit": "5a0dabd831a8f5f22d53db3a4a020473e6f63ca9",
+        "pages_run": 52188593053,
+        "route": "?estudo=castanhas-estudo-03#p-2106451031212857194",
+        "status": "public_render_verified_previous_sha"
+      },
+      "edition_retirement": {
+        "policy": "Prompt Mestre §14",
+        "date": "2026-12-27",
+        "retired_public_paths": [
+          "assets/aprovados/p-2106451031212857194-estudo03-campo-de-visao.html"
+        ],
+        "previous_sha256": "446feb7332d8870858c3b265a69d666c5669fa459a31f2eb92eea30b567c894c",
+        "status": "pending_pages_verification",
+        "archive_sha256": "216108d2cc5fa9b7ef457bc2753408a7093de9dd8545d5214801fe82c5d30bb8",
+        "archive_bytes": 13312483,
+        "candidate_verification": "14/14 desktop/mobile current and aliases, no retired requests/errors/overflow, source SHA unchanged, common comments; audio mocked."
       }
     },
     {
@@ -4894,11 +5049,15 @@
             "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
             "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
           },
-          "integration_status": "integrated_release_live_verified"
+          "integration_status": "integrated_release_live_verified",
+          "public_availability": "retired_pending_pages_verification",
+          "archive_status": "private_drive_package_and_git_history_sha_verified",
+          "retired_public_paths": [
+            "assets/aprovados/p-491042961358359960.html"
+          ]
         }
       ],
       "archive_status": "two_private_drive_copies_verified_against_approval",
-      "previous_version_optin": "?estudo=rei-persa-estudo-01#p-491042961358359960",
       "public_verification": {
         "commit": "61cfef269b5580a4a286c5a31e1d46879b75428f",
         "pages_run": 52199868903,
@@ -4914,6 +5073,24 @@
           "route": "?estudo=rei-persa-estudo-01#p-491042961358359960",
           "status": "public_render_verified_previous_sha"
         }
+      },
+      "previous_version_route": "?estudo=rei-persa-estudo-01#p-491042961358359960",
+      "previous_version_route_behavior": "opens_current_edition_pending_pages_verification",
+      "historical_prior_version_verification": {
+        "route": "?estudo=rei-persa-estudo-01#p-491042961358359960",
+        "status": "public_render_verified_previous_sha"
+      },
+      "edition_retirement": {
+        "policy": "Prompt Mestre §14",
+        "date": "2026-12-27",
+        "retired_public_paths": [
+          "assets/aprovados/p-491042961358359960.html"
+        ],
+        "previous_sha256": "95e07e97ce535706380f8ab1555da91eea8e001c2bbb65f6a8d4da78931f4dbd",
+        "status": "pending_pages_verification",
+        "archive_sha256": "216108d2cc5fa9b7ef457bc2753408a7093de9dd8545d5214801fe82c5d30bb8",
+        "archive_bytes": 13312483,
+        "candidate_verification": "14/14 desktop/mobile current and aliases, no retired requests/errors/overflow, source SHA unchanged, common comments; audio mocked."
       }
     },
     {
