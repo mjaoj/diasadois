@@ -51,6 +51,7 @@ function normalize(root,id){
  }
  for(const e of root.querySelectorAll('button,a,footer span,footer small,footer p,aside small,header small')){
   if(e===document.getElementById('focus')||e.closest('#common-comments')||e.closest('article.prose,.original-prose'))continue;
+  if(id==='p-4500720981578299805'&&root.nodeType===9&&e.matches('button.mode2'))continue;
   const t=e.textContent.trim().replace(/\s+/g,' '),label=e.getAttribute('aria-label')||'';
   if(hiddenPresentation.test(t)||/^(?:publicação|postagem) (?:anterior|próxima)$/i.test(label))hide(e);
  }
