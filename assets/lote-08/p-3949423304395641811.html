@@ -1,61 +1,115 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Last Romance — Dias a Dois</title>
 <style>
-:root{--ink:#24232a;--accent:#ce442b;--paper:#faf9f5;--canvas:#fff;--head:64px;--player:72px;--field:46%;color:var(--ink);background:var(--canvas);font-family:Arial,Helvetica,sans-serif}
-*{box-sizing:border-box}html{scroll-padding-top:calc(var(--head) + 12px)}body{margin:0}button,a{color:inherit}button{font:inherit;cursor:pointer}a{text-decoration-thickness:1px;text-underline-offset:3px}
-header{height:var(--head);position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 clamp(18px,4vw,58px);border-bottom:1px solid #dedcd6;background:#fff}
-header .brand{font-size:21px;font-weight:750;letter-spacing:-.055em;text-decoration:none;white-space:nowrap}nav{display:flex;gap:22px;align-items:center;font-size:13px}nav a{text-decoration:none}nav button{border:1px solid #b9b7b0;background:transparent;padding:8px 13px;border-radius:40px;font-size:12px;white-space:nowrap}
-.layout{display:grid;grid-template-columns:var(--field) minmax(0,1fr);min-height:calc(100dvh - var(--head) - var(--player))}
-.field{position:sticky;top:var(--head);height:calc(100dvh - var(--head) - var(--player));min-height:0;align-self:start;padding:clamp(29px,4vw,64px);display:grid;grid-template-rows:auto minmax(0,1fr);border-right:1px solid #ddd9d0;background:var(--paper);overflow:hidden;gap:14px}
-.ident{position:relative;z-index:2}.ident h1{font-size:clamp(38px,5.5vw,92px);line-height:.87;font-weight:500;letter-spacing:-.076em;margin:0 0 19px;font-family:Arial,Helvetica,sans-serif}.ident h1 .line{display:block}.ident h1 .line:first-child{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:400;letter-spacing:-.07em}.by{font-size:12px;letter-spacing:.06em;font-weight:600;display:flex;gap:14px;flex-wrap:wrap}.by time{font-weight:400;color:#68656b;letter-spacing:0}
-.graphic{height:100%;width:100%;min-height:0;display:flex;align-items:center;justify-content:center}.graphic svg{display:block;width:100%;height:100%;max-height:390px;overflow:visible}
-.read{min-width:0;padding:clamp(40px,7vw,110px) clamp(35px,6.8vw,105px) 0;display:flex;flex-direction:column;align-items:flex-start}
-#author-body{font-family:Georgia,'Times New Roman',serif;font-size:clamp(19px,1.75vw,25px);line-height:1.66;max-width:36em;overflow-wrap:anywhere;display:block;width:100%;padding-bottom:calc(22vh + 90px)}
-#author-body a{text-decoration-color:var(--accent);text-underline-offset:4px}
-#author-body span[style*="italic"]{font-size:1.12em;line-height:1.5;color:#6e3024}
-.player{position:fixed;bottom:0;left:0;right:0;z-index:7;min-height:var(--player);padding:9px clamp(18px,4vw,58px);display:flex;align-items:center;gap:20px;background:#fff;border-top:1px solid #dedcd6}.player strong{font-size:12px;letter-spacing:.025em;white-space:nowrap}.player button{font-size:12px;white-space:nowrap;background:white;border:1px solid #b9b7b0;padding:7px 10px;border-radius:30px}.player audio{width:100%;max-width:650px;height:45px;min-width:0}
-footer{padding:20px clamp(18px,4vw,58px) calc(var(--player) + 20px);border-top:1px solid #dedcd6;font-size:11px;color:#64616a}
-body.read-only .layout{display:block}body.read-only .field{position:relative;top:auto;height:auto;overflow:visible;border:0;background:var(--canvas);padding:40px clamp(24px,8vw,110px) 0;max-width:900px;margin:auto}body.read-only .graphic{display:none}body.read-only .ident h1 .line{display:inline}body.read-only .ident h1{font-size:clamp(44px,7vw,78px);line-height:1.05}body.read-only .read{max-width:900px;margin:auto;padding:34px clamp(24px,8vw,110px) 0}
-@media(max-width:760px){:root{--head:52px;--player:66px}header{padding:0 14px;gap:8px}header .brand{font-size:19px}nav{gap:11px;font-size:11px}nav .wide{display:none}nav button{padding:7px 10px;font-size:11px}.layout{display:block}.field{top:var(--head);height:calc((100dvh - var(--head) - var(--player)) * .30);min-height:116px;z-index:4;width:100%;padding:14px 19px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);align-items:center;gap:8px;border-right:0;border-bottom:1px solid #ddd9d0}.ident h1{font-size:clamp(27px,7.5vw,52px);margin-bottom:9px;line-height:.91}.by{font-size:10px;gap:5px;display:block}.by time{display:block;margin-top:3px}.graphic svg{max-height:100%;height:100%}.read{padding:30px 23px 0}#author-body{font-size:19px;padding-bottom:calc(23vh + 82px)}.player{padding:7px 13px;gap:9px}.player strong{display:none}.player button{font-size:11px;padding:6px 8px}.player audio{max-width:none}body.read-only .field{display:block;min-height:0;padding-top:26px}}
-@media(max-height:480px) and (orientation:landscape){:root{--head:48px;--player:56px}.field{position:relative;top:auto;height:280px;min-height:0}.player audio{height:40px} .layout{min-height:unset}}
-@media(max-width:300px){nav a{display:none}.field{padding:9px 12px}.by time{font-size:9px}.read{padding-left:17px;padding-right:17px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style><style>body>header{justify-content:flex-end!important}body>header nav{margin-left:auto}html,body{overscroll-behavior-y:auto}</style></head><body data-dad-approved-source="625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d">
-<header><nav><button id="view" type="button">Só conteúdo</button></nav></header>
-<main class="layout"><aside class="field"><div class="ident"><h1><span class="line">Last</span> <span class="line">Romance</span></h1><div class="by">Angelus <time datetime="2008-11-29">29/11/2008</time></div></div><div class="graphic" aria-hidden="true"><svg viewbox="0 0 480 420" preserveaspectratio="xMidYMid meet">
-<polyline id="ribbon-a" fill="none" stroke="#24232a" stroke-width="59" stroke-linejoin="bevel" stroke-linecap="butt" points="100,98 205,98 205,177 302,177 302,240 390,240"></polyline>
-<polyline id="ribbon-b" fill="none" stroke="#ce442b" stroke-width="35" stroke-linejoin="bevel" stroke-linecap="butt" points="100,165 151,165 151,258 249,258 249,322 390,322"></polyline>
-</svg></div></aside>
-<article class="read"><div id="author-body" data-source-id="p-3949423304395641811"><a href="http://www2.uol.com.br/loshermanos/">Hermanos</a> are one of those rock solid bands which, because of all the thought and all the work they put into their songs, deserve a sure status of local heroes. It's no wonder why you have people like <a href="http://uk.youtube.com/watch?v=jBE_v7C_D1E">Maria João</a> and <a href="http://uk.youtube.com/watch?v=addhIndFp0U">Maria Rita</a> covering their stuff, and with arguably lesser outputs. And yet again, like Silo, they are some of most underrated people out there - actually they don't even exist anymore. Most people here in Portugal only know them because of the hit single <a href="http://uk.youtube.com/watch?v=QaZxIam4xl4">Ana Júlia</a> and are completely astray about anything else.<br><br>So what makes these guys so good? Okay, just bear for one moment the structure of <a href="http://rapidshare.com/files/168469338/04__ltimo_Romance.mp3">Last Romance</a>. The vocal melody is simply other-wordly. And the lyrics, boy, these lyrics will kill you! Just check out this shit:<br><br><span style="font-style:italic;">And just by seeing you I think about changing - uh uh uh - my TV player as a way of taking you somewhere you might want to go to and to go with the wind and to both of us to leave home is to take a stride.</span><br><br>Wow! Is this poetry or something? How many solid rock guys will you have making lyrics of this calibre? Okay okay, maybe Dave Matthews, I'll grant you that. But not much more people.<br><br>And what about the beautifully saint-exupéryan verses of <a href="http://rapidshare.com/files/168867547/09_Al_m_do_Que_Se_V_.mp3">Beyond What We Can See</a>:<br><br><span style="font-style:italic;">Fetch one more for dinner tonight, for today I'm going there to see you, take the sound off that TV so that we may talk.</span><br><br>Boy, can these guys play with simple people's concepts! The whole thing is so melodically and rhythmically articulated, and the small ensemble arrangements are so in-your-face culminating in the beautifully spacious coda. Boy, can you not see the beauty in these guys' work?<br><br>04/08/08</div></article>
-</main><div class="player"><button type="button" id="main-audio">Áudio original</button><strong id="track-name">Last Romance</strong><audio id="player" controls preload="metadata" data-original="http://www.archive.org/download/LastRomance/LastRomance.mp3" data-related="http://www.archive.org/download/LastRomance/LastRomance_vbr.m3u" src="../../media/local/audio/e8ebf216b6049610aa9dfc6d649f069b3cda83bbf728ab9429dde68b8fc9bdb0.mp3"></audio></div>
-<footer>Dias a Dois</footer>
-<script type="application/octet-stream" id="track-1" data-original="http://rapidshare.com/files/168469338/04__ltimo_Romance.mp3" data-sha256="981053be58699e583586cff8b590c82d92ea3e8af15309df815a2507667ee34c" data-published="../../media/local/audio/981053be58699e583586cff8b590c82d92ea3e8af15309df815a2507667ee34c.mp3"></script>
-<script type="application/octet-stream" id="track-2" data-original="http://rapidshare.com/files/168867547/09_Al_m_do_Que_Se_V_.mp3" data-sha256="b84c493cc3de85cd918d2b2864538f30f79f43c3e0819f98d8e3c87bfa61a505" data-published="../../media/local/audio/b84c493cc3de85cd918d2b2864538f30f79f43c3e0819f98d8e3c87bfa61a505.mp3"></script>
-<script>
-(() => {
-const body=document.getElementById('author-body'), mode=document.getElementById('view'),a=document.getElementById('ribbon-a'),b=document.getElementById('ribbon-b');
-const player=document.getElementById('player'), mainSrc=player.getAttribute('src'), trackName=document.getElementById('track-name'), mainButton=document.getElementById('main-audio');
-let current='main';
-function playTrack(key,label,src){if(current===key){if(player.paused)player.play().catch(()=>{});else player.pause();return}player.pause();current=key;trackName.textContent=label;player.setAttribute('aria-label',label);player.src=src;player.play().catch(()=>{});}
-mainButton.addEventListener('click',()=>playTrack('main','Last Romance',mainSrc));
-for(const [id,label] of [['track-1','Último Romance'],['track-2','Além do Que Se Vê']]){let data=document.getElementById(id);let link=Array.from(body.querySelectorAll('a')).find(a=>a.getAttribute('href')===data.dataset.original); if(!link)throw Error('Audio source link not found'); link.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();playTrack(id,label,data.dataset.published)});link.title='Escutar '+label;}
-const states=[
-[[[100,98],[205,98],[205,177],[302,177],[302,240],[390,240]],[[100,165],[151,165],[151,258],[249,258],[249,322],[390,322]]],
-[[[60,105],[172,105],[172,262],[285,262],[285,138],[420,138]],[[60,170],[116,170],[116,323],[345,323],[345,207],[420,207]]],
-[[[64,127],[164,127],[202,186],[278,186],[317,128],[416,128]],[[64,278],[164,278],[202,219],[278,219],[317,278],[416,278]]],
-[[[70,90],[143,90],[143,205],[240,205],[240,310],[410,310]],[[70,325],[170,325],[170,245],[310,245],[310,121],[410,121]]],
-[[[55,125],[172,125],[210,65],[274,65],[310,125],[425,125]],[[55,292],[172,292],[210,352],[274,352],[310,292],[425,292]]],
-[[[40,91],[129,91],[179,57],[300,57],[350,91],[440,91]],[[40,331],[129,331],[179,365],[300,365],[350,331],[440,331]]]
-];
-const anchors=['So what makes','And just by seeing','Wow! Is this','Fetch one more','Boy, can these guys'];
-const walker=document.createTreeWalker(body,NodeFilter.SHOW_TEXT);const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);const ranges=anchors.map(t=>{let n=nodes.find(x=>x.data.includes(t));if(!n)throw Error('Source anchor mismatch: '+t);let r=document.createRange();let at=n.data.indexOf(t);r.setStart(n,at);r.setEnd(n,at+t.length);return r});
-const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-const ease=x=>x*x*(3-2*x);
-let pending=false;
-function draw(){pending=false;let f=0;if(!document.body.classList.contains('read-only')&&!reduced.matches){let top=document.querySelector('.field').getBoundingClientRect();let line=innerWidth<=760?Math.min(innerHeight-90,top.bottom+Math.max(28,(innerHeight-top.bottom-80)*.32)):innerHeight*.53;let ys=ranges.map(r=>r.getBoundingClientRect().top);let prev=body.getBoundingClientRect().top;for(let i=0;i<ys.length;i++){let end=ys[i]; if(line>=end){f=i+1;prev=end;continue}f=i+Math.max(0,Math.min(1,(line-prev)/Math.max(1,end-prev)));break}if(innerHeight+scrollY>=document.documentElement.scrollHeight-3)f=5}
-let j=Math.min(states.length-1,Math.floor(f)),k=Math.min(states.length-1,j+1),t=ease(f-j);
-[a,b].forEach((el,c)=>el.setAttribute('points',states[j][c].map((p,i)=>p.map((v,d)=>(v+(states[k][c][i][d]-v)*t).toFixed(2)).join(',')).join(' ')));document.body.dataset.compositionState=f.toFixed(3);
+:root{--ink:#1d1c1f;--soft:#77736c;--paper:#f7f5ef;--page:#fdfcf9;--line:#dcd8ce;--head:58px}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--page);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:var(--ink);text-underline-offset:4px;text-decoration-thickness:1px}a:visited,a:hover{color:var(--ink)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+header{position:fixed;inset:0 0 auto;height:var(--head);z-index:9;background:var(--paper);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:0 24px}
+header .brand{font-weight:700;font-size:17px;text-decoration:none}.brand i{font-family:Georgia,serif;font-weight:400}
+nav{display:flex;gap:26px;font-size:13px}nav a{text-decoration:none}
+main{display:grid;grid-template-columns:42% 1fr;padding-top:var(--head)}
+#side{position:sticky;top:var(--head);height:calc(100dvh - var(--head));align-self:start;background:var(--paper);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:34px clamp(22px,3.4vw,52px) 30px;z-index:3}
+#tracks{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px;min-height:0;transition:gap 2.4s ease}
+.t{display:grid;grid-template-columns:26px 1fr auto;column-gap:10px;align-items:baseline}
+.t .go{font-size:11px;text-align:left;align-self:center;height:26px}
+.t .name{font:italic 19px Georgia,serif}.t .name small{font:11px Arial;color:var(--soft);margin-left:9px}
+.t time{font-size:11px;color:var(--soft);font-variant-numeric:tabular-nums}
+.t canvas{grid-column:2/4;width:100%;height:24px;cursor:pointer;margin-top:6px;transition:height .9s ease}
+.t.on canvas{height:96px}
+.coda #tracks{gap:6vh}.coda .t canvas,.coda .t.on canvas{height:13vh;transition-duration:2.4s}
+#ident{border-top:1px solid var(--ink);padding-top:14px}
+h1{font:400 clamp(30px,3.6vw,54px)/1 Georgia,serif;letter-spacing:-.02em;white-space:nowrap}h1 i{margin-right:.04em}
+.meta{font-size:12px;color:var(--soft);margin-top:10px;display:flex;gap:14px}.meta a{color:var(--ink)}
+article{padding:44px clamp(26px,5.5vw,90px) 46vh;font:20px/1.62 Georgia,serif}
+#body{max-width:33em}.g{display:block;height:.62em}
+.verse{display:block;position:relative;font-size:clamp(24px,2.45vw,37px);line-height:1.34;letter-spacing:-.008em;cursor:pointer;margin:.25em 0;padding-left:22px}
+.verse::before,.verse::after{content:"";position:absolute;left:0;top:.2em;width:2px}
+.verse::before{bottom:.2em;background:var(--line)}
+.verse::after{height:calc((100% - .4em)*var(--p,0));background:var(--ink)}
+.blocked .t.on .name::after{content:"toque para ouvir";font:11px Arial;color:var(--ink);margin-left:12px;border-bottom:1px solid}
+.ref::after{content:"▷";font-size:.62em;margin-left:.35em;display:inline-block}.ref.playing::after{content:"❙❙"}
+body.plain main{display:block}body.plain #side{height:auto;padding:14px 24px;border:0;border-bottom:1px solid var(--line);display:block}
+body.plain #tracks{display:block}body.plain .t:not(.on){display:none}body.plain .t.on canvas{height:22px}
+body.plain #ident{border:0;display:flex;gap:18px;align-items:baseline;padding-top:8px}body.plain h1{font-size:24px}
+body.plain article{margin:auto;max-width:800px}
+@media(max-width:760px){
+:root{--head:50px}header{padding:0 14px}nav{gap:14px;font-size:12px}
+main{display:block}
+#side,body.plain #side{height:max(176px,30dvh);position:sticky;border-right:0;border-bottom:1px solid var(--line);padding:10px 18px;display:flex;flex-direction:column;overflow:hidden}
+#ident{order:-1}
+#tracks{flex:1;gap:0;justify-content:center}
+.t:not(.on) canvas{display:none}.t .name{font-size:15px}.t:not(.on){opacity:.62}.t .go{height:22px}
+.t.on canvas,body.plain .t.on canvas{height:34px;margin:2px 0 4px}
+#ident{border:0;padding:0;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+h1{font-size:24px}.meta{margin:0;font-size:11px;gap:9px}
+.coda #tracks{gap:0}.coda .t canvas,.coda .t.on canvas{display:block;height:21px;margin:0}.coda .t .name,.coda .t time,.coda .t .go{display:none}.coda #tracks .t{opacity:1;padding:3px 0}
+article{padding:24px 22px 50vh;font-size:18px}.verse{font-size:23px;padding-left:16px}
 }
-function update(){if(!pending){pending=true;requestAnimationFrame(draw)}}scrollTo(0,0); addEventListener('scroll',update,{passive:true});addEventListener('resize',update);reduced.addEventListener('change',update);mode.addEventListener('click',()=>{let only=document.body.classList.toggle('read-only');mode.textContent=only?'Ver composição':'Só conteúdo';mode.setAttribute('aria-pressed',String(only));update()});update();
+</style></head><body>
+<header><a class="brand" href="https://mjaoj.github.io/diasadois/home.html" target="_top">dias <i>a</i> dois</a><nav><a href="https://mjaoj.github.io/diasadois/index.html" target="_top">dias</a><a href="https://mjaoj.github.io/diasadois/index.html" target="_top">dois</a><a href="https://mjaoj.github.io/diasadois/index.html" target="_top">índice</a><a href="https://mjaoj.github.io/diasadois/" target="_top">deriva</a></nav></header>
+<main><aside id="side"><div id="tracks"></div><div id="ident"><h1><i>Last</i> Romance</h1><div class="meta"><a href="https://mjaoj.github.io/diasadois/angelus.html" target="_top">Angelus</a><time datetime="2008-11-29">29.11.2008</time><button id="aa" title="Só conteúdo" aria-pressed="false">Aa</button></div></div></aside>
+<article><div id="body"><a target="_blank" rel="noopener" href="http://www2.uol.com.br/loshermanos/">Hermanos</a> are one of those rock solid bands which, because of all the thought and all the work they put into their songs, deserve a sure status of local heroes. It's no wonder why you have people like <a target="_blank" rel="noopener" href="http://uk.youtube.com/watch?v=jBE_v7C_D1E">Maria João</a> and <a target="_blank" rel="noopener" href="http://uk.youtube.com/watch?v=addhIndFp0U">Maria Rita</a> covering their stuff, and with arguably lesser outputs. And yet again, like Silo, they are some of most underrated people out there - actually they don't even exist anymore. Most people here in Portugal only know them because of the hit single <a target="_blank" rel="noopener" href="http://uk.youtube.com/watch?v=QaZxIam4xl4">Ana Júlia</a> and are completely astray about anything else.<span class="g"></span>So what makes these guys so good? Okay, just bear for one moment the structure of <a class="ref" data-t="1" href="#">Last Romance</a>. The vocal melody is simply other-wordly. And the lyrics, boy, these lyrics will kill you! Just check out this shit:<span class="g"></span><em class="verse" data-t="1">And just by seeing you I think about changing - uh uh uh - my TV player as a way of taking you somewhere you might want to go to and to go with the wind and to both of us to leave home is to take a stride.</em><span class="g"></span>Wow! Is this poetry or something? How many solid rock guys will you have making lyrics of this calibre? Okay okay, maybe Dave Matthews, I'll grant you that. But not much more people.<span class="g"></span>And what about the beautifully saint-exupéryan verses of <a class="ref" data-t="2" href="#">Beyond What We Can See</a>:<span class="g"></span><em class="verse" data-t="2">Fetch one more for dinner tonight, for today I'm going there to see you, take the sound off that TV so that we may talk.</em><span class="g"></span>Boy, can these guys play with simple people's concepts! The whole thing is so melodically and rhythmically articulated, and the small ensemble arrangements are so in-your-face culminating in the beautifully spacious coda. Boy, can you not see the beauty in these guys' work?<span class="g"></span>04/08/08</div></article></main>
+<script>
+(()=>{
+const D=[{"n":"Last Romance","a":"Saavedra","d":189.04825,"src":"https://mjaoj.github.io/diasadois/media/local/audio/e8ebf216b6049610aa9dfc6d649f069b3cda83bbf728ab9429dde68b8fc9bdb0.mp3","p":[0.52,0.03,0.339,0.425,0.373,0.141,0.464,0.444,0.17,0.2,0.352,0.268,0.174,0.107,0.652,0.252,0.208,0.242,0.227,0.258,0.26,0.247,0.034,0.41,0.211,0.363,0.349,0.21,0.127,0.24,0.143,0.214,0.326,0.447,0.228,0.302,0.16,0.334,0.274,0.125,0.003,0.403,0.405,0.173,0.196,0.695,0.23,0.299,0.056,0.329,0.294,0.233,0.301,0.333,0.263,0.273,0.142,0.287,0.571,0.256,0.452,0.334,0.431,0.434,0.348,0.528,0.503,0.415,0.361,0.328,0.417,0.416,0.313,0.343,0.629,0.418,0.41,0.561,0.587,0.305,0.282,0.346,0.353,0.281,0.408,0.396,0.338,0.315,0.307,0.287,0.189,0.084,0.107,0.443,0.185,0.227,0.558,0.355,0.241,0.146,0.204,0.136,0.585,0.252,0.343,0.336,0.106,1.0,0.442,0.554,0.54,0.183,0.568,0.615,0.273,0.161,0.493,0.709,0.297,0.57,0.417,0.476,0.269,0.458,0.309,0.304,0.01,0.752,0.483,0.453,0.229,0.6,0.508,0.501,0.245,0.577,0.644,0.326,0.439,0.445,0.52,0.266,0.26,0.241,0.238,0.261,0.263,0.278,0.177,0.001]},{"n":"Último Romance","a":"Los Hermanos","d":265.44,"src":"https://mjaoj.github.io/diasadois/media/local/audio/981053be58699e583586cff8b590c82d92ea3e8af15309df815a2507667ee34c.mp3","p":[0.431,0.368,0.362,0.355,0.34,0.399,0.378,0.522,0.461,0.406,0.416,0.484,0.489,0.563,0.54,0.484,0.432,0.549,0.586,0.59,0.589,0.654,0.527,0.634,0.573,0.581,0.609,0.736,0.698,0.645,0.654,0.711,0.653,0.613,0.651,0.733,0.604,0.651,0.534,0.572,0.665,0.626,0.688,0.647,0.627,0.712,0.627,0.615,0.55,0.7,0.715,0.63,0.644,0.644,0.588,0.355,0.467,0.375,0.444,0.415,0.378,0.616,0.575,0.509,0.46,0.595,0.58,0.675,0.603,0.552,0.499,0.643,0.594,0.64,0.612,0.675,0.551,0.583,0.653,0.665,0.576,0.821,0.739,0.822,0.705,0.778,0.838,0.735,0.884,0.829,0.744,0.711,0.807,0.674,0.819,0.827,0.763,0.779,0.913,0.76,0.815,0.972,0.922,0.915,0.844,0.849,0.832,0.79,0.845,0.77,0.862,0.838,0.89,0.805,0.736,0.406,0.16,0.275,0.606,0.976,0.926,0.805,0.882,0.849,0.916,0.846,0.898,0.907,0.914,0.859,0.771,0.877,0.901,0.896,0.881,0.862,0.906,0.92,0.872,0.966,0.861,0.838,1.0,0.853,0.953,0.949,0.751,0.231,0.014,0.0]},{"n":"Além do Que Se Vê","a":"Los Hermanos","d":230.74675,"src":"https://mjaoj.github.io/diasadois/media/local/audio/b84c493cc3de85cd918d2b2864538f30f79f43c3e0819f98d8e3c87bfa61a505.mp3","p":[0.251,0.232,0.274,0.284,0.311,0.177,0.323,0.362,0.358,0.436,0.477,0.316,0.285,0.36,0.367,0.369,0.388,0.393,0.346,0.382,0.394,0.445,0.498,0.446,0.518,0.383,0.524,0.483,0.448,0.448,0.484,0.509,0.492,0.501,0.467,0.574,0.497,0.351,0.263,0.304,0.386,0.304,0.235,0.424,0.341,0.3,0.339,0.442,0.594,0.686,0.517,0.664,0.556,0.579,0.635,0.562,0.558,0.616,0.617,0.635,0.568,0.623,0.629,0.614,0.61,0.549,0.342,0.392,0.343,0.486,0.544,0.644,0.611,0.533,0.616,0.667,0.646,0.635,0.606,0.763,0.691,0.714,0.727,0.759,0.854,0.775,0.789,0.942,0.778,0.784,0.845,0.809,0.754,0.743,0.904,0.731,0.695,0.849,0.703,0.747,0.797,0.8,0.732,0.802,0.857,0.681,0.769,0.871,0.878,0.811,0.869,1.0,0.653,0.84,0.898,0.802,0.762,0.688,0.763,0.753,0.769,0.715,0.737,0.821,0.804,0.716,0.749,0.769,0.757,0.77,0.65,0.796,0.877,0.794,0.754,0.766,0.804,0.8,0.808,0.633,0.771,0.787,0.772,0.786,0.722,0.756,0.78,0.839,0.202,0.0]}], $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+let cur=0, sel=false, blocked=false; const tried=new Set(), au=new Audio(); au.preload='auto';
+const T=D.map((d,i)=>{
+ const el=document.createElement('div');el.className='t';
+ el.innerHTML=`<button class="go" aria-label="Tocar">▶</button><span class="name">${d.n}<small>${d.a}</small></span><time>${fmt(d.d)}</time><canvas></canvas>`;
+ $('#tracks').append(el);
+ const t={el,d,pos:0,cv:el.querySelector('canvas'),go:el.querySelector('.go')};
+ t.go.onclick=()=>toggle(i);
+ t.cv.onclick=e=>{const r=t.cv.getBoundingClientRect(),at=(e.clientX-r.left)/r.width*d.d;tried.add(i);if(cur===i)au.currentTime=at;else t.pos=at;play(i).catch(()=>{})};
+ new ResizeObserver(()=>draw(t)).observe(t.cv);
+ return t;
+});
+function draw(t){
+ const c=t.cv,w=c.clientWidth,h=c.clientHeight,r=devicePixelRatio||1;if(!w||!h)return;
+ c.width=w*r;c.height=h*r;const x=c.getContext('2d');x.scale(r,r);
+ const k=t.pos/t.d.d,n=t.d.p.length,s=w/n;
+ t.d.p.forEach((v,i)=>{const bh=Math.max(1,v*h);x.fillStyle=(i+.5)/n<=k?'#1d1c1f':'#b3ad9f';x.fillRect(i*s,(h-bh)/2,Math.max(1,s*.46),bh)});
+}
+function state(i){
+ const t=T[i],on=cur===i&&!au.paused,k=t.pos/t.d.d;
+ t.go.textContent=on?'❙❙':'▶';t.go.setAttribute('aria-label',on?'Parar':'Tocar');
+ t.el.querySelector('time').textContent=t.pos?fmt(t.pos):fmt(t.d.d);
+ $$(`.ref[data-t="${i}"]`).forEach(a=>a.classList.toggle('playing',on));
+ $$(`.verse[data-t="${i}"]`).forEach(v=>v.style.setProperty('--p',k));
+ draw(t);
+}
+function select(i){
+ if(sel&&cur===i)return;const old=cur;au.pause();cur=i;sel=true;
+ au.src=D[i].src+(T[i].pos>0&&T[i].pos<T[i].d.d-1?'#t='+T[i].pos.toFixed(2):'');
+ T.forEach((t,j)=>t.el.classList.toggle('on',j===i));state(old);state(i);
+}
+au.addEventListener('timeupdate',()=>{if(au.currentTime>0)T[cur].pos=au.currentTime;state(cur)});
+for(const n of ['play','pause','ended'])au.addEventListener(n,()=>state(cur));
+au.addEventListener('playing',()=>{blocked=false;document.body.classList.remove('blocked')});
+function play(i){select(i);return au.play()}
+function toggle(i){tried.add(i);if(cur===i&&!au.paused)au.pause();else play(i).catch(()=>{})}
+$$('.ref,.verse').forEach(e=>e.addEventListener('click',ev=>{ev.preventDefault();toggle(+e.dataset.t)}));
+$('#aa').onclick=e=>{const p=document.body.classList.toggle('plain');e.target.title=p?'Ver composição':'Só conteúdo';e.target.setAttribute('aria-pressed',p)};
+// a gravação devida é a da última referência que a leitura alcançou
+function due(){
+ let n=0;if(scrollY<=40)return n;
+ const side=$('#side').getBoundingClientRect(),top=innerWidth<=760?side.bottom:side.top;
+ const line=top+(innerHeight-top)*.3;
+ $$('.ref').forEach(a=>{if(a.getBoundingClientRect().top<line)n=+a.dataset.t});return n;
+}
+function auto(i){
+ if(tried.has(i))return;tried.add(i);
+ play(i).catch(e=>{if(e.name==='NotAllowedError'){tried.delete(i);blocked=true;document.body.classList.add('blocked')}});
+}
+function read(){
+ const i=due();if(i>=cur)auto(i);
+ document.body.classList.toggle('coda',scrollY>200&&innerHeight+scrollY>=document.documentElement.scrollHeight-innerHeight*.18);
+}
+addEventListener('scroll',read,{passive:true});addEventListener('resize',read);
+auto(due());
+// se o navegador reteve o som, o primeiro gesto em qualquer ponto solta-o
+const free=e=>{if(!blocked||e.target.closest?.('button,canvas,a,.verse'))return;blocked=false;auto(Math.max(cur,due()))};
+for(const n of ['click','pointerup','touchend','keydown'])addEventListener(n,free);
 })();
 </script></body></html>
