@@ -104,7 +104,7 @@ function toggle(roots,id){
  if(id==='p-5176382227849641691'&&roots.some(root=>root.querySelector('#aa.dad-right-aa'))){removeToggle();return}
  if(id==='p-3437266012289396189'&&roots.some(root=>root.querySelector('#mode.dad-rosas-aa'))){removeToggle();return}
  if(['p-5165066304768561509','letter'].includes(id)&&roots.some(root=>root.querySelector('button.aa'))){removeToggle();return}
- if(['p-6123789445828786631','p-421265135769930307','p-156143166709419981','p-6251190246813657406','p-8954135389489649908','p-6796195907213985036','p-1631294835053839642','p-663983606375899593','p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598','p-3790341417888999502','p-990727968734429900'].includes(id)&&roots.some(root=>root.querySelector('#aa'))){removeToggle();return}
+ if(['p-3433580782782963746','p-6123789445828786631','p-421265135769930307','p-156143166709419981','p-6251190246813657406','p-8954135389489649908','p-6796195907213985036','p-1631294835053839642','p-663983606375899593','p-1663457707945711118','p-4579250933649195539','p-839215230816808744','p-8829597443547141797','p-1798082612882213234','p-1631626455689249598','p-3790341417888999502','p-990727968734429900'].includes(id)&&roots.some(root=>root.querySelector('#aa'))){removeToggle();return}
  const focus=document.body.classList.contains('focus'),post=window.DAD_POSTS?.find(x=>x.id===id);const active=document.querySelector('main>.page:not([hidden])');if(!post||active?.hasAttribute('data-pending-composition')){removeToggle();return}
  let target=null,fallback=false;
  const ordered=[...roots].reverse();
