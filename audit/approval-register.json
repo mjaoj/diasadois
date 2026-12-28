@@ -2189,7 +2189,7 @@
       "integration_status": "integrated_revision_pending_pages",
       "integration_prepared": true,
       "port_evidence": {
-        "render_sha256": "8f0e16745df0a2b790e3b8486c68fce253fd14cbbe73b67eb4a4512cce1ce661",
+        "render_sha256": "e59104d014797e6123359ae1c7b67bdc89abe89d9ddb153efe593581ed98e552",
         "assets": [
           {
             "path": "media/local/audio/0e1ed2bc6c5940e99e2ea531e8345e77ba0c217b8b02f7ba6c37c9343d679a08.mp3",
@@ -2202,9 +2202,12 @@
             "bytes": 7573333
           }
         ],
-        "test": "Chromium em 1280 e 390 px, tentativa automática concedida/bloqueada simulada sem reproduzir a mídia, vídeo chamado no fim do áudio, Aa, menu único, sem módulo antigo."
+        "test": "Chromium em 1280 e 390 px, tentativa automática concedida/bloqueada simulada sem reproduzir a mídia, vídeo chamado no fim do áudio, Aa, menu único, sem módulo antigo.",
+        "historical_render_sha256": "8f0e16745df0a2b790e3b8486c68fce253fd14cbbe73b67eb4a4512cce1ce661",
+        "render_bytes": 386978,
+        "path_correction": "Existing active mobile-video derivative path verified; no change to current HTML or media."
       },
-      "render_path": "assets/lote-09/p-6790962272696797424-medo-estudo02-rev1.html?v=medo-nevoeiro-rev1-20261225",
+      "render_path": "assets/lote-09/p-6790962272696797424-medo-estudo02-rev1-video-mobile.html?v=medo-video-mobile-20261225",
       "previous_approvals": [
         {
           "approved_version": "Estudo 01",
@@ -2224,9 +2227,30 @@
             "audio_ready_state": 4,
             "content_only_mode": true,
             "composition_return": true
-          }
+          },
+          "public_availability": "retired_pending_pages_verification",
+          "retired_public_paths": [
+            "audit/lote-07/approved/p-6790962272696797424.html.part1",
+            "audit/lote-07/approved/p-6790962272696797424.html.part2",
+            "audit/lote-07/approved/p-6790962272696797424.html.part3"
+          ],
+          "archive_status": "private_drive_zip_and_git_history_sha_verified"
         }
-      ]
+      ],
+      "historical_render_path": "assets/lote-09/p-6790962272696797424-medo-estudo02-rev1.html?v=medo-nevoeiro-rev1-20261225",
+      "edition_retirement": {
+        "policy": "Prompt Mestre §14",
+        "date": "2026-12-27",
+        "retired_public_paths": [
+          "audit/lote-07/approved/p-6790962272696797424.html.part1",
+          "audit/lote-07/approved/p-6790962272696797424.html.part2",
+          "audit/lote-07/approved/p-6790962272696797424.html.part3"
+        ],
+        "status": "pending_pages_verification",
+        "archive_sha256": "a8045e39c524e230e542948fd3029e079a047ac3aa9a08815fc770937c1c55b8",
+        "archive_bytes": 3077116,
+        "candidate_verification": "2/2 headless desktop/mobile, query legacy-style sanitized, current source SHA unchanged, one simulated autoplay, old runner absent, no errors/retired requests"
+      }
     },
     {
       "id": "p-786208632970583564",
