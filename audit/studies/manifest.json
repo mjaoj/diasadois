@@ -3617,6 +3617,170 @@
         "conclusion": "success",
         "public_browser": "Pages 51679469659 completed/success; navegador público 2/2 desktop/mobile, SHA fonte HTTP e DOM exata, áudio local HEAD HTTP200 audio/mp3 1268133 B, um autoplay simulado, pausa/retomada, Aa sem reiniciar e seek teclado End 180,56s; sem overflow/exceções, requisições sonoras bloqueadas."
       }
+    },
+    {
+      "post_id": "p-4103520854312803644",
+      "title": "A Sorrir",
+      "variant_id": "estudo-06-olhos",
+      "variant_name": "Estudo 06 — Olhos",
+      "date": "2026-12-27",
+      "state": "integrated",
+      "approved": true,
+      "approved_on": "2026-12-27",
+      "author_decision": "Substituição explícita pelo HTML anexado por Miguel às 22h13; uma edição pública conforme Prompt Mestre §14.",
+      "integrated": true,
+      "html": {
+        "file": "A-Sorrir-Estudo-06-Olhos.html",
+        "sha256": "b113d19f0afd950ae22e78db524140b8cf3c17453cedc2cc6ccd9bbe76a1a2b0",
+        "bytes": 1108476,
+        "archive": [
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-27",
+            "verified_sha256": "b113d19f0afd950ae22e78db524140b8cf3c17453cedc2cc6ccd9bbe76a1a2b0",
+            "verified_bytes": 1108476,
+            "shared": false
+          },
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-27",
+            "verified_sha256": "b113d19f0afd950ae22e78db524140b8cf3c17453cedc2cc6ccd9bbe76a1a2b0",
+            "verified_bytes": 1108476
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "11/11 parágrafos, 5878 caracteres literalmente iguais ao corpus data/posts-3.js, após decodificação técnica de HTML e remoção de quatro metarótulos de imagem; nomes, autoria, data, categoria e âncora de áudio preservados; 0 comentários originais."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "file": "54.jpg",
+          "path": "media/local/photos/5b809b7092dd551b9cdfb5a3c91f31da63d5d6de5e77fa3ecc18904783810292.jpg",
+          "bytes": 24313,
+          "sha256": "5b809b7092dd551b9cdfb5a3c91f31da63d5d6de5e77fa3ecc18904783810292",
+          "git_blob": "010f5ff933915517cfb5c952dde61c9090122720",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "55.jpg",
+          "path": "media/local/photos/c283210928b2d1ff783420f52634ffe269a70bb4962430d4b73e5b4f9654aba6.jpg",
+          "bytes": 25953,
+          "sha256": "c283210928b2d1ff783420f52634ffe269a70bb4962430d4b73e5b4f9654aba6",
+          "git_blob": "ea00e00bafc8542b908ad6e1a095df3ec97608e2",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "56.jpg",
+          "path": "media/local/photos/7f540c83aac6b19137c1cfdf48cd8d6ec2d6060914d6741e65d497e32b37ab95.jpg",
+          "bytes": 35560,
+          "sha256": "7f540c83aac6b19137c1cfdf48cd8d6ec2d6060914d6741e65d497e32b37ab95",
+          "git_blob": "807bd70602889c3f2a68c71798f6e440ec87f9e5",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "57.jpg",
+          "path": "media/local/photos/ffefef851e35f2cfec3a301312b346acbc3f396a87d6b1bfd1b07f2a97d4b240.jpg",
+          "bytes": 18351,
+          "sha256": "ffefef851e35f2cfec3a301312b346acbc3f396a87d6b1bfd1b07f2a97d4b240",
+          "git_blob": "faa6cc8d4a56c3d51a1caed2479a9f311b275ea5",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "58.jpg",
+          "path": "media/local/photos/b4a2a4ca0946cd95336ae477b0ada341d8183c47746557c6e813cde30ae585af.jpg",
+          "bytes": 27201,
+          "sha256": "b4a2a4ca0946cd95336ae477b0ada341d8183c47746557c6e813cde30ae585af",
+          "git_blob": "f88c99e018f0a3e1c082bfdda9330c891549592b",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "59.jpg",
+          "path": "media/local/photos/4774939af17b7d47be7e605c5ce6397a25558212ac075d56354d7449168ad7a9.jpg",
+          "bytes": 25431,
+          "sha256": "4774939af17b7d47be7e605c5ce6397a25558212ac075d56354d7449168ad7a9",
+          "git_blob": "515ce96756919b112b4e881d9f02eef44e791d96",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "60.jpg",
+          "path": "media/local/photos/d0de2dbc01919a28cd86fcd0dd043cbca27a19a83f8d6f6ccbf2a78f99ddcf49.jpg",
+          "bytes": 25652,
+          "sha256": "d0de2dbc01919a28cd86fcd0dd043cbca27a19a83f8d6f6ccbf2a78f99ddcf49",
+          "git_blob": "189e65065d62c403162d4155a3c0d55d7f4ee849",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "61.jpg",
+          "path": "media/local/photos/d788eb8fd5540e27cbfff710647480b82a9aeb956dcd5333ebeea9d0f28e5c9b.jpg",
+          "bytes": 19094,
+          "sha256": "d788eb8fd5540e27cbfff710647480b82a9aeb956dcd5333ebeea9d0f28e5c9b",
+          "git_blob": "965e83b5e47e749f5d6a84f848211b0c1eb4a9be",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "62.jpg",
+          "path": "media/local/photos/b29092dffaf124350bd0d6263a29014af183477d36e3fafb75d3542d1c0e233a.jpg",
+          "bytes": 23598,
+          "sha256": "b29092dffaf124350bd0d6263a29014af183477d36e3fafb75d3542d1c0e233a",
+          "git_blob": "7b4a6d101cb2222fd0c18c6f01fe7553cf576393",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "63.jpg",
+          "path": "media/local/photos/56830e5387c250e7a61e4de7cf2feb4a4efb475f2a685e53f19c8f0544c69d1c.jpg",
+          "bytes": 19398,
+          "sha256": "56830e5387c250e7a61e4de7cf2feb4a4efb475f2a685e53f19c8f0544c69d1c",
+          "git_blob": "b920668ab2e438710cb81f0d0b8ff87e26309889",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "65.jpg",
+          "path": "media/local/photos/e912438038aecfc818f423d8efd5e5a3e47ae64c7d56aa8f9309a7d8b58adc38.jpg",
+          "bytes": 18111,
+          "sha256": "e912438038aecfc818f423d8efd5e5a3e47ae64c7d56aa8f9309a7d8b58adc38",
+          "git_blob": "443e2a8ef5a52c1cac57e80c2d3d10f758e3bcb6",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "67.jpg",
+          "path": "media/local/photos/5f1bdc12aae9ff357c8312848136b958de1d06dc14bfb2aae3822bba6f674368.jpg",
+          "bytes": 8087,
+          "sha256": "5f1bdc12aae9ff357c8312848136b958de1d06dc14bfb2aae3822bba6f674368",
+          "git_blob": "bd5a7a4e3ca6fb503101e8f4e535490c662a302d",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "68.jpg",
+          "path": "media/local/photos/b6289e1b9e9f19ee504bb55da29434d3d6c0a79b33b702465a008982ed2e31b7.jpg",
+          "bytes": 32189,
+          "sha256": "b6289e1b9e9f19ee504bb55da29434d3d6c0a79b33b702465a008982ed2e31b7",
+          "git_blob": "73d61f14b5bb5d27d891bb511246172d0c804f1e",
+          "association": "verified_source_inventory_and_git_bytes"
+        },
+        {
+          "file": "69.jpg",
+          "path": "media/local/photos/af83803eeadcc37bc1f7d4bfc577e19cd97123cf2753995d999137be8364d343.jpg",
+          "bytes": 21653,
+          "sha256": "af83803eeadcc37bc1f7d4bfc577e19cd97123cf2753995d999137be8364d343",
+          "git_blob": "f9a75c9d6401bb3eddda462b21e5af737b432e1f",
+          "association": "verified_source_inventory_and_git_bytes"
+        }
+      ],
+      "audio_delivery": {
+        "bytes": 346426,
+        "sha256": "d2e8b59a931515877819693bc55a0e630f0e64a7fda9929a3d80c55f6a22de23",
+        "git_blob": "c0dd601277f198d4461025c99cf569c78a69eb2c",
+        "path": "media/local/audio/d2e8b59a931515877819693bc55a0e630f0e64a7fda9929a3d80c55f6a22de23.mp3",
+        "evidence": "MP3 fornecido no HTML, idêntico ao blob anterior no repositório; não houve obtenção externa ou reprodução."
+      },
+      "tests": "Candidato headless Mac 1280x800, 390x844 e alias antigo: 3/3, SHA e 14 fotos, menu único, Aa reversível, comentários comum único, 0 tentativas iniciais, 1 na chegada à âncora autoral, finale abre, pausa e fechamento sem repetir, zero erros/overflow. Play simulado, mídia não reproduzida.",
+      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "publication": "pending_pages_verification",
+      "render_path": "assets/aprovados/p-4103520854312803644-estudo06-olhos-20261227.html"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
