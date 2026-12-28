@@ -9,6 +9,7 @@ records.push(right07,room03,rutila03,silence05);
 records.push({"id":"p-93384519950435280","title":"Silo Back!","render_path":"assets/aprovados/p-93384519950435280-estudo04-uma-linha-20261227.html","approved_sha256":"347ba9c259797e8696e8286d09c78ef6ffcb52280c8a6353f266d23d3db9b669","owned_sequence":true});
 const generic=document.getElementById('generic');if(!generic)return;
 records.push({"id":"p-8374504579995487321","title":"Ele Há Tantas - Pt3","render_path":"audit/lote-06/approved/p-8374504579995487321.html?v=fbd404b3","approved_sha256":"fbd404b356c69fc0b55de361919b4a9b866ed9a42d029e3294100c6ba60679a0","owned_sequence":true});
+const somos04={"id":"p-4048199546631747279","title":"In memoriam Victor Hugo Pt3 - Somos","render_path":"audit/lote-07/approved/p-4048199546631747279.html?v=1442a883","approved_sha256":"1442a88364a5d9dbd088d1853f9c21e5e23366fdcc045e301c87843682e1a9d8","owned_sequence":true};records.push(somos04);
 const byId=new Map(records.map(x=>[x.id,x]));
 const many03={"id":"p-8958872205963291533","title":"There Are So Many","render_path":"assets/aprovados/p-8958872205963291533.html?v=842c1ab1","approved_sha256":"842c1ab1d87db2f819e86206ca087b2d53efff8f74a10c8acd7c96068e71cfcd","owned_sequence":true};byId.set(many03.id,many03);
 const venha04={"id":"p-8192549122197207186","title":"Venha Me Buscar","render_path":"assets/aprovados/p-8192549122197207186.html?v=3ae4d3b2","approved_sha256":"3ae4d3b2b9655376e174e841b0f47c8ea7e65d8f41463e87db022e345df30398","owned_sequence":true};byId.set(venha04.id,venha04);
@@ -75,6 +76,30 @@ function mountLinguagem04(frame,item,append){
   doc.querySelector('#a')?.removeAttribute('autoplay');doc.querySelector('#a')?.setAttribute('preload','none');
   frame.dataset.dadSource=item.render_path;frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;append();
  }).catch(e=>console.error('A Linguagem Esquecida, preparação do final:',e));
+}
+function mountSomos04(frame,item,append){
+ // Preserve the exact approved bytes. A blocked browser gets an immediate explicit play control.
+ const url=new URL(item.render_path,location.href);if(url.origin!==location.origin)return;
+ fetch(url).then(async res=>{
+  if(!res.ok)throw Error('HTML '+res.status);
+  const bytes=await res.arrayBuffer();
+  if(globalThis.crypto?.subtle){
+   const digest=await crypto.subtle.digest('SHA-256',bytes);
+   const hash=[...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('');
+   if(hash!==item.approved_sha256)throw Error('SHA-256 divergente para Somos');
+  }
+  return new TextDecoder('utf-8',{fatal:true}).decode(bytes);
+ }).then(html=>{
+  if(document.body.dataset.page!==item.id)return;
+  const doc=new DOMParser().parseFromString(html,'text/html'),source=[...doc.querySelectorAll('script')].find(s=>s.textContent.includes('async function viaWeb(id)'));
+  if(!source)throw Error('Sequência aprovada não encontrada');
+  let script=source.textContent;
+  for(const [before,after] of [["mute?(performance.now()-t0)/1000:au.currentTime","au.currentTime"],["re.classList.toggle('on',end||(mute&&t>60));","re.classList.toggle('on',end||mute);const label=end?'Repetir':'Tocar áudio';if(re.title!==label){re.title=label;re.setAttribute('aria-label',label);re.textContent=end?'↻':'▶'}"],["addEventListener('click',first);addEventListener('keydown',first);","addEventListener('click',first);addEventListener('keydown',first);addEventListener('pagehide',()=>{run++;stopW();au.pause();if(ctx&&ctx.state!=='closed')ctx.close().catch(()=>{})},{once:true});"]]){if(script.split(before).length!==2)throw Error('Trecho técnico ambíguo');script=script.replace(before,after)}
+  source.textContent=script;
+  const base=doc.createElement('base');base.href=url.href;doc.head.prepend(base);
+  doc.querySelector('body>header')?.remove();doc.documentElement.style.setProperty('--head','0px','important');
+  frame.dataset.dadSource=item.render_path;frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;append();
+ }).catch(e=>console.error('Somos, preparação da escuta:',e));
 }
 function mount(){
  const id=document.body.dataset.page;
@@ -916,7 +941,7 @@ body.plain>main{grid-row:2}
  },{once:true});
  root.hidden=false;root.style.visibility='hidden';
  frame.addEventListener('load',()=>{root.style.visibility=''},{once:true});
- if(item.owned_sequence){live.ownedPending=true;generic.setAttribute('data-pending-composition','');const owned=live;owned.ownedTimer=setTimeout(()=>clearOwnedPending(owned),6000);if(item.id===linguagem04.id)mountLinguagem04(frame,item,()=>{if(live?.root===root)generic.append(root)});else{frame.src=item.render_path;generic.append(root);}}
+ if(item.owned_sequence){live.ownedPending=true;generic.setAttribute('data-pending-composition','');const owned=live;owned.ownedTimer=setTimeout(()=>clearOwnedPending(owned),6000);if(item.id===linguagem04.id||item.id===somos04.id)(item.id===somos04.id?mountSomos04:mountLinguagem04)(frame,item,()=>{if(live?.root===root)generic.append(root)});else{frame.src=item.render_path;generic.append(root);}}
  else window.DADScrollAudio.mountFrame(frame,item.render_path,item.id,()=>{if(live?.root===root)generic.append(root)});
 }
 const o=new MutationObserver(mount);o.observe(document.body,{attributes:true,attributeFilter:['data-page','class']});o.observe(generic,{attributes:true,attributeFilter:['hidden']});
