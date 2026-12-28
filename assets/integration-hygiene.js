@@ -88,7 +88,7 @@ function audioCheck(){
  if(id==='p-1798082612882213234'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote05-active'))return;
  if(id==='p-1631626455689249598'&&!document.body.classList.contains('focus')&&!page.classList.contains('aprovado-active'))return;
  if(['p-6251190246813657406','p-8954135389489649908','p-990727968734429900','p-921942397207799434','p-7652482982894877925','p-5537424894513188976'].includes(id)&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&!page.classList.contains('aprovado-active'))return;
- if(id==='p-3949423304395641811'&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))return; // A transcrição owns its ambient and scroll-linked audio.
+ if(['p-3949423304395641811','p-1991973810824756521'].includes(id)&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))return; // A transcrição owns its ambient and scroll-linked audio.
  window.DADScrollAudio?.scan();
  const roots=activeRoots(),composed=roots.length>1||[...page.classList].some(c=>c.endsWith('-active'));const editorialReady=composed||[...page.classList].some(c=>c.endsWith('-composition')||c==='nos-study');
  if(['p-206374035799111734','p-5176382227849641691'].includes(id)&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))return; // Right in Two owns its single narration, including initial mount
