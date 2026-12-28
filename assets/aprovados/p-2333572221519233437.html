@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mais Uma Estatística de Janela em Noite de Outono · Estudo 05 · dias a dois</title><style>
+:root{--paper:#f5f3ed;--ink:#1f2027;--rule:#1f202722;--head:50px}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink)}body{font:14px/1.45 Arial,Helvetica,sans-serif}
+a,a:visited,a:hover{color:var(--ink);text-underline-offset:3px}
+.bar{position:fixed;inset:0 0 auto;height:var(--head);z-index:20;background:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,4vw,56px);border-bottom:1px solid var(--rule)}
+.bar a{text-decoration:none}.brand{font-size:21px;font-weight:700;letter-spacing:-.06em}.brand i{font:italic 400 1em Georgia,serif}nav{display:flex;gap:20px;font-size:13px}
+main{display:grid;grid-template-columns:minmax(0,50fr) minmax(0,50fr);padding-top:var(--head);align-items:start}
+.field,.tab{position:sticky;top:var(--head);height:calc(100svh - var(--head))}
+canvas{display:block;width:100%;height:100%}
+.tab{display:flex;gap:10px;align-items:flex-end;justify-content:center;padding:26px 16px;border-right:1px solid var(--rule);writing-mode:vertical-rl;transform:none}
+.tab>*{transform:rotate(180deg)}
+h1{font:italic 400 clamp(22px,2.1vw,30px)/1.15 Georgia,serif;margin:0;white-space:nowrap}
+.meta{font-size:11.5px;margin:0;line-height:1.6}.meta a{text-decoration:none}
+.aa{border:0;background:none;color:inherit;font:italic 14px Georgia,serif;cursor:pointer;padding:4px 0}
+.reading{min-width:0;padding:clamp(34px,8vh,84px) clamp(24px,4.5vw,76px) 22vh}
+#txt{max-width:34rem;margin:auto;font:400 clamp(18px,1.4vw,20px)/1.62 Georgia,"Times New Roman",serif}
+#txt p{margin:0 0 .5em}#txt .date{text-align:right;font-style:italic;font-size:.85em;margin-top:1.3em}
+details{max-width:34rem;margin:48px auto 0;border-top:1px solid var(--rule);padding-top:10px;font-size:12.5px}summary{cursor:pointer}
+.plainh{display:none;max-width:34rem;margin:0 auto 28px}.plainh h1{white-space:normal}
+body.plain main{display:block}body.plain .field,body.plain .tab{display:none}body.plain .plainh{display:block}
+@media(max-width:820px){
+:root{--head:48px}nav{gap:13px;font-size:12px}.brand{font-size:18px}
+main{grid-template-columns:auto minmax(0,1fr)}
+.field{grid-column:1/-1;grid-row:1;height:calc((100svh - var(--head))*.36);min-height:240px;z-index:8;background:var(--paper)}
+.tab{grid-column:1;grid-row:2;top:calc(var(--head) + max(240px,(100svh - var(--head))*.36));height:calc(100svh - var(--head) - max(240px,(100svh - var(--head))*.36));padding:12px 7px;gap:4px;justify-content:center}
+h1{font-size:15px}.meta{font-size:9.5px}.aa{font-size:12px}
+.reading{grid-column:2;grid-row:2;padding:20px 18px 24vh 16px}#txt{font-size:17.5px}
+}
+
+.meta .aa{margin-left:8px}@media(min-width:821px){.reading{padding-bottom:52vh}}
+.field{display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:28px clamp(18px,3.4vw,52px) 24px;border-right:1px solid var(--rule)}
+.field h1{white-space:normal;max-width:22ch;font-size:clamp(21px,2vw,29px)}.field .meta{margin-top:8px}
+#unit{font:italic 400 clamp(16px,1.5vw,22px)/1.3 Georgia,serif;text-align:right;margin:0;min-height:1.3em}
+@media(max-width:820px){main{display:block}.field{height:calc((100svh - var(--head))*.36);padding:9px 16px 7px;border-right:0;border-bottom:1px solid var(--rule)}.field h1{font-size:17px;max-width:none}.field .meta{margin-top:2px;font-size:11px}#unit{font-size:13px}.reading{padding:22px 22px 26vh}}
+
+#pile{position:relative;min-height:0;overflow:hidden;margin-top:18px}
+.b{position:absolute;left:0;bottom:8px;width:100%;transform-origin:50% 100%;font:700 40px/.98 Georgia,"Times New Roman",serif;letter-spacing:-.03em;opacity:0;will-change:transform}
+.b span{display:block;white-space:nowrap;width:max-content}
+#unit{display:none}.field{grid-template-rows:auto minmax(0,1fr)}
+@media(max-width:820px){#pile{margin-top:6px}}
+#pile{width:100%;height:100%;display:block;fill:var(--ink);font-family:Georgia,"Times New Roman",serif}
+</style></head><body>
+<header class="bar"><a class="brand" href="https://mjaoj.github.io/diasadois/home.html">dias <i>a</i> dois</a><nav><a href="https://mjaoj.github.io/diasadois/?acervo=dias">dias</a><a href="https://mjaoj.github.io/diasadois/?acervo=dois">dois</a><a href="https://mjaoj.github.io/diasadois/?acervo=%C3%ADndice">índice</a><a href="https://mjaoj.github.io/diasadois/">deriva</a></nav></header>
+<main>
+<section class="field"><div><h1>Mais Uma Estatística de Janela em Noite de Outono</h1><p class="meta"><a href="https://mjaoj.github.io/diasadois/?acervo=dois&amp;autor=Saavedra">Saavedra</a> · <time datetime="2009-10-17">17.10.2009</time> · <a href="https://mjaoj.github.io/diasadois/?acervo=categoria&amp;categoria=Ep%C3%ADst%28o%29l%28a%29s">Epíst(o)l(a)s</a><button class="aa" type="button" title="Só conteúdo" aria-label="Só conteúdo">Aa</button></p></div><svg id="pile" aria-hidden="true"></svg></section>
+<article class="reading"><header class="plainh"><h1>Mais Uma Estatística de Janela em Noite de Outono</h1><p class="meta"><a href="https://mjaoj.github.io/diasadois/?acervo=dois&amp;autor=Saavedra">Saavedra</a> · <time datetime="2009-10-17">17.10.2009</time> · <a href="https://mjaoj.github.io/diasadois/?acervo=categoria&amp;categoria=Ep%C3%ADst%28o%29l%28a%29s">Epíst(o)l(a)s</a><button class="aa" type="button" title="Ver composição" aria-label="Ver composição">Aa</button></p></header><div id="txt"><p>Caro Júlio,</p><p>Há provavelmente 372 janelas acesas; é possível ver daqui cada uma delas. Se computarmos o número médio de habitantes por casa em Lisboa, que gira em torno de 2.7, isso há de perfazer um total de aproximadamente 1.004 almas. O que um número tão grande de pessoas pode estar a fazer numa noite de outono como agora é algo que não me interessa em absoluto. Os números nos tornam indiferentes.</p><p>Pela insistência da música que sai do telefone, não foi difícil supor que o Isidoro estava precisando falar. Os cobertores começam a ficar pesados de novo, com o frio por trás das janelas de vidro. Os meus gestos são, desse modo, mais lentos. «Miguel?» «Isidoro, quem podia ser?» Silêncio. Esfrego os olhos e sento-me encostado ao espelho da cama, esperando.</p><p>«Não quer ir ao Bairro Alto?» «Mas são quase cinco da manhã!» «Não quer ir?» «Isidoro, é assim...» «Está bem. Adeus.» Eu preciso ter mais paciência com toda essa gente de 1979. Agora resta-me fazer um café, porque sei que ele vai ligar dentro de poucos minutos. «Isidoro, qual é o problema?» É uma pergunta retórica. Hoje a Margarita olhou através de meus ombros com o mesmo olhar que o Isidoro teria lançado para mim naquele instante.</p><p>Contou-me tudo acerca da impopularidade que lhe é característica desde sempre. Se é um chato? Deve ser um chato. Isidoro tem esses ataques de autocomiseração desde que começou a visitar aquele amigo no hospital. Ninguém o convida para absolutamente nada, nada. O telefone nunca toca; a campainha. Não há mensagens eletrônicas, nada. É mais uma estatística de janela em noite de outono. «Percebe, Miguel? Eu sou sempre aquele que organiza tudo. Se espero, nada acontece. Ninguém blá-blá-blá.» O cheiro do café atravessa a porta do quarto. «Isidoro, não exagere.» Mas de fato jamais pensei em convidá-lo para uma imperial no Bairro Alto. É que a conversa de Isidoro às vezes é demasiado fastidiosa. Não há trivialidades, não há graça. Ele é sempre muito sério e pesado. Acho que as pessoas têm medo do Isidoro. Eu não tenho, para ser franco. Entretanto, nunca me passou pela cabeça convidá-lo para uma cerveja na Trindade, eis o que é.</p><p>Quando perguntei à Margarita se estava tudo bem, ela pousou a tosta no prato e falou, com o rosto vermelho, que sim. Mas olhava para a vitrine, através de meus ombros. Depois a Rita quis saber se podia me ligar logo mais à noite. Eu achei estranho que me fizesse essa pergunta; passara o dia num silêncio incomum. «Claro, não precisa pedir permissão.» E eu sei muito bem porque a M. Helena não quis ver o filme sobre o romance de Duras com aquele rapaz judeu.</p><p>Não vai terminar o que tem a dizer, eu começo a conhecer o Isidoro. Carrego um xícara de café fumegante entre as mãos e vejo ali mesmo perto da porta o molho de chaves. Se você tivesse uma cópia da chave da casa de Isidoro, Júlio, o que faria?</p><p>Um abraço.</p><p class="date">Lisboa, 15 de outubro de 2002, 23:55h</p></div><details><summary>Comentários</summary></details></article>
+</main>
+<script>
+(()=>{'use strict';
+const svg=document.getElementById('pile'),txt=document.getElementById('txt'),P=[...txt.querySelectorAll('p')],NS='http://www.w3.org/2000/svg';
+/* falas de Isidoro, tal como estão na carta; [linhas], momento da leitura */
+const F=[[['«Miguel?»'],0],[['«Não quer ir ao Bairro Alto?»'],.1],[['«Não quer ir?»'],.18],[['«Está bem. Adeus.»'],.26],[['«Percebe, Miguel? Eu sou sempre','aquele que organiza tudo.'],.41],[['Se espero, nada acontece.'],.52],[['Ninguém blá-blá-blá.»'],.62]];
+const el=(t,a,p=svg)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
+const ground=el('path',{fill:'none',stroke:'#1f2027','stroke-width':1});
+const L=[];F.forEach(([lines,at],f)=>lines.forEach((l,n)=>{const i=L.length,path=el('path',{id:'b'+i,fill:'none'}),t=el('text',{'text-anchor':'middle'}),tp=el('textPath',{href:'#b'+i,startOffset:'50%'},t);tp.textContent=l;L.push({path,t,at:at+n*.025})}));
+const again=el('text',{'text-anchor':'middle','font-style':'italic'});again.textContent='«Miguel?»';
+let W=0,H=0,fs=20,cur=0,target=0,end=false,endAt=0,fin=0,last=0;
+const clamp=v=>Math.max(0,Math.min(1,v)),ss=v=>{v=clamp(v);return v*v*(3-2*v)},mix=(a,b,t)=>a+(b-a)*t;
+function size(){W=svg.clientWidth;H=svg.clientHeight;if(!W)return;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ svg.style.fontSize='100px';let m=0;L.forEach((l,i)=>{l.path.setAttribute('d',`M-999 50H${W+999}`);m=Math.max(m,l.t.getComputedTextLength())});
+ fs=Math.min(100*W*.86/m,H/(L.length*1.32+2.4),34);svg.style.fontSize=fs+'px'}
+const curve=(y,s)=>`M0 ${y} C ${W*.28} ${y+s*1.333}, ${W*.72} ${y+s*1.333}, ${W} ${y}`;
+function read(){const max=Math.max(1,document.documentElement.scrollHeight-innerHeight);target=clamp(scrollY/max);
+ const e=scrollY>8&&P[P.length-1].getBoundingClientRect().bottom<innerHeight*.99;if(e!==end){end=e;endAt=performance.now()}}
+function draw(){if(!W)return;
+ const k=L.map((l,i)=>i?ss((cur-l.at+.05)/.09):1),N=L.length;
+ const total=k.reduce((a,b)=>a+b,0),gone=ss(fin*1.7),weight=(total/N)*(1-gone);
+ const depth=Math.min(H*.13,fs*3.4),lh=mix(1.62,1.24,total/N)*fs,base=H-depth-fs*1.4;
+ let above=0;
+ for(let i=N-1;i>=0;i--){const l=L[i],y=base-above*lh,load=N>1?(N-1-above)/(N-1):1;
+  const sag=depth*weight*(.25+.75*clamp(load)),fall=0;
+  l.path.setAttribute('d',curve(y-fall,sag));l.t.style.opacity=(i?ss(k[i]*2.4-1.4):1)*(1-ss(fin*2.1-(i/N)*.5));above+=k[i]}
+ const own=ss(fin*2.2-1.2);
+ ground.setAttribute('d',curve(base+fs*.75,mix(depth*weight,fs*.35*own,gone)));
+ again.setAttribute('x',W/2);again.setAttribute('y',base+fs*.75+fs*.26*own-fs*.45-(1-own)*fs*2);again.style.opacity=own}
+function loop(t){const dt=Math.min(60,t-last||16);last=t;cur+=(target-cur)*(1-Math.exp(-dt/520));
+ fin=clamp(fin+(end&&t-endAt>2600?dt/6500:-dt/700));draw();requestAnimationFrame(loop)}
+addEventListener('scroll',read,{passive:true});addEventListener('resize',()=>{size();read()});
+document.querySelectorAll('.aa').forEach(b=>b.onclick=()=>{document.body.classList.toggle('plain');scrollTo(0,0);size();read()});
+size();read();requestAnimationFrame(loop);
+})();
+</script></body></html>
