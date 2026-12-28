@@ -10,6 +10,7 @@ records.push({"id":"p-93384519950435280","title":"Silo Back!","render_path":"ass
 const generic=document.getElementById('generic');if(!generic)return;
 records.push({"id":"p-8374504579995487321","title":"Ele Há Tantas - Pt3","render_path":"audit/lote-06/approved/p-8374504579995487321.html?v=fbd404b3","approved_sha256":"fbd404b356c69fc0b55de361919b4a9b866ed9a42d029e3294100c6ba60679a0","owned_sequence":true});
 const somos04={"id":"p-4048199546631747279","title":"In memoriam Victor Hugo Pt3 - Somos","render_path":"audit/lote-07/approved/p-4048199546631747279.html?v=1442a883","approved_sha256":"1442a88364a5d9dbd088d1853f9c21e5e23366fdcc045e301c87843682e1a9d8","owned_sequence":true};records.push(somos04);
+const feliz07={"id":"p-1591240737388023824","title":"Ser Feliz É Para Se Conseguir O Quê?","render_path":"assets/aprovados/p-1591240737388023824.html?v=d6d702b3","approved_sha256":"d6d702b30efbc54a59d0d3c6ff6f4903929c44619bafbc847b82c6c689b6309e","owned_sequence":true};records.push(feliz07);
 const byId=new Map(records.map(x=>[x.id,x]));
 const many03={"id":"p-8958872205963291533","title":"There Are So Many","render_path":"assets/aprovados/p-8958872205963291533.html?v=842c1ab1","approved_sha256":"842c1ab1d87db2f819e86206ca087b2d53efff8f74a10c8acd7c96068e71cfcd","owned_sequence":true};byId.set(many03.id,many03);
 const venha04={"id":"p-8192549122197207186","title":"Venha Me Buscar","render_path":"assets/aprovados/p-8192549122197207186.html?v=3ae4d3b2","approved_sha256":"3ae4d3b2b9655376e174e841b0f47c8ea7e65d8f41463e87db022e345df30398","owned_sequence":true};byId.set(venha04.id,venha04);
@@ -100,6 +101,30 @@ function mountSomos04(frame,item,append){
   doc.querySelector('body>header')?.remove();doc.documentElement.style.setProperty('--head','0px','important');
   frame.dataset.dadSource=item.render_path;frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;append();
  }).catch(e=>console.error('Somos, preparação da escuta:',e));
+}
+function mountFeliz07(frame,item,append){
+ // Apply presentation wiring only; the public approval artifact keeps its exact attached bytes.
+ const url=new URL(item.render_path,location.href);if(url.origin!==location.origin)return;
+ fetch(url).then(async r=>{
+  if(!r.ok)throw Error('HTML '+r.status);
+  const bytes=await r.arrayBuffer();
+  if(globalThis.crypto?.subtle){
+   const digest=await crypto.subtle.digest('SHA-256',bytes);
+   const hash=[...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('');
+   if(hash!==item.approved_sha256)throw Error('SHA-256 divergente para Ser Feliz');
+  }
+  return new TextDecoder('utf-8',{fatal:true}).decode(bytes);
+ }).then(html=>{
+  if(document.body.dataset.page!==item.id)return;
+  const doc=new DOMParser().parseFromString(html,'text/html'),inline=[...doc.querySelectorAll('script')].find(x=>x.textContent.includes('a pergunta do título sai do lugar'));
+  if(!inline)throw Error('Animação da versão aprovada não identificada');
+  let src=inline.textContent;
+  for(const [a,b] of [["function play(){stop();","let sceneRequest=0;\nfunction bridge(open){dispatchEvent(new CustomEvent('dad-ser-feliz-scene',{detail:open}))}\nfunction play(){const r=++sceneRequest;bridge(true);requestAnimationFrame(()=>requestAnimationFrame(()=>{if(r===sceneRequest)drawFinal()}))}\nfunction drawFinal(){stop();"],["function close(){stop();fin.classList.remove('on');h1.classList.remove('gone')}","function close(){sceneRequest++;stop();fin.classList.remove('on');h1.classList.remove('gone');bridge(false)}"]]){if(src.split(a).length!==2)throw Error('Trecho técnico ambíguo');src=src.replace(a,b);}
+  inline.textContent=src;
+  const base=doc.createElement('base');base.href=url.href;doc.head.prepend(base);
+  doc.querySelector('body>header')?.remove();doc.documentElement.style.setProperty('--head','0px','important');
+  frame.dataset.dadSource=item.render_path;frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;append();
+ }).catch(e=>console.error('Ser Feliz, preparação da composição:',e));
 }
 function mount(){
  const id=document.body.dataset.page;
@@ -872,6 +897,28 @@ body.plain>main{grid-row:2}
    doc.querySelector('body>header')?.style.setProperty('display','none','important');
    doc.documentElement.style.setProperty(item.id==='p-8515930727549371286'?'--hd':'--head','0px','important');
   }
+  if(item.id===feliz07.id){
+   const win=frame.contentWindow, prior=frame.getAttribute('style'), initialHeight=root.style.minHeight;
+   let on=false,popped=false;
+   const clearScene=()=>{
+    if(popped)try{frame.hidePopover()}catch{}
+    frame.removeAttribute('popover');if(prior===null)frame.removeAttribute('style');else frame.setAttribute('style',prior);
+    root.style.minHeight=initialHeight;delete root.dataset.sceneFullscreen;on=popped=false;
+   };
+   const scene=e=>{
+    const next=e.detail===true;
+    if(live?.root!==root||next===on)return;
+    if(!next){clearScene();return}
+    on=true;root.style.minHeight=Math.ceil(root.getBoundingClientRect().height)+'px';root.dataset.sceneFullscreen='true';
+    Object.assign(frame.style,{position:'fixed',inset:'0',width:'100vw',height:'100dvh',maxWidth:'none',maxHeight:'none',margin:'0',padding:'0',border:'0',zIndex:'2147483647'});
+    if(typeof frame.showPopover==='function'){
+     frame.setAttribute('popover','manual');
+     try{frame.showPopover();popped=true}catch{frame.removeAttribute('popover')}
+    }
+   };
+   win.addEventListener('dad-ser-feliz-scene',scene);
+   root.addEventListener('dad-scene-cleanup',()=>{win.removeEventListener('dad-ser-feliz-scene',scene);if(on)clearScene()},{once:true});
+  }
   window.DADIntegration?.cleanFrame(frame,item.id);
   if(item.id==='p-3437266012289396189'&&item.owned_sequence){const aa=doc.getElementById('mode');if(aa)doc.querySelector('.head .meta')?.append(aa);}
   if(item.id==='p-8954135389489649908'){
@@ -941,7 +988,7 @@ body.plain>main{grid-row:2}
  },{once:true});
  root.hidden=false;root.style.visibility='hidden';
  frame.addEventListener('load',()=>{root.style.visibility=''},{once:true});
- if(item.owned_sequence){live.ownedPending=true;generic.setAttribute('data-pending-composition','');const owned=live;owned.ownedTimer=setTimeout(()=>clearOwnedPending(owned),6000);if(item.id===linguagem04.id||item.id===somos04.id)(item.id===somos04.id?mountSomos04:mountLinguagem04)(frame,item,()=>{if(live?.root===root)generic.append(root)});else{frame.src=item.render_path;generic.append(root);}}
+ if(item.owned_sequence){live.ownedPending=true;generic.setAttribute('data-pending-composition','');const owned=live;owned.ownedTimer=setTimeout(()=>clearOwnedPending(owned),6000);if(item.id===feliz07.id||item.id===linguagem04.id||item.id===somos04.id)(item.id===feliz07.id?mountFeliz07:item.id===somos04.id?mountSomos04:mountLinguagem04)(frame,item,()=>{if(live?.root===root)generic.append(root)});else{frame.src=item.render_path;generic.append(root);}}
  else window.DADScrollAudio.mountFrame(frame,item.render_path,item.id,()=>{if(live?.root===root)generic.append(root)});
 }
 const o=new MutationObserver(mount);o.observe(document.body,{attributes:true,attributeFilter:['data-page','class']});o.observe(generic,{attributes:true,attributeFilter:['hidden']});
