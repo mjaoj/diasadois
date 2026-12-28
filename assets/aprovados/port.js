@@ -47,6 +47,7 @@ const alegria06={"id":"p-5713692733865415110","title":"A Alegria de Poder Aprove
 const linguagem04={"id":"p-5515196175712266752","title":"A Linguagem Esquecida","render_path":"assets/aprovados/p-5515196175712266752-estudo04-cordas-20261227.html","approved_sha256":"1d396719170f17eea8f0d19da5633231ccbad7936e8b69c151edc82e89989827","owned_sequence":true};byId.set(linguagem04.id,linguagem04);
 const macedonias04={"id":"p-4701821413153932311","title":"Brasileiras e Macedônias","render_path":"assets/aprovados/p-4701821413153932311.html","approved_sha256":"5603420810e5d603a70c3f0b265b2989b958fdb9f6de088696627ba97d3af591"};byId.set(macedonias04.id,macedonias04);
 const victorHugo06={"id":"p-7681281464011456536","title":"In memoriam Victor Hugo Pt2 - A Ponte","render_path":"assets/aprovados/p-7681281464011456536.html","approved_sha256":"dd3cd6dc1381712ef2efe8b882eb6081d1bac84c73b37a275f733da89e911058"};byId.set(victorHugo06.id,victorHugo06);
+const travessia04={"id":"p-2888583947136442517","title":"Travessia da Madeira","render_path":"assets/aprovados/p-2888583947136442517.html","approved_sha256":"722f7b1ade65bb825c551e5b4745d75a55b13104a741142c2a357ccc51f8c2fa"};byId.set(travessia04.id,travessia04);
 const header=document.querySelector('body>header');
 let live=null;
 function clearOwnedPending(item){if(item?.ownedPending){clearTimeout(item.ownedTimer);generic.removeAttribute('data-pending-composition');item.ownedPending=false;}}
