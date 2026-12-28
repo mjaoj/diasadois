@@ -3867,6 +3867,69 @@
           ]
         }
       }
+    },
+    {
+      "post_id": "p-5515196175712266752",
+      "title": "A Linguagem Esquecida",
+      "variant_id": "estudo-04-cordas-do-violao",
+      "variant_name": "Estudo 04 — Cordas do violão",
+      "date": "2026-12-27",
+      "state": "integrated",
+      "approved": true,
+      "approved_on": "2026-12-27",
+      "author_decision": "Substituição expressa pelo HTML anexado e início automático de música exclusivamente ao fim, 22h34.",
+      "integrated": true,
+      "html": {
+        "file": "A-Linguagem-Esquecida-Estudo-04-Cordas-do-violao.html",
+        "sha256": "1d396719170f17eea8f0d19da5633231ccbad7936e8b69c151edc82e89989827",
+        "bytes": 486537,
+        "archive": [
+          {
+            "provider": "drive",
+            "readback_verified": true,
+            "verified_on": "2026-12-27",
+            "verified_sha256": "1d396719170f17eea8f0d19da5633231ccbad7936e8b69c151edc82e89989827",
+            "verified_bytes": 486537,
+            "shared": false
+          },
+          {
+            "provider": "library",
+            "readback_verified": true,
+            "verified_on": "2026-12-27",
+            "verified_sha256": "1d396719170f17eea8f0d19da5633231ccbad7936e8b69c151edc82e89989827",
+            "verified_bytes": 486537
+          }
+        ]
+      },
+      "text_integrity": {
+        "verified": true,
+        "evidence": "10/10 parágrafos, 4407 caracteres literais idênticos ao corpus data/posts-1.js após decodificar representações técnicas e remover apenas dois metarótulos de imagem; âncora autoral Marcha Para A Cerimônia dos Turcos, título, autor, data, categorias intactos; 0 comentários históricos."
+      },
+      "media_reconciliation": "source_verified",
+      "media": [
+        {
+          "file": "04.jpg",
+          "sha256": "fcfb75940669066c4087cb7a0bc155baf65e28531b4b50b1dff3915a31b70c6a",
+          "bytes": 63861,
+          "git_blob": "2c874d220e34562a31bfc80c30cd9f09aaefafe4"
+        },
+        {
+          "file": "05.jpg",
+          "sha256": "02877dd8e6e31ff239a6a4165a3f7028a5cab913f8890b202624bf94e152759d",
+          "bytes": 46258,
+          "git_blob": "b6767938ce5c51bb66133f6951a51e431b4a7575"
+        }
+      ],
+      "audio_delivery": {
+        "sha256": "74f021e6df0d83ee577650f06784b1e3301358d573c1d30d3182d341378c1915",
+        "bytes": 238003,
+        "git_blob": "e1b55ffaa702689653ba8f8ee8abbf3374687e22",
+        "evidence": "MP3 fornecido no HTML exato e já idêntico ao arquivo Git local; não houve reprodução nem obtenção externa."
+      },
+      "tests": "3/3 candidato desktop/móvel/alias antigo: 10 parágrafos, 2 fotos, menu único, Aa e comentários comuns, faixa móvel 30%, zero áudio na abertura e referência intermediária, uma tentativa automática no marcador após último parágrafo; bloqueio simulado, fallback Tocar, retoma manual e Parar, sem repetição por rolagem; zero erros/overflow, áudio não reproduzido.",
+      "functional_homologation": "candidate_render_verified_desktop_mobile",
+      "publication": "pending_pages_verification",
+      "render_path": "assets/aprovados/p-5515196175712266752-estudo04-cordas-20261227.html"
     }
   ],
   "legacy_scope": "O approval-register.json é o índice canônico das 170 publicações; o manifesto registra variantes recuperadas ou pendentes explicitamente identificadas. Ausência de arquivo recuperável e mídia não reconciliada não anulam aprovações anteriores, mas bloqueiam apresentação como versão preservada e nova integração."
