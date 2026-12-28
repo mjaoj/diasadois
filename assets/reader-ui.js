@@ -84,6 +84,7 @@ function apply(root,id){if(!root?.querySelector||document.body.dataset.page!==id
 let mirror=null,host=null,pair=null,paired=null;
 function removeToggle(){mirror?.remove();if(pair?.isConnected&&paired?.parentNode===pair){pair.before(paired);pair.remove()}mirror=null;host=null;pair=null;paired=null}
 function toggle(roots,id){
+ if(id==='p-4500720981578299805'&&roots.some(root=>root.nodeType===9&&root.querySelector('.meta #mode'))){removeToggle();return;}
  if(id==='p-2863600659020216985'&&roots.some(root=>root.nodeType===9&&root.URL.includes('/assets/aprovados/p-2863600659020216985.html')&&root.querySelector('.meta #aa'))){removeToggle();return;}
  if(id==='p-6064491475622953146'&&roots.some(root=>root.nodeType===9&&root.URL.includes('/assets/lote-09/p-6064491475622953146.html')&&root.querySelector('.meta button.aa'))){removeToggle();return;}
  if(['p-7023450566639187425','p-2106451031212857194','p-6753443650622301942','p-8458747309726566818','p-491042961358359960','p-5713692733865415110','p-5515196175712266752'].includes(id)&&roots.some(root=>root.querySelector('.dad-revision-20261227-aa'))){removeToggle();return}
