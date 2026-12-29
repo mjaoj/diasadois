@@ -286,7 +286,7 @@ function mount(){
  const id=document.body.dataset.page;
  const item=(!generic.hidden&&!document.body.classList.contains('focus'))&&byId.get(id);
  if(!item){clear();return;}
- if(live?.id===id&&live.variant===item.render_path&&(!['p-7652482982894877925','p-3949423304395641811'].includes(id)||live.root.isConnected))return;clear();
+ if(live?.id===id&&live.variant===item.render_path&&(!live.mounted||live.root.isConnected))return;clear();
  const oldFooter=generic.querySelector(':scope > .reading .endnote');if(!oldFooter)return;
  const root=document.createElement('section');root.className='aprovado-shell';root.id='dad-aprovado-'+id;root.hidden=true;
  const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow',item.id===linguagem04.id||item.id===sorrir06.id||item.id===silence05.id||item.id===dois04.id||item.id===many03.id||item.id==='p-1060635184429683028'||item.id==='p-8374504579995487321'?'autoplay; fullscreen':'autoplay');if(item.id===linguagem04.id||item.id===sorrir06.id||item.id===dois04.id||item.id===many03.id||item.id==='p-1060635184429683028'||item.id==='p-8374504579995487321')frame.allowFullscreen=true;if(item.owned_sequence)frame.setAttribute('data-dad-owned-audio','');
@@ -1373,6 +1373,6 @@ body.plain>main{grid-row:2}
  else window.DADScrollAudio.mountFrame(frame,item.render_path,item.id,()=>{if(live?.root===root)generic.append(root)});
 }
 const o=new MutationObserver(mount);o.observe(document.body,{attributes:true,attributeFilter:['data-page','class']});o.observe(generic,{attributes:true,attributeFilter:['hidden']});
-new MutationObserver(()=>{if(live&&['p-7652482982894877925','p-3949423304395641811'].includes(live.id)&&!live.root.isConnected)mount()}).observe(generic,{childList:true});
+new MutationObserver(()=>{if(!live)return;if(live.root.isConnected)live.mounted=true;else if(live.mounted)mount()}).observe(generic,{childList:true});
 addEventListener('hashchange',mount);addEventListener('resize',resize);mount();
 })();

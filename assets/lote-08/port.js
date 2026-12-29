@@ -18,7 +18,7 @@ function mount(){
  const id=document.body.dataset.page;
  const item=(id!=='p-2861741222008789281'&&id!=='p-5404435154875788231'&&!generic.hidden&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))&&byId.get(id);
  if(!item){clear();return;}
- if(live?.id===id)return; clear();
+ if(live?.id===id&&(!live.mounted||live.root.isConnected))return; clear();
  const oldFooter=generic.querySelector(':scope > .reading .endnote');if(!oldFooter)return;
  const root=document.createElement('section');root.className='lote08-shell';root.id='dad-lote08-'+id;root.hidden=true;
  const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow','autoplay');if(id==='p-1991973810824756521')frame.setAttribute('data-dad-exact-camelo','');
@@ -101,5 +101,6 @@ function mount(){
  root.hidden=false;root.style.visibility='hidden';frame.addEventListener('load',()=>{if(live?.root===root){root.style.visibility='';frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('resize'))}},{once:true});if(item.id==='p-3637295212473149874'){const u=new URL(item.render_path,location.href);u.searchParams.set('v','baa84aca');frame.src=u.href;generic.append(root);}else if(item.id==='p-786208632970583564'){frame.setAttribute('data-dad-owned-audio','');const u=new URL(item.render_path,location.href);u.searchParams.set('v','b3931c5f');frame.src=u.href;generic.append(root);}else if(item.id==='p-1991973810824756521'){frame.setAttribute('data-dad-owned-audio','');const u=new URL(item.render_path,location.href);u.searchParams.set('v','52c0d015-native');frame.src=u.href;generic.append(root);}else if(item.id==='p-3949423304395641811'){frame.setAttribute('data-dad-owned-audio','');const u=new URL(item.render_path,location.href);u.searchParams.set('v','b610d30e-native');frame.src=u.href;generic.append(root);}else if(item.id==='p-4907349557938095065'){frame.src=item.render_path;generic.append(root);}else window.DADScrollAudio.mountFrame(frame,item.render_path,item.id,()=>{if(live?.root===root)generic.append(root)});
 }
 const o=new MutationObserver(mount);o.observe(document.body,{attributes:true,attributeFilter:['data-page','class']});o.observe(generic,{attributes:true,attributeFilter:['hidden']});
+new MutationObserver(()=>{if(!live)return;if(live.root.isConnected)live.mounted=true;else if(live.mounted)mount()}).observe(generic,{childList:true});
 addEventListener('hashchange',mount);addEventListener('resize',resize);mount();
 })();

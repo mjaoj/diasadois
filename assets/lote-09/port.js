@@ -14,7 +14,7 @@ function mount(){
  const id=document.body.dataset.page;
  const item=(id!=='p-6482840177698718276'&&!generic.hidden&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))&&byId.get(id);
  if(!item){clear();return;}
- if(live?.id===id)return; clear();
+ if(live?.id===id&&(!live.mounted||live.root.isConnected))return; clear();
  const oldFooter=generic.querySelector(':scope > .reading .endnote');if(!oldFooter)return;
  const root=document.createElement('section');root.className='lote09-shell';root.id='dad-lote09-'+id;root.hidden=true;
  const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow','autoplay');if(item.owns_sequence)frame.setAttribute('data-dad-owned-audio','');
@@ -44,5 +44,6 @@ function mount(){
  root.hidden=false;root.style.visibility='hidden';frame.addEventListener('load',()=>{if(live?.root===root){root.style.visibility='';frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('resize'))}},{once:true});window.DADScrollAudio.mountFrame(frame,item.render_path,item.id,()=>{if(live?.root===root)generic.append(root)});
 }
 const o=new MutationObserver(mount);o.observe(document.body,{attributes:true,attributeFilter:['data-page','class']});o.observe(generic,{attributes:true,attributeFilter:['hidden']});
+new MutationObserver(()=>{if(!live)return;if(live.root.isConnected)live.mounted=true;else if(live.mounted)mount()}).observe(generic,{childList:true});
 addEventListener('hashchange',mount);addEventListener('resize',resize);mount();
 })();
