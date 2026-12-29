@@ -763,11 +763,11 @@
       "integrated": true,
       "module": "assets/aprovados/port.js",
       "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_audio_and_layout_webgl_pending",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "substituicao-20261229",
       "approved_html_archive": "https://drive.google.com/file/d/1XjWws9lPzCXwqxXQ9t7iSckOWXppLr1D/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_live_webgl_pending",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "port_evidence": {
         "source_path": "assets/aprovados/p-5359564701190078618-estudo06-20261229.html",
@@ -798,11 +798,11 @@
         "integration_commit": "5c5f891ff6f6ff6838c1d9553765bc22f6100b1d",
         "pages_run": 52526307744,
         "route": "#p-5359564701190078618",
-        "browser": "Chrome desktop em nuvem",
+        "browser": "Chrome desktop Mac + nuvem",
         "source_http": 200,
         "source_sha256_match": true,
         "old_public_asset_http": 404,
-        "checks": "Chrome desktop, áudio automático após clique de navegação no índice, 4,877s, pausa confirmada; Aa único; comentários originais unificados. WebGL desabilitado no navegador de teste; cena 3D não homologada.",
+        "checks": "Chrome desktop, áudio automático após clique de navegação no índice, 4,877s, pausa confirmada; Aa único; comentários originais unificados. WebGL desabilitado no navegador de teste; cena 3D não homologada. Chrome Mac 10h12: WebGL 1320×1682, sofá e exterior renderizados, narração automática avançou 6,450s, pausa 6,54688s, zero erros de console.",
         "mobile": "não verificado nesta rodada"
       }
     },
