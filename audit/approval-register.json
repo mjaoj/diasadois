@@ -1801,10 +1801,10 @@
       "module": "assets/aprovados/port.js",
       "render_path": "assets/aprovados/p-3790341417888999502-estudo04-20261229.html",
       "archive_status": "private_drive_sha256_verified",
-      "deployment": "awaiting_pages_verification",
-      "functional_homologation": "pending_public_render_verification",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop",
       "batch": "revisoes-20261229",
-      "integration_status": "integration_prepared",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -1861,6 +1861,13 @@
       "port_evidence": {
         "bytes": 67564,
         "text_comparison": "7/7 paragraphs identical to predecessor; approved source exact; embedded PNG; no audio."
+      },
+      "public_verification": {
+        "commit": "edbea5a78324208d0c92b88a7886fd1762de43b9",
+        "pages_run": 52518636196,
+        "date": "2026-12-29",
+        "status": "render_verified",
+        "note": "New approved artifact HTTP 200 and SHA-256 exact 67564 bytes; previous direct HTML HTTP 404; integrated desktop Chrome canvas, 7 paragraphs, 8 markers, embedded PNG 572×900 loaded, one native Aa switches both ways by clicks; one public comments block, no obsolete spacing or Estudo01 script. Mobile viewport not independently tested in this turn."
       }
     },
     {
@@ -12033,8 +12040,10 @@
     "approved_version": "Estudo 04 — O prazo",
     "approved_html_sha256": "f1d44b387ea7dddcad5cb864283d9cff12f8c9aa4aa9c183933e91dfac10eac1",
     "render_path": "assets/aprovados/p-3790341417888999502-estudo04-20261229.html",
-    "state": "integration_prepared",
+    "state": "integrated_release_live_verified",
     "previous_sha256": "45c6ba053896aa1c113eab01fc1f1845dee10a8b89f43b2fdd8b6ee835d133c5",
-    "previous_public_path": "assets/aprovados/p-3790341417888999502-estudo02-20261224.html"
+    "previous_public_path": "assets/aprovados/p-3790341417888999502-estudo02-20261224.html",
+    "commit": "edbea5a78324208d0c92b88a7886fd1762de43b9",
+    "pages_run": 52518636196
   }
 }
