@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-29",
+  "scope": "Ícones sem emoji em controles semânticos de reprodução, incluindo Dimitri e o Cão Raivoso",
+  "source_preserved": "HTML aprovado Dimitri SHA-256 6ca13c9c9b8b97911b9d0444bcf6c8f116fee4ed8cf51396aed1e64210ebd247; não regravado.",
+  "files": {
+    "assets/player-icons.js": "8e741927f167eb83fb72cb3b7bf2f2d1793b0f2ae37d7b9966a4bb0ea8c9b865",
+    "assets/integration-hygiene.js": "639963772da4dc91e10e758fa7537192802a2d38d83f0dbc585fd3c75a216412"
+  },
+  "test": "Chromium isolado com markup e CSS dos botões: triangle CSS, pause bars, texto original preservado, medidas 70x66 e 34x30 inalteradas, botão de navegação não alterado; validação física Safari pendente. Nenhuma mídia tocada ou modificada."
+}

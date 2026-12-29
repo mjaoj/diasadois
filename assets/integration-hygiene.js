@@ -24,6 +24,7 @@ function makeLink(doc,kind,value){
  a.addEventListener('click',e=>{e.preventDefault();window.DADNavigation?.[kind](value)});return a;
 }
 function normalize(root,id){
+ window.DADPlayerIcons?.apply(root,id);
  window.DADSpacing?.apply(root,id);
  const p=window.DAD_POSTS?.find(x=>x.id===id);if(!p)return;
  if(id==='p-990727968734429900'&&root.nodeType===9){const meta=root.querySelector('#field .head>p');if(meta&&!meta.classList.contains('meta'))meta.classList.add('meta')}
