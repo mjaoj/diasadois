@@ -39,7 +39,7 @@ function normalize(root,id){
   const ownFs=id==='p-6005040321554632117'?el.querySelector('#fs'):null;
   const retreteControls=id==='p-4500720981578299805'&&root.nodeType===9?[...el.querySelectorAll('.player,button.mode2')]:[];
   const machicoSound=id==='p-7344521993868236727'&&root.nodeType===9&&el.matches('#field .meta')?el.querySelector(':scope > button'):null;
-  const morangueiroControls=id==='p-7672555069053103527'&&root.nodeType===9?[...el.querySelectorAll('button.aa')]:[];
+  const morangueiroControls=(id==='p-7672555069053103527'||id==='p-6594238775137908467')&&root.nodeType===9?[...el.querySelectorAll('button.aa')]:[];
   el.replaceChildren(author,doc.createTextNode(' · '),time);
   for(const c of p.cats||[])el.append(doc.createTextNode(' · '),makeLink(doc,'category',c));
   if(ownAa)el.append(ownAa);
@@ -93,7 +93,7 @@ function audioCheck(){
  if(["p-6863151754659286559","p-2986062725978353162","p-9208986990248612184","p-2341817417597671878"].includes(id)&&!document.body.classList.contains('focus'))return; // the exact supplied studies own their audio or silence
  if(['p-4500720981578299805','p-6375781908113509666','p-8374504579995487321','p-4048199546631747279'].includes(id))return; // These compositions own their sound cues.
  const page=document.querySelector('main>.page:not([hidden])');if(!page||page.hasAttribute('data-pending-composition'))return;
- if(id==='p-6594238775137908467'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote06-active'))return; // await verified multipart composition; prevent generic autoplay before mount
+ if(id==='p-6594238775137908467'&&!document.body.classList.contains('focus'))return; // The approved composition owns sound; don't start the generic track.
  if(id==='p-1798082612882213234'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote05-active'))return;
  if(id==='p-1631626455689249598'&&!document.body.classList.contains('focus')&&!page.classList.contains('aprovado-active'))return;
  if(['p-6251190246813657406','p-8954135389489649908','p-990727968734429900','p-921942397207799434','p-7652482982894877925','p-5537424894513188976'].includes(id)&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo')&&!page.classList.contains('aprovado-active'))return;
