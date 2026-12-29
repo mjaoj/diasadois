@@ -2493,64 +2493,109 @@
       "author": "Saavedra",
       "publication_date": "2009-08-02",
       "study_state": "approved",
-      "approved_version": "Estudo 02 — Contraponto",
-      "approval_evidence": "Miguel, 19/12/2026: «Aprovo Felippa — Estudo 02 — Contraponto, SHA-256 c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4. Registre e prossiga.»",
-      "approved_html_sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
+      "approved_version": "Estudo 04 — Simetria — revisão 1",
+      "approval_evidence": "Miguel, 29/12/2026: Substituir. Execução do som automática ao fim, no full screen.",
+      "approved_html_sha256": "15deb75d3248a9ec1abf559f9e522eaad567fef9bd74668b51dc627cbfc72aae",
       "integrated": true,
-      "module": "assets/lote-08/port.js",
+      "module": "assets/aprovados/port.js",
+      "render_path": "assets/aprovados/p-6928598899108947450.html",
       "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
-      "batch": "lote-08",
-      "study_checkpoint": {
-        "version": "Estudo 02 — Contraponto",
-        "status": "approved_pending_batch",
-        "html_sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
-        "archive": "HTML autônomo privado na Library do titular; SHA-256 verificado após rematerialização",
-        "not_published": true,
-        "verification": "Integridade das seções autorais e mídias, sintaxe JS e SHA-256 verificados; renderização local não confirmada neste ambiente."
-      },
-      "previous_study_checkpoints": [
+      "functional_homologation": "public_render_verified_desktop_ending_fullscreen_audio",
+      "batch": "republicacao-20261229",
+      "archive_status": "private_drive_sha256_verified",
+      "integration_status": "integrated_release_live_verified",
+      "integration_prepared": true,
+      "superseded_versions": [
         {
-          "version": "Estudo 01 — O instante do olhar",
-          "status": "rejected_explicitly",
-          "html_sha256": "90c7e8ac06650f68a47aa382dd0628f366c554118f5d6ac2525309adad9b717f",
-          "archive": "ZIP privado no Drive do titular",
-          "not_published": true,
-          "decision_date": "2026-12-19",
-          "decision": "Rejeição estética explícita; Miguel exige retorno à direção artística e aos modelos de postagens aprovadas."
+          "id": "p-6928598899108947450",
+          "title": "Felippa",
+          "author": "Saavedra",
+          "publication_date": "2009-08-02",
+          "study_state": "approved",
+          "approved_version": "Estudo 02 — Contraponto",
+          "approval_evidence": "Miguel, 19/12/2026: «Aprovo Felippa — Estudo 02 — Contraponto, SHA-256 c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4. Registre e prossiga.»",
+          "approved_html_sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
+          "integrated": true,
+          "module": "assets/lote-08/port.js",
+          "deployment": "verified_on_public_site",
+          "functional_homologation": "passed_integrated_browser",
+          "batch": "lote-08",
+          "study_checkpoint": {
+            "version": "Estudo 02 — Contraponto",
+            "status": "approved_pending_batch",
+            "html_sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
+            "archive": "HTML autônomo privado na Library do titular; SHA-256 verificado após rematerialização",
+            "not_published": true,
+            "verification": "Integridade das seções autorais e mídias, sintaxe JS e SHA-256 verificados; renderização local não confirmada neste ambiente."
+          },
+          "previous_study_checkpoints": [
+            {
+              "version": "Estudo 01 — O instante do olhar",
+              "status": "rejected_explicitly",
+              "html_sha256": "90c7e8ac06650f68a47aa382dd0628f366c554118f5d6ac2525309adad9b717f",
+              "archive": "ZIP privado no Drive do titular",
+              "not_published": true,
+              "decision_date": "2026-12-19",
+              "decision": "Rejeição estética explícita; Miguel exige retorno à direção artística e aos modelos de postagens aprovadas."
+            }
+          ],
+          "approved_html_archive": "Library privada do titular: Felippa-Estudo-02-Contraponto.html",
+          "archive_status": "exact_html_sha256_verified_after_materialization",
+          "integration_status": "integrated_release_live_verified",
+          "archive_evidence_2026_12_19": {
+            "filename": "Felippa-Estudo-02-Contraponto.html",
+            "sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
+            "bytes": 529548,
+            "providers": [
+              "Library",
+              "Google Drive"
+            ],
+            "both_readback_sha256_verified": true,
+            "media_embedded": true,
+            "media_reconciliation": "pending",
+            "media_notes": [
+              "imagem JPEG incorporada ao HTML: associação histórica pendente",
+              "áudio MP3 incorporado ao HTML: fonte histórica pendente"
+            ],
+            "publication_unchanged": true
+          },
+          "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+          "public_verification": {
+            "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+            "pages_run": 50536525539,
+            "date": "2026-12-19",
+            "route": "#p-6928598899108947450",
+            "browser": "Candidato: Chromium 1440×900 / 390×844; produção: Chrome, cinco rotas e alternância Só conteúdo",
+            "composition_rendered": true,
+            "legacy_hidden": true,
+            "media_checked": true,
+            "render_sha256": "0650332a6cdf3a683506cb4c02dc8c0fb95e7058d326de6333e1dec6b7e51596"
+          }
         }
       ],
-      "approved_html_archive": "Library privada do titular: Felippa-Estudo-02-Contraponto.html",
-      "archive_status": "exact_html_sha256_verified_after_materialization",
-      "integration_status": "integrated_release_live_verified",
-      "archive_evidence_2026_12_19": {
-        "filename": "Felippa-Estudo-02-Contraponto.html",
-        "sha256": "c0ad56f98f478be94c48ad35ac3ed005d4e0f8f660cd24c9538bfb2a709ff3d4",
-        "bytes": 529548,
-        "providers": [
-          "Library",
-          "Google Drive"
-        ],
-        "both_readback_sha256_verified": true,
-        "media_embedded": true,
-        "media_reconciliation": "pending",
-        "media_notes": [
-          "imagem JPEG incorporada ao HTML: associação histórica pendente",
-          "áudio MP3 incorporado ao HTML: fonte histórica pendente"
-        ],
-        "publication_unchanged": true
-      },
-      "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+      "integration_commit": "6fd4c92b33745639ced5ce0368244d2ee8cf8add",
       "public_verification": {
-        "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
-        "pages_run": 50536525539,
-        "date": "2026-12-19",
-        "route": "#p-6928598899108947450",
-        "browser": "Candidato: Chromium 1440×900 / 390×844; produção: Chrome, cinco rotas e alternância Só conteúdo",
+        "source_commit": "6fd4c92b33745639ced5ce0368244d2ee8cf8add",
+        "pages_run": 52511980962,
+        "date": "2026-12-29",
+        "route": "?acervo=dias#p-6928598899108947450",
+        "browser": "Chromium 1363×936",
         "composition_rendered": true,
         "legacy_hidden": true,
-        "media_checked": true,
-        "render_sha256": "0650332a6cdf3a683506cb4c02dc8c0fb95e7058d326de6333e1dec6b7e51596"
+        "html_bytes": 872512,
+        "render_sha256": "15deb75d3248a9ec1abf559f9e522eaad567fef9bd74668b51dc627cbfc72aae",
+        "initial_audio_paused_time": 0,
+        "ending_fullscreen_rect": [
+          0,
+          0,
+          1363,
+          936
+        ],
+        "autoplay_after_reading": true,
+        "audible_audio_time_seconds": 4.396217,
+        "pause_on_close": true,
+        "close_restored_frame": true,
+        "note": "Autoplay após interação com abertura; navegador pode bloquear em sessões sem gesto."
       }
     },
     {
@@ -8527,6 +8572,17 @@
         ],
         "status": "render_verified",
         "note": "HTTP HTML 2452925 bytes SHA c93f670dd688aca969084b61a4f7bacbfd06caeb7df0dfb564796b1b721eb727 exact. 11/11 MP3 HEAD 200, Content-Length matching Git tree; no audio GET or playback. Browser 2/2 native frame + guard, 8 photos/thumbnails, text 4802 chars in 11 paragraphs, 3 occurrences of 2 anchors. Zero play before scroll; metric one trigger, pause/no replay/manual resume; end metric does not start playlist, second anchor starts; continuations 2–10, final no wrap, Aa no replay, prev/next and seek 120s stub, zero duplicate player/overflow/exceptions."
+      },
+      "loading_fix_2026_12_29": {
+        "source_commit": "6fd4c92b33745639ced5ce0368244d2ee8cf8add",
+        "pages_run": 52511980962,
+        "route": "?acervo=indice#p-990727968734429900",
+        "sha256_unchanged": "c93f670dd688aca969084b61a4f7bacbfd06caeb7df0dfb564796b1b721eb727",
+        "html_bytes": 2452925,
+        "loading_old_content_hidden": true,
+        "legacy_script_removed_from_index": true,
+        "verified_iframe_source": "janela-angelus-estudo02-20261224.html?v=c93f670d",
+        "public_render_verified": true
       }
     },
     {
@@ -11806,5 +11862,14 @@
     "integrated_total": 170,
     "public_verification": "verified_on_public_site",
     "deployment": "success"
+  },
+  "latest_felippa_replacement": {
+    "state": "integrated_deployed_public_verified",
+    "id": "p-6928598899108947450",
+    "approved_sha256": "15deb75d3248a9ec1abf559f9e522eaad567fef9bd74668b51dc627cbfc72aae",
+    "integrated_total": 170,
+    "public_verification": "verified_on_public_site",
+    "deployment": "success",
+    "pages_run": 52511980962
   }
 }
