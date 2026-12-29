@@ -41,12 +41,14 @@ function normalize(root,id){
   const retreteControls=id==='p-4500720981578299805'&&root.nodeType===9?[...el.querySelectorAll('.player,button.mode2')]:[];
   const machicoSound=id==='p-7344521993868236727'&&root.nodeType===9&&el.matches('#field .meta')?el.querySelector(':scope > button'):null;
   const morangueiroControls=(id==='p-7672555069053103527'||id==='p-6594238775137908467')&&root.nodeType===9?[...el.querySelectorAll('button.aa')]:[];
+  const retainedControls=[...el.querySelectorAll('button,input,select,textarea,[role="button"]')].filter(n=>!n.parentElement?.closest('button,[role="button"]'));
   el.replaceChildren(author,doc.createTextNode(' · '),time);
   for(const c of p.cats||[])el.append(doc.createTextNode(' · '),makeLink(doc,'category',c));
   if(ownAa)el.append(ownAa);
   if(ownFs)el.append(ownFs);
   el.append(...retreteControls,...morangueiroControls);
   if(machicoSound)el.append(machicoSound);
+  for(const n of retainedControls)if(!el.contains(n))el.append(n);
   el.dataset.dadMeta=id;
  }
  for(const e of root.querySelectorAll('.original-comments,.comments,.comment-new,#comments,#generic-comments,.endnote,.end-note,.viewnav')){

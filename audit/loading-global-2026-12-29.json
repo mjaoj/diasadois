@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-29",
+  "status": "validated candidate, production deployment pending",
+  "method": "Mac Chrome headless isolated Playwright, 3 tabs; 3 initial direct loads and 8 SPA hash transitions. All external hosts and media requests blocked; play stub rejects NotAllowedError. Active class and correct body ID, complete nonblank iframe checked. No source HTML changed.",
+  "baseline": {
+    "hygiene": "7012ddf43209cc7bd43769c781d9bd475e0cf496",
+    "reader": "cdb5c2b3ff3e6f52fc81537006151c095e42c721",
+    "deterministicNull": [
+      "6064491475622953146",
+      "4701821413153932311",
+      "5537424894513188976",
+      "1628240590330104156",
+      "7681281464011456536"
+    ],
+    "directMount": "10/11; Igreja fallback. Flor, Amor, Silence resolved on direct retry."
+  },
+  "candidate": {
+    "hygiene": {
+      "sha256": "4a287c772b8f4230e0d05dea944dd269e605cbefc5e8ae1ab3a849407fe1ea7b",
+      "blob": "79b1f1fdd511b6bad62e0fc0529db901687197e8"
+    },
+    "reader": {
+      "sha256": "06d96ff18259c6ef8ab5e6688badf53eac7e234d520f6957f0db198bef02a078",
+      "blob": "210a12b7bba0c58b91f3bf10e5ee563b63a7bac1"
+    },
+    "syntax": "node --check PASS both",
+    "results": [
+      {
+        "id": "p-6064491475622953146",
+        "ms": 3036,
+        "ready": true,
+        "doc": "complete",
+        "errors": [],
+        "visibleFrameAa": {
+          "selector": ".aa",
+          "handler": true,
+          "count": 1
+        },
+        "duplicateControlIds": []
+      },
+      {
+        "id": "p-3798335440704150338",
+        "ms": 3674,
+        "ready": true,
+        "doc": "complete",
+        "errors": [],
+        "visibleFrameAa": {
+          "selector": "#mode",
+          "handler": true,
+          "count": 1
+        },
+        "duplicateControlIds": []
+      },
+      {
+        "id": "p-6123789445828786631",
+        "ms": 6997,
+        "ready": true,
+        "doc": "complete",
+        "errors": [],
+        "visibleFrameAa": {
+          "selector": "#aa",
+          "handler": true,
+          "count": 1
+        },
+        "duplicateControlIds": []
+      },
+      {
+        "id": "p-5928207239501075227",
+        "ms": 14227,
+        "ready": true,
+        "doc": "complete",
+        "errors": [],
+        "visibleFrameAa": null,
+        "duplicateControlIds": []
+      },
+      {
+        "id": "p-4701821413153932311",
+        "ms": 14698,
+        "ready": true,
+        "doc": "complete",
+        "errors": [],
+        "visibleFrameAa": {
+          "selector": "#aa",
+          "handler": true,
+          "count": 1
+        },
+        "duplicateControlIds": [],
+        "otherControls": [
+          {
+            "id": "toca",
+            "onclick": true
+          },
+          {
+            "id": "busca",
+            "present": true
+          }
+        ]
+      },
+      {
+        "id": "p-5537424894513188976",
+        "ms": 14406,
+        "ready": true,
+        "doc": "complete",
+        "errors": [],
+        "visibleFrameAa": {
+          "selector": "#aa",
+          "handler": true,
+          "count": 1
+        },
+        "duplicateControlIds": []
+      },
+      {
+        "id": "p-8123599039063385752",
+        "ms": 5017,
+        "ready": true,
+        "doc": "complete",
+        "errors": [],
+        "visibleFrameAa": {
+          "selector": "#aa",
+          "handler": true,
+          "count": 1
+        },
+        "duplicateControlIds": []
+      },
+      {
+        "id": "p-333292607390581403",
+        "ms": 10173,
+        "ready": true,
+        "doc": "complete",
+        "errors": [],
+        "visibleFrameAa": {
+          "selector": "#aa",
+          "handler": true,
+          "count": 1
+        },
+        "duplicateControlIds": []
+      },
+      {
+        "id": "p-2888583947136442517",
+        "ms": 6484,
+        "ready": true,
+        "doc": "complete",
+        "errors": [],
+        "visibleFrameAa": {
+          "selector": ".aa",
+          "handler": true,
+          "count": 1
+        },
+        "duplicateControlIds": []
+      },
+      {
+        "id": "p-1628240590330104156",
+        "ms": 4765,
+        "ready": true,
+        "doc": "complete",
+        "errors": [],
+        "visibleFrameAa": {
+          "selector": "#aa",
+          "handler": true,
+          "count": 1
+        },
+        "duplicateControlIds": []
+      },
+      {
+        "id": "p-7681281464011456536",
+        "ms": 5193,
+        "ready": true,
+        "doc": "complete",
+        "errors": [],
+        "visibleFrameAa": {
+          "selector": "#aa",
+          "handler": true,
+          "count": 1
+        },
+        "duplicateControlIds": []
+      }
+    ],
+    "summary": "11/11 complete, 0 JS exceptions, 0 duplicate control IDs, 10/10 native single Aa, Silence no Aa inside iframe (not a regression verified by this harness). Flor #mode single Aa after extension. First strict candidate without #mode/#only guard was 11/11 mount but Flor had duplicate Aa; second passes."
+  },
+  "limitations": "Desktop default Chromium viewport only; no audio playback; #only guard added, no #only among 11 tested; no claim of whole corpus or publish. Root must bump script cache versions in index and validate full site.",
+  "initialInventory": {
+    "total": 171,
+    "firstPassReady": 162,
+    "firstPassRetest": 9,
+    "directRetestFirstFive": 5,
+    "directRetestRemainingFour": {
+      "loaded": 3,
+      "failure": "p-6064491475622953146"
+    },
+    "note": "11 targeted retests cover all distinct identified failures and JS exceptions. Audio blocked. No approved source HTML modified."
+  }
+}
