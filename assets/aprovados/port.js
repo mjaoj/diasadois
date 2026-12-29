@@ -53,6 +53,8 @@ const macedonias04={"id":"p-4701821413153932311","title":"Brasileiras e Macedôn
 const victorHugo06={"id":"p-7681281464011456536","title":"In memoriam Victor Hugo Pt2 - A Ponte","render_path":"assets/aprovados/p-7681281464011456536.html","approved_sha256":"dd3cd6dc1381712ef2efe8b882eb6081d1bac84c73b37a275f733da89e911058"};byId.set(victorHugo06.id,victorHugo06);
 const travessia04={"id":"p-2888583947136442517","title":"Travessia da Madeira","render_path":"assets/aprovados/p-2888583947136442517.html","approved_sha256":"722f7b1ade65bb825c551e5b4745d75a55b13104a741142c2a357ccc51f8c2fa"};byId.set(travessia04.id,travessia04);
 const doentes08={"id":"p-1276500696245752926","title":"Doentes","render_path":"assets/aprovados/p-1276500696245752926.html?v=estudo08-4401d58a","approved_sha256":"4401d58a1601d775cf9b9ecd7d501197743f7649489465dce29359bf516f983c","owned_sequence":true};byId.set(doentes08.id,doentes08);
+const chourico06={"id":"p-5837030586832222434","title":"Ele Há Tantas","render_path":"assets/aprovados/p-5837030586832222434.html?v=estudo06-41cd418d","approved_sha256":"41cd418d1076b23d3e9102656eec2479d804ae3e0500a7bf74c5edce90748d2b","owned_sequence":true};byId.set(chourico06.id,chourico06);
+const anonas04={"id":"p-3885308368987332380","title":"Um Forte Sabor de Anonas Frescas","render_path":"assets/aprovados/p-3885308368987332380.html?v=estudo04-rev1-57596b13","approved_sha256":"57596b1315cc2f99d245beaef772ea161344bc76553bbe4c286ab3427e993960","owned_sequence":true};byId.set(anonas04.id,anonas04);
 const header=document.querySelector('body>header');
 let live=null;
 function clearOwnedPending(item){if(item?.ownedPending){clearTimeout(item.ownedTimer);generic.removeAttribute('data-pending-composition');item.ownedPending=false;}}
@@ -285,6 +287,7 @@ function mount(){
  const oldFooter=generic.querySelector(':scope > .reading .endnote');if(!oldFooter)return;
  const root=document.createElement('section');root.className='aprovado-shell';root.id='dad-aprovado-'+id;root.hidden=true;
  const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow',item.id===linguagem04.id||item.id===sorrir06.id||item.id===silence05.id||item.id===dois04.id||item.id===many03.id||item.id==='p-1060635184429683028'||item.id==='p-8374504579995487321'?'autoplay; fullscreen':'autoplay');if(item.id===linguagem04.id||item.id===sorrir06.id||item.id===dois04.id||item.id===many03.id||item.id==='p-1060635184429683028'||item.id==='p-8374504579995487321')frame.allowFullscreen=true;if(item.owned_sequence)frame.setAttribute('data-dad-owned-audio','');
+ if(id===chourico06.id){frame.setAttribute('allow','autoplay; fullscreen');frame.allowFullscreen=true;}
  if(id==='p-2135954948135863952'){frame.setAttribute('allow','autoplay; fullscreen');frame.setAttribute('allowfullscreen','');frame.setAttribute('data-dad-owned-audio','');}
  if(id==='p-6594238775137908467')frame.setAttribute('data-dad-owned-audio','');
  if(dec28Evening.some(r=>r.id===id))frame.setAttribute('data-dad-evening-revision','');
@@ -307,6 +310,23 @@ function mount(){
     const buttons=native?.querySelector('nav');
     if(buttons){const controls=doc.createElement('div');controls.className='dad-textgrid-controls';controls.append(...buttons.childNodes);buttons.replaceWith(controls);}
    }
+  }
+  if(id===chourico06.id){
+   if(doc.title!=='Ele Há Tantas — Dias a Dois'||!doc.querySelector('#stage #box')||!doc.querySelector('audio#a')||!doc.querySelector('#mode')||!doc.querySelector('#end')){clear();return;}
+   const native=doc.querySelector('body>header'),controls=native?.querySelector(':scope>div'),mode=doc.getElementById('mode'),audio=doc.getElementById('a');
+   if(controls){controls.classList.add('dad-chourico-controls');doc.body.append(controls);}
+   native?.style.setProperty('display','none','important');
+   const css=doc.createElement('style');css.textContent=':root{--h:0px!important}.dad-chourico-controls{position:fixed;top:9px;right:16px;z-index:6;display:flex;gap:12px;align-items:center;font:13px Arial,sans-serif}.dad-chourico-controls #mode{padding:5px 8px;border:0}.dad-chourico-controls #fs{font-size:18px}.col{padding-bottom:56px}#full{min-height:auto}@media(max-width:760px){.dad-chourico-controls{top:6px;right:9px}.col{padding-bottom:38px}}@media(prefers-reduced-motion:reduce){#end{background:#18181a!important;color:#f7f6f1!important}#end .v{transition:none!important}}';doc.head.append(css);
+   // Keep the exact native script and its opening play() attempt. Do not let generic audio compete.
+   if(mode){mode.classList.add('dad-reading-toggle','dad-chourico-aa');const sync=()=>{const only=doc.body.classList.contains('only'),label=only?'Ver composição':'Só conteúdo';mode.textContent='Aa';mode.title=label;mode.setAttribute('aria-label',label);mode.setAttribute('aria-pressed',String(only));if(only)audio.pause()};mode.addEventListener('click',()=>queueMicrotask(sync));sync();}
+   if(audio.paused&&audio.currentTime===0&&!audio.ended&&!doc.hidden){try{Promise.resolve(audio.play()).catch(()=>{});}catch{}}
+   root.addEventListener('dad-scene-cleanup',()=>audio.pause(),{once:true});
+  }
+  if(id===anonas04.id){
+   if(doc.title!=='Um Forte Sabor de Anonas Frescas — Estudo 04, revisão 1'||!doc.querySelector('.field canvas')||!doc.querySelector('.meta #aa')||!doc.querySelector('main article')){clear();return;}
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');doc.documentElement.style.setProperty('--head','0px','important');
+   const aa=doc.getElementById('aa');aa.classList.add('dad-reading-toggle','dad-anonas04-aa');
+   const sync=()=>{const plain=doc.body.classList.contains('so'),label=plain?'Ver composição':'Só conteúdo';aa.title=label;aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(plain));};aa.addEventListener('click',()=>queueMicrotask(sync));sync();
   }
   if(id===doentes08.id){
    if(doc.title!=='Doentes — Estudo 08 — Os símbolos'||!doc.querySelector('#field svg,#field')||!doc.querySelector('#aa')||!doc.querySelector('#plain')){clear();return;}

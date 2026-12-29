@@ -1060,37 +1060,29 @@
       "author": "Angelus",
       "publication_date": "2008-02-29",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — A exceção",
-      "approval_evidence": "Miguel, 17/12/2026: «Aprovo Ele Há Tantas — Estudo 01, A exceção, SHA-256 21e502c96fe14df7b037d306d58fba509a42ca8ff1f5a4b567e69dfdc2492f6e. Registre e apresente a próxima composição do lote 06.»",
-      "approved_html_sha256": "21e502c96fe14df7b037d306d58fba509a42ca8ff1f5a4b567e69dfdc2492f6e",
+      "approved_version": "Estudo 06 — Chouriço",
+      "approval_evidence": "Miguel, 29/12/2026: substituir pela versão HTML anexada; aprovação explícita para publicação. Áudio inicia automaticamente.",
+      "approved_html_sha256": "41cd418d1076b23d3e9102656eec2479d804ae3e0500a7bf74c5edce90748d2b",
       "integrated": true,
-      "module": "assets/lote-06-port.js",
-      "deployment": "pages_deployment_success_public_browser_pending",
-      "functional_homologation": "passed_isolated_integration_harness_public_pending",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "approved_source_reconciled_public_verification_pending",
       "batch": "lote-06",
-      "approved_html_archive": "https://drive.google.com/file/d/1WLQgn7MNc2mcqHFHq7j89HOL94ghU-gg/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_deployed_public_verification_pending",
-      "work_record_commit": "1f87c30fc7e9e9a51915ad7ba5543c1e4b23b507",
+      "approved_html_archive": "Arquivo canônico privado no Drive; referência no checkpoint de aprovação.",
+      "archive_status": "private_drive_md5_and_attachment_sha256_verified",
+      "integration_status": "integrated_pending_public_verification",
       "integration_prepared": true,
       "port_evidence": {
-        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
-        "source_git_parts": [
-          {
-            "path": "audit/lote-06/approved/p-5837030586832222434.html",
-            "git_blob": "7623c2e60d0723b85b49ac67cbda1fe4fe5c14be"
-          }
-        ],
-        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
-        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
-        "source_manifest": "audit/lote-06/manifest.json"
-      },
-      "deployment_evidence": {
-        "date": "2026-12-17",
-        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
-        "pages_run": 50021962988,
-        "conclusion": "success",
-        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+        "path": "assets/aprovados/p-5837030586832222434.html",
+        "source_sha256": "41cd418d1076b23d3e9102656eec2479d804ae3e0500a7bf74c5edce90748d2b",
+        "previous_edition": {
+          "approved_version": "Estudo 01 — A exceção",
+          "approved_html_sha256": "21e502c96fe14df7b037d306d58fba509a42ca8ff1f5a4b567e69dfdc2492f6e",
+          "module": "assets/lote-06-port.js",
+          "deployment": "pages_deployment_success_public_browser_pending",
+          "integration_status": "integrated_deployed_public_verification_pending"
+        },
+        "scope": "HTML exact; outer site menu, native controls, no duplicate previous rendering."
       }
     },
     {
@@ -5813,31 +5805,19 @@
       "author": "Saavedra",
       "publication_date": "2009-10-18",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Da ordem às reticências",
-      "approval_evidence": "Miguel: aprovado, 2026-12-15; audit/README.md",
-      "approved_html_sha256": "80bc7b4175656dd41d6c929f36878c1962ee321deaa34eb4b27d81d659b50b26",
+      "approved_version": "Estudo 04 — revisão 1",
+      "approval_evidence": "Miguel, 29/12/2026: substituir pela versão HTML anexada; aprovação explícita para publicação.",
+      "approved_html_sha256": "57596b1315cc2f99d245beaef772ea161344bc76553bbe4c286ab3427e993960",
       "integrated": true,
-      "module": "assets/anonas-estudo01.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_with_explicit_orca_waiver",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "approved_source_reconciled_public_verification_pending",
       "batch": "lote-01",
-      "candidate": {
-        "version": "Estudo 01 — Da ordem às reticências",
-        "preview": "um-forte-sabor-de-anonas-frescas-estudo-01.html",
-        "sha256": "80bc7b4175656dd41d6c929f36878c1962ee321deaa34eb4b27d81d659b50b26",
-        "source_fnv1a": "86950990",
-        "source_length": 5451,
-        "validation": "66/66 estados completos em 11 dimensões; texto DOM normalizado igual, movimento reduzido e modo só texto em todas; capturas desktop e mobile inspecionadas"
-      },
-      "approved_artifact_drive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view?usp=drivesdk",
-      "approved_artifact_sha256_verified": true,
       "integration_prepared": true,
       "integration_branch": "curadoria/lote-01",
-      "module_blob": "63de3980b90d5adba67e640cc2c34d1ecc9fb6b1",
-      "css_blob": "a5fad9ea039a97a7002b05bfe5b8a34ab946e0a3",
-      "approved_html_archive": "https://drive.google.com/file/d/1PqLj3hAkIQ_8iKaMXrFX_3mk0E5DhYF6/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_verified_candidate",
+      "approved_html_archive": "Arquivo canônico privado no Drive; referência no checkpoint de aprovação.",
+      "archive_status": "private_drive_md5_and_attachment_sha256_verified",
+      "integration_status": "integrated_pending_public_verification",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
@@ -6090,6 +6070,18 @@
         "browser": "Chrome (macOS)",
         "route": "#p-3885308368987332380",
         "composition_rendered": true
+      },
+      "port_evidence": {
+        "path": "assets/aprovados/p-3885308368987332380.html",
+        "source_sha256": "57596b1315cc2f99d245beaef772ea161344bc76553bbe4c286ab3427e993960",
+        "previous_edition": {
+          "approved_version": "Estudo 01 — Da ordem às reticências",
+          "approved_html_sha256": "80bc7b4175656dd41d6c929f36878c1962ee321deaa34eb4b27d81d659b50b26",
+          "module": "assets/anonas-estudo01.js",
+          "deployment": "verified_on_public_site",
+          "integration_status": "integrated_release_verified_candidate"
+        },
+        "scope": "HTML exact; outer site menu, native controls, no duplicate previous rendering."
       }
     },
     {
@@ -11748,5 +11740,17 @@
     "source_size_bytes": 199567,
     "approved": "2026-12-29T07:31:05-03:00",
     "public_verification": "pending"
+  },
+  "latest_chourico_anonas_replacements": {
+    "state": "integrated_pending_public_verification",
+    "ids": [
+      "p-5837030586832222434",
+      "p-3885308368987332380"
+    ],
+    "approved_sha256": [
+      "41cd418d1076b23d3e9102656eec2479d804ae3e0500a7bf74c5edce90748d2b",
+      "57596b1315cc2f99d245beaef772ea161344bc76553bbe4c286ab3427e993960"
+    ],
+    "integrated_total": 170
   }
 }

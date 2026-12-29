@@ -832,3 +832,8 @@ VISUALIZAÇÃO HTML RENDERIZADA — esclarecimento de Miguel, 17/12/2026: o bot�
 ## 29/12/2026 — Doentes, Estudo 08 «Os símbolos»
 
 Substituição individual expressamente autorizada por Miguel (07h31 BRT). HTML aprovado imutável: 199.567 bytes, SHA-256 `4401d58a1601d775cf9b9ecd7d501197743f7649489465dce29359bf516f983c`, com a imagem e transcrição fonética fornecidas, sem áudio. Rota estável `#p-1276500696245752926`; cabeçalho global, controle Aa nativo e comentários comuns preservados. A edição 06 fica no histórico e no acervo autorizado; módulos obsoletos retirados do site. Publicação e verificação efetiva ainda pendentes nesta gravação.
+
+
+### 2026-12-29 — Ele Há Tantas e Um Forte Sabor de Anonas Frescas
+
+Substituições aprovadas explicitamente por Miguel: Chouriço, Estudo 06 (41cd418d1076b23d3e9102656eec2479d804ae3e0500a7bf74c5edce90748d2b); Anonas Frescas, Estudo 04 rev1 (57596b1315cc2f99d245beaef772ea161344bc76553bbe4c286ab3427e993960). HTMLs exatos arquivados, menu comum único, controles nativos, áudio incorporado da primeira edição inicia pela própria composição com permissão de autoplay. Edições anteriores preservadas no histórico e no Drive, não na árvore pública. Contagem: 170/170 integradas. Implantação e verificação pública pendentes.

@@ -84,6 +84,7 @@ function apply(root,id){if(id==='p-1991973810824756521'&&root?.nodeType===9&&roo
 let mirror=null,host=null,pair=null,paired=null;
 function removeToggle(){mirror?.remove();if(pair?.isConnected&&paired?.parentNode===pair){pair.before(paired);pair.remove()}mirror=null;host=null;pair=null;paired=null}
 function toggle(roots,id){
+ if((id==='p-5837030586832222434'||id==='p-3885308368987332380')&&roots.some(root=>root.nodeType===9&&root.querySelector(id==='p-5837030586832222434'?'#mode.dad-chourico-aa':'#aa.dad-anonas04-aa'))){removeToggle();return;}
  if(id==='p-1276500696245752926'&&roots.some(root=>root.nodeType===9&&root.querySelector('.meta #aa'))){removeToggle();return;}
  if((id==='p-6594238775137908467'||id==='p-7672555069053103527'||id==='p-2135954948135863952')&&roots.some(r=>r.nodeType===9&&r.querySelector(id==='p-2135954948135863952'?'#aa':'button.aa'))){removeToggle();return;}
  if(roots.some(r=>r.querySelector('.dad-fragment-native')||(id==='p-1991973810824756521'&&r.nodeType===9&&r.defaultView?.frameElement?.hasAttribute('data-dad-exact-camelo')&&r.querySelector('#aa')))){removeToggle();return}
