@@ -734,31 +734,42 @@
       "author": "Saavedra",
       "publication_date": "2008-01-30",
       "study_state": "approved",
-      "approved_version": "Estudo 04 — A marca que se forma",
-      "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 04 e SHA-256 40ce2fe6733a4d7a3aa988394f2bbe2ffdfb91e50bc16e7118e2d79efa9480f0.",
-      "approved_html_sha256": "40ce2fe6733a4d7a3aa988394f2bbe2ffdfb91e50bc16e7118e2d79efa9480f0",
+      "approved_version": "Estudo 06 — O sofá ao centro",
+      "approval_evidence": "Miguel, 29/12/2026 09:58: «Substituir por este.» https://docs.google.com/document/d/1kBlRRaoXQ_6szA3xuTZr_tzI1PYrcQsu1kZ2ijAkmBg/edit",
+      "approved_html_sha256": "d9f670823237f3748df9ba15f0ea27607b26d3c5fe7a1675a85be37048c3ab68",
       "integrated": true,
-      "module": "assets/lote-05-port.js",
-      "deployment": "pages_deployment_success_public_browser_pending",
-      "functional_homologation": "passed_archived_site_browser_public_pending",
-      "batch": "lote-05",
-      "approved_html_archive": "https://drive.google.com/file/d/1cJiJQcIconOAU83fTVp5N_uWaUntHxx7/view",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "pending_integrated_browser",
+      "batch": "substituicao-20261229",
+      "approved_html_archive": "https://drive.google.com/file/d/1XjWws9lPzCXwqxXQ9t7iSckOWXppLr1D/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_deployed_public_verification_pending",
+      "integration_status": "prepared_for_publication",
       "integration_prepared": true,
       "port_evidence": {
-        "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-        "source_git_blob": "cb09429f56ca748910bccee954b72686baf9d6d6",
-        "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
-        "source_manifest": "audit/lote-05/manifest.json"
+        "source_path": "assets/aprovados/p-5359564701190078618-estudo06-20261229.html",
+        "source_bytes": 3656250,
+        "approved_text_equal_to_previous": true,
+        "audio_sha256": "4c2a0f9e4e0b40079db85b06a7ecf437a0596f80b1e2c1edd45fecc10e5f5faf",
+        "audio_exact_previous": true
       },
-      "deployment_evidence": {
-        "date": "2026-12-17",
-        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-        "pages_run": 49999661434,
-        "conclusion": "success",
-        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
-      }
+      "superseded_versions": [
+        {
+          "approved_version": "Estudo 04 — A marca que se forma",
+          "approved_html_sha256": "40ce2fe6733a4d7a3aa988394f2bbe2ffdfb91e50bc16e7118e2d79efa9480f0",
+          "approved_html_archive": "https://drive.google.com/file/d/1cJiJQcIconOAU83fTVp5N_uWaUntHxx7/view",
+          "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 04 e SHA-256 40ce2fe6733a4d7a3aa988394f2bbe2ffdfb91e50bc16e7118e2d79efa9480f0.",
+          "module": "assets/lote-05-port.js",
+          "deployment_evidence": {
+            "date": "2026-12-17",
+            "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+            "pages_run": 49999661434,
+            "conclusion": "success",
+            "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+          },
+          "superseded_at": "2026-12-29"
+        }
+      ]
     },
     {
       "id": "p-2135954948135863952",
