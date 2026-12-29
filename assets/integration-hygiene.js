@@ -39,11 +39,12 @@ function normalize(root,id){
   const ownFs=id==='p-6005040321554632117'?el.querySelector('#fs'):null;
   const retreteControls=id==='p-4500720981578299805'&&root.nodeType===9?[...el.querySelectorAll('.player,button.mode2')]:[];
   const machicoSound=id==='p-7344521993868236727'&&root.nodeType===9&&el.matches('#field .meta')?el.querySelector(':scope > button'):null;
+  const morangueiroControls=id==='p-7672555069053103527'&&root.nodeType===9?[...el.querySelectorAll('button.aa')]:[];
   el.replaceChildren(author,doc.createTextNode(' · '),time);
   for(const c of p.cats||[])el.append(doc.createTextNode(' · '),makeLink(doc,'category',c));
   if(ownAa)el.append(ownAa);
   if(ownFs)el.append(ownFs);
-  el.append(...retreteControls);
+  el.append(...retreteControls,...morangueiroControls);
   if(machicoSound)el.append(machicoSound);
   el.dataset.dadMeta=id;
  }

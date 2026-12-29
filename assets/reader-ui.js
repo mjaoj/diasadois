@@ -84,6 +84,7 @@ function apply(root,id){if(id==='p-1991973810824756521'&&root?.nodeType===9&&roo
 let mirror=null,host=null,pair=null,paired=null;
 function removeToggle(){mirror?.remove();if(pair?.isConnected&&paired?.parentNode===pair){pair.before(paired);pair.remove()}mirror=null;host=null;pair=null;paired=null}
 function toggle(roots,id){
+ if((id==='p-7672555069053103527'||id==='p-2135954948135863952')&&roots.some(r=>r.nodeType===9&&r.querySelector(id==='p-7672555069053103527'?'button.aa':'#aa'))){removeToggle();return;}
  if(roots.some(r=>r.querySelector('.dad-fragment-native')||(id==='p-1991973810824756521'&&r.nodeType===9&&r.defaultView?.frameElement?.hasAttribute('data-dad-exact-camelo')&&r.querySelector('#aa')))){removeToggle();return}
  if(["p-6863151754659286559","p-2986062725978353162","p-5451953712680592700","p-9208986990248612184","p-2341817417597671878"].includes(id)&&roots.some(root=>root.nodeType===9&&root.defaultView?.frameElement?.hasAttribute('data-dad-evening-revision')&&root.querySelector('.meta button,.card button.aa'))){removeToggle();return;}
  if(id==='p-1591240737388023824'&&roots.some(root=>root.nodeType===9&&root.querySelector('.meta #aa'))){removeToggle();return;}
