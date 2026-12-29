@@ -9,7 +9,11 @@ function clear(){
  if(live){live.root.remove();live=null;}
  generic.classList.remove('lote08-active');
 }
-function resize(){if(live)live.root.style.setProperty('--lote08-head',(header?.getBoundingClientRect().height||0)+'px');}
+function resize(){if(!live)return;const head=header?.getBoundingClientRect().height||0;
+ live.root.style.setProperty('--lote08-head',head+'px');
+ if(live.root.hasAttribute('data-camelo-exact')&&head>0){const doc=live.root.querySelector('iframe')?.contentDocument; if(doc?.title.includes('Camelo'))doc.documentElement.style.setProperty('--head',head+'px');}
+}
+if(header)new ResizeObserver(resize).observe(header);
 function mount(){
  const id=document.body.dataset.page;
  const item=(id!=='p-2861741222008789281'&&id!=='p-5404435154875788231'&&!generic.hidden&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))&&byId.get(id);
@@ -37,8 +41,8 @@ function mount(){
    const doc=frame.contentDocument,aa=doc?.getElementById('aa');
    if(doc?.URL!==u.href||!aa||!doc.getElementById('audio')){clear();return;}
    root.dataset.cameloExact='';
-   const index=doc.querySelector('header nav a[href$="acervo=indice"]');
-   if(index){const target=new URL(index.href);target.searchParams.set('acervo','índice');index.href=target.href;}
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
+   resize();
    scrollTo(0,0);requestAnimationFrame(()=>{if(live?.root===root&&window.scrollY!==0)scrollTo(0,0)});
   }else if(item.id==='p-3949423304395641811'){
    const u=new URL(item.render_path,location.href);u.searchParams.set('v','b610d30e-native');
