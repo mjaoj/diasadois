@@ -842,3 +842,8 @@ Substituições aprovadas explicitamente por Miguel: Chouriço, Estudo 06 (41cd4
 ### 2026-12-29 — Maria Dawn, Folhetim rev7
 
 Substituição aprovada por Miguel: 75a0d87103dc4fa323f6893e93ee0377c6a816e40c353c18380fed306599ccfd. HTML exato, permissão de autoplay para áudio incorporado. Chouriço e Anonas já implantados (52505275642) e primeiras renderizações públicas verificadas; revisão técnica dos controles Aa desta edição e das duas anteriores, sem alterar bytes aprovados. 170/170 integradas.
+
+
+### 2026-12-29 — É Assim, A janela
+
+Substituição aprovada por Miguel: Estudo 06, SHA-256 efb0450bf676f2fad3ebbd5927d9ae7cb9bdd6f3b3315e961bc3fa4904a452a3. Fotografia original preservada; HTML exato, navegação comum, alternância de leitura, sem versão antiga em paralelo. 170/170 integradas; implantação pendente.

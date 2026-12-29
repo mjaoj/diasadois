@@ -4730,28 +4730,30 @@
       "author": "Saavedra",
       "publication_date": "2009-09-30",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — A fila",
-      "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
-      "approved_html_sha256": "9070f441998c4ce58a150e4ee6f1f202153e7f247e0399e09cabddf36e0ecf20",
+      "approved_version": "Estudo 06 — A janela",
+      "approval_evidence": "Miguel, 29/12/2026: substituir pela versão HTML anexada; aprovação explícita.",
+      "approved_html_sha256": "efb0450bf676f2fad3ebbd5927d9ae7cb9bdd6f3b3315e961bc3fa4904a452a3",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_prior_local_interaction_tests",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "approved_source_reconciled_public_verification_pending",
       "batch": "lote-13",
       "render_path": "assets/aprovados/p-6871936968174198358.html",
-      "public_verification": {
-        "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-        "pages_run": 51536709586,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
-        "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
-      },
-      "integration_status": "integrated_release_live_verified"
+      "integration_status": "integrated_pending_public_verification",
+      "integration_prepared": true,
+      "archive_status": "private_drive_md5_and_attachment_sha256_verified",
+      "port_evidence": {
+        "path": "assets/aprovados/p-6871936968174198358.html",
+        "source_sha256": "efb0450bf676f2fad3ebbd5927d9ae7cb9bdd6f3b3315e961bc3fa4904a452a3",
+        "previous_edition": {
+          "approved_version": "Estudo 01 — A fila",
+          "approved_html_sha256": "9070f441998c4ce58a150e4ee6f1f202153e7f247e0399e09cabddf36e0ecf20",
+          "module": "assets/aprovados/port.js",
+          "deployment": "verified_on_public_site",
+          "integration_status": "integrated_release_live_verified"
+        },
+        "scope": "HTML exact; outer menu, native two mode buttons (one per mode), old edition overwritten."
+      }
     },
     {
       "id": "p-5165066304768561509",
@@ -11763,6 +11765,12 @@
     "state": "integrated_pending_public_verification",
     "id": "p-1026430077101873362",
     "approved_sha256": "75a0d87103dc4fa323f6893e93ee0377c6a816e40c353c18380fed306599ccfd",
+    "integrated_total": 170
+  },
+  "latest_e_assim_replacement": {
+    "state": "integrated_pending_public_verification",
+    "id": "p-6871936968174198358",
+    "approved_sha256": "efb0450bf676f2fad3ebbd5927d9ae7cb9bdd6f3b3315e961bc3fa4904a452a3",
     "integrated_total": 170
   }
 }
