@@ -847,3 +847,8 @@ Substituição aprovada por Miguel: 75a0d87103dc4fa323f6893e93ee0377c6a816e40c35
 ### 2026-12-29 — É Assim, A janela
 
 Substituição aprovada por Miguel: Estudo 06, SHA-256 efb0450bf676f2fad3ebbd5927d9ae7cb9bdd6f3b3315e961bc3fa4904a452a3. Fotografia original preservada; HTML exato, navegação comum, alternância de leitura, sem versão antiga em paralelo. 170/170 integradas; implantação pendente.
+
+
+### Verificação pública — 29/12/2026, 08h08
+
+Doentes: Pages 52502651719. Chouriço, Anonas Frescas, Maria Dawn e É Assim: Pages final 52506807227, commit 0eed5d497a8f9c1e9a93f9aaf4bd1eac2fa8c6bf. SHA-256 dos cinco HTMLs exatos conferidos na publicação. Menu comum, renderização pública e controles Aa conferidos; reprodução/pausa dos dois áudios funciona. No navegador de teste, reprodução sonora automática em abertura direta foi bloqueada pela política de autoplay; os dois estudos solicitam autoplay e o iframe o permite. Sem mudança de preferências do visitante. 170/170 integradas; não equivale à homologação de todos os navegadores e dispositivos.

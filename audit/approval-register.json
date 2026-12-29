@@ -1065,12 +1065,12 @@
       "approved_html_sha256": "41cd418d1076b23d3e9102656eec2479d804ae3e0500a7bf74c5edce90748d2b",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pages_deployment_success_public_initial_verified",
-      "functional_homologation": "approved_source_reconciled_public_verification_pending",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_desktop_render_and_controls_verified",
       "batch": "lote-06",
       "approved_html_archive": "Arquivo canônico privado no Drive; referência no checkpoint de aprovação.",
       "archive_status": "private_drive_md5_and_attachment_sha256_verified",
-      "integration_status": "integrated_deployed_followup_aa_verification_pending",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "port_evidence": {
         "path": "assets/aprovados/p-5837030586832222434.html",
@@ -1086,10 +1086,11 @@
       },
       "deployment_evidence": {
         "date": "2026-12-29",
-        "source_commit": "93147d95527679c82b1ee04694ddabd611c5f316",
-        "pages_run": 52505275642,
+        "source_commit": "0eed5d497a8f9c1e9a93f9aaf4bd1eac2fa8c6bf",
+        "pages_run": 52506807227,
         "conclusion": "success",
-        "public_browser": "Exact approved iframe publicly visible; follow-up check of native mode control."
+        "public_browser": "Exact Chouriço SHA; active composition, Aa toggles and returns, embedded audio plays/pauses, autoplay attribute and iframe permission present; direct navigation blocked audible autoplay in the test browser.",
+        "limitation": "Chromium desktop; mobile observations are isolated-study tests only; audible autoplay depends on browser permissions."
       }
     },
     {
@@ -1131,12 +1132,12 @@
       "approved_html_sha256": "75a0d87103dc4fa323f6893e93ee0377c6a816e40c353c18380fed306599ccfd",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "approved_source_reconciled_public_verification_pending",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_desktop_render_and_controls_verified",
       "batch": "lote-06",
       "approved_html_archive": "Arquivo canônico privado no Drive; referência no checkpoint de aprovação.",
       "archive_status": "private_drive_md5_and_attachment_sha256_verified",
-      "integration_status": "integrated_pending_public_verification",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "port_evidence": {
         "path": "assets/aprovados/p-1026430077101873362.html",
@@ -1149,6 +1150,14 @@
           "integration_status": "integrated_deployed_public_verification_pending"
         },
         "scope": "HTML exact; outer site menu, native controls, no duplicate previous rendering."
+      },
+      "deployment_evidence": {
+        "date": "2026-12-29",
+        "source_commit": "0eed5d497a8f9c1e9a93f9aaf4bd1eac2fa8c6bf",
+        "pages_run": 52506807227,
+        "conclusion": "success",
+        "public_browser": "Exact Folhetim rev7 SHA; seven sections, Aa toggles and returns, embedded audio plays/pauses, autoplay enabled; direct navigation blocked audible autoplay in the test browser.",
+        "limitation": "Chromium desktop; mobile observations are isolated-study tests only; audible autoplay depends on browser permissions."
       }
     },
     {
@@ -4735,11 +4744,11 @@
       "approved_html_sha256": "efb0450bf676f2fad3ebbd5927d9ae7cb9bdd6f3b3315e961bc3fa4904a452a3",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "approved_source_reconciled_public_verification_pending",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_desktop_render_and_controls_verified",
       "batch": "lote-13",
       "render_path": "assets/aprovados/p-6871936968174198358.html",
-      "integration_status": "integrated_pending_public_verification",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "archive_status": "private_drive_md5_and_attachment_sha256_verified",
       "port_evidence": {
@@ -4753,6 +4762,14 @@
           "integration_status": "integrated_release_live_verified"
         },
         "scope": "HTML exact; outer menu, native two mode buttons (one per mode), old edition overwritten."
+      },
+      "deployment_evidence": {
+        "date": "2026-12-29",
+        "source_commit": "0eed5d497a8f9c1e9a93f9aaf4bd1eac2fa8c6bf",
+        "pages_run": 52506807227,
+        "conclusion": "success",
+        "public_browser": "Exact A janela SHA; public photo and reading; Aa toggles and returns.",
+        "limitation": "Chromium desktop; mobile observations are isolated-study tests only; audible autoplay depends on browser permissions."
       }
     },
     {
@@ -5811,14 +5828,14 @@
       "approved_html_sha256": "57596b1315cc2f99d245beaef772ea161344bc76553bbe4c286ab3427e993960",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pages_deployment_success_public_initial_verified",
-      "functional_homologation": "approved_source_reconciled_public_verification_pending",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_desktop_render_and_controls_verified",
       "batch": "lote-01",
       "integration_prepared": true,
       "integration_branch": "curadoria/lote-01",
       "approved_html_archive": "Arquivo canônico privado no Drive; referência no checkpoint de aprovação.",
       "archive_status": "private_drive_md5_and_attachment_sha256_verified",
-      "integration_status": "integrated_deployed_followup_aa_verification_pending",
+      "integration_status": "integrated_release_live_verified",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
@@ -6086,10 +6103,11 @@
       },
       "deployment_evidence": {
         "date": "2026-12-29",
-        "source_commit": "93147d95527679c82b1ee04694ddabd611c5f316",
-        "pages_run": 52505275642,
+        "source_commit": "0eed5d497a8f9c1e9a93f9aaf4bd1eac2fa8c6bf",
+        "pages_run": 52506807227,
         "conclusion": "success",
-        "public_browser": "Exact approved iframe publicly visible; follow-up check of native mode control."
+        "public_browser": "Exact Anonas SHA; public rendering with fruit and text; Aa toggles and returns.",
+        "limitation": "Chromium desktop; mobile observations are isolated-study tests only; audible autoplay depends on browser permissions."
       }
     },
     {
@@ -8522,8 +8540,8 @@
       "approved_html_sha256": "4401d58a1601d775cf9b9ecd7d501197743f7649489465dce29359bf516f983c",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_public_verification",
-      "functional_homologation": "pending_replacement_verification",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_desktop_render_and_controls_verified",
       "batch": "individual_replacement_20261229",
       "candidate": {
         "version": "Estudo 06 — Apagamento",
@@ -8567,7 +8585,7 @@
           "validation": "Imagem integral limitada a 400 CSS px, sem recorte, 288–400px em 12 dimensões Chromium; mesma URL e comentário, planos ampliados no espaço negativo, modo só conteúdo e movimento reduzido ocultam planos. 12/12 testes com JPEG sintético 400×266: proporção, imagem contida na área, ausência de overflow e exceções, modal Enter/Escape e retorno de foco. Captura desktop de controle examinada. DNS continua bloqueado; não verificada nitidez perceptiva com JPEG autêntico no navegador, densidade física de pixels, fonte de maior resolução ou homologação integral."
         }
       ],
-      "integration_status": "replacement_prepared",
+      "integration_status": "integrated_release_live_verified",
       "archive_status": "sha256_remote_verified",
       "approved_html_archive": "Private authorized archive, verified SHA-256; no private link published.",
       "port_validation": "CSS/JS derived from exact approved HTML; namespaces and shared navigation adapted; 12/12 Chromium fixture viewports, synthetic JPEG, exact black screenshots, Escape, modal, focus and unmount. Full engine and deployment pending.",
@@ -8868,6 +8886,14 @@
         "obsolete_stylesheet": "assets/doentes-estudo06.css",
         "previous_version": "Estudo 06 — Apagamento",
         "prior_edition_preserved": "Git history and authorized archive"
+      },
+      "deployment_evidence": {
+        "date": "2026-12-29",
+        "source_commit": "b41e6e310c4a943802bcbb5fb3124d1151ce0450",
+        "pages_run": 52502651719,
+        "conclusion": "success",
+        "public_browser": "Doentes; source SHA verified, one menu, native Aa and original comment, symbols rendered.",
+        "limitation": "Chromium desktop; mobile observations are isolated-study tests only; audible autoplay depends on browser permissions."
       }
     },
     {
@@ -11747,10 +11773,12 @@
     "approved_sha256": "4401d58a1601d775cf9b9ecd7d501197743f7649489465dce29359bf516f983c",
     "source_size_bytes": 199567,
     "approved": "2026-12-29T07:31:05-03:00",
-    "public_verification": "pending"
+    "public_verification": "verified_on_public_site",
+    "state": "integrated_deployed_public_verified",
+    "deployment": "success"
   },
   "latest_chourico_anonas_replacements": {
-    "state": "integrated_pending_public_verification",
+    "state": "integrated_deployed_public_verified",
     "ids": [
       "p-5837030586832222434",
       "p-3885308368987332380"
@@ -11759,18 +11787,24 @@
       "41cd418d1076b23d3e9102656eec2479d804ae3e0500a7bf74c5edce90748d2b",
       "57596b1315cc2f99d245beaef772ea161344bc76553bbe4c286ab3427e993960"
     ],
-    "integrated_total": 170
+    "integrated_total": 170,
+    "public_verification": "verified_on_public_site",
+    "deployment": "success"
   },
   "latest_maria_dawn_replacement": {
-    "state": "integrated_pending_public_verification",
+    "state": "integrated_deployed_public_verified",
     "id": "p-1026430077101873362",
     "approved_sha256": "75a0d87103dc4fa323f6893e93ee0377c6a816e40c353c18380fed306599ccfd",
-    "integrated_total": 170
+    "integrated_total": 170,
+    "public_verification": "verified_on_public_site",
+    "deployment": "success"
   },
   "latest_e_assim_replacement": {
-    "state": "integrated_pending_public_verification",
+    "state": "integrated_deployed_public_verified",
     "id": "p-6871936968174198358",
     "approved_sha256": "efb0450bf676f2fad3ebbd5927d9ae7cb9bdd6f3b3315e961bc3fa4904a452a3",
-    "integrated_total": 170
+    "integrated_total": 170,
+    "public_verification": "verified_on_public_site",
+    "deployment": "success"
   }
 }
