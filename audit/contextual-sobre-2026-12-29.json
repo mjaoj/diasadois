@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29",
+  "scope": "Página Sobre e rótulo da Home",
+  "approval": "Miguel aprovou explicitamente a substituição pelo Estudo 01 rev. 7 e a troca do rótulo about para sobre.",
+  "base_commit": "82024377fbb61c788b011cd83b7ebff7f78e845c",
+  "changes": [
+    {
+      "path": "about.html",
+      "version": "Estudo 01 rev. 7",
+      "sha256": "8893afa983b241238e3cbb8f20ee0760bfb2c54427f3300fb5e3e00d7e53c279",
+      "git_blob": "bd6d46a5d3ffca634d071f5317dbf3fd196ffdb2",
+      "source_bytes": 579137
+    },
+    {
+      "path": "home.html",
+      "version": "Estudo 08 rev. 8 — somente rótulo",
+      "sha256": "d77bf59c67b5ab4c53cb5311fdae1be1da9d722bc107b6d575e25ca1da888077",
+      "git_blob": "6bedc687c630f142d223aa88b8c9d0246c22b52e",
+      "previous_sha256": "c2bcd5ffa876ca70b99f2d22a024dea179f0b941e76c225ca79d88b186efa32d"
+    }
+  ],
+  "verification": "Hashes de origem e blobs conferidos. As 171 composições e rotas do acervo permanecem inalteradas; teste público após implantação."
+}
