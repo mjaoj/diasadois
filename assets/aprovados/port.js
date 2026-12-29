@@ -12,7 +12,7 @@ records.push({"id":"p-8374504579995487321","title":"Ele Há Tantas - Pt3","rende
 const somos04={"id":"p-4048199546631747279","title":"In memoriam Victor Hugo Pt3 - Somos","render_path":"audit/lote-07/approved/p-4048199546631747279.html?v=1442a883","approved_sha256":"1442a88364a5d9dbd088d1853f9c21e5e23366fdcc045e301c87843682e1a9d8","owned_sequence":true};records.push(somos04);
 const feliz07={"id":"p-1591240737388023824","title":"Ser Feliz É Para Se Conseguir O Quê?","render_path":"assets/aprovados/p-1591240737388023824.html?v=d6d702b3","approved_sha256":"d6d702b30efbc54a59d0d3c6ff6f4903929c44619bafbc847b82c6c689b6309e","owned_sequence":true};records.push(feliz07);
 const byId=new Map(records.map(x=>[x.id,x]));
-const dec28Evening=[{"id":"p-6863151754659286559","title":"Era O Sedutor, E Detestava","version":"Estudo 02 — Foco","render_path":"assets/aprovados/p-6863151754659286559.html?v=f97fe622","approved_sha256":"f97fe62244528a72f83283fb69ce5355af84836b6c751bb08195dfe9b68fc96b","owned_sequence":true},{"id":"p-2986062725978353162","title":"Some More on Silence","version":"Estudo 02 — Pausas","render_path":"assets/aprovados/p-2986062725978353162.html?v=b24ae1ee","approved_sha256":"b24ae1eef477c56e35e879e15af3b002b9b59cd868645b5ad36e1f85f2df41e8","owned_sequence":true}];dec28Evening.push({"id":"p-5451953712680592700","title":"Mar de Cabelos Laqueados","version":"Estudo 04 — O vento entra","render_path":"assets/aprovados/p-5451953712680592700.html?v=26b6234b","approved_sha256":"26b6234bb2dcb8efaea2e58241993ff2e3248da9f9af01e1542257fc1793ec6e","owned_sequence":true});dec28Evening.push({"id":"p-9208986990248612184","title":"Spit & Run!","version":"Estudo 03 — O cartaz em voz alta","render_path":"assets/aprovados/p-9208986990248612184.html?v=5722484f","approved_sha256":"5722484fd25a0c21703fcfff72fdcaeb011c03fbcc35c8421bdf8cc052437bfd","owned_sequence":true});for(const revision of dec28Evening)byId.set(revision.id,revision);
+const dec28Evening=[{"id":"p-6863151754659286559","title":"Era O Sedutor, E Detestava","version":"Estudo 02 — Foco","render_path":"assets/aprovados/p-6863151754659286559.html?v=f97fe622","approved_sha256":"f97fe62244528a72f83283fb69ce5355af84836b6c751bb08195dfe9b68fc96b","owned_sequence":true},{"id":"p-2986062725978353162","title":"Some More on Silence","version":"Estudo 02 — Pausas","render_path":"assets/aprovados/p-2986062725978353162.html?v=b24ae1ee","approved_sha256":"b24ae1eef477c56e35e879e15af3b002b9b59cd868645b5ad36e1f85f2df41e8","owned_sequence":true}];dec28Evening.push({"id":"p-5451953712680592700","title":"Mar de Cabelos Laqueados","version":"Estudo 04 — O vento entra","render_path":"assets/aprovados/p-5451953712680592700.html?v=26b6234b","approved_sha256":"26b6234bb2dcb8efaea2e58241993ff2e3248da9f9af01e1542257fc1793ec6e","owned_sequence":true});dec28Evening.push({"id":"p-9208986990248612184","title":"Spit & Run!","version":"Estudo 03 — O cartaz em voz alta","render_path":"assets/aprovados/p-9208986990248612184.html?v=5722484f","approved_sha256":"5722484fd25a0c21703fcfff72fdcaeb011c03fbcc35c8421bdf8cc052437bfd","owned_sequence":true});dec28Evening.push({"id":"p-2341817417597671878","title":"Madeira's Most Dangerous Levadas and Mountain Walks - Pt0","version":"Estudo 06 — As cartas, revisão 1","render_path":"assets/aprovados/p-2341817417597671878.html?v=6e376edc","approved_sha256":"6e376edc05541524ea8465634311241ca11b6cc81e30ce203a7ffbdced021475","owned_sequence":true});for(const revision of dec28Evening)byId.set(revision.id,revision);
 const many03={"id":"p-8958872205963291533","title":"There Are So Many","render_path":"assets/aprovados/p-8958872205963291533.html?v=842c1ab1","approved_sha256":"842c1ab1d87db2f819e86206ca087b2d53efff8f74a10c8acd7c96068e71cfcd","owned_sequence":true};byId.set(many03.id,many03);
 const venha04={"id":"p-8192549122197207186","title":"Venha Me Buscar","render_path":"assets/aprovados/p-8192549122197207186.html?v=3ae4d3b2","approved_sha256":"3ae4d3b2b9655376e174e841b0f47c8ea7e65d8f41463e87db022e345df30398","owned_sequence":true};byId.set(venha04.id,venha04);
 const aniv03={"id":"p-8977468515106068579","title":"Aniversário","render_path":"assets/aprovados/p-8977468515106068579.html?v=7526de17","approved_sha256":"7526de17f9f4e9474eef3202a358855e3404eec3fa123bcaaa2403b9805abab6","owned_sequence":true};byId.set(aniv03.id,aniv03);
@@ -79,6 +79,33 @@ function mountLinguagem04(frame,item,append){
   frame.dataset.dadSource=item.render_path;frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;append();
  }).catch(e=>console.error('A Linguagem Esquecida, preparação do final:',e));
 }
+function mountLevadas06(frame,item,append){
+ const url=new URL(item.render_path,location.href);if(url.origin!==location.origin)return;
+ fetch(url).then(async res=>{
+  if(!res.ok)throw Error('HTML '+res.status);
+  const bytes=await res.arrayBuffer();
+  if(globalThis.crypto?.subtle){
+   const digest=await crypto.subtle.digest('SHA-256',bytes);
+   if([...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('')!==item.approved_sha256)throw Error('SHA-256 divergente para Levadas Pt0');
+  }
+  return new TextDecoder('utf-8',{fatal:true}).decode(bytes);
+ }).then(html=>{
+  if(document.body.dataset.page!==item.id)return;
+  const doc=new DOMParser().parseFromString(html,'text/html'),source=[...doc.querySelectorAll('script')].find(s=>s.textContent.includes('let started=false,up=false;'));
+  if(!source)throw Error('Disparo do áudio não encontrado');
+  let s=source.textContent;
+  const swap=(a,b)=>{if(s.split(a).length!==2)throw Error('Disparo ambíguo em Levadas Pt0');s=s.replace(a,b)};
+  swap('let started=false,up=false;','let started=false,up=false,scrollAttempted=false;');
+  swap('function sound(){if(up&&!started&&au.paused)au.play().then(()=>started=true).catch(()=>{})}','function sound(){if(!scrollAttempted&&!started&&au.paused){scrollAttempted=true;au.play().then(()=>started=true).catch(()=>{})}}');
+  swap("if(!up&&scrollY>40){up=true;$('#walk').classList.add('up');size();sound()}","if(scrollY>40){if(!up){up=true;$('#walk').classList.add('up');size()}sound()}");
+  swap("['pointerup','keydown','touchend'].forEach(t=>addEventListener(t,e=>{if(!e.target.closest?.('#walk'))sound()},{passive:true}));","");
+  swap("if(o){up=true;$('#walk').classList.add('up');sound()}else follow();size()","if(o){$('#walk').classList.add('up')}else{if(!up)$('#walk').classList.remove('up');follow()}size()");
+  source.textContent=s;
+  const base=doc.createElement('base');base.href=url.href;doc.head.prepend(base);
+  doc.querySelector('body>header')?.remove();doc.documentElement.style.setProperty('--head','0px','important');
+  frame.dataset.dadSource=item.render_path;frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;append();
+ }).catch(e=>console.error('Levadas Pt0, preparação da escuta:',e));
+}
 function mountSomos04(frame,item,append){
  // Preserve the exact approved bytes. A blocked browser gets an immediate explicit play control.
  const url=new URL(item.render_path,location.href);if(url.origin!==location.origin)return;
@@ -144,7 +171,7 @@ function mount(){
   const doc=frame.contentDocument;if(!doc?.querySelector('script,article')){clear();return;}
   if(frame.hasAttribute('data-dad-evening-revision')){
    const css=doc.createElement('style');
-   css.textContent=['p-5451953712680592700','p-9208986990248612184'].includes(item.id)?':root, body{--head:0px!important}body>header{display:none!important}':':root, body{--h:0px!important}body>header{display:none!important}';
+   css.textContent=['p-5451953712680592700','p-9208986990248612184','p-2341817417597671878'].includes(item.id)?':root, body{--head:0px!important}body>header{display:none!important}':':root, body{--h:0px!important}body>header{display:none!important}';
    doc.head.append(css);
    const audio=doc.getElementById('au');
    root.addEventListener('dad-scene-cleanup',()=>audio?.pause(),{once:true});
@@ -997,7 +1024,7 @@ body.plain>main{grid-row:2}
  },{once:true});
  root.hidden=false;root.style.visibility='hidden';
  frame.addEventListener('load',()=>{root.style.visibility=''},{once:true});
- if(item.owned_sequence){live.ownedPending=true;generic.setAttribute('data-pending-composition','');const owned=live;owned.ownedTimer=setTimeout(()=>clearOwnedPending(owned),6000);if(item.id===feliz07.id||item.id===linguagem04.id||item.id===somos04.id)(item.id===feliz07.id?mountFeliz07:item.id===somos04.id?mountSomos04:mountLinguagem04)(frame,item,()=>{if(live?.root===root)generic.append(root)});else{frame.src=item.render_path;generic.append(root);}}
+ if(item.owned_sequence){live.ownedPending=true;generic.setAttribute('data-pending-composition','');const owned=live;owned.ownedTimer=setTimeout(()=>clearOwnedPending(owned),6000);if(item.id===feliz07.id||item.id===linguagem04.id||item.id===somos04.id||item.id==='p-2341817417597671878')(item.id==='p-2341817417597671878'?mountLevadas06:item.id===feliz07.id?mountFeliz07:item.id===somos04.id?mountSomos04:mountLinguagem04)(frame,item,()=>{if(live?.root===root)generic.append(root)});else{frame.src=item.render_path;generic.append(root);}}
  else window.DADScrollAudio.mountFrame(frame,item.render_path,item.id,()=>{if(live?.root===root)generic.append(root)});
 }
 const o=new MutationObserver(mount);o.observe(document.body,{attributes:true,attributeFilter:['data-page','class']});o.observe(generic,{attributes:true,attributeFilter:['hidden']});

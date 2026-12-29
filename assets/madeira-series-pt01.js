@@ -11,7 +11,7 @@ function fnv(t){let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.char
 function unmount(){if(!current)return;const {root,controller}=current;current=null;controller.abort();for(const audio of root.querySelectorAll('audio')){audio.pause();audio.removeAttribute('src');audio.load()}for(const d of root.querySelectorAll('dialog[open]'))d.close();root.remove();generic.classList.remove('madeira-series-active')}
 function update(){
  const id=document.body.dataset.page, study=studies.find(x=>x.id===id);
- const allowed=study&&(!mode||mode==='madeira-pt'+study.part+'-estudo-02')&&!document.body.classList.contains('focus')&&!generic.hidden;
+ const allowed=id!=='p-2341817417597671878'&&study&&(!mode||mode==='madeira-pt'+study.part+'-estudo-02')&&!document.body.classList.contains('focus')&&!generic.hidden;
  if(!allowed){unmount();return}
  if(current?.study===study)return;
  unmount();
