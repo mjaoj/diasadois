@@ -1,0 +1,16 @@
+{
+  "id": "p-6928598899108947450",
+  "approved_sha256": "15deb75d3248a9ec1abf559f9e522eaad567fef9bd74668b51dc627cbfc72aae",
+  "cause": "metadata normalization removed native #aa before iframe load validation",
+  "fix": "preserve native #aa for Felippa; keep approved HTML intact",
+  "verification": {
+    "isolated_chromium": [
+      1440,
+      390
+    ],
+    "ready": true,
+    "reading_toggle": true,
+    "errors": 0,
+    "media_blocked": true
+  }
+}
