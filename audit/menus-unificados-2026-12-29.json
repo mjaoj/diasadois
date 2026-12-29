@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-29",
+  "scope": [
+    "DIAS",
+    "DOIS",
+    "ÍNDICE"
+  ],
+  "approval": "Uniformizar tamanho da fonte, distribuição de itens e estrutura dos três menus; preservar as funções de cada modalidade.",
+  "css": "assets/archive-unified.css",
+  "sha256": "2eb67bf03845a00dc93526274f63a6519d391ae88280f75b0628f60bc9f1be2c",
+  "evidence": "Teste isolado Chromium com CSS atual e markup real dos menus, sem carregar mídia: 1440px e 500px, títulos/grupos/itens/grade com medidas idênticas entre os três modos, sem overflow. Sem mexer em JS, obras, Home, menu de categoria ou navegação."
+}
