@@ -11683,5 +11683,30 @@
     "deployment": "verified_on_public_site",
     "integration_commit": "95d4a28830124a35e32bf46108ebb12ab851e146",
     "pages_run": 52133280222
+  },
+  "latest_sedutor_and_some_silence_replacements": {
+    "scope": "Substituições solicitadas em 28/12 às 21h11–21h12 (Maceió); HTMLs anexados preservados byte a byte, rotas públicas existentes.",
+    "entries": [
+      {
+        "id": "p-6863151754659286559",
+        "title": "Era O Sedutor, E Detestava",
+        "version": "Estudo 02 — Foco",
+        "render_path": "assets/aprovados/p-6863151754659286559.html?v=f97fe622",
+        "approved_sha256": "f97fe62244528a72f83283fb69ce5355af84836b6c751bb08195dfe9b68fc96b",
+        "owned_sequence": true,
+        "source_size_bytes": 4386602,
+        "public_verification": "pending"
+      },
+      {
+        "id": "p-2986062725978353162",
+        "title": "Some More on Silence",
+        "version": "Estudo 02 — Pausas",
+        "render_path": "assets/aprovados/p-2986062725978353162.html?v=b24ae1ee",
+        "approved_sha256": "b24ae1eef477c56e35e879e15af3b002b9b59cd868645b5ad36e1f85f2df41e8",
+        "owned_sequence": true,
+        "source_size_bytes": 9811,
+        "public_verification": "pending"
+      }
+    ]
   }
 }

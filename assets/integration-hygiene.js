@@ -29,6 +29,7 @@ function normalize(root,id){
  if(id==='p-990727968734429900'&&root.nodeType===9){const meta=root.querySelector('#field .head>p');if(meta&&!meta.classList.contains('meta'))meta.classList.add('meta')}
  for(const el of root.querySelectorAll('.meta,.metadata,.byline,.field-meta,.reading-meta')){
   if(el.closest('.comment,.original-comments,.dad-common-comments')||el.dataset.dadMeta===id)continue;
+  if(["p-6863151754659286559","p-2986062725978353162"].includes(id)&&root.nodeType===9&&root.defaultView?.frameElement?.hasAttribute('data-dad-evening-revision'))continue;
   const t=el.textContent.trim();if(!t.toLocaleLowerCase('pt-BR').includes(p.author.toLocaleLowerCase('pt-BR')))continue;
   const doc=el.ownerDocument;
   const author=doc.createElement('span');author.className='author';author.append(makeLink(doc,'author',p.author));
@@ -86,6 +87,7 @@ function activeRoots(){
 function stopAudio(nextId){const same=Boolean(nextId&&nextId===document.body.dataset.page);window.DADScrollAudio?.stop(same);for(const root of activeRoots())for(const a of root.querySelectorAll('audio'))a.pause();activeAudio=null;if(same){attempted=true;lastPage=nextId}else{attempted=false;lastPage=''}}
 function audioCheck(){
  const id=document.body.dataset.page;if(id!==lastPage){lastPage=id;attempted=false;activeAudio=null}
+ if(["p-6863151754659286559","p-2986062725978353162"].includes(id)&&!document.body.classList.contains('focus'))return; // the exact supplied studies own their audio or silence
  if(['p-4500720981578299805','p-6375781908113509666','p-8374504579995487321','p-4048199546631747279'].includes(id))return; // These compositions own their sound cues.
  const page=document.querySelector('main>.page:not([hidden])');if(!page||page.hasAttribute('data-pending-composition'))return;
  if(id==='p-6594238775137908467'&&!document.body.classList.contains('focus')&&!page.classList.contains('lote06-active'))return; // await verified multipart composition; prevent generic autoplay before mount
