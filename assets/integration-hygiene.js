@@ -29,7 +29,7 @@ function normalize(root,id){
  if(id==='p-990727968734429900'&&root.nodeType===9){const meta=root.querySelector('#field .head>p');if(meta&&!meta.classList.contains('meta'))meta.classList.add('meta')}
  for(const el of root.querySelectorAll('.meta,.metadata,.byline,.field-meta,.reading-meta')){
   if(el.closest('.comment,.original-comments,.dad-common-comments')||el.dataset.dadMeta===id)continue;
-  if(["p-6863151754659286559","p-2986062725978353162"].includes(id)&&root.nodeType===9&&root.defaultView?.frameElement?.hasAttribute('data-dad-evening-revision'))continue;
+  if(["p-6863151754659286559","p-2986062725978353162","p-5451953712680592700"].includes(id)&&root.nodeType===9&&root.defaultView?.frameElement?.hasAttribute('data-dad-evening-revision'))continue;
   const t=el.textContent.trim();if(!t.toLocaleLowerCase('pt-BR').includes(p.author.toLocaleLowerCase('pt-BR')))continue;
   const doc=el.ownerDocument;
   const author=doc.createElement('span');author.className='author';author.append(makeLink(doc,'author',p.author));

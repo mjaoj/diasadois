@@ -11708,5 +11708,16 @@
         "public_verification": "pending"
       }
     ]
+  },
+  "latest_mar_de_cabelos_laquaedos_replacement": {
+    "id": "p-5451953712680592700",
+    "title": "Mar de Cabelos Laqueados",
+    "version": "Estudo 04 — O vento entra",
+    "render_path": "assets/aprovados/p-5451953712680592700.html?v=26b6234b",
+    "approved_sha256": "26b6234bb2dcb8efaea2e58241993ff2e3248da9f9af01e1542257fc1793ec6e",
+    "owned_sequence": true,
+    "source_size_bytes": 174055,
+    "approved": "2026-12-28T21:26:28-03:00",
+    "public_verification": "pending"
   }
 }
