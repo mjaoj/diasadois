@@ -12,12 +12,12 @@ function clear(){
 function resize(){if(live)live.root.style.setProperty('--lote08-head',(header?.getBoundingClientRect().height||0)+'px');}
 function mount(){
  const id=document.body.dataset.page;
- const item=(id!=='p-5404435154875788231'&&!generic.hidden&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))&&byId.get(id);
+ const item=(id!=='p-2861741222008789281'&&id!=='p-5404435154875788231'&&!generic.hidden&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))&&byId.get(id);
  if(!item){clear();return;}
  if(live?.id===id)return; clear();
  const oldFooter=generic.querySelector(':scope > .reading .endnote');if(!oldFooter)return;
  const root=document.createElement('section');root.className='lote08-shell';root.id='dad-lote08-'+id;root.hidden=true;
- const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow','autoplay');
+ const frame=document.createElement('iframe');frame.title=item.title;frame.setAttribute('allow','autoplay');if(id==='p-1991973810824756521')frame.setAttribute('data-dad-exact-camelo','');
  const footer=oldFooter.cloneNode(true);
  for(const b of footer.querySelectorAll('[data-step]'))b.addEventListener('click',()=>oldFooter.querySelector('[data-step="'+b.dataset.step+'"]')?.click());
  root.append(frame,footer);live={id,root};resize();
@@ -36,9 +36,10 @@ function mount(){
    const u=new URL(item.render_path,location.href);u.searchParams.set('v','52c0d015-native');
    const doc=frame.contentDocument,aa=doc?.getElementById('aa');
    if(doc?.URL!==u.href||!aa||!doc.getElementById('audio')){clear();return;}
-   doc.querySelector('body>header')?.style.setProperty('display','none','important');
-   doc.documentElement.style.setProperty('--head','0px','important');
-   aa.classList.add('dad-reading-toggle');
+   root.dataset.cameloExact='';
+   const index=doc.querySelector('header nav a[href$="acervo=indice"]');
+   if(index){const target=new URL(index.href);target.searchParams.set('acervo','índice');index.href=target.href;}
+   scrollTo(0,0);requestAnimationFrame(()=>{if(live?.root===root&&window.scrollY!==0)scrollTo(0,0)});
   }else if(item.id==='p-3949423304395641811'){
    const u=new URL(item.render_path,location.href);u.searchParams.set('v','b610d30e-native');
    const doc=frame.contentDocument,aa=doc?.getElementById('aa');

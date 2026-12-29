@@ -156,6 +156,7 @@ function removeStandaloneMenu(doc){
  }
 }
 function cleanFrame(frame,id){
+ if(id==='p-1991973810824756521'&&frame.hasAttribute('data-dad-exact-camelo'))return;
  const doc=frame.contentDocument;if(!doc?.body)return;
  removeStandaloneMenu(doc);
  if(id==='p-663983606375899593'){const after=doc.querySelector('.after');if(after)hide(after);}

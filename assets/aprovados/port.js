@@ -137,6 +137,7 @@ addEventListener('scroll',()=>{
 const dec28Fragment=new Map([{"id":"p-4050297181759723321","title":"Algo Assim, Homem","render_path":"assets/aprovados/p-4050297181759723321.html?v=57e90163","approved_sha256":"57e90163ac3ac4720d219757c3828958aaf6654821e3891ce8a093b585c9503b","owned_sequence":true},{"id":"p-6482840177698718276","title":"Paula","render_path":"assets/lote-09/p-6482840177698718276.html?v=18278790","approved_sha256":"18278790c711013d67d3e1562354343b3e6d9630fcb0c63a2aef6ff87e6f724e","owned_sequence":true}].map(r=>[r.id,r]));
 const novasVistas={"id":"p-novas-vistas-de-lisboa","title":"Novas Vistas de Lisboa","render_path":"novas-vistas-de-lisboa.html?v=27790521","approved_sha256":"277905216dff190783a22574986d7e66dd4e2f9c4615cdb8da62fc55989de523","owned_sequence":true};
 dec28Fragment.set(novasVistas.id,novasVistas);
+for(const revision of [{"id":"p-1957178500253215312","title":"Before the Devil Knows You're Dead","render_path":"audit/lote-06/approved/p-1957178500253215312.html?v=9432294e","approved_sha256":"9432294e577ddb7108e5de004e5a3f13a71cd1e0f25d0937f14f4240d79066ed","owned_sequence":true},{"id":"p-8829597443547141797","title":"Flowers For Me","render_path":"assets/aprovados/p-8829597443547141797-estudo02-20261224.html?v=3e521f45","approved_sha256":"3e521f45277512e1738764a93fd0b2cbd16bc31f8cf1e9d3fed5e5042f5660d8","owned_sequence":true},{"id":"p-2861741222008789281","title":"Descendo","render_path":"assets/lote-08/p-2861741222008789281.html?v=48c167f6","approved_sha256":"48c167f6d2b207a1bfea2f964643618e183f897821c59568ce65de2000094958","owned_sequence":true}])dec28Fragment.set(revision.id,revision);
 for(const revision of dec28Fragment.values())byId.set(revision.id,revision);
 async function mountDec28Fragment(frame,item,append,fail){
  const url=new URL(item.render_path,location.href);if(url.origin!==location.origin)return;
@@ -151,15 +152,15 @@ async function mountDec28Fragment(frame,item,append,fail){
   const doc=new DOMParser().parseFromString(new TextDecoder('utf-8',{fatal:true}).decode(bytes),'text/html');
   const base=doc.createElement('base');base.href=url.href;doc.head.prepend(base);
   doc.querySelector('body>header')?.remove();
-  const paula=item.id==='p-6482840177698718276', lisboa=item.id===novasVistas.id;
+  const paula=item.id==='p-6482840177698718276', lisboa=item.id===novasVistas.id, devil=item.id==='p-1957178500253215312', flower=item.id==='p-8829597443547141797', descending=item.id==='p-2861741222008789281';
   const css=doc.createElement('style');
-  css.textContent=':root,body{--head:0px!important}.dad-reading-toggle:not(.dad-fragment-native){display:none!important}main details{display:none!important}'+(lisboa?'':paula
-   ?'body>aside{top:0}main{padding-top:52px}@media(max-width:760px){main{padding-top:calc(22vh + 22px)}body.plain main{padding-top:28px}}'
-   :'.aa:not([data-dad-fragment-visible]){visibility:hidden}.tab{height:min(calc(100dvh - var(--head)),100%)}@media(max-width:820px){.tab{height:var(--bar)}}');
+  css.textContent=':root,body{--head:0px!important}.dad-reading-toggle:not(.dad-fragment-native){display:none!important}'+(lisboa?'':devil?':root,body{--h:0px!important}body>article details{display:none!important}':flower?'main details{display:none!important}':descending?'article details{visibility:hidden!important;height:1px;margin:0;padding:0;overflow:hidden;pointer-events:none}.aa:not([data-dad-fragment-visible]){visibility:hidden}':paula
+   ?'main details{display:none!important}body>aside{top:0}main{padding-top:52px}@media(max-width:760px){main{padding-top:calc(22vh + 22px)}body.plain main{padding-top:28px}}'
+   :'main details{display:none!important}.aa:not([data-dad-fragment-visible]){visibility:hidden}.tab{height:min(calc(100dvh - var(--head)),100%)}@media(max-width:820px){.tab{height:var(--bar)}}');
   doc.head.append(css);
   for(const meta of doc.querySelectorAll('.meta'))meta.dataset.dadMeta=item.id;
-  for(const b of doc.querySelectorAll(paula?'#aa':'button.aa'))b.classList.add('dad-reading-toggle','dad-fragment-native');
-  if(!paula&&!lisboa){
+  for(const b of doc.querySelectorAll(paula||flower?'#aa':'button.aa'))b.classList.add('dad-reading-toggle','dad-fragment-native');
+  if(!paula&&!lisboa&&!devil&&!flower){
    const js=doc.createElement('script');js.textContent=`
    {const aa=[...document.querySelectorAll('button.aa')];let queued=0;
    function setOne(){queued=0;let winner=null, distance=Infinity;
