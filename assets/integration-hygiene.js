@@ -98,6 +98,7 @@ function audioCheck(){
  window.DADScrollAudio?.scan();
  const roots=activeRoots(),composed=roots.length>1||[...page.classList].some(c=>c.endsWith('-active'));const editorialReady=composed||[...page.classList].some(c=>c.endsWith('-composition')||c==='nos-study');
  if(['p-206374035799111734','p-5176382227849641691'].includes(id)&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))return; // Right in Two owns its single narration, including initial mount
+ if(['p-6417309694499277632','p-5404435154875788231'].includes(id)&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))return; // verified composition owns playback
  if(id==='p-3974530358063486058'&&!document.body.classList.contains('focus'))return; // the composition owns narration
  if(id==='p-5928207239501075227'&&!document.body.classList.contains('focus'))return; // Silence, Estudo 05: a composição tem o próprio áudio
  if(id==='p-7383360374793046054'&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))return; // a própria composição inicia sua narração

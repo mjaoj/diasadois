@@ -79,6 +79,61 @@ function mountLinguagem04(frame,item,append){
   frame.dataset.dadSource=item.render_path;frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;append();
  }).catch(e=>console.error('A Linguagem Esquecida, preparação do final:',e));
 }
+const dec28Audio=new Map([{"id":"p-6417309694499277632","title":"The Prosody of EP Expressive Speech in SPPs to Direct Complaints - Pt1","render_path":"audit/lote-05/approved/p-6417309694499277632.html?v=f4cfc514","approved_sha256":"f4cfc51439c21cb47e3ffbb3158c95c381a38536af1f4da9ab12baa6a238a90c","owned_sequence":true},{"id":"p-5404435154875788231","title":"Último Romance","render_path":"assets/lote-08/p-5404435154875788231.html?v=29367fe3","approved_sha256":"29367fe38bb7127b46f49b691dc819ca0705ad92fb628386b36828344dc55525","owned_sequence":true}].map(r=>[r.id,r]));
+for(const revision of dec28Audio.values())byId.set(revision.id,revision);
+async function mountDec28Audio(frame,item,append){
+ const url=new URL(item.render_path,location.href);if(url.origin!==location.origin)return;
+ try{
+  const res=await fetch(url);if(!res.ok)throw Error('HTML '+res.status);
+  const bytes=await res.arrayBuffer();
+  if(globalThis.crypto?.subtle){
+   const digest=await crypto.subtle.digest('SHA-256',bytes);
+   if([...new Uint8Array(digest)].map(b=>b.toString(16).padStart(2,'0')).join('')!==item.approved_sha256)throw Error('SHA-256 divergente');
+  }
+  if(document.body.dataset.page!==item.id)return;
+  const doc=new DOMParser().parseFromString(new TextDecoder('utf-8',{fatal:true}).decode(bytes),'text/html');
+  const base=doc.createElement('base');base.href=url.href;doc.head.prepend(base);
+  const prosody=item.id==='p-6417309694499277632';
+  if(prosody){
+   const aa=doc.getElementById('aa'),fs=doc.getElementById('fs'),footer=doc.querySelector('footer');
+   const play=doc.createElement('button');play.id='pp';play.type='button';play.textContent='▶';play.title='Tocar';play.setAttribute('aria-label','Tocar');
+   footer.prepend(play);footer.append(fs);doc.querySelector('.meta').append(' ',aa);
+   for(const a of doc.querySelectorAll('a[href$="?autor=Angelus"]'))a.href='https://mjaoj.github.io/diasadois/?acervo=dois&autor=Angelus';
+   frame.allowFullscreen=true;frame.setAttribute('allow','autoplay; fullscreen');
+  }
+  const style=doc.createElement('style');
+  style.textContent=':root,body{--head:0px!important}body>header{display:none!important}.dad-reading-toggle:not(.dad-native-dec28-audio){display:none!important}'+(prosody?'#fs{border:0;background:transparent;font:inherit;font-size:11px;color:var(--soft);cursor:pointer;max-width:54px}#aa{border:0;background:none;font:inherit;color:inherit;cursor:pointer;padding:0;margin-inline-start:.45em}':'');
+  doc.head.append(style);doc.querySelector('body>header')?.remove();
+  const aa=doc.querySelector(prosody?'#aa':'#only');aa.classList.add('dad-reading-toggle','dad-native-dec28-audio');
+  for(const meta of doc.querySelectorAll('.meta,.mm'))meta.dataset.dadMeta=item.id;
+  const script=doc.createElement('script');
+  script.textContent=prosody?`
+{const rec=document.getElementById('au'), pp=document.getElementById('pp'), btn=document.getElementById('aa'), mq=matchMedia('(max-width:700px)');
+const place=()=>{const m=document.querySelector(mq.matches?'.mm':'.meta');if(m&&btn.parentElement!==m)m.append(' ',btn)};
+const read=()=>{const label=document.body.classList.contains('only')?'Ver composição':'Só conteúdo';btn.textContent='Aa';btn.title=label;btn.setAttribute('aria-label',label)};
+place();mq.addEventListener('change',place);btn.addEventListener('click',()=>queueMicrotask(read));read();
+const state=()=>{const p=rec.paused;pp.title=p?'Tocar':'Pausar';pp.setAttribute('aria-label',pp.title);pp.textContent=p?'▶':'❚❚'};
+for(const ev of ['play','pause','ended'])rec.addEventListener(ev,state);
+pp.onclick=()=>{if(rec.paused){if(rec.ended)rec.currentTime=0;rec.play().catch(()=>{})}else rec.pause()};
+let attempted=false;window.DADDec28AudioEnter=()=>{if(!attempted){attempted=true;rec.play().catch(()=>{})}};
+}`:`
+{let attempted=false;
+window.DADDec28AudioEnter=()=>{if(attempted)return;attempted=true;tried=true;A.play().then(()=>leaveOpen(false)).catch(()=>{})};
+const cue=document.getElementById('songlink');let cueDone=false;
+cue.addEventListener('click',()=>{cueDone=true},{capture:true});
+addEventListener('scroll',()=>{
+ if(cueDone||scrollY<1||document.body.classList.contains('only'))return;
+ const r=cue.getBoundingClientRect();
+ if(r.bottom<=0||r.top>innerHeight*.85||r.width===0)return;
+ cueDone=true;
+ const resume=!A.paused;
+ A.pause();S.play().catch(()=>{if(resume&&A.paused&&S.paused)A.play().catch(()=>{})});
+},{passive:true});
+}`;
+  doc.body.append(script);
+  frame.dataset.dadSource=item.render_path;frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;append();
+ }catch(err){console.error('Dias a Dois: preparação da escuta',item.id,err);}
+}
 function mountCaja05(frame,item,append){
  const url=new URL(item.render_path,location.href);if(url.origin!==location.origin)return;
  fetch(url).then(async res=>{
@@ -1043,10 +1098,14 @@ body.plain>main{grid-row:2}
   clearOwnedPending(live);root.dataset.sourceSha=item.approved_sha256;root.hidden=false;generic.classList.add('aprovado-active');
   frame.contentWindow.dispatchEvent(new frame.contentWindow.Event('resize'));
   if(item.owned_sequence)frame.contentWindow.DADNosPlayback?.enter();
+  if(dec28Audio.has(item.id)){
+   root.addEventListener('dad-scene-cleanup',()=>{for(const a of doc.querySelectorAll('audio'))a.pause()},{once:true});
+   frame.contentWindow.DADDec28AudioEnter?.();
+  }
  },{once:true});
  root.hidden=false;root.style.visibility='hidden';
  frame.addEventListener('load',()=>{root.style.visibility=''},{once:true});
- if(item.owned_sequence){live.ownedPending=true;generic.setAttribute('data-pending-composition','');const owned=live;owned.ownedTimer=setTimeout(()=>clearOwnedPending(owned),6000);if(item.id===feliz07.id||item.id===linguagem04.id||item.id===somos04.id||item.id==='p-2341817417597671878'||item.id==='p-9067131270631468251')(item.id==='p-9067131270631468251'?mountCaja05:item.id==='p-2341817417597671878'?mountLevadas06:item.id===feliz07.id?mountFeliz07:item.id===somos04.id?mountSomos04:mountLinguagem04)(frame,item,()=>{if(live?.root===root)generic.append(root)});else{frame.src=item.render_path;generic.append(root);}}
+ if(item.owned_sequence){live.ownedPending=true;generic.setAttribute('data-pending-composition','');const owned=live;owned.ownedTimer=setTimeout(()=>clearOwnedPending(owned),6000);if(dec28Audio.has(item.id))mountDec28Audio(frame,item,()=>{if(live?.root===root)generic.append(root)});else if(item.id===feliz07.id||item.id===linguagem04.id||item.id===somos04.id||item.id==='p-2341817417597671878'||item.id==='p-9067131270631468251')(item.id==='p-9067131270631468251'?mountCaja05:item.id==='p-2341817417597671878'?mountLevadas06:item.id===feliz07.id?mountFeliz07:item.id===somos04.id?mountSomos04:mountLinguagem04)(frame,item,()=>{if(live?.root===root)generic.append(root)});else{frame.src=item.render_path;generic.append(root);}}
  else window.DADScrollAudio.mountFrame(frame,item.render_path,item.id,()=>{if(live?.root===root)generic.append(root)});
 }
 const o=new MutationObserver(mount);o.observe(document.body,{attributes:true,attributeFilter:['data-page','class']});o.observe(generic,{attributes:true,attributeFilter:['hidden']});

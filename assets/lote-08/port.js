@@ -12,7 +12,7 @@ function clear(){
 function resize(){if(live)live.root.style.setProperty('--lote08-head',(header?.getBoundingClientRect().height||0)+'px');}
 function mount(){
  const id=document.body.dataset.page;
- const item=(!generic.hidden&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))&&byId.get(id);
+ const item=(id!=='p-5404435154875788231'&&!generic.hidden&&!document.body.classList.contains('focus')&&!new URLSearchParams(location.search).has('estudo'))&&byId.get(id);
  if(!item){clear();return;}
  if(live?.id===id)return; clear();
  const oldFooter=generic.querySelector(':scope > .reading .endnote');if(!oldFooter)return;
