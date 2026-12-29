@@ -478,61 +478,104 @@
       "author": "Angelus",
       "publication_date": "2007-11-29",
       "study_state": "approved",
-      "approved_version": "Estudo 06",
-      "approval_evidence": "Miguel, 24/12/2026: autorização expressa para substituir pelo ZIP anexado Estudo 06, HTML SHA-256 4da6aeafde15a95212f6614c196b8ed72f8a7ca2448539214c0a96bdf52e66d7.",
-      "approved_html_sha256": "4da6aeafde15a95212f6614c196b8ed72f8a7ca2448539214c0a96bdf52e66d7",
+      "approved_version": "Estudo 08 — Partitura com sobressaltos",
+      "approval_evidence": "Miguel, 29/12/2026: Substituir por esta. Execução automática do audio.",
+      "approved_html_sha256": "8b1d1c8cd9c4b58b0be89f3561bf27a1771ff55c1223b53694369944e0b115ad",
       "integrated": true,
-      "module": "assets/lote-05-port.js",
-      "deployment": "pages_deployment_success_public_verified",
-      "functional_homologation": "public_render_and_audio_stub_verified",
-      "batch": "lote-05",
-      "approved_html_archive": "audit/lote-05/approved/p-1798082612882213234-estudo06.html",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_deployed_public_verified",
+      "module": "assets/aprovados/port.js",
+      "render_path": "fuga-da-prisao-estudo08-20261229.html",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "public_render_verified_desktop",
+      "batch": "republicacoes-20261229",
+      "archive_status": "private_drive_sha256_verified",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
-      "port_evidence": {
-        "source_git_blob": "ebd15aad7d7b4caef5f00e51a4c2dd9d9f228c76",
-        "audio_git_blob": "763f1faae08566d196d40356028a90afe9a15011",
-        "browser": "Candidato Chromium 1280×800 e 390×844 com atraso 7,6s: SHA fonte exato, texto corpus idêntico (2813 caracteres normalizados), 491 palavras, 0 comentários históricos e widget comum único, uma tentativa automática de áudio simulado, pausa/retomada, Aa e retorno sem reinício, 0 overflow/exceções; requisições sonoras bloqueadas.",
-        "previous_approved": {
+      "superseded_versions": [
+        {
           "id": "p-1798082612882213234",
           "title": "Fuga da Prisão - Prison Break, Série 3, 3*",
           "author": "Angelus",
           "publication_date": "2007-11-29",
           "study_state": "approved",
-          "approved_version": "Estudo 05",
-          "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 05 e SHA-256 765e69d33a036fbacbd5000f62e0a75132b7ed859b73cebe26f2a81db06ffd2e.",
-          "approved_html_sha256": "765e69d33a036fbacbd5000f62e0a75132b7ed859b73cebe26f2a81db06ffd2e",
+          "approved_version": "Estudo 06",
+          "approval_evidence": "Miguel, 24/12/2026: autorização expressa para substituir pelo ZIP anexado Estudo 06, HTML SHA-256 4da6aeafde15a95212f6614c196b8ed72f8a7ca2448539214c0a96bdf52e66d7.",
+          "approved_html_sha256": "4da6aeafde15a95212f6614c196b8ed72f8a7ca2448539214c0a96bdf52e66d7",
           "integrated": true,
           "module": "assets/lote-05-port.js",
-          "deployment": "pages_deployment_success_public_browser_pending",
-          "functional_homologation": "passed_archived_site_browser_public_pending",
+          "deployment": "pages_deployment_success_public_verified",
+          "functional_homologation": "public_render_and_audio_stub_verified",
           "batch": "lote-05",
-          "approved_html_archive": "https://drive.google.com/file/d/1bxqA1TZ2iMg-HO3HfhNKrCOKkaN9gTDC/view",
+          "approved_html_archive": "audit/lote-05/approved/p-1798082612882213234-estudo06.html",
           "archive_status": "sha256_remote_verified",
-          "integration_status": "integrated_deployed_public_verification_pending",
+          "integration_status": "integrated_deployed_public_verified",
           "integration_prepared": true,
           "port_evidence": {
-            "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-            "source_git_blob": "48d0914ac718b0022d22dfa15d9b6f27e95a6d13",
-            "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
-            "source_manifest": "audit/lote-05/manifest.json"
+            "source_git_blob": "ebd15aad7d7b4caef5f00e51a4c2dd9d9f228c76",
+            "audio_git_blob": "763f1faae08566d196d40356028a90afe9a15011",
+            "browser": "Candidato Chromium 1280×800 e 390×844 com atraso 7,6s: SHA fonte exato, texto corpus idêntico (2813 caracteres normalizados), 491 palavras, 0 comentários históricos e widget comum único, uma tentativa automática de áudio simulado, pausa/retomada, Aa e retorno sem reinício, 0 overflow/exceções; requisições sonoras bloqueadas.",
+            "previous_approved": {
+              "id": "p-1798082612882213234",
+              "title": "Fuga da Prisão - Prison Break, Série 3, 3*",
+              "author": "Angelus",
+              "publication_date": "2007-11-29",
+              "study_state": "approved",
+              "approved_version": "Estudo 05",
+              "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 05 e SHA-256 765e69d33a036fbacbd5000f62e0a75132b7ed859b73cebe26f2a81db06ffd2e.",
+              "approved_html_sha256": "765e69d33a036fbacbd5000f62e0a75132b7ed859b73cebe26f2a81db06ffd2e",
+              "integrated": true,
+              "module": "assets/lote-05-port.js",
+              "deployment": "pages_deployment_success_public_browser_pending",
+              "functional_homologation": "passed_archived_site_browser_public_pending",
+              "batch": "lote-05",
+              "approved_html_archive": "https://drive.google.com/file/d/1bxqA1TZ2iMg-HO3HfhNKrCOKkaN9gTDC/view",
+              "archive_status": "sha256_remote_verified",
+              "integration_status": "integrated_deployed_public_verification_pending",
+              "integration_prepared": true,
+              "port_evidence": {
+                "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+                "source_git_blob": "48d0914ac718b0022d22dfa15d9b6f27e95a6d13",
+                "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
+                "source_manifest": "audit/lote-05/manifest.json"
+              },
+              "deployment_evidence": {
+                "date": "2026-12-17",
+                "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+                "pages_run": 49999661434,
+                "conclusion": "success",
+                "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+              }
+            }
           },
           "deployment_evidence": {
-            "date": "2026-12-17",
-            "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-            "pages_run": 49999661434,
+            "date": "2026-12-24",
+            "source_commit": "f6b7d6d491a07ae61636be128717b30c8db64132",
+            "pages_run": 51679469659,
             "conclusion": "success",
-            "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+            "public_browser": "Pages 51679469659 completed/success; navegador público 2/2 desktop/mobile, SHA fonte HTTP e DOM exata, áudio local HEAD HTTP200 audio/mp3 1268133 B, um autoplay simulado, pausa/retomada, Aa sem reiniciar e seek teclado End 180,56s; sem overflow/exceções, requisições sonoras bloqueadas."
           }
         }
-      },
-      "deployment_evidence": {
-        "date": "2026-12-24",
-        "source_commit": "f6b7d6d491a07ae61636be128717b30c8db64132",
-        "pages_run": 51679469659,
-        "conclusion": "success",
-        "public_browser": "Pages 51679469659 completed/success; navegador público 2/2 desktop/mobile, SHA fonte HTTP e DOM exata, áudio local HEAD HTTP200 audio/mp3 1268133 B, um autoplay simulado, pausa/retomada, Aa sem reiniciar e seek teclado End 180,56s; sem overflow/exceções, requisições sonoras bloqueadas."
+      ],
+      "integration_commit": "dd3e6c66cfc0e8f85a90527c8df02149c9915f60",
+      "public_verification": {
+        "source_commit": "dd3e6c66cfc0e8f85a90527c8df02149c9915f60",
+        "pages_run": 52515247253,
+        "date": "2026-12-29",
+        "route": "#p-1798082612882213234",
+        "browser": "Chromium desktop",
+        "composition_rendered": true,
+        "html_bytes": 406875,
+        "render_sha256": "8b1d1c8cd9c4b58b0be89f3561bf27a1771ff55c1223b53694369944e0b115ad",
+        "autoplay_on_index_navigation": true,
+        "audible": true,
+        "duration_seconds": 180.576714,
+        "seek_position_after_automatic_play": 4.209904,
+        "initial_fresh_navigation_autoplay_blocked": true,
+        "first_interaction_play_verified": true,
+        "pause_verified": true,
+        "audio_sha256": "46a182332cb9689c2f881e66d4e7cec926155b954d6354a570fe89719ee82838",
+        "audio_git_blob": "763f1faae08566d196d40356028a90afe9a15011",
+        "audio_bytes": 1268133,
+        "zip_sha256": "d66901d1b50e8877862164cbc26a434c3b8ca1f83c0d601703977eba21cc2acd"
       }
     },
     {
@@ -2423,68 +2466,106 @@
       "author": "Saavedra",
       "publication_date": "2009-08-01",
       "study_state": "approved",
-      "approved_version": "Estudo 04 — A luz do abajur — revisão 1",
-      "approval_evidence": "Miguel, 18/12/2026: selecionou «Aprovar a revisão 1» no controle vinculado ao HTML Madeira — Estudo 04, revisão 1 (SHA-256 0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5).",
-      "approved_html_sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
+      "approved_version": "Estudo 05 — Carta",
+      "approval_evidence": "Miguel, 29/12/2026: Substituir por este.",
+      "approved_html_sha256": "a06f7ecaf81bdd92e3c35dce66904b92cec2bc3a5d6e7d4497260f10748929fc",
       "integrated": true,
-      "module": "assets/lote-08/port.js",
+      "module": "assets/aprovados/port.js",
+      "render_path": "assets/aprovados/p-4342982096839287995.html",
       "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
-      "batch": "lote-08",
-      "study_checkpoint": {
-        "version": "Estudo 04 — A luz do abajur — revisão 1",
-        "status": "approved_pending_batch",
-        "html_sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
-        "archive": "ZIP privado no Drive do titular",
-        "not_published": true
-      },
-      "previous_study_checkpoints": [
+      "functional_homologation": "public_render_verified_desktop",
+      "batch": "republicacoes-20261229",
+      "archive_status": "private_drive_sha256_verified",
+      "integration_status": "integrated_release_live_verified",
+      "integration_prepared": true,
+      "superseded_versions": [
         {
-          "version": "Estudo 03 — A pergunta e os escritos",
-          "status": "superseded_by_feedback_not_approved",
-          "html_sha256": "6222c5b8c46e6c788690dd3d5b4baa495642167d6736bc3fc27f25143ea7cadb",
-          "archive": "ZIP privado no Drive do titular",
-          "not_published": true
-        },
-        {
-          "version": "Estudo 04 — A luz do abajur",
-          "status": "superseded_by_requested_revision_not_approved",
-          "html_sha256": "68b54803ecfcfc3af5eab6df2b0dc8ced2720cb1faf4af3ba2b9c9c190832ffa",
-          "archive": "ZIP privado no Drive do titular",
-          "not_published": true
+          "id": "p-4342982096839287995",
+          "title": "Madeira",
+          "author": "Saavedra",
+          "publication_date": "2009-08-01",
+          "study_state": "approved",
+          "approved_version": "Estudo 04 — A luz do abajur — revisão 1",
+          "approval_evidence": "Miguel, 18/12/2026: selecionou «Aprovar a revisão 1» no controle vinculado ao HTML Madeira — Estudo 04, revisão 1 (SHA-256 0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5).",
+          "approved_html_sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
+          "integrated": true,
+          "module": "assets/lote-08/port.js",
+          "deployment": "verified_on_public_site",
+          "functional_homologation": "passed_integrated_browser",
+          "batch": "lote-08",
+          "study_checkpoint": {
+            "version": "Estudo 04 — A luz do abajur — revisão 1",
+            "status": "approved_pending_batch",
+            "html_sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
+            "archive": "ZIP privado no Drive do titular",
+            "not_published": true
+          },
+          "previous_study_checkpoints": [
+            {
+              "version": "Estudo 03 — A pergunta e os escritos",
+              "status": "superseded_by_feedback_not_approved",
+              "html_sha256": "6222c5b8c46e6c788690dd3d5b4baa495642167d6736bc3fc27f25143ea7cadb",
+              "archive": "ZIP privado no Drive do titular",
+              "not_published": true
+            },
+            {
+              "version": "Estudo 04 — A luz do abajur",
+              "status": "superseded_by_requested_revision_not_approved",
+              "html_sha256": "68b54803ecfcfc3af5eab6df2b0dc8ced2720cb1faf4af3ba2b9c9c190832ffa",
+              "archive": "ZIP privado no Drive do titular",
+              "not_published": true
+            }
+          ],
+          "approved_zip_sha256": "d332bc59e23c1d1dd6ea1d539016b34b29871c3f0a5928e85bc08109d62fca1f",
+          "approved_html_archive": "Drive privado do titular: Madeira — Estudo 04 — revisão 1.zip",
+          "archive_status": "zip_approved_html_extracted_sha256_verified",
+          "integration_status": "integrated_release_live_verified",
+          "archive_evidence_2026_12_19": {
+            "filename": "Madeira — Estudo 04 — revisão 1.html",
+            "sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
+            "bytes": 33016,
+            "providers": [
+              "Library",
+              "Google Drive"
+            ],
+            "both_readback_sha256_verified": true,
+            "media_embedded": true,
+            "media_reconciliation": "pending",
+            "media_notes": [
+              "imagem JPEG incorporada ao HTML: associação histórica pendente"
+            ],
+            "publication_unchanged": true
+          },
+          "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+          "public_verification": {
+            "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+            "pages_run": 50536525539,
+            "date": "2026-12-19",
+            "route": "#p-4342982096839287995",
+            "browser": "Candidato: Chromium 1440×900 / 390×844; produção: Chrome, cinco rotas e alternância Só conteúdo",
+            "composition_rendered": true,
+            "legacy_hidden": true,
+            "media_checked": true,
+            "render_sha256": "2543e2c45634541ceeeac9c5537b30ce19dc3fed3105305a9d73b8e431a4ff4e"
+          }
         }
       ],
-      "approved_zip_sha256": "d332bc59e23c1d1dd6ea1d539016b34b29871c3f0a5928e85bc08109d62fca1f",
-      "approved_html_archive": "Drive privado do titular: Madeira — Estudo 04 — revisão 1.zip",
-      "archive_status": "zip_approved_html_extracted_sha256_verified",
-      "integration_status": "integrated_release_live_verified",
-      "archive_evidence_2026_12_19": {
-        "filename": "Madeira — Estudo 04 — revisão 1.html",
-        "sha256": "0a2708644404da16e453651512442bac73a35370391d9b26d53e0d6bc24a1ec5",
-        "bytes": 33016,
-        "providers": [
-          "Library",
-          "Google Drive"
-        ],
-        "both_readback_sha256_verified": true,
-        "media_embedded": true,
-        "media_reconciliation": "pending",
-        "media_notes": [
-          "imagem JPEG incorporada ao HTML: associação histórica pendente"
-        ],
-        "publication_unchanged": true
-      },
-      "integration_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
+      "integration_commit": "1aafba1f6f716796d09c2aa3f48c2204328342c3",
       "public_verification": {
-        "source_commit": "001bd0c2d418148a05162fefd2d844cb18aab3a3",
-        "pages_run": 50536525539,
-        "date": "2026-12-19",
+        "source_commit": "1aafba1f6f716796d09c2aa3f48c2204328342c3",
+        "pages_run": 52515935515,
+        "date": "2026-12-29",
         "route": "#p-4342982096839287995",
-        "browser": "Candidato: Chromium 1440×900 / 390×844; produção: Chrome, cinco rotas e alternância Só conteúdo",
+        "browser": "Chromium desktop",
         "composition_rendered": true,
-        "legacy_hidden": true,
-        "media_checked": true,
-        "render_sha256": "2543e2c45634541ceeeac9c5537b30ce19dc3fed3105305a9d73b8e431a4ff4e"
+        "html_bytes": 55095,
+        "render_sha256": "a06f7ecaf81bdd92e3c35dce66904b92cec2bc3a5d6e7d4497260f10748929fc",
+        "map_rendered": true,
+        "native_aa_unique": true,
+        "reading_mode_verified": true,
+        "return_via_key_verified": true,
+        "prior_render_sha256_observed": "b2077530f43f055be8f3c38a5793139208300f81540e4e654610070d263b5ca5",
+        "pointer_overlap_adjustment": "prepared separately"
       }
     },
     {
@@ -6234,51 +6315,93 @@
       "author": "Angelus",
       "publication_date": "2009-10-22",
       "study_state": "approved",
-      "approved_version": "Estudo 03 — Janela ao lado",
-      "approval_evidence": "Miguel: «Os demais pode aprovar, mas remova espaços brancos antes e depois dos textos»; publicação autorizada na retomada de 24/12/2026. Home não aprovada.",
-      "approved_html_sha256": "f07709fe15a41f80026400bb4e9545fad50e15fcbf2150d0afc3ab4d5339bba4",
+      "approved_version": "Estudo 05 — Toque de recolher",
+      "approval_evidence": "Miguel, 29/12/2026: Troque por esta.",
+      "approved_html_sha256": "d7e365d6207bb4788e1ef3e254d6620c7f53cfcc5aef68bbc60570734f2d29cb",
       "integrated": true,
       "module": "assets/aprovados/port.js",
+      "render_path": "assets/aprovados/p-8071292766523162767.html",
       "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_desktop_mobile",
-      "batch": "revisoes-aprovadas-20261224",
-      "render_path": "assets/aprovados/p-8071292766523162767-estudo03-janela-ao-lado.html",
+      "functional_homologation": "public_render_verified_desktop",
+      "batch": "republicacoes-20261229",
+      "archive_status": "private_drive_sha256_verified",
       "integration_status": "integrated_release_live_verified",
+      "integration_prepared": true,
       "superseded_versions": [
         {
-          "approved_version": "Estudo 02 — A janela projetada",
-          "approved_html_sha256": "e67a6b9c8e2709bd7fc389ecdee99a7b610b282ec3956a1a4221f859588010ad",
-          "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
+          "id": "p-8071292766523162767",
+          "title": "Ian Hamilton",
+          "author": "Angelus",
+          "publication_date": "2009-10-22",
+          "study_state": "approved",
+          "approved_version": "Estudo 03 — Janela ao lado",
+          "approval_evidence": "Miguel: «Os demais pode aprovar, mas remova espaços brancos antes e depois dos textos»; publicação autorizada na retomada de 24/12/2026. Home não aprovada.",
+          "approved_html_sha256": "f07709fe15a41f80026400bb4e9545fad50e15fcbf2150d0afc3ab4d5339bba4",
+          "integrated": true,
           "module": "assets/aprovados/port.js",
-          "render_path": "assets/aprovados/p-8071292766523162767.html",
+          "deployment": "verified_on_public_site",
+          "functional_homologation": "public_render_verified_desktop_mobile",
+          "batch": "revisoes-aprovadas-20261224",
+          "render_path": "assets/aprovados/p-8071292766523162767-estudo03-janela-ao-lado.html",
+          "integration_status": "integrated_release_live_verified",
+          "superseded_versions": [
+            {
+              "approved_version": "Estudo 02 — A janela projetada",
+              "approved_html_sha256": "e67a6b9c8e2709bd7fc389ecdee99a7b610b282ec3956a1a4221f859588010ad",
+              "approval_evidence": "Aprovação individual de Miguel registrada em audit/continuity-control.md (23/12/2026, integração dos lotes 10–14).",
+              "module": "assets/aprovados/port.js",
+              "render_path": "assets/aprovados/p-8071292766523162767.html",
+              "public_verification": {
+                "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
+                "pages_run": 51536709586,
+                "date": "2026-12-24",
+                "routes": [
+                  "1280x800",
+                  "390x844"
+                ],
+                "status": "render_verified",
+                "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
+                "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
+              },
+              "functional_homologation": "public_render_verified_prior_local_interaction_tests",
+              "deployment": "verified_on_public_site",
+              "batch": "lote-14",
+              "integration_status": "integrated_release_live_verified"
+            }
+          ],
           "public_verification": {
-            "commit": "5ac3e4e35c31c774a36a017fd9a8a0661ce05973",
-            "pages_run": 51536709586,
+            "commit": "61f6631c4021e03e8843bff90f4afa9f9f244b5b",
+            "pages_run": 51656722751,
             "date": "2026-12-24",
             "routes": [
               "1280x800",
               "390x844"
             ],
             "status": "render_verified",
-            "audio_network": "HEAD 200 for four repository URLs; seven embedded audio elements; audio intentionally not played during this public verification",
-            "note": "No script exception or horizontal overflow; immutable approved HTML bytes retained; prior local interaction tests preserved."
-          },
-          "functional_homologation": "public_render_verified_prior_local_interaction_tests",
-          "deployment": "verified_on_public_site",
-          "batch": "lote-14",
-          "integration_status": "integrated_release_live_verified"
+            "audio_network": "All real audio playback blocked, stub controls; unchanged embedded user-authorized file retained."
+          }
         }
       ],
+      "integration_commit": "1aafba1f6f716796d09c2aa3f48c2204328342c3",
       "public_verification": {
-        "commit": "61f6631c4021e03e8843bff90f4afa9f9f244b5b",
-        "pages_run": 51656722751,
-        "date": "2026-12-24",
-        "routes": [
-          "1280x800",
-          "390x844"
+        "source_commit": "1aafba1f6f716796d09c2aa3f48c2204328342c3",
+        "pages_run": 52515935515,
+        "date": "2026-12-29",
+        "route": "#p-8071292766523162767",
+        "browser": "Chromium desktop",
+        "composition_rendered": true,
+        "html_bytes": 54608,
+        "render_sha256": "d7e365d6207bb4788e1ef3e254d6620c7f53cfcc5aef68bbc60570734f2d29cb",
+        "photo_complete": true,
+        "photo_dimensions": [
+          415,
+          288
         ],
-        "status": "render_verified",
-        "audio_network": "All real audio playback blocked, stub controls; unchanged embedded user-authorized file retained."
+        "native_aa_unique": true,
+        "reading_image_visible": true,
+        "reading_mode_verified": true,
+        "return_via_key_verified": true,
+        "pointer_overlap_adjustment": "prepared separately"
       }
     },
     {
@@ -11871,5 +11994,15 @@
     "public_verification": "verified_on_public_site",
     "deployment": "success",
     "pages_run": 52511980962
+  },
+  "latest_fuga_madeira_ian_replacements": {
+    "state": "integrated_deployed_public_verified",
+    "ids": [
+      "p-1798082612882213234",
+      "p-4342982096839287995",
+      "p-8071292766523162767"
+    ],
+    "integrated_total": 170,
+    "note": "Three approved HTMLs exact; native reading controls verified; pointer offset refinement prepared."
   }
 }

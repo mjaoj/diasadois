@@ -323,12 +323,19 @@ function mount(){
     if(buttons){const controls=doc.createElement('div');controls.className='dad-textgrid-controls';controls.append(...buttons.childNodes);buttons.replaceWith(controls);}
    }
   }
+  if(['p-4342982096839287995','p-8071292766523162767'].includes(id)){
+   const room=()=>{if(live?.root!==root)return;const hb=header?.getBoundingClientRect(),top=frame.getBoundingClientRect().top;
+      const n=Math.ceil(Math.max(0,Math.min(hb?.height||0,(hb?.bottom||0)-top)));
+      doc.documentElement.style.setProperty('--dad-outer-cover',n+'px');};
+   window.addEventListener('scroll',room,{passive:true});window.addEventListener('resize',room,{passive:true});
+   root.addEventListener('dad-scene-cleanup',()=>{window.removeEventListener('scroll',room);window.removeEventListener('resize',room)},{once:true});room();
+  }
   if(id==='p-8071292766523162767'){
    const bar=doc.querySelector('header.bar'),mode=doc.getElementById('mode');
    if(doc.title!=='Ian Hamilton — dias a dois'||!bar||!mode||!doc.querySelector('.print canvas')||!doc.getElementById('src')){clear();return;}
    bar.querySelector('.brand')?.remove();
    doc.documentElement.style.setProperty('--head','0px','important');
-   const css=doc.createElement('style');css.textContent='.bar{height:0!important;padding:0!important;border:0!important;background:none!important;overflow:visible;justify-content:flex-end}#mode{position:absolute;top:8px;right:16px;padding:5px 9px;background:#f5f3ed;text-decoration:none!important;border:0}';doc.head.append(css);
+   const css=doc.createElement('style');css.textContent='.bar{height:0!important;padding:0!important;border:0!important;background:none!important;overflow:visible;justify-content:flex-end}#mode{position:absolute;top:calc(var(--dad-outer-cover,0px) + 8px);right:16px;padding:5px 9px;background:#f5f3ed;text-decoration:none!important;border:0}';doc.head.append(css);
    mode.classList.add('dad-reading-toggle');
    const sync=()=>{const on=doc.body.classList.contains('only'),t=on?'Ver composição':'Só conteúdo';mode.textContent='Aa';mode.title=t;mode.setAttribute('aria-label',t);mode.setAttribute('aria-pressed',String(on))};
    const orig=mode.onclick;mode.onclick=e=>{orig?.call(mode,e);sync()};sync();
@@ -342,7 +349,7 @@ function mount(){
    aa.onclick=e=>{
     original?.call(aa,e);
     const back=doc.getElementById('back');
-    if(back){back.classList.add('dad-reading-toggle');back.textContent='Aa';back.title='Ver composição';back.setAttribute('aria-label','Ver composição');back.setAttribute('aria-pressed','true');doc.body.append(back);Object.assign(back.style,{position:'fixed',right:'20px',top:'10px',zIndex:'30',background:'var(--paper)',padding:'6px 8px'});}
+    if(back){back.classList.add('dad-reading-toggle');back.textContent='Aa';back.title='Ver composição';back.setAttribute('aria-label','Ver composição');back.setAttribute('aria-pressed','true');doc.body.append(back);Object.assign(back.style,{position:'fixed',right:'20px',top:'calc(var(--dad-outer-cover,0px) + 10px)',zIndex:'30',background:'var(--paper)',padding:'6px 8px'});}
    };
   }
   if(id===fuga08.id){
