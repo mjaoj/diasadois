@@ -976,17 +976,17 @@
       "author": "Angelus",
       "publication_date": "2008-02-17",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Nove momentos",
-      "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 a6e3051bb5760e6a3af165f5141f202f786255d9dd57cc029841a566bfad1eb5; publicação do lote 05 autorizada.",
-      "approved_html_sha256": "a6e3051bb5760e6a3af165f5141f202f786255d9dd57cc029841a566bfad1eb5",
+      "approved_version": "Estudo 02 — A partitura",
+      "approval_evidence": "HTML já integrado em 28/12, registro Drive https://docs.google.com/document/d/1E9e6Creq1pAuXh7gQFnhxTb4_wj6vNuyMm-zaJULxws/edit. Miguel 29/12: preservar apenas a versão recente, corrigir exibição; não publicar estudos não aprovados.",
+      "approved_html_sha256": "1d2dcae9771301b58e669f635e1429cf9d37a5117654547fa345c306e0f9a47c",
       "integrated": true,
-      "module": "assets/lote-05-port.js",
-      "deployment": "pages_deployment_success_public_browser_pending",
-      "functional_homologation": "passed_archived_site_browser_public_pending",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "pending_integrated_browser",
       "batch": "lote-05",
-      "approved_html_archive": "https://drive.google.com/file/d/195uroy8nEjBzeHZSBBlY1BRieVKV17Ln/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_deployed_public_verification_pending",
+      "approved_html_archive": "https://drive.google.com/file/d/14acu7bbRNRKPRwhrIcrV1XWT-ie1SeL3/view",
+      "archive_status": "source_sha_matches_drive_checkpoint",
+      "integration_status": "current_edition_loading_guard_prepared",
       "integration_prepared": true,
       "port_evidence": {
         "candidate_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
@@ -994,13 +994,25 @@
         "browser": "Chromium local; cópia integral arquivada cadef53, CSS principal e corpus idênticos aos atuais; 20/20 montagens em 1440×900 e 390×844, áudio, modo só conteúdo, gráficos ampliáveis Pt1/Pt2 e índice Mauro vii, sem overflow/exceções. Site.js e módulos posteriores não estavam nesse snapshot; não equivale a execução integral da main vigente.",
         "source_manifest": "audit/lote-05/manifest.json"
       },
-      "deployment_evidence": {
-        "date": "2026-12-17",
-        "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
-        "pages_run": 49999661434,
-        "conclusion": "success",
-        "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
-      }
+      "superseded_versions": [
+        {
+          "approved_version": "Estudo 01 — Nove momentos",
+          "approved_html_sha256": "a6e3051bb5760e6a3af165f5141f202f786255d9dd57cc029841a566bfad1eb5",
+          "approved_html_archive": "https://drive.google.com/file/d/195uroy8nEjBzeHZSBBlY1BRieVKV17Ln/view",
+          "approval_evidence": "Miguel, 17/12/2026: aprovação explícita do Estudo 01 e SHA-256 a6e3051bb5760e6a3af165f5141f202f786255d9dd57cc029841a566bfad1eb5; publicação do lote 05 autorizada.",
+          "module": "assets/lote-05-port.js",
+          "deployment_evidence": {
+            "date": "2026-12-17",
+            "source_commit": "7cc63ee2158cfad4dac4d22a0dd50b1a6121c3cf",
+            "pages_run": 49999661434,
+            "conclusion": "success",
+            "public_browser": "pending; ambiente de navegador bloqueia navegação HTTP/file e consulta web devolveu cache antigo/erro para novos ativos"
+          },
+          "public_verification": null,
+          "superseded_at": "2026-12-28"
+        }
+      ],
+      "render_path": "assets/aprovados/p-7652482982894877925-estudo02-20261228.html"
     },
     {
       "id": "p-9208986990248612184",
@@ -2411,28 +2423,40 @@
       "author": "Angelus",
       "publication_date": "2008-11-29",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — Coda",
-      "approval_evidence": "Miguel, 18/12/2026: «Aprovo Last Romance — Estudo 01 — Coda, SHA-256 625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d. Registre a aprovação no lote 08 e prossiga para Último Romance.»",
-      "approved_html_sha256": "625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d",
+      "approved_version": "Estudo 02 rev.1 — A transcrição",
+      "approval_evidence": "HTML já integrado em 28/12, registro Drive https://docs.google.com/document/d/1fDkBoUmjHnJJDy60akuQVjGlspoQTDlDDplz0nQYRGE/edit. Miguel 29/12: preservar apenas a versão recente, corrigir exibição; não publicar estudos não aprovados.",
+      "approved_html_sha256": "b610d30e662a5538624398033fac1a9f4f3b1089d04a7f3441c87b0e21df1cd4",
       "integrated": true,
-      "module": "assets/lote-08/port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "pending_integrated_browser",
       "batch": "lote-08",
-      "approved_html_archive": "https://drive.google.com/file/d/1a872PCbbM0Gmy7S3olKVkggVhR_TWxo0/view",
-      "archive_status": "zip_approved_html_extracted_sha256_verified",
-      "integration_status": "integrated_release_live_verified",
+      "approved_html_archive": "https://drive.google.com/file/d/11_hHOqGk7ZfrExemqMCGhkaOuBy5mMii/view",
+      "archive_status": "source_sha_matches_drive_checkpoint",
+      "integration_status": "current_edition_loading_guard_prepared",
       "integration_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
-      "public_verification": {
-        "source_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
-        "pages_run": 50383132339,
-        "date": "2026-12-18",
-        "route": "#p-3949423304395641811",
-        "browser": "Chromium desktop 1440×900 e mobile 390×844",
-        "composition_rendered": true,
-        "legacy_hidden": true,
-        "media_checked": true
-      }
+      "superseded_versions": [
+        {
+          "approved_version": "Estudo 01 — Coda",
+          "approved_html_sha256": "625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d",
+          "approved_html_archive": "https://drive.google.com/file/d/1a872PCbbM0Gmy7S3olKVkggVhR_TWxo0/view",
+          "approval_evidence": "Miguel, 18/12/2026: «Aprovo Last Romance — Estudo 01 — Coda, SHA-256 625c42db63f5bb1b9c97c488a94cc25fe5c642e86aeef60189ac609a6ef8439d. Registre a aprovação no lote 08 e prossiga para Último Romance.»",
+          "module": "assets/lote-08/port.js",
+          "deployment_evidence": null,
+          "public_verification": {
+            "source_commit": "b711fbc9c16dcc426ed4738b7e1ae62ba038f7af",
+            "pages_run": 50383132339,
+            "date": "2026-12-18",
+            "route": "#p-3949423304395641811",
+            "browser": "Chromium desktop 1440×900 e mobile 390×844",
+            "composition_rendered": true,
+            "legacy_hidden": true,
+            "media_checked": true
+          },
+          "superseded_at": "2026-12-28"
+        }
+      ],
+      "render_path": "assets/aprovados/p-3949423304395641811-estudo02-rev1-20261228.html"
     },
     {
       "id": "p-5404435154875788231",
