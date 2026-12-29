@@ -52,6 +52,7 @@ const linguagem04={"id":"p-5515196175712266752","title":"A Linguagem Esquecida",
 const macedonias04={"id":"p-4701821413153932311","title":"Brasileiras e Macedônias","render_path":"assets/aprovados/p-4701821413153932311.html","approved_sha256":"5603420810e5d603a70c3f0b265b2989b958fdb9f6de088696627ba97d3af591"};byId.set(macedonias04.id,macedonias04);
 const victorHugo06={"id":"p-7681281464011456536","title":"In memoriam Victor Hugo Pt2 - A Ponte","render_path":"assets/aprovados/p-7681281464011456536.html","approved_sha256":"dd3cd6dc1381712ef2efe8b882eb6081d1bac84c73b37a275f733da89e911058"};byId.set(victorHugo06.id,victorHugo06);
 const travessia04={"id":"p-2888583947136442517","title":"Travessia da Madeira","render_path":"assets/aprovados/p-2888583947136442517.html","approved_sha256":"722f7b1ade65bb825c551e5b4745d75a55b13104a741142c2a357ccc51f8c2fa"};byId.set(travessia04.id,travessia04);
+const doentes08={"id":"p-1276500696245752926","title":"Doentes","render_path":"assets/aprovados/p-1276500696245752926.html?v=estudo08-4401d58a","approved_sha256":"4401d58a1601d775cf9b9ecd7d501197743f7649489465dce29359bf516f983c","owned_sequence":true};byId.set(doentes08.id,doentes08);
 const header=document.querySelector('body>header');
 let live=null;
 function clearOwnedPending(item){if(item?.ownedPending){clearTimeout(item.ownedTimer);generic.removeAttribute('data-pending-composition');item.ownedPending=false;}}
@@ -306,6 +307,10 @@ function mount(){
     const buttons=native?.querySelector('nav');
     if(buttons){const controls=doc.createElement('div');controls.className='dad-textgrid-controls';controls.append(...buttons.childNodes);buttons.replaceWith(controls);}
    }
+  }
+  if(id===doentes08.id){
+   if(doc.title!=='Doentes — Estudo 08 — Os símbolos'||!doc.querySelector('#field svg,#field')||!doc.querySelector('#aa')||!doc.querySelector('#plain')){clear();return;}
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');
   }
   if(id==='p-6594238775137908467'){
    if(doc.title!=='Ele Há Tantas - Pt2 — Dias a Dois'||!doc.querySelector('#loom')||!doc.querySelector('audio#audio')||!doc.querySelector('button.aa')){clear();return;}

@@ -827,3 +827,8 @@ Registro estruturado audit/approval-register.json, reconciliado com os 170 IDs �
 
 
 VISUALIZAÇÃO HTML RENDERIZADA — esclarecimento de Miguel, 17/12/2026: o botão «Visualizar página em aba separada» deve abrir a página HTML executada, com grafismo, animação, áudio e interações, nunca o código-fonte nem a prévia textual do Google Drive. É vedado usar URL /file/d/.../view do Drive como destino desse botão. Usar um endereço de renderização externa efetivamente verificado, privado e autorizado, se disponível; caso contrário fornecer o HTML autônomo exato para baixar e abrir localmente no navegador, com instrução explícita e rótulo honesto «Baixar HTML para abrir no navegador». Não prometer abertura automática em nova aba sem capacidade comprovada. Manter os controles APROVAR e REJEITAR e o SHA-256 exato. O Drive é arquivo de preservação, não visualizador. Não publicar estudos ainda não aprovados, alterar permissões, introduzir hospedagem pública ou serviços pagos para contornar a limitação. Esta orientação não modifica os HTMLs ou aprovações existentes.
+
+
+## 29/12/2026 — Doentes, Estudo 08 «Os símbolos»
+
+Substituição individual expressamente autorizada por Miguel (07h31 BRT). HTML aprovado imutável: 199.567 bytes, SHA-256 `4401d58a1601d775cf9b9ecd7d501197743f7649489465dce29359bf516f983c`, com a imagem e transcrição fonética fornecidas, sem áudio. Rota estável `#p-1276500696245752926`; cabeçalho global, controle Aa nativo e comentários comuns preservados. A edição 06 fica no histórico e no acervo autorizado; módulos obsoletos retirados do site. Publicação e verificação efetiva ainda pendentes nesta gravação.

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-27",
+  "updated_on": "2026-12-29",
   "baseline": {
     "protocol_blob": "48253d7ce2d8d4b2f2687fe6616c7e4488b357ae",
     "index_blob": "5ea9cf442d5f683bfd8179d653ffd3295766e0b8",
@@ -8517,14 +8517,14 @@
       "author": "Angelus",
       "publication_date": "2009-11-07",
       "study_state": "approved",
-      "approved_version": "Estudo 06 — Apagamento",
-      "approval_evidence": "Miguel, 15/12/2026: «aprovado» em resposta ao Estudo 06 — Apagamento.",
-      "approved_html_sha256": "182ccaf70136d5878916bf919a94058258cf84246b1d28fdec10486a6d0fe929",
+      "approved_version": "Estudo 08 — Os símbolos",
+      "approval_evidence": "Miguel, 29/12/2026 às 07h31 BRT: «Substitua por esta versão». HTML anexo exato, SHA-256 conferido.",
+      "approved_html_sha256": "4401d58a1601d775cf9b9ecd7d501197743f7649489465dce29359bf516f983c",
       "integrated": true,
-      "module": "assets/doentes-estudo06.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_with_explicit_orca_waiver",
-      "batch": "lote-01",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_public_verification",
+      "functional_homologation": "pending_replacement_verification",
+      "batch": "individual_replacement_20261229",
       "candidate": {
         "version": "Estudo 06 — Apagamento",
         "preview": "doentes-estudo-06.html",
@@ -8567,9 +8567,9 @@
           "validation": "Imagem integral limitada a 400 CSS px, sem recorte, 288–400px em 12 dimensões Chromium; mesma URL e comentário, planos ampliados no espaço negativo, modo só conteúdo e movimento reduzido ocultam planos. 12/12 testes com JPEG sintético 400×266: proporção, imagem contida na área, ausência de overflow e exceções, modal Enter/Escape e retorno de foco. Captura desktop de controle examinada. DNS continua bloqueado; não verificada nitidez perceptiva com JPEG autêntico no navegador, densidade física de pixels, fonte de maior resolução ou homologação integral."
         }
       ],
-      "integration_status": "integrated_release_verified_candidate",
+      "integration_status": "replacement_prepared",
       "archive_status": "sha256_remote_verified",
-      "approved_html_archive": "https://drive.google.com/file/d/1h8HifBlqOwjQkQxMJR_OGb8kT-JkFSZ4/view",
+      "approved_html_archive": "Private authorized archive, verified SHA-256; no private link published.",
       "port_validation": "CSS/JS derived from exact approved HTML; namespaces and shared navigation adapted; 12/12 Chromium fixture viewports, synthetic JPEG, exact black screenshots, Escape, modal, focus and unmount. Full engine and deployment pending.",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
@@ -8843,12 +8843,31 @@
       "homologation_group": "01-A-nine-approved-ports",
       "module_blob": "a5de24f615bb0eb284506393ffa59515653eb093",
       "public_verification": {
-        "source_commit": "2c499d73411f40a9313b1cf2e29d7980983f516e",
-        "pages_run": 49903183235,
-        "date": "2026-12-16",
-        "browser": "Chrome (macOS)",
-        "route": "#p-1276500696245752926",
-        "composition_rendered": true
+        "status": "pending",
+        "route": "#p-1276500696245752926"
+      },
+      "superseded_versions": [
+        {
+          "version": "Estudo 06 — Apagamento",
+          "approved_html_sha256": "182ccaf70136d5878916bf919a94058258cf84246b1d28fdec10486a6d0fe929",
+          "module": "assets/doentes-estudo06.js",
+          "publication": {
+            "source_commit": "2c499d73411f40a9313b1cf2e29d7980983f516e",
+            "pages_run": 49903183235,
+            "date": "2026-12-16",
+            "browser": "Chrome (macOS)",
+            "route": "#p-1276500696245752926",
+            "composition_rendered": true
+          },
+          "preservation": "Prior version retained in Git history and authorized archive; obsolete public module retired."
+        }
+      ],
+      "render_path": "assets/aprovados/p-1276500696245752926.html?v=estudo08-4401d58a",
+      "edition_retirement": {
+        "obsolete_module": "assets/doentes-estudo06.js",
+        "obsolete_stylesheet": "assets/doentes-estudo06.css",
+        "previous_version": "Estudo 06 — Apagamento",
+        "prior_edition_preserved": "Git history and authorized archive"
       }
     },
     {
@@ -11718,6 +11737,16 @@
     "owned_sequence": true,
     "source_size_bytes": 174055,
     "approved": "2026-12-28T21:26:28-03:00",
+    "public_verification": "pending"
+  },
+  "latest_doentes_replacement": {
+    "id": "p-1276500696245752926",
+    "title": "Doentes",
+    "version": "Estudo 08 — Os símbolos",
+    "render_path": "assets/aprovados/p-1276500696245752926.html?v=estudo08-4401d58a",
+    "approved_sha256": "4401d58a1601d775cf9b9ecd7d501197743f7649489465dce29359bf516f983c",
+    "source_size_bytes": 199567,
+    "approved": "2026-12-29T07:31:05-03:00",
     "public_verification": "pending"
   }
 }
