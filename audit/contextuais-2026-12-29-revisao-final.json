@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-29",
+  "authorization": "Três versões contextuais aprovadas expressamente; preservar os pseudônimos e a composição.",
+  "parent": "4e351cd6591ebe44a9662430648292530a1875da",
+  "files": [
+    {
+      "path": "angelus.html",
+      "version": "Dias-a-Dois-Angelus-Estudo-01.html",
+      "sha256": "d4e0e5022c240cb0fc56ffd17c8588445f2d23dc50cb52f0108a13db4a0b8c98",
+      "git_blob": "e068e5ee8f6a9f6f06975e11519bf33246c7110a"
+    },
+    {
+      "path": "saavedra.html",
+      "version": "Dias-a-Dois-Saavedra-Estudo-01.html",
+      "sha256": "b9587a3ac5243c0391deba64a42441b395fe99a73041f836f22746002e34c2c7",
+      "git_blob": "ec0702feb2c14c84150a6a4595161c15ee11a1f7"
+    },
+    {
+      "path": "about.html",
+      "version": "Dias-a-Dois-About-Estudo-01-rev8.html",
+      "sha256": "449120668764aabdda3dedce3e348f273514c4076da2bc14381811c72eae7018",
+      "git_blob": "560df5af5096e5a19e77e1b32184b1b339ed14f6"
+    }
+  ],
+  "scope": "Só Sobre, Angelus e Saavedra. Não editar Home, Deriva, composições ou metadados do acervo."
+}
