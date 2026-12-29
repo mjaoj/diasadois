@@ -1794,17 +1794,17 @@
       "author": "Saavedra",
       "publication_date": "2008-04-23",
       "study_state": "approved",
-      "approved_version": "Estudo 02 — versão anexada aprovada em 24/12/2026",
-      "approval_evidence": "Miguel autorizou publicação do Estudo 02 com HTML anexado e solicitou expressamente compactação dos espaços vazios desnecessários.",
-      "approved_html_sha256": "45c6ba053896aa1c113eab01fc1f1845dee10a8b89f43b2fdd8b6ee835d133c5",
+      "approved_version": "Estudo 04 — O prazo",
+      "approval_evidence": "Miguel: “Substituir por este”, anexo de 29/12/2026 às 09h13.",
+      "approved_html_sha256": "f1d44b387ea7dddcad5cb864283d9cff12f8c9aa4aa9c183933e91dfac10eac1",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "render_path": "assets/aprovados/p-3790341417888999502-estudo02-20261224.html",
+      "render_path": "assets/aprovados/p-3790341417888999502-estudo04-20261229.html",
       "archive_status": "private_drive_sha256_verified",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "public_render_verified_desktop_mobile",
-      "batch": "anexos-aprovados-20261224",
-      "integration_status": "integrated_release_live_verified",
+      "deployment": "awaiting_pages_verification",
+      "functional_homologation": "pending_public_render_verification",
+      "batch": "revisoes-20261229",
+      "integration_status": "integration_prepared",
       "integration_prepared": true,
       "superseded_versions": [
         {
@@ -1821,23 +1821,46 @@
           "deployment": "pages_confirmed",
           "functional_homologation": "not_confirmed",
           "batch": null
+        },
+        {
+          "id": "p-3790341417888999502",
+          "title": "iPod",
+          "author": "Saavedra",
+          "publication_date": "2008-04-23",
+          "study_state": "approved",
+          "approved_version": "Estudo 02 — versão anexada aprovada em 24/12/2026",
+          "approval_evidence": "Miguel autorizou publicação do Estudo 02 com HTML anexado e solicitou expressamente compactação dos espaços vazios desnecessários.",
+          "approved_html_sha256": "45c6ba053896aa1c113eab01fc1f1845dee10a8b89f43b2fdd8b6ee835d133c5",
+          "integrated": true,
+          "module": "assets/aprovados/port.js",
+          "render_path": "assets/aprovados/p-3790341417888999502-estudo02-20261224.html",
+          "archive_status": "private_drive_sha256_verified",
+          "deployment": "verified_on_public_site",
+          "functional_homologation": "public_render_verified_desktop_mobile",
+          "batch": "anexos-aprovados-20261224",
+          "integration_status": "integrated_release_live_verified",
+          "integration_prepared": true,
+          "port_evidence": {
+            "source_git_blob": "c5f05d58004f26ca3bb536d1615391d828aaef1b",
+            "bytes": 14043,
+            "candidate_browser": "Chrome macOS 1440×900 e 390×844, fixture 4/4 baseline/candidato, 9 estados completos e Aa, texto/grafismo preservados, sem overflow/JS; gap final 398/359→64, inicial desktop 227→64, mobile 24 mantém."
+          },
+          "public_verification": {
+            "commit": "106402aeac5f86de3d98c63f7b71a7533b2c8e83",
+            "pages_run": 51681061692,
+            "date": "2026-12-24",
+            "routes": [
+              "1440x900",
+              "390x844"
+            ],
+            "status": "render_verified",
+            "note": "HTTP 200, 14043 bytes SHA-256 45c6ba053896aa1c113eab01fc1f1845dee10a8b89f43b2fdd8b6ee835d133c5. Live 2/2: desktop first gap 227→64 px and final 398→64; mobile first 24 retained and final 359→64. All 9 states 0–8 reached; last text visible, text 2678 chars/7 paragraphs/8 markers identical, field preserved, unique Aa and comments, no overflow or exceptions. No real media."
+          }
         }
       ],
       "port_evidence": {
-        "source_git_blob": "c5f05d58004f26ca3bb536d1615391d828aaef1b",
-        "bytes": 14043,
-        "candidate_browser": "Chrome macOS 1440×900 e 390×844, fixture 4/4 baseline/candidato, 9 estados completos e Aa, texto/grafismo preservados, sem overflow/JS; gap final 398/359→64, inicial desktop 227→64, mobile 24 mantém."
-      },
-      "public_verification": {
-        "commit": "106402aeac5f86de3d98c63f7b71a7533b2c8e83",
-        "pages_run": 51681061692,
-        "date": "2026-12-24",
-        "routes": [
-          "1440x900",
-          "390x844"
-        ],
-        "status": "render_verified",
-        "note": "HTTP 200, 14043 bytes SHA-256 45c6ba053896aa1c113eab01fc1f1845dee10a8b89f43b2fdd8b6ee835d133c5. Live 2/2: desktop first gap 227→64 px and final 398→64; mobile first 24 retained and final 359→64. All 9 states 0–8 reached; last text visible, text 2678 chars/7 paragraphs/8 markers identical, field preserved, unique Aa and comments, no overflow or exceptions. No real media."
+        "bytes": 67564,
+        "text_comparison": "7/7 paragraphs identical to predecessor; approved source exact; embedded PNG; no audio."
       }
     },
     {
@@ -12004,5 +12027,14 @@
     ],
     "integrated_total": 170,
     "note": "Three approved HTMLs exact; native reading controls verified; pointer offset refinement prepared."
+  },
+  "latest_ipod_replacement": {
+    "id": "p-3790341417888999502",
+    "approved_version": "Estudo 04 — O prazo",
+    "approved_html_sha256": "f1d44b387ea7dddcad5cb864283d9cff12f8c9aa4aa9c183933e91dfac10eac1",
+    "render_path": "assets/aprovados/p-3790341417888999502-estudo04-20261229.html",
+    "state": "integration_prepared",
+    "previous_sha256": "45c6ba053896aa1c113eab01fc1f1845dee10a8b89f43b2fdd8b6ee835d133c5",
+    "previous_public_path": "assets/aprovados/p-3790341417888999502-estudo02-20261224.html"
   }
 }
