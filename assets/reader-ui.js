@@ -84,6 +84,8 @@ function apply(root,id){if(id==='p-1991973810824756521'&&root?.nodeType===9&&roo
 let mirror=null,host=null,pair=null,paired=null;
 function removeToggle(){mirror?.remove();if(pair?.isConnected&&paired?.parentNode===pair){pair.before(paired);pair.remove()}mirror=null;host=null;pair=null;paired=null}
 function toggle(roots,id){
+ if(id==='p-4920975394210964441'&&roots.some(root=>root.nodeType===9&&root.querySelector('.meta button.aa'))){removeToggle();return;}
+
  if(['p-4342982096839287995','p-8071292766523162767'].includes(id)&&roots.some(r=>r.nodeType===9&&r.querySelector('#aa.dad-reading-toggle,#mode.dad-reading-toggle,#back.dad-reading-toggle'))){removeToggle();return;}
 
  if(id==='p-6871936968174198358'&&roots.some(root=>root.nodeType===9&&root.querySelector('.dad-eassim06-aa'))){removeToggle();return;}

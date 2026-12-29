@@ -11318,38 +11318,49 @@
       "author": "Saavedra",
       "publication_date": "2009-11-24",
       "study_state": "approved",
-      "approved_version": "Estudo 01 — A medida instável",
-      "approval_evidence": "Miguel, 16/12/2026: aprovação explícita do Estudo 01 e SHA-256 correspondente.",
-      "approved_html_sha256": "50c1269bc09082da79bed6ef91c94f7924d54c25a966c94ff5b4091f83d09a6c",
+      "approved_version": "Estudo 02 — Um quatro",
+      "approval_evidence": "Miguel, 29/12/2026 09:54: «Substituir por esta.» https://docs.google.com/document/d/1b93dWZF0_60krpxejP6rz5pY0DP2nmoy5sV7sX5_ZaM/edit",
+      "approved_html_sha256": "e8444f8b49f71426685e95046bb0951ceb8048fa9d93abc1559b6fc528fc767a",
       "integrated": true,
-      "module": "assets/lote-04-port.js",
-      "deployment": "verified_on_public_site",
-      "functional_homologation": "passed_integrated_browser",
-      "batch": "lote-04",
-      "approved_html_archive": "https://drive.google.com/file/d/1JSTLmoHc5lglreCygxNgkRxz2H-JTIt4/view",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "pending_integrated_browser",
+      "batch": "substituicao-20261229",
+      "approved_html_archive": "https://drive.google.com/file/d/1zoW0vJ2UpcA5hY0i9-cl_RaEH4yLFBql/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_release_live_verified",
+      "integration_status": "prepared_for_publication",
       "integration_prepared": true,
       "port_evidence": {
-        "candidate_commit": "77bb285bc3257a18257ae86e6468893ce46dae7a",
-        "source_git_blob": "08cae2e88061874eb6f69d81e7c815af70a224b8",
-        "browser": "Chrome macOS; desktop 1440×900 e celular 390×844, 20/20 montagens; campo persistente 234–238 px em 390×844, sem excesso lateral ou exceções."
+        "source_path": "assets/aprovados/p-4920975394210964441-estudo02-20261229.html",
+        "source_bytes": 561383,
+        "approved_text_equal_to_previous": true,
+        "media": "three embedded photographs; no audio/video"
       },
-      "public_verification": {
-        "date": "2026-12-17",
-        "source_commit": "05198f8f4e04507624d43427ab37695baa19f776",
-        "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
-        "pages_run": 49979341458,
-        "route": "#p-4920975394210964441",
-        "browser": "Chrome (macOS)",
-        "viewports": [
-          "390×844",
-          "1440×900"
-        ],
-        "composition_rendered": true,
-        "content_only_mode": true,
-        "interactive_media": "Fotografias carregadas; ampliação abre e fecha."
-      }
+      "superseded_versions": [
+        {
+          "approved_version": "Estudo 01 — A medida instável",
+          "approved_html_sha256": "50c1269bc09082da79bed6ef91c94f7924d54c25a966c94ff5b4091f83d09a6c",
+          "approved_html_archive": "https://drive.google.com/file/d/1JSTLmoHc5lglreCygxNgkRxz2H-JTIt4/view",
+          "approval_evidence": "Miguel, 16/12/2026: aprovação explícita do Estudo 01 e SHA-256 correspondente.",
+          "module": "assets/lote-04-port.js",
+          "public_verification": {
+            "date": "2026-12-17",
+            "source_commit": "05198f8f4e04507624d43427ab37695baa19f776",
+            "integration_commit": "a4ba4b0c7689ec85767580c6b1ad2b07c41356a3",
+            "pages_run": 49979341458,
+            "route": "#p-4920975394210964441",
+            "browser": "Chrome (macOS)",
+            "viewports": [
+              "390×844",
+              "1440×900"
+            ],
+            "composition_rendered": true,
+            "content_only_mode": true,
+            "interactive_media": "Fotografias carregadas; ampliação abre e fecha."
+          },
+          "superseded_at": "2026-12-29"
+        }
+      ]
     },
     {
       "id": "p-9076347427721607811",
