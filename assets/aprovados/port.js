@@ -337,12 +337,12 @@ function mount(){
    const aa=doc.getElementById('aa'),bar=doc.querySelector('header.bar');
    if(doc.title!=='Madeira · Dias a Dois'||!aa||!doc.querySelector('.stage #map svg')||!doc.getElementById('cx')){clear();return;}
    bar?.style.setProperty('display','none','important');doc.documentElement.style.setProperty('--h','0px','important');
-   aa.classList.add('dad-reading-toggle');
+   aa.classList.add('dad-reading-toggle');aa.setAttribute('aria-label','Só conteúdo');
    const original=aa.onclick;
    aa.onclick=e=>{
     original?.call(aa,e);
     const back=doc.getElementById('back');
-    if(back){back.classList.add('dad-reading-toggle');doc.body.append(back);Object.assign(back.style,{position:'fixed',right:'20px',top:'10px',zIndex:'30',background:'var(--paper)',padding:'6px 8px'});}
+    if(back){back.classList.add('dad-reading-toggle');back.textContent='Aa';back.title='Ver composição';back.setAttribute('aria-label','Ver composição');back.setAttribute('aria-pressed','true');doc.body.append(back);Object.assign(back.style,{position:'fixed',right:'20px',top:'10px',zIndex:'30',background:'var(--paper)',padding:'6px 8px'});}
    };
   }
   if(id===fuga08.id){

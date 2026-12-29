@@ -56,6 +56,7 @@ function normalize(root,id){
  for(const e of root.querySelectorAll('button,a,footer span,footer small,footer p,aside small,header small')){
   if(e===document.getElementById('focus')||e.closest('#common-comments')||e.closest('article.prose,.original-prose'))continue;
   if(root.nodeType===9&&id==='p-5837030586832222434'&&e.matches('#mode,#fs'))continue;
+  if(root.nodeType===9&&((id==='p-4342982096839287995'&&e.matches('#aa,#back'))||(id==='p-8071292766523162767'&&e.matches('#mode'))))continue;
   if(root.nodeType===9&&((id==='p-4500720981578299805'&&e.matches('button.mode2'))||(id==='p-8374504579995487321'&&e.matches('button#mode'))))continue;
   const t=e.textContent.trim().replace(/\s+/g,' '),label=e.getAttribute('aria-label')||'';
   if(hiddenPresentation.test(t)||/^(?:publicação|postagem) (?:anterior|próxima)$/i.test(label))hide(e);
