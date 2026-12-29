@@ -651,12 +651,12 @@
       "approved_html_sha256": "a01b9d29749b52943b8d61b24bffd1398fb7c1ae1e7f25ae7db95742e0344e69",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "pending_integrated_browser",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "substituicao-20261229",
       "approved_html_archive": "https://drive.google.com/file/d/14O0Pve3Vuyyvi-A-I40e-oh4lKN7NN_V/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "prepared_for_publication",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "port_evidence": {
         "source_path": "assets/aprovados/p-5253543606380180816-estudo05-20261229.html",
@@ -681,7 +681,19 @@
           },
           "superseded_at": "2026-12-29"
         }
-      ]
+      ],
+      "public_verification": {
+        "date": "2026-12-29",
+        "integration_commit": "5c5f891ff6f6ff6838c1d9553765bc22f6100b1d",
+        "pages_run": 52526917590,
+        "route": "#p-5253543606380180816",
+        "browser": "Chrome desktop em nuvem",
+        "source_http": 200,
+        "source_sha256_match": true,
+        "old_public_asset_http": 404,
+        "checks": "Chrome desktop, áudio automático após navegação no índice, áudio 180,080s, avanço a 9,459s, pausa confirmada; mapa canvas carregado, Aa único, comentários unificados.",
+        "mobile": "não verificado nesta rodada"
+      }
     },
     {
       "id": "p-2912986941400061549",
@@ -750,12 +762,12 @@
       "approved_html_sha256": "d9f670823237f3748df9ba15f0ea27607b26d3c5fe7a1675a85be37048c3ab68",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "pending_integrated_browser",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_audio_and_layout_webgl_pending",
       "batch": "substituicao-20261229",
       "approved_html_archive": "https://drive.google.com/file/d/1XjWws9lPzCXwqxXQ9t7iSckOWXppLr1D/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "prepared_for_publication",
+      "integration_status": "integrated_release_live_webgl_pending",
       "integration_prepared": true,
       "port_evidence": {
         "source_path": "assets/aprovados/p-5359564701190078618-estudo06-20261229.html",
@@ -780,7 +792,19 @@
           },
           "superseded_at": "2026-12-29"
         }
-      ]
+      ],
+      "public_verification": {
+        "date": "2026-12-29",
+        "integration_commit": "5c5f891ff6f6ff6838c1d9553765bc22f6100b1d",
+        "pages_run": 52526307744,
+        "route": "#p-5359564701190078618",
+        "browser": "Chrome desktop em nuvem",
+        "source_http": 200,
+        "source_sha256_match": true,
+        "old_public_asset_http": 404,
+        "checks": "Chrome desktop, áudio automático após clique de navegação no índice, 4,877s, pausa confirmada; Aa único; comentários originais unificados. WebGL desabilitado no navegador de teste; cena 3D não homologada.",
+        "mobile": "não verificado nesta rodada"
+      }
     },
     {
       "id": "p-2135954948135863952",
@@ -6834,8 +6858,8 @@
       "approved_html_sha256": "49ff74b831a761eee610409f2e99da7935a075af05cadc4208ab226b8458edc6",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "pending_integrated_browser",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "substituicao-20261229",
       "superseded_versions": [
         {
@@ -6850,7 +6874,7 @@
       ],
       "approved_html_archive": "https://drive.google.com/file/d/1Q_t3zrT0ZX3zg52O-dsqk_dPTzWRLSf3/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "prepared_for_publication",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "port_evidence": {
         "source_path": "assets/aprovados/p-2946436963052576179-estudo03-20261229.html",
@@ -6858,6 +6882,18 @@
         "approved_text_equal_to_previous": true,
         "audio_exact_previous": null,
         "audio_sha256": null
+      },
+      "public_verification": {
+        "date": "2026-12-29",
+        "integration_commit": "5c5f891ff6f6ff6838c1d9553765bc22f6100b1d",
+        "pages_run": 52526917590,
+        "route": "#p-2946436963052576179",
+        "browser": "Chrome desktop em nuvem",
+        "source_http": 200,
+        "source_sha256_match": true,
+        "old_public_asset_http": 404,
+        "checks": "Chrome desktop, composição e 3 parágrafos confirmados, Aa nativo alternado nos dois sentidos; comentários duplicados removidos.",
+        "mobile": "não verificado nesta rodada"
       }
     },
     {
@@ -11367,12 +11403,12 @@
       "approved_html_sha256": "e8444f8b49f71426685e95046bb0951ceb8048fa9d93abc1559b6fc528fc767a",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
-      "functional_homologation": "pending_integrated_browser",
+      "deployment": "verified_on_public_site",
+      "functional_homologation": "passed_integrated_browser",
       "batch": "substituicao-20261229",
       "approved_html_archive": "https://drive.google.com/file/d/1zoW0vJ2UpcA5hY0i9-cl_RaEH4yLFBql/view",
       "archive_status": "sha256_remote_verified",
-      "integration_status": "prepared_for_publication",
+      "integration_status": "integrated_release_live_verified",
       "integration_prepared": true,
       "port_evidence": {
         "source_path": "assets/aprovados/p-4920975394210964441-estudo02-20261229.html",
@@ -11404,7 +11440,19 @@
           },
           "superseded_at": "2026-12-29"
         }
-      ]
+      ],
+      "public_verification": {
+        "date": "2026-12-29",
+        "integration_commit": "5c5f891ff6f6ff6838c1d9553765bc22f6100b1d",
+        "pages_run": 52526307744,
+        "route": "#p-4920975394210964441",
+        "browser": "Chrome desktop em nuvem",
+        "source_http": 200,
+        "source_sha256_match": true,
+        "old_public_asset_http": 404,
+        "checks": "Chrome desktop, 3 fotos carregadas 400px; Aa nativo alternado duas vezes; comentários duplicados removidos; fonte e texto integral idênticos.",
+        "mobile": "não verificado nesta rodada"
+      }
     },
     {
       "id": "p-9076347427721607811",
