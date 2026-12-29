@@ -1148,7 +1148,27 @@ body.plain>main{grid-row:2}
   }
   if(item.id==='p-4500720981578299805'){
    const scene=doc.getElementById('fin'),audio=doc.getElementById('rec');
-   if(scene){
+   if(scene&&audio){
+    // This text explicitly refers to its soundtrack at “bom martini”. Start on that reading cue,
+    // not when opening the post. The approved fullscreen ending retains its own native playback.
+    const cue=doc.getElementById('som'),win=frame.contentWindow;
+    let cueAttempted=false,played=false,queued=false,disposed=false;
+    const onPlay=()=>{played=true;};audio.addEventListener('playing',onPlay);
+    const cueCheck=()=>{
+     queued=false;if(disposed||cueAttempted||played||live?.root!==root||!cue||doc.body.classList.contains('only')||scene.classList.contains('on')||win.scrollY<3)return;
+     const r=cue.getBoundingClientRect(),outer=frame.getBoundingClientRect(),menu=header?.getBoundingClientRect();
+     const field=doc.querySelector('.field'),fixed=field?.getBoundingClientRect();
+     const mobile=win.matchMedia('(max-width:800px),(orientation:landscape) and (max-height:500px)').matches;
+     const min=Math.max(0,(menu?.bottom||0)-outer.top,mobile?(fixed?.bottom||0):0);
+     if(r.bottom<=min||r.top>=win.innerHeight*.87)return;
+     cueAttempted=true;audio.preload='auto';
+     try{Promise.resolve(audio.play()).catch(()=>{});}catch{}
+    };
+    const queue=()=>{if(!queued&&!disposed){queued=true;win.requestAnimationFrame(cueCheck)}};
+    win.addEventListener('scroll',queue,{passive:true});window.addEventListener('scroll',queue,{passive:true});
+    win.addEventListener('resize',queue,{passive:true});
+    root.addEventListener('dad-scene-cleanup',()=>{disposed=true;win.removeEventListener('scroll',queue);win.removeEventListener('resize',queue);window.removeEventListener('scroll',queue);audio.removeEventListener('playing',onPlay);},{once:true});
+
     const before=frame.getAttribute('style'),bodyHeight=root.style.minHeight;
     let expanded=false,popped=false;
     const restore=()=>{
