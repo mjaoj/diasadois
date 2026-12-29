@@ -1065,12 +1065,12 @@
       "approved_html_sha256": "41cd418d1076b23d3e9102656eec2479d804ae3e0500a7bf74c5edce90748d2b",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "pages_deployment_success_public_initial_verified",
       "functional_homologation": "approved_source_reconciled_public_verification_pending",
       "batch": "lote-06",
       "approved_html_archive": "Arquivo canônico privado no Drive; referência no checkpoint de aprovação.",
       "archive_status": "private_drive_md5_and_attachment_sha256_verified",
-      "integration_status": "integrated_pending_public_verification",
+      "integration_status": "integrated_deployed_followup_aa_verification_pending",
       "integration_prepared": true,
       "port_evidence": {
         "path": "assets/aprovados/p-5837030586832222434.html",
@@ -1083,6 +1083,13 @@
           "integration_status": "integrated_deployed_public_verification_pending"
         },
         "scope": "HTML exact; outer site menu, native controls, no duplicate previous rendering."
+      },
+      "deployment_evidence": {
+        "date": "2026-12-29",
+        "source_commit": "93147d95527679c82b1ee04694ddabd611c5f316",
+        "pages_run": 52505275642,
+        "conclusion": "success",
+        "public_browser": "Exact approved iframe publicly visible; follow-up check of native mode control."
       }
     },
     {
@@ -1119,37 +1126,29 @@
       "author": "Angelus",
       "publication_date": "2008-03-04",
       "study_state": "approved",
-      "approved_version": "Estudo 02 — A distância crítica",
-      "approval_evidence": "Miguel, 17/12/2026: «Aprovo Maria Dawn and the Literature Scene in Madeira — Estudo 02, A distância crítica, SHA-256 391f9e9d77b467c6c56641ab43a5e9e453754c3ff8d0a07e7ff01cd13e4ad5c3. Registre e apresente a próxima composição do lote 06.»",
-      "approved_html_sha256": "391f9e9d77b467c6c56641ab43a5e9e453754c3ff8d0a07e7ff01cd13e4ad5c3",
+      "approved_version": "Folhetim — revisão 7",
+      "approval_evidence": "Miguel, 29/12/2026: substituir pela versão HTML anexada; áudio inicia automaticamente.",
+      "approved_html_sha256": "75a0d87103dc4fa323f6893e93ee0377c6a816e40c353c18380fed306599ccfd",
       "integrated": true,
-      "module": "assets/lote-06-port.js",
-      "deployment": "pages_deployment_success_public_browser_pending",
-      "functional_homologation": "passed_isolated_integration_harness_public_pending",
+      "module": "assets/aprovados/port.js",
+      "deployment": "pending_pages_verification",
+      "functional_homologation": "approved_source_reconciled_public_verification_pending",
       "batch": "lote-06",
-      "approved_html_archive": "https://drive.google.com/file/d/1spzkW-PaGZaqDP9ETjzzwVx8OEtb4Nre/view",
-      "archive_status": "sha256_remote_verified",
-      "integration_status": "integrated_deployed_public_verification_pending",
-      "work_record_commit": "155eb3bcdabb1c3b008703476861b37c267426dc",
+      "approved_html_archive": "Arquivo canônico privado no Drive; referência no checkpoint de aprovação.",
+      "archive_status": "private_drive_md5_and_attachment_sha256_verified",
+      "integration_status": "integrated_pending_public_verification",
       "integration_prepared": true,
       "port_evidence": {
-        "candidate_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
-        "source_git_parts": [
-          {
-            "path": "audit/lote-06/approved/p-1026430077101873362.html",
-            "git_blob": "9e4f78e7b64cca04b08bf95ebfd1bb08fad49a6a"
-          }
-        ],
-        "browser": "Chromium offline; harness reproduz contrato do generic, cabeçalho nativo 64px e ciclo de rotas; fetch local interceptado; 40/40 montagens em 1440x900, 390x844, 320x568, 844x390; reprodução, busca, pausa, modo só conteúdo, retorno, remoção ao navegar, delegação da navegação nativa; sem overflow/exceções; faixas mobile 234/151,2px.",
-        "limitation": "Não é execução integral da main vigente ou site público. Navegação HTTP bloqueada no ambiente e download do artefato Pages anterior falhou.",
-        "source_manifest": "audit/lote-06/manifest.json"
-      },
-      "deployment_evidence": {
-        "date": "2026-12-17",
-        "source_commit": "488d41e07d01962a3773be77aa76a07c55b1324c",
-        "pages_run": 50021962988,
-        "conclusion": "success",
-        "public_browser": "Verificação pública individual pendente: navegação HTTP bloqueada no Chromium do ambiente, download do artefato anterior falhou; web devolveu cache de quatro dias e não acessou JS, CSS ou manifesto novos, inclusive após deploy."
+        "path": "assets/aprovados/p-1026430077101873362.html",
+        "source_sha256": "75a0d87103dc4fa323f6893e93ee0377c6a816e40c353c18380fed306599ccfd",
+        "previous_edition": {
+          "approved_version": "Estudo 02 — A distância crítica",
+          "approved_html_sha256": "391f9e9d77b467c6c56641ab43a5e9e453754c3ff8d0a07e7ff01cd13e4ad5c3",
+          "module": "assets/lote-06-port.js",
+          "deployment": "pages_deployment_success_public_browser_pending",
+          "integration_status": "integrated_deployed_public_verification_pending"
+        },
+        "scope": "HTML exact; outer site menu, native controls, no duplicate previous rendering."
       }
     },
     {
@@ -5810,14 +5809,14 @@
       "approved_html_sha256": "57596b1315cc2f99d245beaef772ea161344bc76553bbe4c286ab3427e993960",
       "integrated": true,
       "module": "assets/aprovados/port.js",
-      "deployment": "pending_pages_verification",
+      "deployment": "pages_deployment_success_public_initial_verified",
       "functional_homologation": "approved_source_reconciled_public_verification_pending",
       "batch": "lote-01",
       "integration_prepared": true,
       "integration_branch": "curadoria/lote-01",
       "approved_html_archive": "Arquivo canônico privado no Drive; referência no checkpoint de aprovação.",
       "archive_status": "private_drive_md5_and_attachment_sha256_verified",
-      "integration_status": "integrated_pending_public_verification",
+      "integration_status": "integrated_deployed_followup_aa_verification_pending",
       "reconciliation_2026_12_16": {
         "archive_individual_sha256": "matched",
         "source_check": "body_text_and_br_equal",
@@ -6082,6 +6081,13 @@
           "integration_status": "integrated_release_verified_candidate"
         },
         "scope": "HTML exact; outer site menu, native controls, no duplicate previous rendering."
+      },
+      "deployment_evidence": {
+        "date": "2026-12-29",
+        "source_commit": "93147d95527679c82b1ee04694ddabd611c5f316",
+        "pages_run": 52505275642,
+        "conclusion": "success",
+        "public_browser": "Exact approved iframe publicly visible; follow-up check of native mode control."
       }
     },
     {
@@ -11751,6 +11757,12 @@
       "41cd418d1076b23d3e9102656eec2479d804ae3e0500a7bf74c5edce90748d2b",
       "57596b1315cc2f99d245beaef772ea161344bc76553bbe4c286ab3427e993960"
     ],
+    "integrated_total": 170
+  },
+  "latest_maria_dawn_replacement": {
+    "state": "integrated_pending_public_verification",
+    "id": "p-1026430077101873362",
+    "approved_sha256": "75a0d87103dc4fa323f6893e93ee0377c6a816e40c353c18380fed306599ccfd",
     "integrated_total": 170
   }
 }

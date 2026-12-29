@@ -837,3 +837,8 @@ Substituição individual expressamente autorizada por Miguel (07h31 BRT). HTML 
 ### 2026-12-29 — Ele Há Tantas e Um Forte Sabor de Anonas Frescas
 
 Substituições aprovadas explicitamente por Miguel: Chouriço, Estudo 06 (41cd418d1076b23d3e9102656eec2479d804ae3e0500a7bf74c5edce90748d2b); Anonas Frescas, Estudo 04 rev1 (57596b1315cc2f99d245beaef772ea161344bc76553bbe4c286ab3427e993960). HTMLs exatos arquivados, menu comum único, controles nativos, áudio incorporado da primeira edição inicia pela própria composição com permissão de autoplay. Edições anteriores preservadas no histórico e no Drive, não na árvore pública. Contagem: 170/170 integradas. Implantação e verificação pública pendentes.
+
+
+### 2026-12-29 — Maria Dawn, Folhetim rev7
+
+Substituição aprovada por Miguel: 75a0d87103dc4fa323f6893e93ee0377c6a816e40c353c18380fed306599ccfd. HTML exato, permissão de autoplay para áudio incorporado. Chouriço e Anonas já implantados (52505275642) e primeiras renderizações públicas verificadas; revisão técnica dos controles Aa desta edição e das duas anteriores, sem alterar bytes aprovados. 170/170 integradas.

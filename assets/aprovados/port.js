@@ -55,6 +55,7 @@ const travessia04={"id":"p-2888583947136442517","title":"Travessia da Madeira","
 const doentes08={"id":"p-1276500696245752926","title":"Doentes","render_path":"assets/aprovados/p-1276500696245752926.html?v=estudo08-4401d58a","approved_sha256":"4401d58a1601d775cf9b9ecd7d501197743f7649489465dce29359bf516f983c","owned_sequence":true};byId.set(doentes08.id,doentes08);
 const chourico06={"id":"p-5837030586832222434","title":"Ele Há Tantas","render_path":"assets/aprovados/p-5837030586832222434.html?v=estudo06-41cd418d","approved_sha256":"41cd418d1076b23d3e9102656eec2479d804ae3e0500a7bf74c5edce90748d2b","owned_sequence":true};byId.set(chourico06.id,chourico06);
 const anonas04={"id":"p-3885308368987332380","title":"Um Forte Sabor de Anonas Frescas","render_path":"assets/aprovados/p-3885308368987332380.html?v=estudo04-rev1-57596b13","approved_sha256":"57596b1315cc2f99d245beaef772ea161344bc76553bbe4c286ab3427e993960","owned_sequence":true};byId.set(anonas04.id,anonas04);
+const maria07={"id":"p-1026430077101873362","title":"Maria Dawn and the Literature Scene in Madeira","render_path":"assets/aprovados/p-1026430077101873362.html?v=folhetim-rev7-75a0d871","approved_sha256":"75a0d87103dc4fa323f6893e93ee0377c6a816e40c353c18380fed306599ccfd","owned_sequence":true};byId.set(maria07.id,maria07);
 const header=document.querySelector('body>header');
 let live=null;
 function clearOwnedPending(item){if(item?.ownedPending){clearTimeout(item.ownedTimer);generic.removeAttribute('data-pending-composition');item.ownedPending=false;}}
@@ -318,7 +319,8 @@ function mount(){
    native?.style.setProperty('display','none','important');
    const css=doc.createElement('style');css.textContent=':root{--h:0px!important}.dad-chourico-controls{position:fixed;top:9px;right:16px;z-index:6;display:flex;gap:12px;align-items:center;font:13px Arial,sans-serif}.dad-chourico-controls #mode{padding:5px 8px;border:0}.dad-chourico-controls #fs{font-size:18px}.col{padding-bottom:56px}#full{min-height:auto}@media(max-width:760px){.dad-chourico-controls{top:6px;right:9px}.col{padding-bottom:38px}}@media(prefers-reduced-motion:reduce){#end{background:#18181a!important;color:#f7f6f1!important}#end .v{transition:none!important}}';doc.head.append(css);
    // Keep the exact native script and its opening play() attempt. Do not let generic audio compete.
-   if(mode){mode.classList.add('dad-reading-toggle','dad-chourico-aa');const sync=()=>{const only=doc.body.classList.contains('only'),label=only?'Ver composição':'Só conteúdo';mode.textContent='Aa';mode.title=label;mode.setAttribute('aria-label',label);mode.setAttribute('aria-pressed',String(only));if(only)audio.pause()};mode.addEventListener('click',()=>queueMicrotask(sync));sync();}
+   if(mode){mode.classList.add('dad-reading-toggle','dad-chourico-aa');const sync=()=>{const only=doc.body.classList.contains('only'),label=only?'Ver composição':'Só conteúdo';mode.textContent='Aa';mode.title=label;mode.setAttribute('aria-label',label);mode.setAttribute('aria-pressed',String(only));if(only)audio.pause()};const orig=mode.onclick;mode.onclick=e=>{const before=doc.body.classList.contains('only');try{orig?.call(mode,e)}catch{}if(doc.body.classList.contains('only')===before){doc.body.classList.toggle('only');doc.defaultView.scrollTo(0,0);doc.defaultView.dispatchEvent(new doc.defaultView.Event('resize'));}sync()};sync();}
+   audio.autoplay=true;
    if(audio.paused&&audio.currentTime===0&&!audio.ended&&!doc.hidden){try{Promise.resolve(audio.play()).catch(()=>{});}catch{}}
    root.addEventListener('dad-scene-cleanup',()=>audio.pause(),{once:true});
   }
@@ -326,7 +328,17 @@ function mount(){
    if(doc.title!=='Um Forte Sabor de Anonas Frescas — Estudo 04, revisão 1'||!doc.querySelector('.field canvas')||!doc.querySelector('.meta #aa')||!doc.querySelector('main article')){clear();return;}
    doc.querySelector('body>header')?.style.setProperty('display','none','important');doc.documentElement.style.setProperty('--head','0px','important');
    const aa=doc.getElementById('aa');aa.classList.add('dad-reading-toggle','dad-anonas04-aa');
-   const sync=()=>{const plain=doc.body.classList.contains('so'),label=plain?'Ver composição':'Só conteúdo';aa.title=label;aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(plain));};aa.addEventListener('click',()=>queueMicrotask(sync));sync();
+   const sync=()=>{const plain=doc.body.classList.contains('so'),label=plain?'Ver composição':'Só conteúdo';aa.title=label;aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(plain));};const orig=aa.onclick;aa.onclick=e=>{const before=doc.body.classList.contains('so');try{orig?.call(aa,e)}catch{}if(doc.body.classList.contains('so')===before){doc.body.classList.toggle('so');doc.body.classList.remove('end');doc.defaultView.scrollTo(0,0);doc.defaultView.dispatchEvent(new doc.defaultView.Event('scroll'));doc.defaultView.dispatchEvent(new doc.defaultView.Event('resize'));}sync()};sync();
+  }
+  if(id===maria07.id){
+   if(doc.title!=='Maria Dawn and the Literature Scene in Madeira — dias a dois'||!doc.querySelector('aside .stage')||!doc.querySelector('audio#au')||!doc.querySelector('main section')||!doc.querySelector('#aa')){clear();return;}
+   doc.querySelector('body>header')?.style.setProperty('display','none','important');doc.documentElement.style.setProperty('--top','0px','important');
+   const aa=doc.getElementById('aa'),au=doc.getElementById('au');aa.classList.add('dad-reading-toggle','dad-maria07-aa');
+   const sync=()=>{const only=doc.body.classList.contains('only'),label=only?'Ver composição':'Só conteúdo';aa.title=label;aa.setAttribute('aria-label',label);aa.setAttribute('aria-pressed',String(only));if(only)au.pause()};
+   const orig=aa.onclick;aa.onclick=e=>{const before=doc.body.classList.contains('only');try{orig?.call(aa,e)}catch{}if(doc.body.classList.contains('only')===before){doc.body.classList.toggle('only');doc.defaultView.dispatchEvent(new doc.defaultView.Event('resize'));}sync()};sync();
+   au.autoplay=true; // native go() already requests opening playback; browser permission is respected.
+   if(au.paused&&au.currentTime===0&&!au.ended&&!doc.hidden){try{Promise.resolve(au.play()).catch(()=>{});}catch{}}
+   root.addEventListener('dad-scene-cleanup',()=>au.pause(),{once:true});
   }
   if(id===doentes08.id){
    if(doc.title!=='Doentes — Estudo 08 — Os símbolos'||!doc.querySelector('#field svg,#field')||!doc.querySelector('#aa')||!doc.querySelector('#plain')){clear();return;}
