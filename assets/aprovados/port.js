@@ -151,7 +151,7 @@ async function mountDec28Fragment(frame,item,append,fail){
   doc.querySelector('body>header')?.remove();
   const paula=item.id==='p-6482840177698718276';
   const css=doc.createElement('style');
-  css.textContent=':root,body{--head:0px!important}.dad-reading-toggle:not(.dad-fragment-native){display:none!important}'+(paula
+  css.textContent=':root,body{--head:0px!important}.dad-reading-toggle:not(.dad-fragment-native){display:none!important}main details{display:none!important}'+(paula
    ?'body>aside{top:0}main{padding-top:52px}@media(max-width:760px){main{padding-top:calc(22vh + 22px)}body.plain main{padding-top:28px}}'
    :'.aa:not([data-dad-fragment-visible]){visibility:hidden}.tab{height:min(calc(100dvh - var(--head)),100%)}@media(max-width:820px){.tab{height:var(--bar)}}');
   doc.head.append(css);
