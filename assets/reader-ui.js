@@ -84,6 +84,8 @@ function apply(root,id){if(id==='p-1991973810824756521'&&root?.nodeType===9&&roo
 let mirror=null,host=null,pair=null,paired=null;
 function removeToggle(){mirror?.remove();if(pair?.isConnected&&paired?.parentNode===pair){pair.before(paired);pair.remove()}mirror=null;host=null;pair=null;paired=null}
 function toggle(roots,id){
+ if(['p-5253543606380180816','p-2946436963052576179'].includes(id)&&roots.some(root=>root.nodeType===9&&root.querySelector('.meta button.aa'))){removeToggle();return;}
+
  if(id==='p-5359564701190078618'&&roots.some(root=>root.nodeType===9&&root.querySelector('aside #aa'))){removeToggle();return;}
 
  if(id==='p-4920975394210964441'&&roots.some(root=>root.nodeType===9&&root.querySelector('.meta button.aa'))){removeToggle();return;}
